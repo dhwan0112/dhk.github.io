@@ -20,6 +20,7 @@
         <a href="{{ '/blog/' | relative_url }}" class="sidebar-link {% if page.url contains '/blog' or page.collection == 'posts' %}active{% endif %}">Blog</a>
         <a href="{{ '/teaching/' | relative_url }}" class="sidebar-link {% if page.url == '/teaching/' %}active{% endif %}">Teaching</a>
         <a href="{{ '/education/' | relative_url }}" class="sidebar-link {% if page.url == '/education/' %}active{% endif %}">Education</a>
+        {% include file-link.html path="/files/cv/kim-donghwan-cv.pdf" label="CV (PDF)" class="sidebar-link" %}
     </nav>
 
     <div class="sidebar-footer">
