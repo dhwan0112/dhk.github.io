@@ -34,7 +34,7 @@
   slug: earth-science
   name: Earth Science
   ko: 지구과학
-  lede: "천체 관측에서 보이는 현상을 단순한 궤도 모형으로 계산한 노트."
+  lede: "천체 관측과 지구 자기장처럼 보이는 현상을 단순한 모형과 표준 모델로 계산한 노트."
   chapters:
     - code: "21"
       name: 천문
@@ -43,6 +43,13 @@
         - code: "21-10"
           name: 행성 운동
           blurb: "외행성의 역행과 회합 주기."
+    - code: "22"
+      name: 지구물리
+      en: Geophysics
+      topics:
+        - code: "22-10"
+          name: 지구 자기장
+          blurb: "기울어진 쌍극자로 본 복각과 자극, IGRF로 계산한 자극의 이동, 해저에 남은 지자기 역전."
 
 - key: Chemistry
   slug: chemistry
@@ -60,3 +67,23 @@
         - code: "31-20"
           name: 기체 분자 운동론
           blurb: "같은 속력에서 출발한 기체가 충돌로 맥스웰-볼츠만 분포에 도달하는 과정과 입자 수에 따른 수렴."
+
+- key: Physics
+  slug: physics
+  name: Physics
+  ko: 물리
+  lede: "법칙을 식으로만 두지 않고, 브라우저에서 직접 적분하고 시뮬레이션해 해석해와 맞춰 본 물리 노트."
+  chapters:
+    - code: "41"
+      name: 전자기학
+      en: Electromagnetism
+      topics:
+        - code: "41-10"
+          name: 자기장의 근원
+          blurb: "전류 요소를 더해 자기장을 구하는 비오-사바르 법칙과, 원형 전류 고리가 멀리서 자기 쌍극자가 되는 과정."
+        - code: "41-20"
+          name: 앙페르 법칙
+          blurb: "닫힌 경로를 따라 적분한 자기장이 경로 모양이 아니라 감싼 전류로만 정해지는 이유."
+        - code: "41-30"
+          name: 맥스웰 방정식
+          blurb: "두 회전 방정식을 격자에서 번갈아 풀어 전자기파가 나아가고 반사·굴절되는 모습을 확인."
