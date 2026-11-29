@@ -210,7 +210,7 @@ boundary        f f f     # 클러스터 (모든 면 비주기)
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-슬랩 조합에서는 장범위 정전기에 슬랩 보정(`kspace_modify slab`)이 함께 필요할 수 있다.
+슬랩 조합에서는 장거리 정전기에 슬랩 보정(`kspace_modify slab`)이 함께 필요할 수 있다.
 </div>
 
 4. 박스가 비직교(triclinic)라면 기울기를 정의한다. `lattice` 명령 옵션, `region prism`, 또는 `read_data` 헤더의 `xy xz yz` 항목을 쓴다.

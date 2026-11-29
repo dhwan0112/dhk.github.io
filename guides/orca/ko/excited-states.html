@@ -202,7 +202,7 @@ States    Energy   Wavelength   fosc     T2         TX        TY        TZ
 
         <h2 id="opt-excited">들뜬 상태 최적화와 형광 계산</h2>
         <p>
-          형광(emission) 파장을 얻으려면 들뜬 상태에서 구조를 다시 최적화해야 한다.
+          형광(fluorescence) 파장을 얻으려면 들뜬 상태에서 구조를 다시 최적화해야 한다.
           그 구조에서 들뜬 상태 에너지를 다시 계산하면, 그 값이 형광의 0-0 전이 에너지에 가깝다.
         </p>
 
@@ -271,7 +271,7 @@ States    Energy   Wavelength   fosc     T2         TX        TY        TZ
           <p>
             B3LYP, PBE0 같은 표준 하이브리드 DFT는 전하 이동(charge-transfer) 들뜸 상태의 에너지를 크게 과소평가한다.
             전하 이동 성격이 있는 시스템(도너-억셉터 분자, 큰 컨주게이션계)에서는
-            <code>CAM-B3LYP</code>, <code>ωB97X-V</code> 같은 장범위 분리(range-separated) 하이브리드를 쓰는 게 좋다.
+            <code>CAM-B3LYP</code>, <code>ωB97X-V</code> 같은 범위 분리(range-separated) 하이브리드를 쓰는 게 좋다.
           </p>
         </div>
 
@@ -285,7 +285,7 @@ States    Energy   Wavelength   fosc     T2         TX        TY        TZ
             <tr><td>로컬 들뜸(국소 π → π*)</td><td>B3LYP, PBE0, M06-2X</td></tr>
             <tr><td>전하 이동, 큰 컨주게이션</td><td>CAM-B3LYP, ωB97X-V, ωB97M-V</td></tr>
             <tr><td>전이금속 d-d 전이</td><td>TPSSh, B3LYP, BP86</td></tr>
-            <tr><td>리드베리 상태</td><td>장범위 분리 + diffuse 함수 (def2-TZVPD 등)</td></tr>
+            <tr><td>리드베리 상태</td><td>범위 분리 + diffuse 함수 (def2-TZVPD 등)</td></tr>
           </tbody>
         </table>
 

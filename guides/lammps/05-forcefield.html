@@ -110,7 +110,7 @@
 <li><a href="#c-ljcutcoullong">C. lj/cut/coul/long 설정 (분자 시스템)</a></li>
 <li><a href="#d-eam">D. eam 설정 (금속)</a></li>
 <li><a href="#e">E. 결합 상호작용 설정</a></li>
-<li><a href="#f-kspace_style">F. 장범위 정전기 설정: kspace_style</a></li>
+<li><a href="#f-kspace_style">F. 장거리 정전기 설정: kspace_style</a></li>
 </ul>
 </li>
 <li><a href="#4">4. 시험 및 검사</a><ul>
@@ -135,7 +135,7 @@
 <li>결합 상호작용 (bonded): <code>bond_style</code>, <code>angle_style</code>, <code>dihedral_style</code>, <code>improper_style</code> 로 정의한다. 분자 시스템에서만 쓴다.</li>
 </ol>
 </li>
-<li>여기에 장범위 정전기를 위한 <strong><code>kspace_style</code></strong> 이 더해진다.</li>
+<li>여기에 장거리 정전기를 위한 <strong><code>kspace_style</code></strong> 이 더해진다.</li>
 </ol>
 <h3 id="c">C. 결과 요약</h3>
 <ol>
@@ -211,7 +211,7 @@
 </tr>
 <tr>
 <td><code>lj/cut/coul/long</code></td>
-<td>LJ + 장범위 쿨롱 (kspace 필요)</td>
+<td>LJ + 장거리 쿨롱 (kspace 필요)</td>
 </tr>
 <tr>
 <td><code>morse</code></td>
@@ -320,10 +320,10 @@ improper_coeff  1   1.1   0.0
 <p><span class="amm-label">참고</span>
 <code>harmonic</code> 말고도 <code>morse</code>, <code>class2</code>, <code>fourier</code>, <code>charmm</code> 등의 style이 있다.</p>
 </div>
-<h3 id="f-kspace_style">F. 장범위 정전기 설정: kspace_style</h3>
+<h3 id="f-kspace_style">F. 장거리 정전기 설정: kspace_style</h3>
 <div class="amm-warning">
 <p><span class="amm-label">경고</span>
-쿨롱 상호작용을 그냥 절단하면(<code>coul/cut</code>) 시스템에 따라 큰 인공물이 생긴다. 그래서 정전기가 있는 시스템은 거의 다 장범위 처리를 한다.</p>
+쿨롱 상호작용을 그냥 절단하면(<code>coul/cut</code>) 시스템에 따라 큰 인공물이 생긴다. 그래서 정전기가 있는 시스템은 거의 다 장거리 처리를 한다.</p>
 </div>
 <ol>
 <li>정전기가 있는 시스템에 <code>kspace_style</code> 을 선언한다.</li>

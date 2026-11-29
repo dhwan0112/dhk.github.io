@@ -110,7 +110,7 @@ nav_order: 3
 | 명령 | 역할 |
 |------|------|
 | `pair_coeff`, `bond_coeff` 등 | 힘장 계수 입력 |
-| `kspace_style` | 장범위 정전기 알고리즘 (ewald, pppm) |
+| `kspace_style` | 장거리 정전기 알고리즘 (ewald, pppm) |
 | `neighbor`, `neigh_modify` | 이웃 리스트 관리 |
 | `group` | 원자 집합을 이름으로 묶기 |
 | `velocity` | 초기 속도 설정 |

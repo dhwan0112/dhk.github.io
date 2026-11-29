@@ -29,7 +29,7 @@ nav_order: 6
 1. LAMMPS는 원자 사이의 상호작용을 크게 두 갈래로 나눠 표현한다.
     1. 비결합 상호작용 (non-bonded): `pair_style` 로 정의한다. 두 원자 사이의 거리만으로 정해지는 상호작용(LJ, 쿨롱, EAM 등)이 여기 속한다.
     1. 결합 상호작용 (bonded): `bond_style`, `angle_style`, `dihedral_style`, `improper_style` 로 정의한다. 분자 시스템에서만 쓴다.
-2. 여기에 장범위 정전기를 위한 **`kspace_style`** 이 더해진다.
+2. 여기에 장거리 정전기를 위한 **`kspace_style`** 이 더해진다.
 
 ### C. 결과 요약
 
@@ -69,7 +69,7 @@ nav_order: 6
 |-----------|------|
 | `lj/cut` | 순수 Lennard-Jones, 절단 거리 |
 | `lj/cut/coul/cut` | LJ + 단순 절단 쿨롱 |
-| `lj/cut/coul/long` | LJ + 장범위 쿨롱 (kspace 필요) |
+| `lj/cut/coul/long` | LJ + 장거리 쿨롱 (kspace 필요) |
 | `morse` | Morse 포텐셜 (결합 해리 모델) |
 | `buck` | Buckingham (산화물 등) |
 | `eam`, `eam/alloy`, `eam/fs` | EAM (금속) |
@@ -158,11 +158,11 @@ improper_coeff  1   1.1   0.0
 `harmonic` 말고도 `morse`, `class2`, `fourier`, `charmm` 등의 style이 있다.
 </div>
 
-### F. 장범위 정전기 설정: kspace_style
+### F. 장거리 정전기 설정: kspace_style
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
-쿨롱 상호작용을 그냥 절단하면(`coul/cut`) 시스템에 따라 큰 인공물이 생긴다. 그래서 정전기가 있는 시스템은 거의 다 장범위 처리를 한다.
+쿨롱 상호작용을 그냥 절단하면(`coul/cut`) 시스템에 따라 큰 인공물이 생긴다. 그래서 정전기가 있는 시스템은 거의 다 장거리 처리를 한다.
 </div>
 
 1. 정전기가 있는 시스템에 `kspace_style` 을 선언한다.
