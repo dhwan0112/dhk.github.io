@@ -6,8 +6,8 @@
 
 - id: fe-oxidation
   title: "Neural network potential for atomistic simulation of iron surface oxidation"
-  when: "2026–"
-  period: "Final-year project, CM4288. AY2025/26 Semester 2 to present."
+  when: "2026"
+  period: "Final-year project, CM4288. AY2025/26 Semester 2 to AY2026/27 Semester 1."
   summary: "Final-year project (CM4288). A magnetic neural-network potential for iron and its oxides with a continuous spin descriptor, trained on spin-polarised DFT from Quantum ESPRESSO."
   tools: "Quantum ESPRESSO, RuNNer 2.0, LAMMPS (ML-RUNNER), Python."
   thumbnail: /files/research/cm4288/cm4288-poster.webp
