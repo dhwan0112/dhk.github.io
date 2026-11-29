@@ -48,15 +48,13 @@ NOTE 11-10-01 · 극한의 ε-δ 정의
 
 | 항목 | 용도 |
 |---|---|
-| Python, matplotlib, Pillow | 그림 GIF 두 개 생성(`make_gifs.py`) |
+| 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
 ### D. 관련 파일
 
-- [`make_gifs.py`]({{ '/files/blog/epsilon-delta-limit-definition/make_gifs.py' | relative_url }}) — 위 GIF 두 개를 만드는 스크립트 (matplotlib, Pillow)
-
-```bash
-python make_gifs.py    # -> images/blog/epsilon-delta-limit-definition/*.gif
-```
+| 파일 | 내용 |
+|---|---|
+| [`notesviz-math.js`]({{ '/assets/js/notesviz-math.js' | relative_url }}) | 애니메이션 코드. `eps-delta-game`, `eps-delta-min` 장면이 이 노트의 계산이다. 플레이어는 [`notesviz.js`]({{ '/assets/js/notesviz.js' | relative_url }})를 쓴다. |
 
 ## 3. 절차
 
@@ -163,8 +161,9 @@ $$
    4. 둘을 곱하면 $$\lvert x^2 - 9 \rvert < \varepsilon$$ 이다.
 
 <figure>
-<img src="{{ '/images/blog/epsilon-delta-limit-definition/epsilon-delta-game.gif' | relative_url }}" alt="epsilon-delta game for x^2 at 3: epsilon shrinks from 6 to 0.6 and delta = min(1, epsilon/7) keeps the graph inside the band">
-<figcaption>lim x→3 x² = 9 에서 ε 을 6, 3, 1.5, 0.6 으로 줄일 때마다 δ = min(1, ε/7) 로 답한다. δ 구간(세로 띠) 안의 그래프가 ε 띠(가로 띠) 안에 머문다.</figcaption>
+<div class="nv-player" data-nv="eps-delta-game" aria-label="Animation: x squared near 3 with an epsilon band and a delta strip; epsilon shrinks from 6 to 0.05 while the view zooms in, and a log plot compares the worst error 6 delta plus delta squared with epsilon"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>lim x→3 x² = 9 에서 ε 이 6 에서 0.05 로 줄어드는 동안 δ = min(1, ε/7) 로 답한다. 화면도 ε 에 맞춰 확대된다. δ 구간 안의 최대 오차는 x = 3 + δ 에서의 6δ + δ² 이고, 아래 그래프처럼 언제나 ε 보다 작다. ε 이 작아지면 둘의 비는 6/7 로 간다.</figcaption>
 </figure>
 
 <div class="amm-note" markdown="1">
@@ -245,8 +244,9 @@ $$
 5. 판정: $$\varepsilon$$ 이 크면 $$\varepsilon/7$$ 이 1을 넘어 "$$\lvert x + 3 \rvert < 7$$" 전제가 깨진다. min 의 1이 이 전제를 유지한다.
 
 <figure>
-<img src="{{ '/images/blog/epsilon-delta-limit-definition/min-counterexample.gif' | relative_url }}" alt="Counterexample with epsilon = 10: delta = epsilon/7 admits x = 4.4 where x^2 leaves the band; delta = min(1, epsilon/7) does not">
-<figcaption>ε = 10 에서 δ = ε/7 만 쓰면 x = 4.4 가 구간에 들어와 x² = 19.36 이 ε 띠 위로 벗어난다. δ = min(1, ε/7) = 1 이면 그래프가 띠 안에 남는다.</figcaption>
+<div class="nv-player" data-nv="eps-delta-min" aria-label="Animation: with epsilon 10, delta equal to epsilon over 7 lets x reach 4.43 where x squared exceeds 19, while delta equal to 1 keeps x squared at most 16; a plot shows the largest safe delta meeting epsilon over 7 at epsilon 7"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>ε = 10 에서 δ = ε/7 ≈ 1.43 이면 √19 ≈ 4.359 보다 큰 x 가 구간에 들어와 x² 이 ε 띠 위로 벗어난다. δ = min(1, ε/7) = 1 이면 오른쪽 끝 x = 4 에서도 x² = 16 이다. 아래 그래프에서 안전한 최대 δ 는 √(9 + ε) − 3 이고, ε/7 과 정확히 ε = 7 에서 만난다.</figcaption>
 </figure>
 
 ### B. 유리함수 δ 수치 확인
@@ -291,3 +291,6 @@ $$
 3. 오차 식에 $$x$$ 에 따라 변하는 인수가 있으면 구간을 먼저 제한하고 min 으로 결합한다(3.D, 3.E).
 4. 제한 반지름은 함수가 정의되지 않는 점까지의 거리보다 작아야 한다(3.E).
 5. 극한의 비존재는 부정 명제 $$\exists \varepsilon,\ \forall \delta,\ \exists x$$ 로 증명한다(3.F).
+
+<script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/notesviz-math.js' | relative_url }}"></script>

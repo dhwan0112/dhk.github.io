@@ -62,15 +62,13 @@ $$
 
 | 항목 | 용도 |
 |---|---|
-| Python, matplotlib, Pillow | 그림 GIF 두 개 생성(`make_gifs.py`) |
+| 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
 ### D. 관련 파일
 
-- [`make_gifs.py`]({{ '/files/blog/why-lhopital-rule-works/make_gifs.py' | relative_url }}) — 위 GIF 두 개를 만드는 스크립트 (matplotlib, Pillow)
-
-```bash
-python make_gifs.py    # -> images/blog/why-lhopital-rule-works/*.gif
-```
+| 파일 | 내용 |
+|---|---|
+| [`notesviz-math.js`]({{ '/assets/js/notesviz-math.js' | relative_url }}) | 애니메이션 코드. `secant-tangent`, `gprime-zero` 장면이 이 노트의 계산이다. 플레이어는 [`notesviz.js`]({{ '/assets/js/notesviz.js' | relative_url }})를 쓴다. |
 
 ## 3. 절차
 
@@ -240,8 +238,9 @@ $$0\cdot\infty$$ 꼴에서는 어느 쪽을 분모로 내리는지에 따라 계
 5. 판정: 두 기울기 모두 $$x \to 0$$ 에서 0으로 간다. 3.E 의 해석과 일치한다.
 
 <figure>
-<img src="{{ '/images/blog/why-lhopital-rule-works/secant-tangent.gif' | relative_url }}" alt="Curve (x^2, x^3): the secant from the origin (slope x) and the parallel tangent at c = 2x/3 both flatten as x goes to 0">
-<figcaption>곡선 (x², x³) 위의 점이 원점으로 갈 때 할선 기울기 x 와 접선 기울기 3x/2 가 함께 0 으로 간다. 할선과 평행한 접선의 접점은 c = 2x/3 이다.</figcaption>
+<div class="nv-player" data-nv="secant-tangent" aria-label="Animation: curve (x^2, x^3): the secant from the origin with slope x and the parallel tangent at c equal to 2x over 3, while the view zooms in as x goes from 1 to 0.02"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>곡선 (x², x³) 위의 점이 원점으로 갈 때 할선 기울기 x 와, 그와 평행한 접선의 접점 c = 2x/3 이 함께 0 으로 간다. 화면은 x² 비율로 확대된다. 점선은 같은 점 x 에서의 접선(기울기 3x/2)으로, c 가 x 와 다른 점임을 보여 준다.</figcaption>
 </figure>
 
 ### B. 부정형이 아닌 경우
@@ -311,8 +310,9 @@ $$
    4. 곡선 그림으로는 $$g$$ 가 증가와 감소를 반복하며 곡선이 가로로 앞뒤를 오가는 상황이다.
 
 <figure>
-<img src="{{ '/images/blog/why-lhopital-rule-works/gprime-zero-counterexample.gif' | relative_url }}" alt="f'/g' tends to 0 while f/g = e^(-sin x) keeps oscillating between 1/e and e; vertical lines mark zeros of g'">
-<figcaption>f′/g′ 은 0 으로 수렴하지만 f/g = e^(−sin x) 는 1/e 와 e 사이를 계속 오간다. 세로선은 g′ = 0 인 x = π/2 + kπ 다.</figcaption>
+<div class="nv-player" data-nv="gprime-zero" aria-label="Animation: for f equal to x plus sin x cos x and g equal to e to the sin x times f, f prime over g prime decays inside an envelope 2e over x while f over g equals e to the minus sin x keeps oscillating between 1 over e and e; vertical lines mark zeros of g prime"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>f′/g′ = 2cos x / (e^(sin x)(f + 2cos x)) 은 ±2e/x 안에서 0 으로 수렴하지만 f/g = e^(−sin x) 는 1/e 와 e 사이를 계속 오간다. 세로선은 g′ = 0 인 x = π/2 + kπ 다.</figcaption>
 </figure>
 
 ### E. 순환논법
@@ -334,3 +334,6 @@ $$\lim_{x\to 0}\sin x/x = 1$$ 을 로피탈 정리로 증명하면 순환논법�
 2. 근거는 원래 비가 어떤 점에서의 도함수 비와 정확히 같다는 코시 평균값 정리다(3.C, 3.D).
 3. 조건과 증명 단계의 대응은 3.D 의 표로 확인한다.
 4. 각 조건을 빼면 4.B 에서 4.D 까지의 반례가 생긴다.
+
+<script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/notesviz-math.js' | relative_url }}"></script>

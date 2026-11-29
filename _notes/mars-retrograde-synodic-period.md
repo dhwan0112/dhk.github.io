@@ -5,7 +5,7 @@ order: 6
 date: 2026-09-30
 title: "화성의 역행 운동과 회합 주기"
 tags: [Physics, Python, Astronomy, Planetary Motion]
-description: "화성의 역행은 안쪽 궤도의 지구가 화성을 추월할 때 시선 방향이 잠깐 되감기는 겉보기 효과다. 추월은 각속도 차이가 한 바퀴를 채울 때마다, 즉 779.9일마다 일어난다. 원궤도 모형으로 계산한 역행 기간은 72.7일이다."
+description: "화성의 역행은 안쪽 궤도의 지구가 화성을 추월할 때 시선 방향이 잠깐 되감기는 겉보기 효과다. 추월은 각속도 차이가 한 바퀴를 채울 때마다, 즉 779.9일마다 일어난다. 원궤도 모형으로 계산한 역행 기간은 72.7일이고, JPL 궤도 요소로 계산한 2003~2035년의 실제 역행 기간은 60.0~81.1일이다."
 ---
 
 NOTE 21-10-01 · 화성의 역행 운동과 회합 주기
@@ -31,7 +31,7 @@ $$\frac{1}{S} = \frac{1}{P_E} - \frac{1}{P_M}$$
 
 1. 두 궤도를 같은 평면의 원으로 놓은 모형에 적용한다.
 2. 지구 바깥 행성(화성, 목성)과 안쪽 행성(금성)의 회합 주기에 적용한다.
-3. 궤도 이심률과 궤도 경사의 효과는 4.C 에서 정성적으로만 다룬다.
+3. 궤도 이심률과 궤도 경사의 효과는 4.C 에서 JPL 궤도 요소로 계산해 비교한다.
 
 ### C. 결과 요약
 
@@ -39,6 +39,7 @@ $$\frac{1}{S} = \frac{1}{P_E} - \frac{1}{P_M}$$
 2. 원궤도 모형에서 역행은 충(opposition) 전후 36.4일씩, 모두 72.7일 동안 이어진다.
 3. 역행 동안 화성은 하늘에서 약 16°(수치 계산값 15.9°) 되돌아간다.
 4. 금성의 회합 주기는 583.9일이고, 역행은 42.1일, 되돌아가는 각도는 16.1°다.
+5. 실제 궤도로 계산한 2003~2035년 충 16회의 역행 기간은 60.0~81.1일, 평균 72.9일이다. 근일점 근처의 충일수록 짧다.
 
 ## 2. 준비 정보
 
@@ -50,13 +51,15 @@ $$\frac{1}{S} = \frac{1}{P_E} - \frac{1}{P_M}$$
 
 | 항목 | 용도 |
 |---|---|
-| Python, numpy, matplotlib, Pillow | 원궤도 모형 계산과 GIF 생성 |
+| 브라우저 JavaScript | 이 페이지의 애니메이션. 원궤도 모형과 JPL 궤도 요소로 위치와 겉보기 경로를 그 자리에서 계산한다 |
+| Python, numpy | 본문 수치 계산과 JPL Horizons 대조(`mars_check.py`) |
 
 ### D. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
-| [`make_gifs.py`]({{ '/files/blog/mars-retrograde-synodic-period/make_gifs.py' | relative_url }}) | 원궤도 모형 계산(회합 주기, 역행 시작·끝과 역행 호, 정류 조건)과 GIF 두 개를 만드는 스크립트. numpy, matplotlib, Pillow 필요. 실행하면 본문의 수치를 출력한다. |
+| [`notesviz.js`]({{ '/assets/js/notesviz.js' | relative_url }}) | 애니메이션 코드. `mars-circular`, `mars-oppositions`, `mars-sky` 장면이 이 노트의 계산이다. |
+| [`mars_check.py`]({{ '/files/blog/mars-retrograde-synodic-period/mars_check.py' | relative_url }}) | 원궤도 모형 수치(회합 주기, 정류, 역행 기간과 역행 호)와 JPL 궤도 요소로 계산한 2003~2035년 충·정류 표를 출력한다. `--horizons`를 붙이면 JPL Horizons 값을 받아 나란히 비교한다. numpy 필요. |
 
 ## 3. 절차
 
@@ -83,8 +86,9 @@ $$\frac{1}{S} = \frac{1}{P_E} - \frac{1}{P_M}$$
 </div>
 
 <figure>
-<img src="{{ '/images/blog/mars-retrograde-synodic-period/retrograde-two-panel.gif' | relative_url }}" alt="Earth and Mars on circular orbits with the Earth-to-Mars line of sight, and Mars's apparent longitude versus time with the retrograde segment highlighted">
-<figcaption>왼쪽: 태양 위에서 내려다본 지구와 화성의 원궤도(실제 반지름·주기 비율, 같은 평면). 점선이 지구에서 화성을 보는 시선이다. 오른쪽: 그 시선의 황경을 충 기준 −274일부터 +274일까지 그린 것. 황경이 줄어드는 구간(주황)이 역행이다.</figcaption>
+<div class="nv-player" data-nv="mars-circular" aria-label="Animation: circular coplanar orbits of Earth and Mars with lines of sight every 8 days around opposition, and the apparent longitude of Mars against days from opposition with the retrograde interval of minus to plus 36.4 days shaded"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>위: 태양 위에서 내려다본 지구와 화성의 원궤도(실제 반지름·주기 비율, 같은 평면). 굵은 선이 지구에서 화성을 보는 시선이고, 가는 선은 충 전후 96일 동안 8일 간격으로 그은 시선이다. 아래: 그 시선의 황경을 충 기준 −200일부터 +200일까지 그린 것. 황경이 줄어드는 구간(붉은색)이 역행이다.</figcaption>
 </figure>
 
 3. 충의 배치를 확인한다. 두 행성은 태양 같은 쪽에 일직선으로 서고, 같은 방향으로 움직인다.
@@ -111,7 +115,7 @@ $$\dot\lambda = \frac{v_M + v_E}{2.524} = +0.707^\circ\,\text{d}^{-1}$$
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-화성의 겉보기 운동은 대부분의 시간 동안 순행이고, 지구가 추월하는 짧은 구간에서만 방향이 바뀐다. 위 그림 오른쪽 그래프가 대부분 증가하고 충 근처에서만 약간 감소하는 이유다.
+화성의 겉보기 운동은 대부분의 시간 동안 순행이고, 지구가 추월하는 짧은 구간에서만 방향이 바뀐다. 위 그림 아래 그래프가 대부분 증가하고 충 근처에서만 약간 감소하는 이유다.
 </div>
 
 ### C. 회합 주기 유도
@@ -135,8 +139,9 @@ $$\frac{1}{S} = \frac{1}{365.25} - \frac{1}{686.98} = 0.0027379 - 0.0014556 = 0.
 </div>
 
 <figure>
-<img src="{{ '/images/blog/mars-retrograde-synodic-period/synodic-period.gif' | relative_url }}" alt="Earth and Mars starting aligned at opposition and realigning after 779.9 days, with accumulated orbital angles and their difference reaching 360 degrees">
-<figcaption>충에서 출발한 지구와 화성이 다시 일직선이 될 때까지. 오른쪽은 각 행성이 돈 누적 각도와 그 차이(점선)이다. 차이가 360°가 되는 779.9일에 다시 충이 된다. 그동안 지구는 768.7°, 화성은 408.7° 돈다.</figcaption>
+<div class="nv-player" data-nv="mars-oppositions" aria-label="Animation: Earth-Mars lines at each opposition from 2003 to 2035 on the real elliptical orbits, an inset sky path for each opposition, and bars of retrograde duration per opposition compared with the circular model value of 72.7 days"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>JPL 궤도 요소로 계산한 2003~2035년의 충 16회. 위: 충마다 지구와 화성을 잇는 선과, 그 충 전후 60일 동안 화성이 하늘에 그린 경로(왼쪽 아래 상자). 아래: 충마다의 역행 기간과 원궤도 모형 값 72.7일(점선). 충 간격은 764~810일로, 779.9일은 그 평균에 해당한다.</figcaption>
 </figure>
 
 7. 역행은 추월 때만 일어나므로 역행도 779.9일마다 한 번 일어남을 확인한다.
@@ -144,7 +149,7 @@ $$\frac{1}{S} = \frac{1}{365.25} - \frac{1}{686.98} = 0.0027379 - 0.0014556 = 0.
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-실제 화성 궤도는 이심률 0.093의 타원이다. 그래서 충 사이 간격이 매번 조금씩 다르고, 779.9일은 그 평균에 해당한다.
+실제 화성 궤도는 이심률 0.093의 타원이다. 그래서 충 사이 간격이 매번 다르고(2003~2035년 764~810일), 779.9일은 그 평균에 해당한다.
 </div>
 
 ### D. 케플러 제3법칙과의 결합
@@ -229,7 +234,7 @@ $$\cos\theta = \frac{a^2\omega_M + \omega_E}{a(\omega_E + \omega_M)}$$
 
 ### A. 수치 계산과 해석 결과 비교
 
-1. 정류 조건 식을 쓰지 않고 0.001일 간격으로 겉보기 황경을 계산한다. 첫 번째 GIF 는 이 계산으로 만들었다.
+1. 정류 조건 식을 쓰지 않고 0.001일 간격으로 겉보기 황경을 계산한다(`mars_check.py`). 3.B 의 그림도 같은 방식으로 정류점을 찾아 역행 구간을 표시한다.
 2. $$d\lambda/dt < 0$$인 구간을 찾는다.
 3. 결과를 확인한다. 역행 시작 −36.4일, 끝 +36.4일, 합 72.7일, 역행 호 15.9°이다.
 4. 판정: 3.F 의 해석 결과와 같으므로 합격이다.
@@ -244,22 +249,52 @@ $$\cos\theta = \frac{a^2\omega_M + \omega_E}{a(\omega_E + \omega_M)}$$
 1. 케플러 제3법칙의 화성 주기 687.2일을 관측값 686.98일과 비교한다. 차이는 0.03 % 이다.
 2. 3.D 의 역산 식에 $$S = 779.9$$일을 넣는다. 686.98일이 그대로 돌아온다.
 
-### C. 관측값 비교와 모형의 한계
+### C. 실제 궤도와의 비교와 모형의 한계
 
-1. 실제 화성의 역행 기간은 평균 약 72일로 알려져 있다. 원궤도 모형과 1일 이내로 일치한다.
-2. 실제 역행 기간은 충마다 대략 60~80일 사이에서 달라진다. 모형이 버린 이심률 때문이다.
+1. JPL의 케플러 궤도 요소(Standish & Williams, Table 1, J2000 황도 기준, 1800~2050년 유효)로 지구와 화성의 위치를 구한다. 이 근사의 공칭 오차는 화성의 일심 황경 40″, 거리 2만 5천 km 다.
+2. 지구에서 본 화성의 황경과 황위를 계산한다. 빛이 화성에서 지구까지 오는 시간을 한 번 보정한다.
+3. 2003~2035년의 충 16회에 대해 정류 시각, 역행 기간, 역행 호를 구한다.
+4. 같은 값을 JPL Horizons 의 겉보기 황경·황위(1일 간격)로 구해 비교한다. 정류 시각 차이는 0.1일 남짓이고 역행 기간 차이는 0.1일 이하다.
+
+| 충 | 정류 – 정류 | 역행 (궤도 요소, 일) | 역행 (Horizons, 일) | 역행 호 (궤도 요소) | 역행 호 (Horizons) | 지구–화성 (au) |
+|---|---|---|---|---|---|---|
+| 2003-08-28 | 2003-07-29 – 2003-09-27 | 59.9 | 60.0 | 10.02° | 10.01° | 0.373 |
+| 2005-11-07 | 2005-10-01 – 2005-12-10 | 69.3 | 69.3 | 15.14° | 15.14° | 0.470 |
+| 2007-12-24 | 2007-11-15 – 2008-01-30 | 76.5 | 76.6 | 18.38° | 18.37° | 0.593 |
+| 2010-01-29 | 2009-12-20 – 2010-03-10 | 80.1 | 80.2 | 19.40° | 19.40° | 0.664 |
+| 2012-03-03 | 2012-01-24 – 2012-04-14 | 81.1 | 81.1 | 19.41° | 19.41° | 0.674 |
+| 2014-04-08 | 2014-03-01 – 2014-05-20 | 79.3 | 79.4 | 18.50° | 18.51° | 0.621 |
+| 2016-05-22 | 2016-04-17 – 2016-06-29 | 73.4 | 73.5 | 15.84° | 15.84° | 0.509 |
+| 2018-07-27 | 2018-06-26 – 2018-08-27 | 61.8 | 61.7 | 10.61° | 10.61° | 0.386 |
+| 2020-10-13 | 2020-09-09 – 2020-11-13 | 65.1 | 65.1 | 12.90° | 12.91° | 0.419 |
+| 2022-12-08 | 2022-10-30 – 2023-01-12 | 74.3 | 74.3 | 17.49° | 17.48° | 0.550 |
+| 2025-01-16 | 2024-12-07 – 2025-02-24 | 79.0 | 79.1 | 19.16° | 19.16° | 0.644 |
+| 2027-02-19 | 2027-01-10 – 2027-04-01 | 81.0 | 81.1 | 19.50° | 19.50° | 0.678 |
+| 2029-03-25 | 2029-02-14 – 2029-05-05 | 80.4 | 80.5 | 19.00° | 18.99° | 0.649 |
+| 2031-05-04 | 2031-03-29 – 2031-06-13 | 76.4 | 76.5 | 17.20° | 17.20° | 0.559 |
+| 2033-06-28 | 2033-05-27 – 2033-08-01 | 66.6 | 66.6 | 12.71° | 12.71° | 0.427 |
+| 2035-09-15 | 2035-08-15 – 2035-10-15 | 61.0 | 60.9 | 10.68° | 10.67° | 0.382 |
+
+5. 결과를 확인한다. 역행 기간은 60.0~81.1일(Horizons), 평균 72.9일이다. 평균은 원궤도 모형의 72.7일과 0.2일 차이다.
+6. 판정: 원궤도 모형은 평균을 잘 맞히지만, 충마다 ±10일 가까운 변동은 설명하지 못한다. 그 원인은 모형이 버린 이심률이다.
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-화성이 근일점 근처에서 충을 맞는지, 원일점 근처에서 맞는지에 따라 지구와의 거리와 화성의 공전 속력이 달라진다. 그 결과 역행 기간과 되돌아가는 각도도 변한다.
+근일점 근처의 충(2003, 2018, 2035년)은 지구와 화성이 0.37~0.39 au 로 가장 가깝지만, 역행은 60~62일, 역행 호는 10~11°로 가장 짧다. 근일점의 화성은 빨리 움직이므로 지구가 추월하는 상대 속도가 작아지기 때문이다. 원일점 근처의 충(2012, 2027년)은 역행이 81일로 가장 길다.
 </div>
 
-3. 모형이 버린 궤도 경사를 확인한다. 화성 궤도는 지구 궤도면에 대해 약 1.85° 기울어 있다.
-4. 역행 동안 황위도 함께 변함을 확인한다.
+7. 모형이 버린 궤도 경사를 확인한다. 화성 궤도는 지구 궤도면에 대해 1.85° 기울어 있다.
+8. 역행 동안 황위도 함께 변함을 확인한다.
+
+<figure>
+<div class="nv-player" data-nv="mars-sky" aria-label="Animation: heliocentric view of Earth and Mars on their real elliptical orbits from October 2024 to April 2025 with lines of sight, and the path of Mars on the sky in ecliptic longitude and latitude forming a loop between the stationary points of 7 December 2024 and 24 February 2025"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>2024~25년 충(2025년 1월 16일)을 JPL 궤도 요소로 계산한 것. 위: 실제 타원 궤도 위의 지구와 화성, 충 전후 72일 동안 8일 간격으로 그은 시선. 아래: 배경별에 대한 화성의 경로로, 하늘을 남쪽으로 바라본 방향처럼 동쪽을 왼쪽에 두었다. 황위가 함께 변해 열린 고리 모양이 된다. 정류는 12월 7일과 2월 24일, 역행 79.0일, 19.2° 다. 황위 방향은 늘려 그렸다.</figcaption>
+</figure>
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-실제 하늘에서 화성이 그리는 경로는 같은 선을 왕복하는 모양이 아니라 작은 고리나 Z자 모양이다. 3.B 의 그래프는 그 경로를 황경 방향으로만 투영한 것이다.
+실제 하늘에서 화성이 그리는 경로는 같은 선을 왕복하는 모양이 아니라 고리나 Z자 모양이다. 순행, 역행, 다시 순행하는 세 구간이 서로 다른 황위를 지나기 때문이다. 2024~25년에는 황위 1.3°~4.3° 사이에서 열린 고리 모양이 된다. 3.B 의 그래프는 그 경로를 황경 방향으로만 투영한 것이다.
 </div>
 
 ## 5. 종료
@@ -268,4 +303,12 @@ $$\cos\theta = \frac{a^2\omega_M + \omega_E}{a(\omega_E + \omega_M)}$$
 
 1. 화성의 역행은 지구가 화성을 추월할 때 시선 방향이 되감기는 겉보기 효과다.
 2. 추월 간격인 회합 주기는 $$1/S = \lvert 1/P_E - 1/P \rvert$$이며, 화성은 779.9일이다.
-3. 원궤도 모형의 정류 조건에서 역행 기간 72.7일을 얻고, 수치 계산과 관측 평균값으로 확인한다.
+3. 원궤도 모형의 정류 조건에서 역행 기간 72.7일을 얻고, 수치 계산으로 확인한다.
+4. JPL 궤도 요소로 계산한 실제 역행 기간은 충마다 60.0~81.1일이고 평균 72.9일이다. JPL Horizons 와 0.1일 이내로 일치한다.
+
+### B. 참고 자료
+
+1. Standish, E. M.; Williams, J. G. *Keplerian Elements for Approximate Positions of the Major Planets*. JPL Solar System Dynamics, <https://ssd.jpl.nasa.gov/planets/approx_pos.html> (Table 1, 정확도 표).
+2. JPL Horizons System, <https://ssd.jpl.nasa.gov/horizons/> (관측자 지구 중심, 겉보기 황도 좌표 ObsEcLon·ObsEcLat, 2026-11-29 조회).
+
+<script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

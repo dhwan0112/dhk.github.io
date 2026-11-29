@@ -4,6 +4,9 @@
  * 20 fps, theme colours from CSS variables), with scenes registered by name so
  * later notes (Chadwick, Millikan, Bohr) can add a scene without a new player.
  *
+ * Mars scenes use JPL Keplerian elements (Standish & Williams, ssd.jpl.nasa.gov/planets/approx_pos.html).
+ * notesviz-math.js adds the math scenes through NotesViz.util and calls NotesViz.mount() again.
+ *
  * Markup: <div class="nv-player" data-nv="scene-name" [data-src="data.json"] aria-label="..."></div>
  * Scenes are functions (node, data) returning { frames, poster, build(svg), draw(frame) }.
  * data is the parsed data-src JSON, or null when the scene computes everything itself.
@@ -1075,7 +1078,447 @@
       check: { r: refl / inc, t: peakInside, v: sp, theory: theory } };
   };
 
-  root.NotesViz = { scenes: scenes, mount: mount, ellipKE: ellipKE, loopB: loopB };
+  /* =====================================================================
+     Earth Science: Mars retrograde motion
+     Circular model (scene mars-circular) and JPL Keplerian elements
+     (Standish & Williams, JPL SSD "Approximate Positions of the Planets",
+     Table 1, mean ecliptic and equinox of J2000, valid 1800-2050).
+     ===================================================================== */
+
+  var KEPLER = {
+    E: [[1.00000261, 0.01671123, -0.00001531, 100.46457166, 102.93768193, 0.0],
+        [0.00000562, -0.00004392, -0.01294668, 35999.37244981, 0.32327364, 0.0]],
+    M: [[1.52371034, 0.09339410, 1.84969142, -4.55343205, -23.94362959, 49.55953891],
+        [0.00001847, 0.00007882, -0.00813131, 19140.30268499, 0.44441088, -0.29257343]]
+  };
+
+  function helio(p, jd) { // heliocentric ecliptic J2000 position (au)
+    var T = (jd - 2451545.0) / 36525, e0 = KEPLER[p][0], r = KEPLER[p][1], k = [];
+    for (var i = 0; i < 6; i++) k.push(e0[i] + r[i] * T);
+    var a = k[0], e = k[1], I = k[2] * DEG, L = k[3], w = k[4], O = k[5];
+    var om = (w - O) * DEG, M = ((L - w) % 360 + 540) % 360 - 180;
+    var Mr = M * DEG, E = Mr + e * Math.sin(Mr);
+    for (var n = 0; n < 12; n++) E += (Mr - (E - e * Math.sin(E))) / (1 - e * Math.cos(E));
+    var xp = a * (Math.cos(E) - e), yp = a * Math.sqrt(1 - e * e) * Math.sin(E);
+    var co = Math.cos(om), so = Math.sin(om), cO = Math.cos(O * DEG), sO = Math.sin(O * DEG), cI = Math.cos(I), sI = Math.sin(I);
+    return [(co * cO - so * sO * cI) * xp + (-so * cO - co * sO * cI) * yp,
+            (co * sO + so * cO * cI) * xp + (-so * sO + co * cO * cI) * yp,
+            (so * sI) * xp + (co * sI) * yp];
+  }
+
+  function marsGeo(jd) { // geocentric ecliptic longitude/latitude of Mars with one light-time pass
+    var rE = helio('E', jd), rM = helio('M', jd);
+    var d = [rM[0] - rE[0], rM[1] - rE[1], rM[2] - rE[2]];
+    var tau = Math.hypot(d[0], d[1], d[2]) * 0.0057755183; // au -> days
+    rM = helio('M', jd - tau);
+    d = [rM[0] - rE[0], rM[1] - rE[1], rM[2] - rE[2]];
+    var lon = Math.atan2(d[1], d[0]) / DEG;
+    return { lon: (lon + 360) % 360, lat: Math.atan2(d[2], Math.hypot(d[0], d[1])) / DEG,
+      dist: Math.hypot(d[0], d[1], d[2]), rE: rE, rM: helio('M', jd), sun: (Math.atan2(-rE[1], -rE[0]) / DEG + 360) % 360 };
+  }
+
+  function wrap180(a) { return ((a % 360) + 540) % 360 - 180; }
+
+  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function jdDate(jd) { // Gregorian calendar date (UT ~ TT here; 1 min difference is below the display)
+    var z = Math.floor(jd + 0.5), f = jd + 0.5 - z, A = z;
+    var al = Math.floor((z - 1867216.25) / 36524.25); A = z + 1 + al - Math.floor(al / 4);
+    var B = A + 1524, C = Math.floor((B - 122.1) / 365.25), D = Math.floor(365.25 * C), E = Math.floor((B - D) / 30.6001);
+    var day = B - D - Math.floor(30.6001 * E) + f, mon = E < 14 ? E - 1 : E - 13, yr = mon > 2 ? C - 4716 : C - 4715;
+    return { y: yr, m: mon, d: Math.floor(day) };
+  }
+  function dateStr(jd) { var c = jdDate(jd); return c.y + '-' + (c.m < 10 ? '0' : '') + c.m + '-' + (c.d < 10 ? '0' : '') + c.d; }
+  function dayMon(jd) { var c = jdDate(jd); return c.d + ' ' + MONTHS[c.m - 1]; }
+  function calJD(y, m, d) { // Gregorian date at 0h -> JD
+    if (m <= 2) { y -= 1; m += 12; }
+    var A = Math.floor(y / 100), B = 2 - A + Math.floor(A / 4);
+    return Math.floor(365.25 * (y + 4716)) + Math.floor(30.6001 * (m + 1)) + d + B - 1524.5;
+  }
+
+  function findRoot(f, a, b) { // bisection on a sign change
+    var fa = f(a);
+    for (var i = 0; i < 50; i++) {
+      var m = 0.5 * (a + b), fm = f(m);
+      if ((fm < 0) === (fa < 0)) { a = m; fa = fm; } else b = m;
+    }
+    return 0.5 * (a + b);
+  }
+
+  function lonRate(jd) { var h = 0.02; return wrap180(marsGeo(jd + h).lon - marsGeo(jd - h).lon) / (2 * h); }
+
+  function stations(j0, j1) { // stationary points (d lambda / dt = 0) between j0 and j1
+    var out = [], step = 1, prev = lonRate(j0);
+    for (var t = j0 + step; t <= j1; t += step) {
+      var cur = lonRate(t);
+      if ((cur < 0) !== (prev < 0)) out.push(findRoot(lonRate, t - step, t));
+      prev = cur;
+    }
+    return out;
+  }
+
+  function oppositions(j0, j1) {
+    var s = function (t) { var g = marsGeo(t); return Math.sin((g.lon - g.sun) * DEG); };
+    var c = function (t) { var g = marsGeo(t); return Math.cos((g.lon - g.sun) * DEG); };
+    var out = [], step = 4, prev = s(j0);
+    for (var t = j0 + step; t <= j1; t += step) {
+      var cur = s(t);
+      if ((cur < 0) !== (prev < 0) && c(t) < 0) out.push(findRoot(s, t - step, t));
+      prev = cur;
+    }
+    return out;
+  }
+
+  function orbitPath(p, jd, sx, sy) {
+    var pts = [], P = p === 'E' ? 365.256 : 686.98;
+    for (var i = 0; i <= 180; i++) { var r = helio(p, jd + P * i / 180); pts.push([sx(r[0]), sy(r[1])]); }
+    return polyD(pts) + 'z';
+  }
+
+  function perihelion(p, jd) {
+    var T = (jd - 2451545.0) / 36525, e0 = KEPLER[p][0], r = KEPLER[p][1];
+    var a = e0[0] + r[0] * T, e = e0[1] + r[1] * T, w = (e0[4] + r[4] * T) * DEG;
+    return { q: [a * (1 - e) * Math.cos(w), a * (1 - e) * Math.sin(w)], Q: [-a * (1 + e) * Math.cos(w), -a * (1 + e) * Math.sin(w)] };
+  }
+
+  function sunGlyph(parent, x, y) {
+    el('circle', { cx: x, cy: y, r: 7, fill: 'var(--nv-warm2)' }, parent);
+    txt(parent, x + 11, y + 11, 11, 'start', 'Sun', halo());
+  }
+
+  /* ---------- circular, coplanar model ---------- */
+
+  scenes['mars-circular'] = function () {
+    var aM = 1.524, PE = 365.25, PM = 686.98;
+    var wE = 2 * Math.PI / PE, wM = 2 * Math.PI / PM;
+    var T0 = -200, T1 = 200, RUN0 = 1 * FPS, RUN1 = 17 * FPS, END = 19.5 * FPS;
+    var cx = BOX.x + BOX.w / 2, cy = BOX.y + BOX.h / 2, SC = 118;
+    var ui = {};
+    function pos(t) { // opposition at t = 0 along +x
+      return { E: [Math.cos(wE * t), Math.sin(wE * t)], M: [aM * Math.cos(wM * t), aM * Math.sin(wM * t)] };
+    }
+    function lam(t) { var p = pos(t); return Math.atan2(p.M[1] - p.E[1], p.M[0] - p.E[0]) / DEG; }
+    var tt = [], ll = [], prev = lam(T0), acc = prev;
+    for (var t = T0; t <= T1 + 1e-9; t += 0.25) { var l = lam(t); acc += wrap180(l - prev); prev = l; tt.push(t); ll.push(acc); }
+    var rate = function (t) { return wrap180(lam(t + 0.01) - lam(t - 0.01)) / 0.02; };
+    var s1 = findRoot(rate, -60, -10), s2 = findRoot(rate, 10, 60);
+    var arc = wrap180(lam(s1) - lam(s2));
+    var S = 1 / (1 / PE - 1 / PM);
+    function X(x) { return cx + x * SC; }
+    function Y(y) { return cy - y * SC; }
+    function dayAt(f) { return T0 + (T1 - T0) * seg(f, RUN0, RUN1); }
+
+    function build(svg) {
+      var box = el('g', { 'clip-path': clipFor(svg, BOX) }, svg);
+      el('circle', { cx: cx, cy: cy, r: SC, fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 1, 'stroke-opacity': 0.5 }, box);
+      el('circle', { cx: cx, cy: cy, r: SC * aM, fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 1, 'stroke-opacity': 0.5 }, box);
+      ui.rays = el('g', null, box);
+      sunGlyph(box, cx, cy);
+      ui.sight = el('line', { stroke: 'var(--nv-accent)', 'stroke-width': 1.6 }, box);
+      ui.e = el('circle', { r: 6, fill: 'var(--nv-accent)' }, box);
+      ui.m = el('circle', { r: 6, fill: 'var(--nv-warm)' }, box);
+      ui.el = txt(box, 0, 0, 12, 'start', 'Earth', halo({ fill: 'var(--nv-accent)' }));
+      ui.ml = txt(box, 0, 0, 12, 'start', 'Mars', halo({ fill: 'var(--nv-warm)' }));
+      txt(box, BOX.x + 10, BOX.y + 18, 12, 'start', 'circular, coplanar orbits', halo());
+      txt(box, BOX.x + 10, BOX.y + 36, 12, 'start', 'a = 1 and 1.524 au, P = 365.25 and 686.98 d', halo());
+      txt(box, BOX.x + 10, BOX.y + BOX.h - 16, 12, 'start', 'lines of sight every 8 days, ±96 d', halo());
+      ui.readout = txt(svg, BOX.x, BOX.y + BOX.h + 22, 13, 'start', '');
+      var ax = axes(svg, PLOT, { x0: T0, x1: T1, y0: -40, y1: 90,
+        xticks: [-200, -100, 0, 100, 200], yticks: [-30, 0, 30, 60, 90],
+        xlabel: 'days from opposition', ylabel: 'λ − λ_opp (°)' });
+      ui.ax = ax;
+      var lo = ll[tt.indexOf(0)] !== undefined ? ll[tt.indexOf(0)] : 0;
+      ui.lo = ll[Math.round((0 - T0) / 0.25)];
+      el('rect', { x: ax.sx(s1), y: PLOT.y, width: ax.sx(s2) - ax.sx(s1), height: PLOT.h, fill: 'var(--nv-warm)', 'fill-opacity': 0.12 }, svg);
+      ui.full = el('path', { fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 1, 'stroke-opacity': 0.25 }, svg);
+      ui.curve = el('path', { fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 1.8 }, svg);
+      ui.retro = el('path', { fill: 'none', stroke: 'var(--nv-warm)', 'stroke-width': 2.6 }, svg);
+      ui.dot = el('circle', { r: 4.5, fill: 'var(--nv-warm)' }, svg);
+      txt(svg, ax.sx(s2) + 6, PLOT.y + 14, 11, 'start', 'retrograde ' + (s2 - s1).toFixed(1) + ' d', { fill: 'var(--nv-warm)' });
+      var full = [];
+      for (var i = 0; i < tt.length; i += 2) full.push([ax.sx(tt[i]), ax.sy(ll[i] - ui.lo)]);
+      ui.full.setAttribute('d', polyD(full));
+      ui.caption = txt(svg, W / 2, H - 22, 13, 'middle', '');
+    }
+
+    function draw(f) {
+      var t = dayAt(f), p = pos(t);
+      ui.e.setAttribute('cx', X(p.E[0])); ui.e.setAttribute('cy', Y(p.E[1]));
+      ui.m.setAttribute('cx', X(p.M[0])); ui.m.setAttribute('cy', Y(p.M[1]));
+      ui.el.setAttribute('x', X(p.E[0]) + 9); ui.el.setAttribute('y', Y(p.E[1]) + 13);
+      ui.ml.setAttribute('x', X(p.M[0]) + 9); ui.ml.setAttribute('y', Y(p.M[1]) - 11);
+      var dx = p.M[0] - p.E[0], dy = p.M[1] - p.E[1], n = Math.hypot(dx, dy);
+      var far = 4.2;
+      ui.sight.setAttribute('x1', X(p.E[0])); ui.sight.setAttribute('y1', Y(p.E[1]));
+      ui.sight.setAttribute('x2', X(p.E[0] + dx / n * far)); ui.sight.setAttribute('y2', Y(p.E[1] + dy / n * far));
+      var rays = '';
+      for (var d = -96; d <= Math.min(t, 96); d += 8) {
+        var q = pos(d), ex = q.M[0] - q.E[0], ey = q.M[1] - q.E[1], m = Math.hypot(ex, ey);
+        rays += 'M' + X(q.M[0]).toFixed(1) + ' ' + Y(q.M[1]).toFixed(1) + 'L' + X(q.M[0] + ex / m * 1.3).toFixed(1) + ' ' + Y(q.M[1] + ey / m * 1.3).toFixed(1);
+      }
+      if (!ui.rayPath) ui.rayPath = el('path', { fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 0.8, 'stroke-opacity': 0.45 }, ui.rays);
+      ui.rayPath.setAttribute('d', rays);
+      var k = Math.round((t - T0) / 0.25), pts = [], rp = [];
+      for (var i = 0; i <= k; i++) {
+        var P = [ui.ax.sx(tt[i]), ui.ax.sy(ll[i] - ui.lo)];
+        pts.push(P);
+        if (tt[i] >= s1 && tt[i] <= s2) rp.push(P);
+      }
+      ui.curve.setAttribute('d', pts.length > 1 ? polyD(pts) : '');
+      ui.retro.setAttribute('d', rp.length > 1 ? polyD(rp) : '');
+      ui.dot.setAttribute('cx', ui.ax.sx(t)); ui.dot.setAttribute('cy', ui.ax.sy(ll[k] - ui.lo));
+      var r = rate(t);
+      ui.readout.textContent = 'day ' + fmt(t, 0) + '   dλ/dt = ' + fmt(r, 3) + ' °/d   ' + (r < 0 ? 'retrograde' : 'prograde');
+      ui.caption.textContent = t < s1 ? 'Earth closes in on Mars from behind'
+        : t <= s2 ? 'Earth overtakes Mars: the line of sight swings back ' + arc.toFixed(1) + '°'
+        : 'Next overtaking after the synodic period ' + S.toFixed(1) + ' d';
+    }
+
+    return { frames: END, poster: Math.round(RUN0 + (RUN1 - RUN0) * (s2 + 12 - T0) / (T1 - T0)), build: build, draw: draw,
+      check: { s1: s1, s2: s2, arc: arc, S: S } };
+  };
+
+  /* ---------- the 2024-25 apparition from JPL elements ---------- */
+
+  scenes['mars-sky'] = function () {
+    var J0 = calJD(2024, 10, 1), J1 = calJD(2025, 4, 30);
+    var RUN0 = 1 * FPS, RUN1 = 19 * FPS, END = 22 * FPS;
+    var cx = BOX.x + BOX.w / 2 + 10, cy = BOX.y + BOX.h / 2 - 6, SC = 120;
+    var ui = {};
+    var st = stations(J0, J1), op = oppositions(J0, J1)[0];
+    var N = Math.round((J1 - J0) * 2), samp = [];
+    var prevLon = marsGeo(J0).lon, acc = prevLon;
+    for (var i = 0; i <= N; i++) {
+      var g = marsGeo(J0 + i * 0.5);
+      acc += wrap180(g.lon - prevLon); prevLon = g.lon;
+      samp.push({ t: J0 + i * 0.5, lon: acc, lat: g.lat, dist: g.dist, rE: g.rE, rM: g.rM });
+    }
+    var lmin = Infinity, lmax = -Infinity, bmin = Infinity, bmax = -Infinity;
+    samp.forEach(function (s) { lmin = Math.min(lmin, s.lon); lmax = Math.max(lmax, s.lon); bmin = Math.min(bmin, s.lat); bmax = Math.max(bmax, s.lat); });
+    var sky = { x: PLOT.x, y: PLOT.y - 24, w: PLOT.w, h: PLOT.h + 24 };
+    var L0 = Math.floor(lmin / 5) * 5 - 2, L1 = Math.ceil(lmax / 5) * 5 + 2;
+    var B0 = Math.floor(bmin) - 0.5, B1 = Math.ceil(bmax) + 0.5;
+    var exag = (sky.h / (B1 - B0)) / (sky.w / (L1 - L0));
+    function SX(l) { return sky.x + sky.w * (L1 - l) / (L1 - L0); } // east (larger lambda) to the left
+    function SY(b) { return sky.y + sky.h * (B1 - b) / (B1 - B0); }
+    function X(x) { return cx + x * SC; }
+    function Y(y) { return cy - y * SC; }
+    function idx(t) { return clamp(Math.round((t - J0) * 2), 0, N); }
+    function jdAt(f) { return J0 + (J1 - J0) * seg(f, RUN0, RUN1); }
+    var stS = st.map(function (t) { return samp[idx(t)]; });
+    var arc = stS.length === 2 ? stS[0].lon - stS[1].lon : NaN;
+
+    function build(svg) {
+      var box = el('g', { 'clip-path': clipFor(svg, BOX) }, svg);
+      el('path', { d: orbitPath('E', J0, X, Y), fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 1, 'stroke-opacity': 0.5 }, box);
+      el('path', { d: orbitPath('M', J0, X, Y), fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 1, 'stroke-opacity': 0.5 }, box);
+      var ph = perihelion('M', J0);
+      el('line', { x1: X(ph.q[0]), y1: Y(ph.q[1]), x2: X(ph.Q[0]), y2: Y(ph.Q[1]), stroke: 'var(--nv-ink)', 'stroke-width': 0.7, 'stroke-dasharray': '3 4', 'stroke-opacity': 0.6 }, box);
+      el('circle', { cx: X(ph.q[0]), cy: Y(ph.q[1]), r: 3, fill: 'var(--nv-ink)' }, box);
+      txt(box, X(ph.q[0]) - 8, Y(ph.q[1]) + 14, 11, 'end', 'Mars perihelion', halo());
+      // vernal equinox direction
+      el('line', { x1: X(1.85), y1: Y(0), x2: X(2.25), y2: Y(0), stroke: 'var(--nv-ink)', 'stroke-width': 1.1, 'marker-end': arrowMarker(svg) }, box);
+      txt(box, X(2.25) - 2, Y(0) - 12, 11, 'end', 'λ = 0°', halo());
+      ui.rays = el('path', { fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 0.8, 'stroke-opacity': 0.45 }, box);
+      ui.trailE = el('path', { fill: 'none', stroke: 'var(--nv-accent)', 'stroke-width': 2.4, 'stroke-opacity': 0.55 }, box);
+      ui.trailM = el('path', { fill: 'none', stroke: 'var(--nv-warm)', 'stroke-width': 2.4, 'stroke-opacity': 0.55 }, box);
+      sunGlyph(box, cx, cy);
+      ui.sight = el('line', { stroke: 'var(--nv-accent)', 'stroke-width': 1.6 }, box);
+      ui.e = el('circle', { r: 6, fill: 'var(--nv-accent)' }, box);
+      ui.m = el('circle', { r: 6, fill: 'var(--nv-warm)' }, box);
+      ui.el = txt(box, 0, 0, 12, 'start', 'Earth', halo({ fill: 'var(--nv-accent)' }));
+      ui.ml = txt(box, 0, 0, 12, 'start', 'Mars', halo({ fill: 'var(--nv-warm)' }));
+      txt(box, BOX.x + 10, BOX.y + 18, 12, 'start', 'JPL Keplerian elements (J2000 ecliptic)', halo());
+      txt(box, BOX.x + 10, BOX.y + 36, 12, 'start', 'view from ecliptic north, lines of sight every 8 days', halo());
+      ui.date = txt(box, BOX.x + BOX.w - 10, BOX.y + BOX.h - 16, 15, 'end', '', halo({ 'font-family': 'var(--font-mono, monospace)' }));
+      ui.readout = txt(svg, BOX.x, BOX.y + BOX.h + 14, 13, 'start', '');
+      // sky chart
+      var ax = axes(svg, sky, { x0: 0, x1: 1, y0: 0, y1: 1 });
+      for (var l = Math.ceil(L0 / 5) * 5; l <= L1; l += 5) {
+        el('line', { x1: SX(l), x2: SX(l), y1: sky.y, y2: sky.y + sky.h, stroke: 'var(--nv-ink)', 'stroke-width': 0.5, 'stroke-opacity': 0.25 }, svg);
+        txt(svg, SX(l), sky.y + sky.h + 14, 12, 'middle', l + '°');
+      }
+      for (var b = Math.ceil(B0); b <= B1; b++) {
+        el('line', { x1: sky.x, x2: sky.x + sky.w, y1: SY(b), y2: SY(b), stroke: 'var(--nv-ink)', 'stroke-width': 0.5, 'stroke-opacity': b === 0 ? 0.6 : 0.25 }, svg);
+        txt(svg, sky.x - 7, SY(b), 12, 'end', String(b).replace('-', '−') + '°');
+      }
+      txt(svg, sky.x + sky.w / 2, sky.y + sky.h + 36, 13, 'middle', 'ecliptic longitude λ (east to the left, as seen facing south)');
+      txt(svg, sky.x - 44, sky.y + sky.h / 2, 13, 'middle', 'latitude β', { transform: 'rotate(-90 ' + (sky.x - 44) + ' ' + (sky.y + sky.h / 2) + ')' });
+      txt(svg, sky.x + sky.w - 6, sky.y + 12, 11, 'end', 'β stretched ×' + exag.toFixed(1), halo());
+      ui.skyFull = el('path', { fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 1, 'stroke-opacity': 0.2 }, svg);
+      ui.skyPath = el('path', { fill: 'none', stroke: 'var(--nv-warm)', 'stroke-width': 2 }, svg);
+      ui.ticks = el('g', null, svg);
+      var full = [], sb = 0, nb = 0;
+      samp.forEach(function (s, i) { if (i % 2 === 0) full.push([SX(s.lon), SY(s.lat)]); if (s.t >= st[0] && s.t <= st[1]) { sb += s.lat; nb++; } });
+      ui.cb = sb / nb;
+      ui.skyFull.setAttribute('d', polyD(full));
+      ui.marks = [];
+      st.forEach(function (t, i) {
+        var s = samp[idx(t)];
+        var g = el('g', null, svg);
+        el('circle', { cx: SX(s.lon), cy: SY(s.lat), r: 4, fill: 'var(--nv-paper)', stroke: 'var(--nv-ink)', 'stroke-width': 1.5 }, g);
+        txt(g, SX(s.lon) + (i ? -6 : 8), SY(s.lat) + (i ? -14 : -14), 11, i ? 'end' : 'start', 'stationary ' + dayMon(t), halo());
+        ui.marks.push({ g: g, t: t });
+      });
+      var so = samp[idx(op)];
+      var og = el('g', null, svg);
+      el('path', { d: 'M' + (SX(so.lon) - 4) + ' ' + (SY(so.lat) - 4) + 'h8v8h-8z', fill: 'var(--nv-ink)' }, og);
+      txt(og, SX(so.lon), SY(so.lat) + (so.lat > ui.cb ? -14 : 14), 11, 'middle', 'opposition ' + dayMon(op), halo());
+      ui.marks.push({ g: og, t: op });
+      ui.dot = el('circle', { r: 5, fill: 'var(--nv-warm)', stroke: 'var(--nv-paper)', 'stroke-width': 1.5 }, svg);
+      ui.caption = txt(svg, W / 2, H - 16, 13, 'middle', '');
+    }
+
+    function draw(f) {
+      var t = jdAt(f), k = idx(t), s = samp[k];
+      var E = s.rE, M = s.rM;
+      ui.e.setAttribute('cx', X(E[0])); ui.e.setAttribute('cy', Y(E[1]));
+      ui.m.setAttribute('cx', X(M[0])); ui.m.setAttribute('cy', Y(M[1]));
+      ui.el.setAttribute('x', X(E[0]) + 9); ui.el.setAttribute('y', Y(E[1]) + 13);
+      ui.ml.setAttribute('x', X(M[0]) + 9); ui.ml.setAttribute('y', Y(M[1]) - 11);
+      var dx = M[0] - E[0], dy = M[1] - E[1], n = Math.hypot(dx, dy);
+      ui.sight.setAttribute('x1', X(E[0])); ui.sight.setAttribute('y1', Y(E[1]));
+      ui.sight.setAttribute('x2', X(E[0] + dx / n * 4)); ui.sight.setAttribute('y2', Y(E[1] + dy / n * 4));
+      var rays = '', te = [], tm = [];
+      for (var i = 0; i <= k; i++) {
+        var q = samp[i];
+        if (i % 16 === 0 && Math.abs(q.t - op) <= 72) {
+          var ex = q.rM[0] - q.rE[0], ey = q.rM[1] - q.rE[1], m = Math.hypot(ex, ey);
+          rays += 'M' + X(q.rM[0]).toFixed(1) + ' ' + Y(q.rM[1]).toFixed(1) + 'L' + X(q.rM[0] + ex / m * 1.1).toFixed(1) + ' ' + Y(q.rM[1] + ey / m * 1.1).toFixed(1);
+        }
+        if (i % 4 === 0 || i === k) { te.push([X(q.rE[0]), Y(q.rE[1])]); tm.push([X(q.rM[0]), Y(q.rM[1])]); }
+      }
+      ui.rays.setAttribute('d', rays);
+      ui.trailE.setAttribute('d', te.length > 1 ? polyD(te) : '');
+      ui.trailM.setAttribute('d', tm.length > 1 ? polyD(tm) : '');
+      var sp = [], ticks = '';
+      for (var j = 0; j <= k; j++) {
+        if (j % 2 === 0 || j === k) sp.push([SX(samp[j].lon), SY(samp[j].lat)]);
+      }
+      ui.skyPath.setAttribute('d', sp.length > 1 ? polyD(sp) : '');
+      while (ui.ticks.firstChild) ui.ticks.removeChild(ui.ticks.firstChild);
+      for (var y = 2024; y <= 2025; y++) for (var mo = 1; mo <= 12; mo++) {
+        var tj = calJD(y, mo, 1);
+        if (tj < J0 || tj > t) continue;
+        var q2 = samp[idx(tj)];
+        el('circle', { cx: SX(q2.lon), cy: SY(q2.lat), r: 2.4, fill: 'var(--nv-ink)' }, ui.ticks);
+        var ka = samp[clamp(idx(tj) - 4, 0, N)], kb = samp[clamp(idx(tj) + 4, 0, N)];
+        var tx = SX(kb.lon) - SX(ka.lon), ty = SY(kb.lat) - SY(ka.lat), tn = Math.hypot(tx, ty) || 1;
+        var nx = -ty / tn, ny = tx / tn;
+        if (ny * (SY(ui.cb) - SY(q2.lat)) > 0) { nx = -nx; ny = -ny; }
+        txt(ui.ticks, SX(q2.lon) + nx * 13, SY(q2.lat) + ny * 13, 10, 'middle', MONTHS[mo - 1], halo({ 'fill-opacity': 0.8 }));
+      }
+      ui.marks.forEach(function (mk) { mk.g.style.display = t >= mk.t ? '' : 'none'; });
+      ui.dot.setAttribute('cx', SX(s.lon)); ui.dot.setAttribute('cy', SY(s.lat));
+      var r = lonRate(t);
+      ui.date.textContent = dateStr(t);
+      ui.readout.textContent = 'λ ' + (((s.lon % 360) + 360) % 360).toFixed(2) + '°  β ' + fmt(s.lat, 2) + '°  Earth–Mars ' + s.dist.toFixed(3) + ' au  ' +
+        (r < 0 ? 'retrograde' : 'prograde') + ' ' + fmt(r, 3) + '°/d';
+      ui.caption.textContent = t < st[0] ? 'Mars drifts east against the stars'
+        : t <= st[1] ? 'Retrograde ' + (st[1] - st[0]).toFixed(1) + ' days, ' + arc.toFixed(1) + '° back; latitude bends the path into a loop'
+        : 'Eastward again after ' + dayMon(st[1]);
+    }
+
+    return { frames: END, poster: END - 1, build: build, draw: draw,
+      check: { st: st.map(dateStr), op: dateStr(op), dur: st[1] - st[0], arc: arc } };
+  };
+
+  /* ---------- every opposition 2003-2035 ---------- */
+
+  scenes['mars-oppositions'] = function () {
+    var ops = oppositions(calJD(2003, 1, 1), calJD(2036, 1, 1));
+    var list = ops.map(function (op, i) {
+      var st = stations(op - 60, op + 60), g = marsGeo(op);
+      var a = marsGeo(st[0]), b = marsGeo(st[1]);
+      var path = [];
+      for (var d = -60; d <= 60; d += 1) { var q = marsGeo(op + d); path.push([wrap180(q.lon - g.lon), q.lat - g.lat]); }
+      return { op: op, st: st, dur: st[1] - st[0], arc: wrap180(a.lon - b.lon), dist: g.dist, r: Math.hypot(g.rM[0], g.rM[1], g.rM[2]),
+        lat: g.lat, rE: g.rE, rM: g.rM, gap: i ? op - ops[i - 1] : NaN, path: path };
+    });
+    var STEP = Math.round(1.25 * FPS), RUN0 = FPS, END = RUN0 + STEP * list.length + 3 * FPS;
+    var cx = BOX.x + BOX.w / 2 + 52, cy = BOX.y + BOX.h / 2 - 34, SC = 92;
+    var INS = { x: BOX.x + 10, y: BOX.y + BOX.h - 132, w: 170, h: 122 };
+    var ui = {};
+    function X(x) { return cx + x * SC; }
+    function Y(y) { return cy - y * SC; }
+    function cur(f) { return clamp(Math.floor((f - RUN0) / STEP), 0, list.length - 1); }
+    var durs = list.map(function (o) { return o.dur; });
+    var dmin = Math.min.apply(null, durs), dmax = Math.max.apply(null, durs);
+    var gaps = list.slice(1).map(function (o) { return o.gap; });
+    var meanGap = (list[list.length - 1].op - list[0].op) / (list.length - 1);
+
+    function build(svg) {
+      var box = el('g', { 'clip-path': clipFor(svg, BOX) }, svg);
+      el('path', { d: orbitPath('E', list[0].op, X, Y), fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 1, 'stroke-opacity': 0.5 }, box);
+      el('path', { d: orbitPath('M', list[0].op, X, Y), fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 1, 'stroke-opacity': 0.5 }, box);
+      var ph = perihelion('M', list[0].op);
+      el('circle', { cx: X(ph.q[0]), cy: Y(ph.q[1]), r: 3, fill: 'var(--nv-ink)' }, box);
+      txt(box, X(ph.q[0]) - 8, Y(ph.q[1]) + 14, 11, 'end', 'perihelion 1.381 au', halo());
+      el('circle', { cx: X(ph.Q[0]), cy: Y(ph.Q[1]), r: 3, fill: 'var(--nv-ink)' }, box);
+      txt(box, X(ph.Q[0]) + 8, Y(ph.Q[1]) - 12, 11, 'start', 'aphelion 1.666 au', halo());
+      sunGlyph(box, cx, cy);
+      ui.lines = list.map(function (o) {
+        var g = el('g', null, box);
+        el('line', { x1: X(o.rE[0]), y1: Y(o.rE[1]), x2: X(o.rM[0]), y2: Y(o.rM[1]), stroke: 'var(--nv-warm)', 'stroke-width': 2 }, g);
+        el('circle', { cx: X(o.rM[0]), cy: Y(o.rM[1]), r: 3.2, fill: 'var(--nv-warm)' }, g);
+        var u = [o.rM[0] / Math.hypot(o.rM[0], o.rM[1]), o.rM[1] / Math.hypot(o.rM[0], o.rM[1])];
+        txt(g, X(o.rM[0] + u[0] * 0.17), Y(o.rM[1] + u[1] * 0.17), 10, 'middle', String(jdDate(o.op).y), halo());
+        return g;
+      });
+      txt(box, BOX.x + 10, BOX.y + 18, 12, 'start', 'Earth–Mars line at each opposition', halo());
+      // inset: sky path around this opposition
+      el('rect', { x: INS.x, y: INS.y, width: INS.w, height: INS.h, fill: 'var(--nv-paper)', stroke: 'var(--nv-ink)', 'stroke-width': 0.8 }, box);
+      txt(box, INS.x + 6, INS.y + 11, 10, 'start', 'sky path ±60 d, centred on opposition');
+      var mx = 0, mb = 0;
+      list.forEach(function (o) { o.path.forEach(function (q) { mx = Math.max(mx, Math.abs(q[0])); mb = Math.max(mb, Math.abs(q[1])); }); });
+      var kx = (INS.w / 2 - 8) / mx, ky = (INS.h / 2 - 18) / mb;
+      ui.insX = function (dl) { return INS.x + INS.w / 2 - dl * kx; };
+      ui.insY = function (b) { return INS.y + INS.h / 2 + 6 - b * ky; };
+      ui.insK = ky / kx;
+      el('line', { x1: INS.x, x2: INS.x + INS.w, y1: ui.insY(0), y2: ui.insY(0), stroke: 'var(--nv-ink)', 'stroke-width': 0.5, 'stroke-opacity': 0.4 }, box);
+      ui.insPath = el('path', { fill: 'none', stroke: 'var(--nv-warm)', 'stroke-width': 1.6 }, box);
+      ui.insRetro = el('path', { fill: 'none', stroke: 'var(--nv-warm)', 'stroke-width': 3.2 }, box);
+      txt(box, INS.x + INS.w - 6, INS.y + INS.h - 9, 9, 'end', 'β stretched ×' + ui.insK.toFixed(1), { 'fill-opacity': 0.7 });
+      ui.title = txt(box, BOX.x + BOX.w - 10, BOX.y + BOX.h - 16, 15, 'end', '', halo({ 'font-family': 'var(--font-mono, monospace)' }));
+      ui.readout = txt(svg, BOX.x, BOX.y + BOX.h + 22, 13, 'start', '');
+      var ax = axes(svg, PLOT, { x0: 2002, x1: 2037, y0: 55, y1: 85,
+        xticks: [2005, 2010, 2015, 2020, 2025, 2030, 2035], yticks: [55, 60, 65, 70, 75, 80, 85],
+        xlabel: 'opposition year', ylabel: 'retrograde (days)' });
+      ui.ax = ax;
+      el('line', { x1: PLOT.x, x2: PLOT.x + PLOT.w, y1: ax.sy(72.7), y2: ax.sy(72.7), stroke: 'var(--nv-ink)', 'stroke-width': 1, 'stroke-dasharray': '5 4' }, svg);
+      txt(svg, PLOT.x + PLOT.w - 6, ax.sy(72.7) - 10, 11, 'end', 'circular model 72.7 d', halo());
+      ui.bars = list.map(function (o) {
+        var c = jdDate(o.op), yr = c.y + (c.m - 0.5) / 12;
+        return el('rect', { x: ax.sx(yr) - 4, width: 8, y: ax.sy(o.dur), height: ax.sy(55) - ax.sy(o.dur), fill: 'var(--nv-warm)', 'fill-opacity': 0.75 }, svg);
+      });
+      ui.caption = txt(svg, W / 2, H - 22, 13, 'middle', '');
+    }
+
+    function draw(f) {
+      var k = cur(f), o = list[k], started = f >= RUN0;
+      ui.lines.forEach(function (g, i) { g.style.display = started && i <= k ? '' : 'none'; g.style.opacity = i === k ? 1 : 0.35; });
+      ui.bars.forEach(function (b, i) { b.style.display = started && i <= k ? '' : 'none'; b.style.fillOpacity = i === k ? 1 : 0.45; });
+      var p = o.path.map(function (q) { return [ui.insX(q[0]), ui.insY(q[1])]; });
+      ui.insPath.setAttribute('d', started ? polyD(p) : '');
+      var rp = [];
+      o.path.forEach(function (q, i) { var d = i - 60; if (o.op + d >= o.st[0] && o.op + d <= o.st[1]) rp.push(p[i]); });
+      ui.insRetro.setAttribute('d', started && rp.length > 1 ? polyD(rp) : '');
+      ui.title.textContent = started ? dateStr(o.op) : '';
+      ui.readout.textContent = started ? ('Earth–Mars ' + o.dist.toFixed(3) + ' au  retrograde ' + o.dur.toFixed(1) + ' d, ' + o.arc.toFixed(1) + '°' +
+        (k ? '  since previous ' + o.gap.toFixed(0) + ' d' : '')) : '';
+      ui.caption.textContent = f >= RUN0 + STEP * list.length
+        ? 'Gaps ' + Math.min.apply(null, gaps).toFixed(0) + '–' + Math.max.apply(null, gaps).toFixed(0) + ' d (mean ' + meanGap.toFixed(1) + '); retrograde ' + dmin.toFixed(1) + '–' + dmax.toFixed(1) + ' d'
+        : o.r < 1.45 ? 'Near perihelion: closest, yet the shortest retrograde'
+        : o.r > 1.6 ? 'Near aphelion: farther, longer retrograde' : 'Opposition ' + (k + 1) + ' of ' + list.length;
+    }
+
+    return { frames: END, poster: END - 1, build: build, draw: draw,
+      check: { list: list.map(function (o) { return [dateStr(o.op), o.st.map(dateStr).join('..'), o.dur.toFixed(1), o.arc.toFixed(2), o.dist.toFixed(3), o.gap.toFixed(1)]; }), meanGap: meanGap } };
+  };
+
+  root.NotesViz = { scenes: scenes, mount: mount, ellipKE: ellipKE, loopB: loopB, helio: helio, marsGeo: marsGeo,
+    util: { el: el, txt: txt, halo: halo, fmt: fmt, clamp: clamp, smooth: smooth, seg: seg, clipFor: clipFor,
+      arrowMarker: arrowMarker, frameRect: frameRect, axes: axes, polyD: polyD, fnD: fnD, findRoot: findRoot,
+      FPS: FPS, W: W, H: H, BOX: BOX, PLOT: PLOT, DEG: DEG } };
   if (typeof document !== 'undefined') {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount); else mount();
   }

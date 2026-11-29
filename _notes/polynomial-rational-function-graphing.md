@@ -57,15 +57,13 @@ NOTE 11-20-01 · 다항함수와 유리함수의 그래프 개형
 
 | 항목 | 용도 |
 |---|---|
-| Python, matplotlib, Pillow | 그림 GIF 세 개 생성(`make_gifs.py`) |
+| 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
 ### D. 관련 파일
 
-- [`make_gifs.py`]({{ '/files/blog/sketch-graph-five-steps/make_gifs.py' | relative_url }}) — 위 GIF 세 개를 만드는 스크립트 (matplotlib, Pillow)
-
-```bash
-python make_gifs.py    # -> images/blog/sketch-graph-five-steps/*.gif
-```
+| 파일 | 내용 |
+|---|---|
+| [`notesviz-math.js`]({{ '/assets/js/notesviz-math.js' | relative_url }}) | 애니메이션 코드. `rational-five-steps`, `sign-chart`, `asymptote-to-hole` 장면이 이 노트의 계산이다. 플레이어는 [`notesviz.js`]({{ '/assets/js/notesviz.js' | relative_url }})를 쓴다. |
 
 ## 3. 절차
 
@@ -173,8 +171,9 @@ $$\frac{2}{(x-3)^2}$$ 처럼 지수가 짝수면 분모가 양쪽에서 모두 �
 </div>
 
 <figure>
-<img src="{{ '/images/blog/sketch-graph-five-steps/five_steps.gif' | relative_url }}" alt="Five-step sketch of f(x) = (x+1)(x-2)(x-3)/((x-1)(x+3)(x-3)): end behaviour, zeros, hole and asymptotes, intercept, sign chart, then the curve">
-<figcaption>다섯 가지 특성을 차례로 구해 좌표평면에 하나씩 올린 다음, 마지막에 곡선을 잇는다. 빈 원이 구멍 (3, 1/3), 점선이 점근선이다.</figcaption>
+<div class="nv-player" data-nv="rational-five-steps" aria-label="Animation: five-step sketch of a rational function: horizontal asymptote y equals 1, zeros at minus 1 and 2, hole at 3 and one third, vertical asymptotes at minus 3 and 1, intercept two thirds, signs, then the curve, with a sign chart"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>다섯 가지 특성을 차례로 구해 좌표평면에 하나씩 올린 다음, 마지막에 곡선을 잇는다. 빈 원이 구멍 (3, 1/3), 점선이 점근선이다. 곡선은 수평 점근선 y = 1 을 x = 1/3 에서 한 번 가로지른다. 아래는 인수별 부호표다.</figcaption>
 </figure>
 
 ### G. 다항함수에서 부호표로 관통과 접함 검산
@@ -194,8 +193,9 @@ $$x = 1$$ 에서 곡선이 축을 관통하게 그리면 부호표와 모순이 
 </div>
 
 <figure>
-<img src="{{ '/images/blog/sketch-graph-five-steps/sign_chart.gif' | relative_url }}" alt="Sign chart of (x+2)(x-1)^2(x-3) filled interval by interval, with the matching piece of the curve drawn above or below the x-axis">
-<figcaption>부호표를 한 칸씩 채우면서 그 구간의 곡선을 그린다. 파란색은 양수 구간, 주황색은 음수 구간이다. 중복도 2인 x = 1의 양쪽은 모두 음수다.</figcaption>
+<div class="nv-player" data-nv="sign-chart" aria-label="Animation: sign chart of (x+2)(x−1)^2(x−3) filled interval by interval while the matching piece of the curve is drawn above or below the axis, with local minima marked"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>부호표를 한 칸씩 채우면서 그 구간의 곡선을 그린다. 파란색은 양수 구간, 붉은색은 음수 구간이다. 중복도 2인 x = 1 의 양쪽은 모두 음수라서 곡선이 축에 닿기만 한다. 빈 원은 수치로 구한 극솟값 (−1.147, −16.31), (2.397, −5.17) 이다.</figcaption>
 </figure>
 
 <div class="amm-note" markdown="1">
@@ -257,8 +257,9 @@ $$
 </div>
 
 <figure>
-<img src="{{ '/images/blog/sketch-graph-five-steps/asymptote_to_hole.gif' | relative_url }}" alt="As epsilon goes to 0, the zero at x = 2 - epsilon merges with the vertical asymptote x = 2 and leaves a hole at (2, -3)">
-<figcaption>ε이 1에서 0.01로 줄어드는 동안 영점 x = 2 − ε이 점근선 x = 2에 붙고, 곡선이 튀는 구간이 가늘어진다. ε = 0에서 점근선이 사라지고 구멍 (2, −3)만 남는다.</figcaption>
+<div class="nv-player" data-nv="asymptote-to-hole" aria-label="Animation: as epsilon goes from 1 to 0 the zero at 2 minus epsilon merges with the vertical asymptote x equals 2 and leaves a hole at (2, −3); a plot shows the pole coefficient minus 3 epsilon"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>ε 이 1 에서 0 으로 줄어드는 동안 영점 x = 2 − ε 이 점근선 x = 2 에 붙고, 곡선이 튀는 구간이 가늘어진다. x = 2 근처에서 f ≈ −3ε/(x − 2) 이므로 극의 세기가 ε 에 비례해 줄어든다(아래 그래프). ε = 0 에서 점근선이 사라지고 구멍 (2, −3) 만 남는다.</figcaption>
 </figure>
 
 4. 함수족 $$f_k(x) = \frac{x^2 + k}{x - 1}$$ 에 같은 판정을 적용한다.
@@ -339,3 +340,6 @@ $$
    5. 부호 변화(3.F, 3.G).
 2. 다섯 가지 특성 중 하나라도 빠진 개형은 근거가 불완전하다.
 3. 개형을 그리는 방향이든 함수식을 재구성하는 방향이든 특성을 구하는 순서는 같다(3.K).
+
+<script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/notesviz-math.js' | relative_url }}"></script>

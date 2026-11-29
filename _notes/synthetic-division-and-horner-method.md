@@ -48,15 +48,13 @@ NOTE 12-20-01 · 조립제법과 Horner 방법
 | 항목 | 용도 |
 |---|---|
 | Python | Horner 방법 구현(3.B) |
-| Python, matplotlib, Pillow | 그림 GIF 생성(`make_gifs.py`) |
+| 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
 ### D. 관련 파일
 
-- [`make_gifs.py`]({{ '/files/blog/synthetic-division-and-horner-method/make_gifs.py' | relative_url }}) — 위 GIF 한 개를 만드는 스크립트 (matplotlib, Pillow)
-
-```bash
-python make_gifs.py    # -> images/blog/synthetic-division-and-horner-method/*.gif
-```
+| 파일 | 내용 |
+|---|---|
+| [`notesviz-math.js`]({{ '/assets/js/notesviz-math.js' | relative_url }}) | 애니메이션 코드. `synthetic-horner` 장면이 이 노트의 계산이다. 플레이어는 [`notesviz.js`]({{ '/assets/js/notesviz.js' | relative_url }})를 쓴다. |
 
 ## 3. 절차
 
@@ -122,8 +120,9 @@ $$
 3. 결과가 조립제법 아랫줄 $$2, -1, 1, -5$$와 일치함을 확인한다. 이 계산법이 Horner 방법이다.
 
 <figure>
-<img src="{{ '/images/blog/synthetic-division-and-horner-method/synthetic-horner.gif' | relative_url }}" alt="Synthetic division of 2x^3 - 5x^2 + 3x - 7 by x - 2, step by step, next to the matching Horner evaluation">
-<figcaption>조립제법의 내리기, 곱하기, 더하기가 Horner 방법의 중간값 2, −1, 1, −5 와 한 칸씩 대응한다. 마지막 칸이 나머지이자 P(2) 다.</figcaption>
+<div class="nv-player" data-nv="synthetic-horner" aria-label="Animation: synthetic division of 2x^3 − 5x^2 + 3x − 7 by x − 2 step by step with arrows for bring down, multiply and add, the matching Horner values 2, −1, 1, −5, and a plot of P(x) and (x−2)(2x^2−x+1)"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>조립제법의 내리기, 곱하기, 더하기가 Horner 방법의 중간값 2, −1, 1, −5 와 한 칸씩 대응한다. 마지막 칸이 나머지이자 P(2) 다. 아래 그래프에서 P(x) 와 (x − 2)(2x² − x + 1) 은 어디서나 5 만큼 차이 난다.</figcaption>
 </figure>
 4. 점화식 $$b_{k-1} = a_k + c\,b_k$$가 Horner의 한 단계와 같음을 확인한다. 지금까지의 값에 $$c$$를 곱하고 다음 계수를 더한다.
 5. 마지막 칸이 나머지 $$R$$이면서 $$P(c)$$임을 확인한다. 이것이 나머지정리(remainder theorem) $$R = P(c)$$이다.
@@ -272,3 +271,6 @@ $$
 1. 조립제법은 $$P(x) = (x - c)Q(x) + R$$의 계수 비교에서 얻는 점화식 $$b_{k-1} = a_k + c\,b_k$$의 표기다.
 2. 같은 점화식이 Horner 방법이므로 마지막 칸은 $$P(c)$$이고, 나머지정리와 인수정리가 직접 따라 나온다.
 3. $$ax - b$$와 이차식으로 나누는 경우도 같은 계수 비교로 점화식을 세워 처리한다.
+
+<script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/notesviz-math.js' | relative_url }}"></script>

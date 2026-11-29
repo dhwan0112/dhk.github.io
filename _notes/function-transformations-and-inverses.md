@@ -42,15 +42,17 @@ $$y = f(2x+3)$$의 그래프는 $$y = f(x)$$를 왼쪽으로 3이 아니라 1.5�
 
 1. 함수의 정의역, 치역, 합성의 정의를 알아야 한다.
 
+### C. 사용 프로그램
+
+| 항목 | 용도 |
+|---|---|
+| 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
+
 ### D. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
-| [`make_gifs.py`]({{ '/files/blog/function-transformations-and-inverses/make_gifs.py' | relative_url }}) | 본문 애니메이션 세 개를 만드는 스크립트 (matplotlib + Pillow, IBM Plex Sans KR 글꼴) |
-
-```bash
-python make_gifs.py    # -> images/blog/function-transformations-and-inverses/*.gif
-```
+| [`notesviz-math.js`]({{ '/assets/js/notesviz-math.js' | relative_url }}) | 애니메이션 코드. `transform-sqrt`, `horizontal-line-test`, `inverse-reflection` 장면이 이 노트의 계산이다. 플레이어는 [`notesviz.js`]({{ '/assets/js/notesviz.js' | relative_url }})를 쓴다. |
 
 ## 3. 절차
 
@@ -80,8 +82,9 @@ $$
 </div>
 
 <figure>
-<img src="{{ '/images/blog/function-transformations-and-inverses/shift-order-sqrt.gif' | relative_url }}" alt="sqrt(x) compressed horizontally by 1/2 then shifted left by 1.5 to give sqrt(2x+3); dashed wrong curve sqrt(2x+6)">
-<figcaption>y = √x를 가로 1/2배 한 뒤 왼쪽으로 1.5 옮기면 y = √(2x+3)이 된다. 끝점은 (−1.5, 0), 점 (4, 2)는 (0.5, 2)로 간다. 회색 점선은 1/2배 한 뒤 3을 옮긴 y = √(2x+6)으로, 다른 함수다.</figcaption>
+<div class="nv-player" data-nv="transform-sqrt" aria-label="Animation: square root of x transformed to square root of 2x plus 3 by two routes, compress by one half then shift left 1.5, or shift left 3 then compress by one half; number lines map each input u to x equal to u minus 3 over 2"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>y = √x 를 가로 1/2배 한 뒤 왼쪽으로 1.5 옮기거나, 왼쪽으로 3 옮긴 뒤 가로 1/2배 하면 y = √(2x+3) 이 된다. 끝점은 (−1.5, 0), 점 (4, 2) 는 (0.5, 2) 로 간다. 아래 수직선은 원래 입력 u 가 2x + 3 = u 를 푸는 위치 x = (u − 3)/2 로 옮겨 가는 모습이다. 점선은 1/2배 한 뒤 3을 옮긴 y = √(2x+6) 으로, 다른 함수다.</figcaption>
 </figure>
 
 ### B. 안쪽 연산과 바깥 연산의 순서
@@ -92,7 +95,7 @@ $$
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
-주요 오개념은 두 해석을 섞는 것이다. "2x이므로 먼저 1/2배, +3이므로 왼쪽으로 3"으로 처리하면 $$f(2x)$$의 x 자리에 $$x+3$$을 넣은 $$f(2x+6)$$이 된다. 이는 목표와 다른 함수다. 위 애니메이션의 회색 점선이 이 함수이고, 끝점이 $$-3$$에 있다.
+주요 오개념은 두 해석을 섞는 것이다. "2x이므로 먼저 1/2배, +3이므로 왼쪽으로 3"으로 처리하면 $$f(2x)$$의 x 자리에 $$x+3$$을 넣은 $$f(2x+6)$$이 된다. 이는 목표와 다른 함수다. 위 애니메이션의 점선이 이 함수이고, 끝점이 $$-3$$에 있다.
 </div>
 
 4. 아래 두 해석 중 하나를 택한다. 두 해석 모두 맞다.
@@ -190,8 +193,9 @@ $$
 </div>
 
 <figure>
-<img src="{{ '/images/blog/function-transformations-and-inverses/horizontal-line-test.gif' | relative_url }}" alt="Horizontal line sweeping over y = x^2 on all reals (two intersections) and on x >= 0 (one intersection)">
-<figcaption>수평선을 위아래로 움직이면 전체 정의역의 y = x²은 y &gt; 0인 모든 높이에서 두 점과 만나고, x ≥ 0으로 제한한 그래프는 y ≥ 0인 모든 높이에서 한 점과 만난다. 마지막 장면은 y = 2.25이고, 교점은 왼쪽이 x = ±1.5, 오른쪽이 x = 1.5다.</figcaption>
+<div class="nv-player" data-nv="horizontal-line-test" aria-label="Animation: a horizontal line y equals c sweeps over y equals x squared on all reals and on x at least 0, counting intersections, with a plot of the count against c"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>수평선 y = c 를 위아래로 움직이며 교점 수를 기록한다. 전체 정의역의 y = x² 은 c &gt; 0 인 모든 높이에서 두 점과 만나고, x ≥ 0 으로 제한한 그래프는 c ≥ 0 인 모든 높이에서 한 점과 만난다. 그래서 제한한 쪽에만 역함수 x = √y 가 있다.</figcaption>
 </figure>
 
 ### G. 정의역 제한
@@ -245,8 +249,9 @@ $$
 </div>
 
 <figure>
-<img src="{{ '/images/blog/function-transformations-and-inverses/inverse-reflection-exp-ln.gif' | relative_url }}" alt="Points on y = e^x move perpendicular to y = x to their mirror images, tracing y = ln x">
-<figcaption>y = eˣ 위의 점 (a, eᵃ)가 y = x에 수직으로 움직여 (eᵃ, a)로 가고, 그 점들이 y = ln x를 이룬다. (0, 1)은 (1, 0)으로, (1, e) ≈ (1, 2.72)는 (e, 1)로 간다.</figcaption>
+<div class="nv-player" data-nv="inverse-reflection" aria-label="Animation: points on y equals e to the x move perpendicular to y equals x to their mirror images, tracing y equals ln x; then mirrored tangent lines show slopes e to the a and 1 over e to the a"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>y = eˣ 위의 점 (a, eᵃ) 가 y = x 에 수직으로 움직여 (eᵃ, a) 로 가고, 그 점들이 y = ln x 를 이룬다. (0, 1) 은 (1, 0) 으로, (1, e) 는 (e, 1) 로 간다. 이어서 대칭인 두 접선의 기울기가 eᵃ 와 1/eᵃ 이고 곱이 1 임을 보인다.</figcaption>
 </figure>
 
 6. 정의역과 치역의 교환을 확인한다. $$e^{x}$$의 치역 $$(0, \infty)$$가 $$\ln x$$의 정의역이 된다.
@@ -310,3 +315,6 @@ $$
 1. 안쪽 일차변환 $$g$$는 그래프에 역변환 $$g^{-1}$$로 작용한다.
 2. 점 추적에 의한 변환 계산은 역함수 계산의 특수한 경우다.
 3. 역함수는 일대일 조건, 정의역 제한, 정의역을 고려한 합성 검산과 함께 다룬다.
+
+<script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/notesviz-math.js' | relative_url }}"></script>
