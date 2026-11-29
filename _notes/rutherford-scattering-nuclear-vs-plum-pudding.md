@@ -3,12 +3,12 @@ note: "31-10-01"
 subject: Chemistry
 order: 8
 date: 2026-11-26
-title: "러더퍼드 산란: 건포도 푸딩 모형의 예측과 핵 모형의 관측"
+title: "러더퍼드 산란"
 tags: [Chemistry, Physics, Python, Atomic Structure, Simulation]
 description: "같은 알파 입자 빔 4,000개를 건포도 푸딩 원자와 핵 원자에 쏘아 비교한다. 푸딩 모형은 최대 3.87°만 휘고 90°를 넘는 입자가 없지만, 핵 모형에서는 20개(이론값 22.5개)가 뒤로 튕기고 분포가 1/sin⁴(θ/2)을 따른다."
 ---
 
-NOTE 31-10-01 · 러더퍼드 산란: 건포도 푸딩 모형의 예측과 핵 모형의 관측
+NOTE 31-10-01 · 러더퍼드 산란
 {: .amm-id}
 
 ## 1. 일반 사항
@@ -69,7 +69,7 @@ $$\frac{dN}{d\Omega} \propto \frac{1}{\sin^4(\theta/2)}$$
 <figure>
 <div class="cv-player" data-cv="rutherford" data-src="{{ '/files/blog/rutherford-scattering-nuclear-vs-plum-pudding/data/rutherford.json' | relative_url }}" aria-label="Animation: zoom out from a gold nucleus to the atom and the detector screen at real proportions, then alpha particles fired at a plum pudding atom and at a nuclear atom, with the angular distribution of detected particles"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다. 원본은 2.D 의 스크립트로 만들 수 있습니다.</p></noscript>
-<figcaption>위: 시뮬레이션 패널, 아래: 같은 순간의 분석 그래프. 처음 장면(a) real proportions만 실제 비율이고, 그 뒤 두 장면은 핵 근처를 크게 확대한 모식도라 비율이 실제와 다르다. 재생 막대로 원하는 장면을 고를 수 있다.</figcaption>
+<figcaption>위: 시뮬레이션 패널, 아래: 같은 순간의 분석 그래프. 처음 장면(a) real proportions만 실제 비율이고, 그 뒤 두 장면은 핵 근처를 크게 확대한 모식도라 비율이 실제와 다르다.</figcaption>
 </figure>
 
 1. 금 원자핵의 지름을 약 $$10^{-14}$$ m, 원자의 지름을 약 $$10^{-10}$$ m로 둔다. 원자는 핵보다 약 만 배 넓다.

@@ -3,13 +3,13 @@ note: "41-30-01"
 subject: Physics
 order: 14
 date: 2026-11-29
-title: "맥스웰 방정식: 두 회전 방정식만으로 빛이 나아가는 과정"
+title: "맥스웰 방정식"
 tags: [Physics, Electromagnetism, Electromagnetic Waves, FDTD, JavaScript, Simulation]
 description: "1차원 Yee 격자에서 패러데이 법칙과 앙페르-맥스웰 법칙만 번갈아 풀어 전자기파 펄스를 보낸다. 굴절률 2인 판에서 반사 −0.334(이론 −1/3), 투과 0.667(2/3), 판 안 속도 0.502c(c/2)가 나온다."
 prerequisites: [ampere-circuital-law]
 ---
 
-NOTE 41-30-01 · 맥스웰 방정식: 두 회전 방정식만으로 빛이 나아가는 과정
+NOTE 41-30-01 · 맥스웰 방정식
 {: .amm-id}
 
 ## 1. 일반 사항

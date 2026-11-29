@@ -3,14 +3,14 @@ note: "41-10-02"
 subject: Physics
 order: 12
 date: 2026-11-29
-title: "원형 전류 고리와 자기 쌍극자: 멀리서 같아지는 두 자기장"
+title: "원형 전류 고리와 자기 쌍극자"
 tags: [Physics, Electromagnetism, Magnetostatics, Elliptic Integrals, JavaScript, Simulation]
 description: "원형 전류 고리의 자기장을 타원 적분으로 정확히 계산하고, 같은 모멘트 m = Iπa²의 점 쌍극자와 겹쳐 본다. 축 위에서 두 값의 차이는 z = 3a에서 14.6 %, z = 10a에서 1.5 %, z = 40a에서 0.09 %다."
 prerequisites: [biot-savart-current-element]
 related: [earth-magnetic-field-and-poles]
 ---
 
-NOTE 41-10-02 · 원형 전류 고리와 자기 쌍극자: 멀리서 같아지는 두 자기장
+NOTE 41-10-02 · 원형 전류 고리와 자기 쌍극자
 {: .amm-id}
 
 ## 1. 일반 사항

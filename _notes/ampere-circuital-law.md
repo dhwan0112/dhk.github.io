@@ -3,14 +3,14 @@ note: "41-20-01"
 subject: Physics
 order: 13
 date: 2026-11-29
-title: "앙페르 법칙: 닫힌 경로의 적분은 감싼 전류만 기억한다"
+title: "앙페르 법칙"
 tags: [Physics, Electromagnetism, Magnetostatics, Line Integral, JavaScript, Simulation]
 description: "전류 +2와 −1이 흐르는 도선 둘 주위에서 원, 별, 타원, 빈 고리를 따라 ∮B·dl을 수치로 적분한다. 결과는 2.0000, 1.9999, 1.0000, 0.0000으로, 경로 모양과 상관없이 감싼 전류만으로 정해진다."
 prerequisites: [biot-savart-current-element]
 related: [maxwell-equations-fdtd]
 ---
 
-NOTE 41-20-01 · 앙페르 법칙: 닫힌 경로의 적분은 감싼 전류만 기억한다
+NOTE 41-20-01 · 앙페르 법칙
 {: .amm-id}
 
 ## 1. 일반 사항

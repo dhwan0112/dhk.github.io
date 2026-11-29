@@ -1,0 +1,15 @@
+{%- comment -%}
+  Notes search box. The index (/notes/search.json) is built by Jekyll and
+  searched in the browser by assets/js/notes-search.js; nothing is sent anywhere.
+{%- endcomment -%}
+<div class="notes-search" role="search">
+    <label for="notes-search-input" class="notes-search-label">노트 검색</label>
+    <input type="search" id="notes-search-input" class="notes-search-input"
+           placeholder="제목, 과목, 노트 코드, 내용 (예: 복각, 41-20, 맥스웰)"
+           autocomplete="off" spellcheck="false"
+           data-index="{{ '/notes/search.json' | relative_url }}">
+    <p class="notes-search-status" aria-live="polite"></p>
+    <ol class="notes-search-results teaching-note-list" hidden></ol>
+    <noscript><p class="notes-search-status">검색은 JavaScript가 필요합니다. 아래 과목 목록에서 노트를 찾을 수 있습니다.</p></noscript>
+</div>
+<script defer src="{{ '/assets/js/notes-search.js' | relative_url }}"></script>

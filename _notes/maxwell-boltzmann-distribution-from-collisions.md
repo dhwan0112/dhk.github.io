@@ -3,12 +3,12 @@ note: "31-20-01"
 subject: Chemistry
 order: 9
 date: 2026-11-26
-title: "충돌만으로 맥스웰-볼츠만 분포가 만들어지는 과정"
+title: "맥스웰-볼츠만 분포"
 tags: [Chemistry, Physics, Python, Kinetic Theory, Molecular Dynamics]
 description: "모든 입자가 같은 속력에서 출발한 2차원 기체 196개가 충돌만으로 맥스웰-볼츠만 분포에 도달한다. 평형 평균 속력 1.180은 2차원 이론값 1.177과 맞고, 한 순간의 분포가 이론에서 벗어나는 정도는 입자 수의 제곱근에 반비례해 줄어든다."
 ---
 
-NOTE 31-20-01 · 충돌만으로 맥스웰-볼츠만 분포가 만들어지는 과정
+NOTE 31-20-01 · 맥스웰-볼츠만 분포
 {: .amm-id}
 
 ## 1. 일반 사항

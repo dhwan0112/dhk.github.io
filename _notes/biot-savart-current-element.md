@@ -3,13 +3,13 @@ note: "41-10-01"
 subject: Physics
 order: 11
 date: 2026-11-29
-title: "비오-사바르 법칙: 전류 요소를 더해 자기장 구하기"
+title: "비오-사바르 법칙"
 tags: [Physics, Electromagnetism, Magnetostatics, JavaScript, Simulation]
 description: "길이 4d인 곧은 도선을 40조각으로 나눠 점 P의 자기장을 하나씩 더한다. 합은 유한 도선의 해석해와 0.009 % 안에서 같고, 도선을 늘리면 무한 도선의 μ₀I/2πd에 다가간다."
 related: [current-loop-magnetic-dipole, ampere-circuital-law]
 ---
 
-NOTE 41-10-01 · 비오-사바르 법칙: 전류 요소를 더해 자기장 구하기
+NOTE 41-10-01 · 비오-사바르 법칙
 {: .amm-id}
 
 ## 1. 일반 사항

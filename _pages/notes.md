@@ -11,6 +11,7 @@ permalink: /notes/
     <header class="blog-index-header">
         <h1 class="blog-index-title">Notes</h1>
         <p class="blog-index-lede">Concept notes on mathematics and science, written in Korean and grouped by subject.</p>
+        {% include notes-search.html %}
     </header>
 
     <section class="teaching-group">
@@ -37,8 +38,6 @@ permalink: /notes/
             {% endfor %}
         </div>
     </section>
-
-    {% include notes-graph.html %}
 
     {% if items.size == 0 %}
     <p class="no-posts">No notes yet.</p>

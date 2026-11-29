@@ -1,0 +1,17 @@
+---
+layout: null
+permalink: /notes/search.json
+sitemap: false
+---
+{%- comment -%}
+  Static search index for the Notes search box (_includes/notes-search.html).
+  One record per note: code, title, subject, tags, description and the start
+  of the body text.
+{%- endcomment -%}
+[
+{%- for n in site.notes -%}
+{%- assign subj = site.data.notes | where: "key", n.subject | first -%}
+{%- assign body = n.content | strip_html | normalize_whitespace | truncate: 1800, "" -%}
+{"note": {{ n.note | jsonify }}, "title": {{ n.title | jsonify }}, "subject": {{ n.subject | jsonify }}, "ko": {{ subj.ko | jsonify }}, "tags": {{ n.tags | join: " " | jsonify }}, "description": {{ n.description | jsonify }}, "body": {{ body | jsonify }}, "url": {{ n.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]
