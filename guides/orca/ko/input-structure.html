@@ -147,7 +147,7 @@
             <tr><td>알고리즘 옵션</td><td><code>RIJCOSX</code>, <code>RI-JK</code>, <code>UKS</code>, <code>UNO</code></td><td>적분 근사, 스핀 처리 등.</td></tr>
             <tr><td>수렴 임계값</td><td><code>NormalSCF</code>, <code>TightSCF</code>, <code>VeryTightSCF</code></td><td>SCF 수렴 기준의 엄격함.</td></tr>
             <tr><td>적분 격자</td><td><code>DefGrid1</code>, <code>DefGrid2</code>, <code>DefGrid3</code></td><td>DFT 수치 적분 격자(기본 DefGrid2).</td></tr>
-            <tr><td>용매 효과</td><td><code>CPCM(water)</code>, <code>SMD(ethanol)</code></td><td>음폐 용매 모델.</td></tr>
+            <tr><td>용매 효과</td><td><code>CPCM(water)</code>, <code>SMD(ethanol)</code></td><td>암시적 용매 모델.</td></tr>
             <tr><td>병렬</td><td><code>PAL4</code>, <code>PAL8</code>, ..., <code>PAL64</code></td><td>코어 개수 지정.</td></tr>
           </tbody>
         </table>
@@ -202,7 +202,7 @@
             <tr><td><code>%basis</code></td><td>원자별 기저집합 변경, ECP 지정.</td></tr>
             <tr><td><code>%geom</code></td><td>최적화 옵션, 제약 조건, 표면 스캔.</td></tr>
             <tr><td><code>%freq</code></td><td>진동수 계산 옵션(증분, 양측 차분 등).</td></tr>
-            <tr><td><code>%cpcm</code></td><td>음폐 용매 모델 세부 설정.</td></tr>
+            <tr><td><code>%cpcm</code></td><td>암시적 용매 모델 세부 설정.</td></tr>
             <tr><td><code>%tddft</code> / <code>%cis</code></td><td>TD-DFT, CIS 들뜬 상태 옵션.</td></tr>
             <tr><td><code>%mp2</code></td><td>MP2 관련(DLPNO 임계값 등).</td></tr>
             <tr><td><code>%mdci</code></td><td>Coupled-cluster 옵션.</td></tr>
@@ -314,7 +314,7 @@ H   0.000000  -0.763239  -0.477047</code></pre>
             <tr><td><code>DA</code>, <code>X</code>, <code>Xx</code></td><td>더미 원자(dummy atom). 좌표 정의용 가상 원자.</td></tr>
             <tr><td><code>O:</code> (콜론)</td><td>고스트 원자. 기저집합만 두고 원자는 없음(BSSE 보정용).</td></tr>
             <tr><td><code>Q</code></td><td>점전하. 뒤에 전하값을 적는다.</td></tr>
-            <tr><td><code>O&gt;</code> (꺾쇠)</td><td>매장 포텐셜(embedding potential).</td></tr>
+            <tr><td><code>O&gt;</code> (꺾쇠)</td><td>임베딩 포텐셜(embedding potential).</td></tr>
             <tr><td><code>M = 2.014</code></td><td>비표준 동위원소 질량 지정.</td></tr>
             <tr><td><code>Z = 5.5</code></td><td>핵 전하 변경(분수 가능).</td></tr>
             <tr><td><code>0.5$</code></td><td>좌표 뒤에 <code>$</code>를 붙이면 그 성분이 고정된다.</td></tr>

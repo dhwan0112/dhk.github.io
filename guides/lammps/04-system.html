@@ -270,7 +270,7 @@ mass            1 1.0
 </code></pre>
 <ol start="5">
 <li>각 줄의 의미를 확인한다.<ol>
-<li><code>lattice fcc 0.8442</code>: fcc 격자, 환원 밀도 0.8442 (LJ 단위계)</li>
+<li><code>lattice fcc 0.8442</code>: fcc 격자, 환산 밀도 0.8442 (LJ 단위계)</li>
 <li><code>region box block 0 10 0 10 0 10</code>: <code>box</code> 라는 이름의 직육면체 영역, 격자 단위로 각 축 0~10</li>
 <li><code>create_box 1 box</code>: 위 region 안에 원자 타입 1개를 위한 박스 생성</li>
 <li><code>create_atoms 1 box</code>: 타입 1 원자로 채우기</li>
@@ -284,7 +284,7 @@ mass            1 1.0
 <h3 id="c_2">C. 격자 상수 단위 확인</h3>
 <div class="amm-warning">
 <p><span class="amm-label">경고</span>
-<code>units lj</code> 에서는 격자 상수 자리에 "환원 밀도"가 들어간다. <code>units real</code> 이나 <code>units metal</code> 과 의미가 다르다.</p>
+<code>units lj</code> 에서는 격자 상수 자리에 "환산 밀도"가 들어간다. <code>units real</code> 이나 <code>units metal</code> 과 의미가 다르다.</p>
 </div>
 <ol>
 <li><code>units real</code> 이나 <code>units metal</code> 에서는 격자 상수를 Å 단위로 직접 준다.</li>

@@ -88,7 +88,7 @@
             <li><a href="#size">크기: DZ, TZ, QZ</a></li>
             <li><a href="#diffuse">확산 함수(diffuse functions)</a></li>
             <li><a href="#aux">보조 기저집합</a></li>
-            <li><a href="#ecp">유효 핵 포텐셜(ECP)</a></li>
+            <li><a href="#ecp">유효 코어 포텐셜(ECP)</a></li>
             <li><a href="#sarc">SARC: 무거운 원소용 기저집합</a></li>
             <li><a href="#recommendations">상황별 권장</a></li>
             <li><a href="#bsse">BSSE와 counterpoise 보정</a></li>
@@ -113,7 +113,7 @@
             <tr><td><code>cc-pVnZ</code> (Dunning)</td><td>Dunning</td><td>상관 계산에 최적화. CCSD(T)·CBS 외삽에 표준.</td></tr>
             <tr><td><code>aug-cc-pVnZ</code></td><td>Dunning</td><td>cc-pVnZ + 확산 함수. 음이온, 들뜸 상태.</td></tr>
             <tr><td><code>ANO-RCC</code></td><td>Roos 그룹</td><td>다중참조 계산용. 핵 상관까지 다룸.</td></tr>
-            <tr><td><code>SARC</code></td><td>Pantazis, Neese</td><td>4d, 5d, 4f, 5f 원소용 “이가성(segmented)” 기저집합. <strong>전이금속·란타나이드</strong>.</td></tr>
+            <tr><td><code>SARC</code></td><td>Pantazis, Neese</td><td>4d, 5d, 4f, 5f 원소용 “분절 축약(segmented contraction)” 기저집합. <strong>전이금속·란타나이드</strong>.</td></tr>
             <tr><td><code>Pople 형</code> (6-31G*, 6-311+G**)</td><td>Pople</td><td>역사적으로 널리 쓰임. ORCA에서도 지원하지만 def2 권장.</td></tr>
           </tbody>
         </table>
@@ -156,7 +156,7 @@
         <ul>
           <li><strong>음이온</strong>: 음전하로 인해 전자가 원자 주변에 느슨하게 묶임.</li>
           <li><strong>들뜬 상태</strong>: 특히 리드베리 상태(고에너지 들뜸).</li>
-          <li><strong>편극도, 초편극도</strong>: 큰 외장(field)에 대한 응답.</li>
+          <li><strong>편극도, 초편극도</strong>: 큰 외부 전기장(field)에 대한 응답.</li>
           <li><strong>약한 상호작용</strong>: 수소결합, π-π 적층 등.</li>
         </ul>
 
@@ -208,10 +208,10 @@
           </p>
         </div>
 
-        <h2 id="ecp">유효 핵 포텐셜 (ECP)</h2>
+        <h2 id="ecp">유효 코어 포텐셜 (ECP)</h2>
         <p>
           무거운 원소(대략 4d 이후, 즉 36번 Rb 이후)에서는 코어 전자를 일일이 다루기보다
-          유효 핵 포텐셜(Effective Core Potential)로 대체하는 편이 효율적이고, 상대론 효과까지 같이 들어간다.
+          유효 코어 포텐셜(Effective Core Potential)로 대체하는 편이 효율적이고, 상대론 효과까지 같이 들어간다.
           def2 패밀리는 36번 이후 원소에 자동으로 def2-ECP를 적용한다.
         </p>
 

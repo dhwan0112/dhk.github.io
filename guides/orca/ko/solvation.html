@@ -76,7 +76,7 @@
       <header class="page-header">
         <div class="page-eyebrow">CHAPTER 09 · 자주 쓰는 계산</div>
         <h1 class="page-title">용매 효과</h1>
-        <p class="page-lede">음폐 용매 모델 CPCM과 SMD의 사용법과 세부 옵션.</p>
+        <p class="page-lede">암시적 용매 모델 CPCM과 SMD의 사용법과 세부 옵션.</p>
       </header>
 
       <article class="content">
@@ -101,10 +101,10 @@
           용매 효과를 빼놓으면 반응 평형, 산-염기 평형, 자유에너지 장벽이 실험과 크게 어긋날 수 있다.
         </p>
 
-        <img src="../assets/img/solvation-cavity.png" alt="음폐 용매: 용질은 cavity 안에, 용매는 분극 가능한 연속체" style="max-width:100%;height:auto;margin:1rem 0;" />
+        <img src="../assets/img/solvation-cavity.png" alt="암시적 용매: 용질은 cavity 안에, 용매는 분극 가능한 연속체" style="max-width:100%;height:auto;margin:1rem 0;" />
 
         <h2 id="models">사용 가능한 모델: CPCM · SMD · ALPB</h2>
-        <p>ORCA가 지원하는 음폐 용매 모델은 이렇다.</p>
+        <p>ORCA가 지원하는 암시적 용매 모델은 이렇다.</p>
 
         <table>
           <thead>
@@ -236,7 +236,7 @@ SMD ΔG_solv            :     -7.221 kcal/mol</code></pre>
 
         <h2 id="explicit">SOLVATOR로 명시적 용매 분자 배치</h2>
         <p>
-          음폐 모델은 수소결합처럼 방향성 있는 상호작용을 잘 못 잡는다.
+          암시적 용매 모델은 수소결합처럼 방향성 있는 상호작용을 잘 못 잡는다.
           그래서 중요한 수소결합 1~2개만 명시적으로 넣고 나머지는 CPCM으로 처리하는 “미세-용매화(microsolvation)” 접근이 쓸모 있을 때가 많다.
           ORCA 6에는 이걸 자동화하는 SOLVATOR 도구가 들어 있다.
         </p>

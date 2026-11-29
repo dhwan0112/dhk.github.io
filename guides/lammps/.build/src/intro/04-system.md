@@ -101,7 +101,7 @@ mass            1 1.0
 ```
 
 5. 각 줄의 의미를 확인한다.
-    1. `lattice fcc 0.8442`: fcc 격자, 환원 밀도 0.8442 (LJ 단위계)
+    1. `lattice fcc 0.8442`: fcc 격자, 환산 밀도 0.8442 (LJ 단위계)
     2. `region box block 0 10 0 10 0 10`: `box` 라는 이름의 직육면체 영역, 격자 단위로 각 축 0~10
     3. `create_box 1 box`: 위 region 안에 원자 타입 1개를 위한 박스 생성
     4. `create_atoms 1 box`: 타입 1 원자로 채우기
@@ -115,7 +115,7 @@ mass            1 1.0
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
-`units lj` 에서는 격자 상수 자리에 "환원 밀도"가 들어간다. `units real` 이나 `units metal` 과 의미가 다르다.
+`units lj` 에서는 격자 상수 자리에 "환산 밀도"가 들어간다. `units real` 이나 `units metal` 과 의미가 다르다.
 </div>
 
 1. `units real` 이나 `units metal` 에서는 격자 상수를 Å 단위로 직접 준다.
