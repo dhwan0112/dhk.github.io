@@ -1,0 +1,21 @@
+{%- comment -%}
+  Map of note links for the Notes index. Data comes from each note's
+  prerequisites / related front matter; assets/js/notes-graph.js draws it.
+{%- endcomment -%}
+{%- assign linked = site.notes | where_exp: "n", "n.prerequisites or n.related" -%}
+{%- if linked.size > 0 -%}
+<section class="teaching-group">
+    <h2 class="teaching-subject">Links <span class="teaching-subject-en">노트 연결 지도</span></h2>
+    <p class="notes-graph-lede">실선 화살표는 선행 개념, 점선은 관련 노트입니다. 상자를 누르면 그 노트로 갑니다.</p>
+    <div class="notes-graph" id="notes-graph">
+        <noscript><p>연결 지도는 JavaScript가 필요합니다. 각 노트 하단의 “선행 개념 / 이어 읽기” 목록에서 같은 연결을 볼 수 있습니다.</p></noscript>
+    </div>
+    <script type="application/json" id="notes-graph-data">
+    {
+      "subjects": [{% for s in site.data.notes %}{"key": {{ s.key | jsonify }}, "ko": {{ s.ko | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
+      "notes": [{% for n in site.notes %}{"slug": {{ n.slug | jsonify }}, "note": {{ n.note | jsonify }}, "title": {{ n.title | jsonify }}, "subject": {{ n.subject | jsonify }}, "url": {{ n.url | relative_url | jsonify }}, "pre": {{ n.prerequisites | default: empty | jsonify }}, "rel": {{ n.related | default: empty | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]
+    }
+    </script>
+    <script defer src="{{ '/assets/js/notes-graph.js' | relative_url }}"></script>
+</section>
+{%- endif -%}

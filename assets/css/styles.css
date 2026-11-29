@@ -1486,6 +1486,140 @@ math {
     font-variant-numeric: tabular-nums;
 }
 
+/* NotesViz players (assets/js/notesviz.js): same look as the ChemViz players */
+.nv-player {
+    --nv-ink: var(--ink);
+    --nv-paper: var(--paper);
+    --nv-accent: var(--prussian);
+    max-width: 480px;
+    margin: 1.75em auto 0.5em;
+}
+
+.nv-player .nv-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    font-family: var(--font-sans);
+}
+
+.nv-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.nv-play {
+    flex: none;
+    width: 2.2rem;
+    height: 2.2rem;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.nv-play:hover,
+.nv-play:focus-visible {
+    border-color: var(--prussian);
+}
+
+.nv-scrub {
+    flex: 1;
+    min-width: 0;
+    accent-color: var(--prussian);
+}
+
+.nv-clock {
+    flex: none;
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+}
+
+/* Links between notes (_includes/note-links.html) */
+.note-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1.25rem 2rem;
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+}
+
+.note-links-heading {
+    margin: 0 0 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.note-links ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.4rem;
+}
+
+.note-links a {
+    text-decoration: none;
+}
+
+.note-links a:hover .teaching-code,
+.note-links a:focus-visible .teaching-code {
+    text-decoration: underline;
+}
+
+.note-links-subject {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    padding: 0 0.3rem;
+    white-space: nowrap;
+}
+
+/* Notes link map (_includes/notes-graph.html, assets/js/notes-graph.js) */
+.notes-graph-lede {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.notes-graph {
+    overflow-x: auto;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background: var(--paper);
+}
+
+.notes-graph-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    font-family: var(--font-sans);
+}
+
+.notes-graph .ng-col { fill: var(--text-muted); font-size: 12px; font-family: var(--font-mono); }
+.notes-graph .ng-edge { fill: none; stroke: var(--text-muted); stroke-width: 1.3; }
+.notes-graph .ng-rel { stroke-dasharray: 5 4; }
+.notes-graph .ng-arrowhead { fill: var(--text-muted); }
+.notes-graph .ng-node rect { fill: var(--paper); stroke: var(--prussian); stroke-width: 1.3; }
+.notes-graph .ng-node:hover rect,
+.notes-graph .ng-node:focus-visible rect { fill: var(--paper-2); stroke-width: 2; }
+.notes-graph .ng-code { fill: var(--prussian); font-size: 11px; font-family: var(--font-mono); }
+.notes-graph .ng-title { fill: var(--ink); font-size: 14px; font-weight: 600; }
+
 /* Research: file links, poster thumbnail and presentations (_data/research.yml) */
 .project-links {
     font-size: 0.92rem;

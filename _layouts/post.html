@@ -38,6 +38,8 @@ layout: default
             {{ content }}
         </div>
 
+        {% if page.collection == "notes" %}{% include note-links.html %}{% endif %}
+
         <footer class="post-footer">
             <nav class="post-pager" aria-label="Adjacent posts">
                 {% if page.previous.url %}

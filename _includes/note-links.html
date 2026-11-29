@@ -1,0 +1,49 @@
+{%- comment -%}
+  Links between notes, built from front matter:
+    prerequisites: [slug, ...]   notes to read first
+    related:       [slug, ...]   notes to read next or alongside
+  Backlinks are computed: every note that lists this note in its own
+  prerequisites or related appears under "이 개념을 쓰는 노트".
+  A slug is the note's file name without .md.
+{%- endcomment -%}
+{%- assign me = page.slug -%}
+{%- assign pre = page.prerequisites | default: "" -%}
+{%- assign rel = page.related | default: "" -%}
+{%- assign users = site.notes | where_exp: "n", "n.prerequisites contains me" -%}
+{%- assign mentions = site.notes | where_exp: "n", "n.related contains me" -%}
+{%- capture back_slugs -%}{% for n in users %}{% unless rel contains n.slug or pre contains n.slug %}{{ n.slug }} {% endunless %}{% endfor %}{% for n in mentions %}{% unless rel contains n.slug or pre contains n.slug %}{{ n.slug }} {% endunless %}{% endfor %}{%- endcapture -%}
+{%- assign back = back_slugs | split: " " | uniq -%}
+{%- if pre.size > 0 or rel.size > 0 or back.size > 0 -%}
+<nav class="note-links" aria-label="연결된 노트">
+  {%- if pre.size > 0 %}
+  <section class="note-links-group">
+    <h2 class="note-links-heading">선행 개념</h2>
+    <ul>
+      {%- for s in pre %}{% assign n = site.notes | where: "slug", s | first %}{% if n %}
+      {% assign subj = site.data.notes | where: "key", n.subject | first %}<li><a href="{{ n.url | relative_url }}"><span class="teaching-code">{{ n.note }}</span> {{ n.title }}</a>{% if n.subject != page.subject %} <span class="note-links-subject">{{ subj.ko | default: n.subject }}</span>{% endif %}</li>
+      {%- endif %}{% endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+  {%- if rel.size > 0 %}
+  <section class="note-links-group">
+    <h2 class="note-links-heading">이어 읽기</h2>
+    <ul>
+      {%- for s in rel %}{% assign n = site.notes | where: "slug", s | first %}{% if n %}
+      {% assign subj = site.data.notes | where: "key", n.subject | first %}<li><a href="{{ n.url | relative_url }}"><span class="teaching-code">{{ n.note }}</span> {{ n.title }}</a>{% if n.subject != page.subject %} <span class="note-links-subject">{{ subj.ko | default: n.subject }}</span>{% endif %}</li>
+      {%- endif %}{% endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+  {%- if back.size > 0 %}
+  <section class="note-links-group">
+    <h2 class="note-links-heading">이 개념을 쓰는 노트</h2>
+    <ul>
+      {%- for s in back %}{% assign n = site.notes | where: "slug", s | first %}{% if n %}{% assign subj = site.data.notes | where: "key", n.subject | first %}
+      <li><a href="{{ n.url | relative_url }}"><span class="teaching-code">{{ n.note }}</span> {{ n.title }}</a>{% if n.subject != page.subject %} <span class="note-links-subject">{{ subj.ko | default: n.subject }}</span>{% endif %}</li>
+      {%- endif %}{% endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+</nav>
+{%- endif -%}

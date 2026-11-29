@@ -38,6 +38,8 @@ permalink: /notes/
         </div>
     </section>
 
+    {% include notes-graph.html %}
+
     {% if items.size == 0 %}
     <p class="no-posts">No notes yet.</p>
     {% endif %}
