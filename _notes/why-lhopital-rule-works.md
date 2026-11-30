@@ -57,6 +57,8 @@ $$
 | 롤의 정리(Rolle's theorem) | $$h(a) = h(b)$$ 이면 $$h'(c) = 0$$ 인 $$c \in (a, b)$$ 가 있다 |
 | 평균값 정리(mean value theorem) | $$f(b) - f(a) = f'(c)(b - a)$$ 인 $$c \in (a, b)$$ 가 있다 |
 | 코시 평균값 정리(Cauchy's mean value theorem) | 3.C 참조 |
+| Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 4.4절 (Indeterminate Forms and l'Hospital's Rule). |
+| Rudin | Rudin, W. (1976). *Principles of Mathematical Analysis*, 3판, 정리 5.9 (일반화된 평균값 정리)와 정리 5.13 (로피탈 정리). |
 
 ### C. 사용 프로그램
 

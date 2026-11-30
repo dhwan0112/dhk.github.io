@@ -43,6 +43,15 @@ NOTE 22-10-01 · 지구 자기장과 자극
 
 $$\text{편각 } D = \arctan\frac{Y}{X}, \qquad \text{복각 } I = \arctan\frac{Z}{H}$$
 
+### B. 참조 자료
+
+| 참조 | 제목 |
+|---|---|
+| IAGA | IAGA Working Group V-MOD, IGRF-14 계수 파일. [doi:10.5281/zenodo.14012302](https://doi.org/10.5281/zenodo.14012302) |
+| Butler | Butler, R. F. (1992). *Paleomagnetism: Magnetic Domains to Geologic Terranes*, 1장 (쌍극자 복각 식). |
+| Ogg | Ogg, J. G. (2012). Geomagnetic Polarity Time Scale. In Gradstein et al. (eds.), *The Geologic Time Scale 2012*, 5장. Elsevier. |
+| Vine | Vine, F. J. & Matthews, D. H. (1963). Magnetic anomalies over oceanic ridges. *Nature* 199, 947–949. |
+
 ### C. 사용 프로그램
 
 | 항목 | 용도 |
@@ -164,12 +173,5 @@ $$\cos\theta_0 = -\frac{g_1^0}{B_0}, \qquad \tan\phi_0 = \frac{-h_1^1}{-g_1^1}$$
 1. 쌍극자 근사에서 복각은 $$\tan I = 2\tan\lambda$$, 세기는 적도에서 극으로 두 배가 된다.
 2. 나침반이 가리키는 복각극과 쌍극자 축의 끝인 지자기극은 다른 점이다. 복각극은 20세기 말부터 빠르게 시베리아 쪽으로 움직였다.
 3. 자기장의 역전은 해령 양쪽의 대칭 줄무늬로 기록된다.
-
-### B. 출처
-
-1. IAGA Working Group V-MOD, IGRF-14 계수 파일. [doi:10.5281/zenodo.14012302](https://doi.org/10.5281/zenodo.14012302)
-2. Butler, R. F. (1992). *Paleomagnetism: Magnetic Domains to Geologic Terranes*, 1장 (쌍극자 복각 식).
-3. Ogg, J. G. (2012). Geomagnetic Polarity Time Scale. In Gradstein et al. (eds.), *The Geologic Time Scale 2012*, 5장. Elsevier.
-4. Vine, F. J. & Matthews, D. H. (1963). Magnetic anomalies over oceanic ridges. *Nature* 199, 947–949.
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

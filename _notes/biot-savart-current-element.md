@@ -35,6 +35,12 @@ NOTE 41-10-01 · 비오-사바르 법칙
 
 1. 벡터의 외적과, 적분을 작은 조각의 합으로 근사하는 방법(중점 규칙)을 쓴다.
 
+### B. 참조 자료
+
+| 참조 | 제목 |
+|---|---|
+| Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 5장 (비오-사바르 법칙, 곧은 도선 예제). |
+
 ### C. 사용 프로그램
 
 | 항목 | 용도 |
@@ -98,9 +104,5 @@ $$B_\infty = \frac{\mu_0 I}{2\pi d}$$
 1. 비오-사바르 법칙은 전류 조각마다 $$d\boldsymbol\ell \times \hat{\mathbf r}/r^2$$을 더하는 절차다.
 2. 곧은 도선에서 수치 합은 해석해와 맞고, 길어질수록 $$\mu_0 I/2\pi d$$로 간다.
 3. 같은 절차를 원형 고리에 쓰면 자기 쌍극자가 나온다(NOTE 41-10-02).
-
-### B. 출처
-
-1. Griffiths, D. J. *Introduction to Electrodynamics*, 5장 (비오-사바르 법칙, 곧은 도선 예제).
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

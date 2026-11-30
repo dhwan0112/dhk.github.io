@@ -42,6 +42,12 @@ $$y = f(2x+3)$$의 그래프는 $$y = f(x)$$를 왼쪽으로 3이 아니라 1.5�
 
 1. 함수의 정의역, 치역, 합성의 정의를 알아야 한다.
 
+### B. 참조 자료
+
+| 참조 | 제목 |
+|---|---|
+| Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 2장 (Functions). |
+
 ### C. 사용 프로그램
 
 | 항목 | 용도 |

@@ -43,6 +43,13 @@ NOTE 12-20-01 · 조립제법과 Horner 방법
 1. 다항식의 긴 나눗셈과 계수 비교를 알아야 한다.
 2. 3.C 는 다항식의 미분을 사용한다.
 
+### B. 참조 자료
+
+| 참조 | 제목 |
+|---|---|
+| Horner | Horner, W. G. (1819). A new method of solving numerical equations of all orders, by continuous approximation. *Phil. Trans. R. Soc. Lond.* 109, 308–335. |
+| Knuth | Knuth, D. E. *The Art of Computer Programming*, Vol. 2, 3판, 4.6.4절 (Evaluation of Polynomials). |
+
 ### C. 사용 프로그램
 
 | 항목 | 용도 |

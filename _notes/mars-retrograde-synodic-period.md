@@ -47,6 +47,13 @@ $$\frac{1}{S} = \frac{1}{P_E} - \frac{1}{P_M}$$
 
 1. 각속도 $$\omega = 2\pi/P$$와 2차원 벡터의 외적을 알아야 한다.
 
+### B. 참조 자료
+
+| 참조 | 제목 |
+|---|---|
+| Standish | Standish, E. M.; Williams, J. G. *Keplerian Elements for Approximate Positions of the Major Planets*. JPL Solar System Dynamics, <https://ssd.jpl.nasa.gov/planets/approx_pos.html> (Table 1, 정확도 표). |
+| JPL | JPL Horizons System, <https://ssd.jpl.nasa.gov/horizons/> (관측자 지구 중심, 겉보기 황도 좌표 ObsEcLon·ObsEcLat, 2026-11-29 조회). |
+
 ### C. 사용 프로그램
 
 | 항목 | 용도 |
@@ -305,10 +312,5 @@ $$\cos\theta = \frac{a^2\omega_M + \omega_E}{a(\omega_E + \omega_M)}$$
 2. 추월 간격인 회합 주기는 $$1/S = \lvert 1/P_E - 1/P \rvert$$이며, 화성은 779.9일이다.
 3. 원궤도 모형의 정류 조건에서 역행 기간 72.7일을 얻고, 수치 계산으로 확인한다.
 4. JPL 궤도 요소로 계산한 실제 역행 기간은 충마다 60.0~81.1일이고 평균 72.9일이다. JPL Horizons 와 0.1일 이내로 일치한다.
-
-### B. 참고 자료
-
-1. Standish, E. M.; Williams, J. G. *Keplerian Elements for Approximate Positions of the Major Planets*. JPL Solar System Dynamics, <https://ssd.jpl.nasa.gov/planets/approx_pos.html> (Table 1, 정확도 표).
-2. JPL Horizons System, <https://ssd.jpl.nasa.gov/horizons/> (관측자 지구 중심, 겉보기 황도 좌표 ObsEcLon·ObsEcLat, 2026-11-29 조회).
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

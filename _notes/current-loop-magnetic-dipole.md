@@ -38,6 +38,13 @@ NOTE 41-10-02 · 원형 전류 고리와 자기 쌍극자
 1. 비오-사바르 법칙(NOTE 41-10-01).
 2. 제1종·제2종 완전 타원 적분 $$K(m)$$, $$E(m)$$. 매개변수 $$m = k^2$$를 쓴다.
 
+### B. 참조 자료
+
+| 참조 | 제목 |
+|---|---|
+| Jackson | Jackson, J. D. (1999). *Classical Electrodynamics*, 3판, 5.5절 (원형 전류 고리의 벡터 퍼텐셜과 타원 적분). |
+| Abramowitz | Abramowitz, M. & Stegun, I. A. (1964). *Handbook of Mathematical Functions*, 17장 (타원 적분, AGM). |
+
 ### C. 사용 프로그램
 
 | 항목 | 용도 |
@@ -121,10 +128,5 @@ $$\frac{B_{\text{loop}}}{B_{\text{dip}}} = \left(\frac{z^2}{a^2+z^2}\right)^{3/2
 1. 원형 고리의 자기장은 완전 타원 적분으로 정확히 쓸 수 있다.
 2. 고리 반지름의 열 배만 떨어져도 고리는 점 쌍극자와 1.5 % 안에서 같다.
 3. 지구 외핵의 전류 분포는 원형 고리가 아니지만, 멀리서 보면 1차항(쌍극자)이 가장 크게 남는다는 점은 같다. 이것이 NOTE 22-10-01 의 쌍극자 근사로 이어진다.
-
-### B. 출처
-
-1. Jackson, J. D. (1999). *Classical Electrodynamics*, 3판, 5.5절 (원형 전류 고리의 벡터 퍼텐셜과 타원 적분).
-2. Abramowitz, M. & Stegun, I. A. (1964). *Handbook of Mathematical Functions*, 17장 (타원 적분, AGM).
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

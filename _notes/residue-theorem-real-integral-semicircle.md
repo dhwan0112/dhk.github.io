@@ -55,6 +55,7 @@ $$
 | 유수 정리 | 닫힌 경로 적분 = $$2\pi i \times$$ (경로 안쪽 유수의 합) |
 | ML 부등식 | $$\lvert \int_\gamma f\,dz \rvert \le M L$$, $$M = \max_\gamma \lvert f \rvert$$, $$L$$ = 경로 길이 |
 | Jordan 보조정리 | $$\int_0^{\pi} e^{-aR\sin\theta}\,R\,d\theta < \pi/a$$ ($$a > 0$$) |
+| Brown & Churchill | Brown, J. W. & Churchill, R. V. *Complex Variables and Applications*, 9판, 7장 (Applications of Residues: 이상적분, Jordan 보조정리). |
 
 ### C. 사용 프로그램
 

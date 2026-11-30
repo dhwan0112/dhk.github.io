@@ -52,6 +52,7 @@ NOTE 11-20-01 · 다항함수와 유리함수의 그래프 개형
 |---|---|
 | NOTE 12-20-01 | [조립제법과 Horner 방법]({{ '/notes/synthetic-division-and-horner-method/' | relative_url }}) |
 | 나머지정리 | 다항식 $$p(x)$$ 를 $$x - a$$ 로 나눈 나머지는 $$p(a)$$ 다 |
+| Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 3장 (Polynomial and Rational Functions). |
 
 ### C. 사용 프로그램
 

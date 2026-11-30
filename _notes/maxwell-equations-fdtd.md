@@ -37,6 +37,14 @@ NOTE 41-30-01 · 맥스웰 방정식
 1. 앙페르 법칙(NOTE 41-20-01)과 패러데이 유도 법칙.
 2. 편미분을 격자 위 차분으로 근사하는 방법.
 
+### B. 참조 자료
+
+| 참조 | 제목 |
+|---|---|
+| Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 7.3절 (맥스웰의 변위 전류), 9.3절 (수직 입사의 반사와 투과). |
+| Yee | Yee, K. S. (1966). Numerical solution of initial boundary value problems involving Maxwell's equations in isotropic media. *IEEE Trans. Antennas Propag.* 14(3), 302–307. |
+| Mur | Mur, G. (1981). Absorbing boundary conditions for the finite-difference approximation of the time-domain electromagnetic-field equations. *IEEE Trans. Electromagn. Compat.* 23(4), 377–382. |
+
 ### C. 사용 프로그램
 
 | 항목 | 용도 |
@@ -116,11 +124,5 @@ $$r = \frac{1-n}{1+n} = -\frac13, \qquad t = \frac{2}{1+n} = \frac23$$
 1. 패러데이 법칙과 앙페르-맥스웰 법칙을 번갈아 풀기만 해도 전자기파가 생기고 나아간다.
 2. 변위 전류 항이 $$E$$의 변화를 $$B$$에, $$B$$의 변화를 $$E$$에 잇는다.
 3. 유전체 경계의 반사·투과와 굴절률만큼 느려지는 속도가 같은 계산에서 그대로 나온다.
-
-### B. 출처
-
-1. Griffiths, D. J. *Introduction to Electrodynamics*, 7.3절 (맥스웰의 변위 전류), 9.3절 (수직 입사의 반사와 투과).
-2. Yee, K. S. (1966). Numerical solution of initial boundary value problems involving Maxwell's equations in isotropic media. *IEEE Trans. Antennas Propag.* 14(3), 302–307.
-3. Mur, G. (1981). Absorbing boundary conditions for the finite-difference approximation of the time-domain electromagnetic-field equations. *IEEE Trans. Electromagn. Compat.* 23(4), 377–382.
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

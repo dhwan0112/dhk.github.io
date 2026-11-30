@@ -44,6 +44,12 @@ NOTE 11-10-01 · 극한의 ε-δ 정의
 1. 절댓값 부등식과 삼각부등식을 다룰 수 있어야 한다.
 2. 전칭 기호($$\forall$$)와 존재 기호($$\exists$$)의 의미를 알아야 한다.
 
+### B. 참조 자료
+
+| 참조 | 제목 |
+|---|---|
+| Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 2.4절 (The Precise Definition of a Limit). |
+
 ### C. 사용 프로그램
 
 | 항목 | 용도 |

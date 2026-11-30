@@ -38,6 +38,12 @@ NOTE 41-20-01 · 앙페르 법칙
 1. 무한 직선 도선의 자기장 $$B = \mu_0 I/2\pi r$$ (NOTE 41-10-01 의 극한).
 2. 선적분을 짧은 선분의 합으로 근사하는 방법.
 
+### B. 참조 자료
+
+| 참조 | 제목 |
+|---|---|
+| Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 5장 (앙페르 법칙). |
+
 ### C. 사용 프로그램
 
 | 항목 | 용도 |
@@ -98,9 +104,5 @@ $$\oint \mathbf B\cdot d\boldsymbol\ell = \mu_0 \sum_{\text{감싼 도선}} I_i$
 1. 닫힌 경로를 따라 적분한 자기장은 경로 모양이 아니라 경로가 감싼 전류의 합으로 정해진다.
 2. 감싸지 않은 전류도 경로 위 자기장을 바꾸지만, 한 바퀴 돌면 그 몫은 0이 된다.
 3. 전기장이 변하는 곳(충전 중인 축전기 사이 등)에서는 이 법칙에 변위 전류 항을 더해야 한다. 그 결과가 맥스웰의 방정식이다(NOTE 41-30-01).
-
-### B. 출처
-
-1. Griffiths, D. J. *Introduction to Electrodynamics*, 5장 (앙페르 법칙).
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

@@ -41,6 +41,14 @@ $$\frac{dN}{d\Omega} \propto \frac{1}{\sin^4(\theta/2)}$$
 1. 쿨롱 힘, 충돌 매개변수(impact parameter) $$b$$, 입체각 $$d\Omega = 2\pi\sin\theta\,d\theta$$를 알아야 한다.
 2. 균일하게 대전된 구 안에서는 전기장이 중심으로부터의 거리에 비례한다는 사실을 쓴다.
 
+### B. 참조 자료
+
+| 참조 | 제목 |
+|---|---|
+| Thomson | Thomson, J. J. (1904). On the structure of the atom. *Phil. Mag.* (6) 7, 237–265. |
+| Rutherford | Rutherford, E. (1911). The scattering of α and β particles by matter and the structure of the atom. *Phil. Mag.* (6) 21, 669–688. |
+| Geiger & Marsden | Geiger, H. & Marsden, E. (1913). The laws of deflexion of α particles through large angles. *Phil. Mag.* (6) 25, 604–623. |
+
 ### C. 사용 프로그램
 
 | 항목 | 용도 |

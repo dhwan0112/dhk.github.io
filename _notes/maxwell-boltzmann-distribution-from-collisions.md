@@ -41,6 +41,13 @@ $$P(v) = \frac{mv}{k_\mathrm{B}T}\exp\!\left(-\frac{mv^2}{2k_\mathrm{B}T}\right)
 1. 등분배 정리: 2차원에서 입자 하나의 평균 운동 에너지는 $$k_\mathrm{B}T$$다(자유도 2개 × $$k_\mathrm{B}T/2$$).
 2. 가우스 적분 $$\int_0^\infty v^2 e^{-av^2}\,dv = \dfrac{\sqrt\pi}{4a^{3/2}}$$을 쓴다.
 
+### B. 참조 자료
+
+| 참조 | 제목 |
+|---|---|
+| Maxwell | Maxwell, J. C. (1860). Illustrations of the dynamical theory of gases. Part I. *Phil. Mag.* (4) 19, 19–32. |
+| Atkins | Atkins, P. & de Paula, J. *Atkins' Physical Chemistry*, 11판, Topic 1B (The kinetic model). <span class="ref-unverified">(절 번호 미확인)</span> |
+
 ### C. 사용 프로그램
 
 | 항목 | 용도 |
