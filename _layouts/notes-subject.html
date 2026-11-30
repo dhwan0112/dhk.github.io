@@ -9,7 +9,6 @@ layout: default
     <header class="blog-index-header">
         <a href="{{ '/notes/' | relative_url }}" class="post-crumb">&larr; Notes</a>
         <h1 class="blog-index-title">{{ subject.name }} <span class="teaching-title-ko">{{ subject.ko }}</span></h1>
-        <p class="blog-index-lede">{{ subject.lede }}</p>
         {% include notes-search.html %}
         {% if subject.chapters.size > 1 %}
         <nav class="blog-tag-nav" aria-label="Chapters">

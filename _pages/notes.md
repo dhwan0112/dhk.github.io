@@ -24,7 +24,6 @@ permalink: /notes/
                     <a href="{{ '/notes/' | append: subject.slug | append: '/' | relative_url }}">{{ subject.name }}</a>
                     <span class="teaching-title-ko">{{ subject.ko }}</span>
                 </h3>
-                <p class="teaching-hub-lede">{{ subject.lede }}</p>
                 <p class="teaching-hub-chapters">
                     {% for ch in subject.chapters %}{% for topic in ch.topics %}<span class="tag">{{ topic.name }}</span>{% endfor %}{% endfor %}
                 </p>
