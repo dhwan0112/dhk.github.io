@@ -3,13 +3,13 @@ note: "44-05-01"
 subject: Chemistry
 order: 22
 date: 2026-12-01
-title: "밀러 지수"
+title: "Miller 지수"
 tags: [Chemistry, Crystallography, Miller Indices, JavaScript, Simulation]
-description: "밀러 지수 (hkl)은 원점에 가장 가까운 격자면이 세 축을 자르는 점 a/h, b/k, c/l의 분모다. 방향 [uvw]는 격자 벡터의 성분이라 정의가 다르고, 입방정에서만 [hkl]이 (hkl)면의 법선이 된다. 축비 b/a = 1.6인 직사각 격자에서는 [110]과 (110) 법선이 26.0° 벌어진다. 육방정은 네 번째 지수 i = −(h+k)를 더해 대칭으로 같은 면이 같은 숫자 조합을 갖게 한다."
+description: "Miller 지수 (hkl)은 원점에 가장 가까운 격자면이 세 축을 자르는 점 a/h, b/k, c/l의 분모다. 방향 [uvw]는 격자 벡터의 성분이라 정의가 다르고, 입방정에서만 [hkl]이 (hkl)면의 법선이 된다. 축비 b/a = 1.6인 직사각 격자에서는 [110]과 (110) 법선이 26.0° 벌어진다. 육방정은 네 번째 지수 i = −(h+k)를 더해 대칭으로 같은 면이 같은 숫자 조합을 갖게 한다."
 related: [bragg-law, reciprocal-lattice-ewald-sphere]
 ---
 
-NOTE 44-05-01 · 밀러 지수
+NOTE 44-05-01 · Miller 지수
 {: .amm-id}
 
 ## 1. 일반 사항
@@ -45,10 +45,10 @@ NOTE 44-05-01 · 밀러 지수
 
 | 참조 | 내용 |
 |---|---|
-| NOTE 44-10-01 | [브래그 법칙]({{ '/notes/bragg-law/' | relative_url }}). 면간 거리 $$d_{hkl}$$가 반사각을 정한다. 한 면 가족 전체를 그린 그림이 3.C에 있다 |
-| NOTE 44-10-02 | [역격자와 에발트 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$(hkl)$$면의 법선은 역격자 벡터 $$\mathbf G_{hkl}$$이고 $$d = 1/\lvert\mathbf G_{hkl}\rvert$$ |
+| NOTE 44-10-01 | [Bragg 법칙]({{ '/notes/bragg-law/' | relative_url }}). 면간 거리 $$d_{hkl}$$가 반사각을 정한다. 한 면 가족 전체를 그린 그림이 3.C에 있다 |
+| NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$(hkl)$$면의 법선은 역격자 벡터 $$\mathbf G_{hkl}$$이고 $$d = 1/\lvert\mathbf G_{hkl}\rvert$$ |
 | NaCl 격자 상수 | $$a = 5.6402$$ Å, 26 °C (Swanson & Fuyat 1953, NBS Circular 539 Vol. II, p. 41) |
-| IUCr 사전, Miller indices | IUCr Online Dictionary of Crystallography, "Miller indices". 정의, 서로소 조건, 라우에 지수와의 구분. <https://dictionary.iucr.org/Miller_indices> |
+| IUCr 사전, Miller indices | IUCr Online Dictionary of Crystallography, "Miller indices". 정의, 서로소 조건, Laue 지수와의 구분. <https://dictionary.iucr.org/Miller_indices> |
 | IUCr 사전, Bravais-Miller indices | 같은 사전, "Bravais-Miller indices". $$h + k + i = 0$$. <https://dictionary.iucr.org/Bravais-Miller_indices> |
 | IUCr 사전, Weiss zone law | 같은 사전, "Weiss zone law", "Zone axis". $$hu + kv + lw = 0$$과 정대축의 행렬식 표현. <https://dictionary.iucr.org/Weiss_zone_law> |
 | Miller | Miller, W. H. (1839). *A Treatise on Crystallography*. Cambridge. 이 표기를 체계적으로 쓴 책. <span class="ref-unverified">(원문 미확인, 출판사 표기 미확인)</span> |
@@ -79,7 +79,7 @@ NOTE 44-05-01 · 밀러 지수
 1. 격자점을 지나는 평면을 하나 잡는다. 이 평면과 평행하고 간격이 같은 평면들이 모든 격자점을 나눠 갖는다. 이 묶음을 면 가족이라 부른다.
 2. 가족 가운데 원점을 지나는 면 바로 다음 면을 고른다. 이 면이 세 축을 자르는 점을 격자 상수 단위로 적는다. 예: $$\tfrac{1}{2}a,\ 1b,\ \infty$$.
 3. 세 수의 역수를 취한다. 예: $$2,\ 1,\ 0$$. 축과 평행하면 절편이 무한대이므로 역수는 0이다.
-4. 이 세 정수를 괄호에 쉼표 없이 적은 $$(210)$$이 밀러 지수다. 일반적으로 다음과 같다.
+4. 이 세 정수를 괄호에 쉼표 없이 적은 $$(210)$$이 Miller 지수다. 일반적으로 다음과 같다.
 
 $$\text{절편} = \frac{a}{h},\ \frac{b}{k},\ \frac{c}{l} \quad\Longleftrightarrow\quad (hkl)$$
 
@@ -88,7 +88,7 @@ $$\text{절편} = \frac{a}{h},\ \frac{b}{k},\ \frac{c}{l} \quad\Longleftrightarr
 $$hx + ky + lz = m, \qquad m = 0, \pm 1, \pm 2, \dots$$
 
 6. 음의 절편은 숫자 위에 줄을 그어 $$(\bar{1}10)$$처럼 쓴다. $$(hkl)$$과 $$(\bar{h}\bar{k}\bar{l})$$은 같은 면 가족을 반대쪽에서 본 것이다.
-7. 원시 세포에서 $$h, k, l$$은 공약수가 없다. 공약수 $$n$$이 있으면 $$m$$이 $$n$$의 배수가 아닌 면에는 격자점이 하나도 없기 때문이다. 회절에서 쓰는 $$(200)$$ 같은 지수는 $$(100)$$면의 2차 반사에 붙인 이름이며(라우에 지수), NOTE 44-10-01의 3.D에서 다룬다.
+7. 원시 세포에서 $$h, k, l$$은 공약수가 없다. 공약수 $$n$$이 있으면 $$m$$이 $$n$$의 배수가 아닌 면에는 격자점이 하나도 없기 때문이다. 회절에서 쓰는 $$(200)$$ 같은 지수는 $$(100)$$면의 2차 반사에 붙인 이름이며(Laue 지수), NOTE 44-10-01의 3.D에서 다룬다.
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
@@ -165,7 +165,7 @@ $$\cos\phi = \frac{h_1h_2 + k_1k_2 + l_1l_2}{\sqrt{h_1^2 + k_1^2 + l_1^2}\,\sqrt
 </figure>
 
 1. 육방정은 밑면에 길이가 같고 120°를 이루는 축 $$\mathbf a_1, \mathbf a_2$$를 잡는다. 그런데 6회 대칭으로 보면 $$\mathbf a_3 = -(\mathbf a_1 + \mathbf a_2)$$도 똑같은 자격의 축이다.
-2. 면이 $$\mathbf a_3$$ 축을 자르는 절편의 역수를 $$i$$라 두고 $$(hkil)$$로 쓴다. 이것이 밀러-브라베 지수다.
+2. 면이 $$\mathbf a_3$$ 축을 자르는 절편의 역수를 $$i$$라 두고 $$(hkil)$$로 쓴다. 이것이 Miller-Bravais 지수다.
 3. $$\mathbf a_3$$ 위의 점 $$t\,\mathbf a_3$$의 분율 좌표는 $$(-t, -t, 0)$$이다. 면 $$hx + ky + lz = 1$$에 넣으면 $$t = -1/(h + k)$$이므로 다음이 성립한다.
 
 $$i = -(h + k), \qquad h + k + i = 0$$
@@ -232,7 +232,7 @@ $$\frac{1}{d_{hkl}^2} = \frac{4}{3}\,\frac{h^2 + hk + k^2}{a^2} + \frac{l^2}{c^2
 
 ### A. 결과 정리
 
-1. 밀러 지수 $$(hkl)$$은 원점에 가장 가까운 면의 축 절편 $$a/h, b/k, c/l$$의 분모다.
+1. Miller 지수 $$(hkl)$$은 원점에 가장 가까운 면의 축 절편 $$a/h, b/k, c/l$$의 분모다.
 2. 방향 $$[uvw]$$는 격자 벡터의 성분이다. 면 안에 놓일 조건 $$hu + kv + lw = 0$$은 모든 결정계에서 성립하지만, $$[hkl] \perp (hkl)$$은 입방정에서만 성립한다.
 3. 육방정의 네 번째 지수 $$i = -(h + k)$$는 대칭으로 같은 면을 같은 숫자 조합으로 적기 위한 것이다.
 

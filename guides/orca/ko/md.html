@@ -129,7 +129,7 @@
           </thead>
           <tbody>
             <tr><td><code>Timestep 0.5_fs</code></td><td>적분 시간 간격</td></tr>
-            <tr><td><code>Initvel 300_K</code></td><td>맥스웰–볼츠만 분포로 초기 속도를 무작위로 준다. 이미 평형인 계에 다시 쓰면 속도가 전부 덮어써진다.</td></tr>
+            <tr><td><code>Initvel 300_K</code></td><td>Maxwell–Boltzmann 분포로 초기 속도를 무작위로 준다. 이미 평형인 계에 다시 쓰면 속도가 전부 덮어써진다.</td></tr>
             <tr><td><code>Thermostat NHC 300_K Timecon 50.0_fs</code></td><td>온도 조절기. 종류, 목표 온도, 결합 시간 상수</td></tr>
             <tr><td><code>Dump Position Stride 20 Filename "traj.xyz"</code></td><td>20스텝마다 좌표를 xyz로 저장. <code>Velocity</code>, <code>Force</code>도 같은 방식</td></tr>
             <tr><td><code>Run 20000</code></td><td>20000스텝 진행 (여기서는 0.5 fs × 20000 = 10 ps)</td></tr>
@@ -264,7 +264,7 @@
         <h2 id="metad">메타다이내믹스</h2>
         <p>
           보통의 MD는 장벽이 몇 kcal/mol만 되어도 수십 ps 안에 넘지 못하는 일이 많다. 메타다이내믹스는 지나온 자리에
-          가우시안 언덕을 쌓아 같은 곳에 머물지 못하게 하고, 쌓인 언덕으로부터 자유에너지 지형을 되짚는다.
+          Gaussian 언덕을 쌓아 같은 곳에 머물지 못하게 하고, 쌓인 언덕으로부터 자유에너지 지형을 되짚는다.
           φ, ψ를 집합 변수로 두면 다음과 같다.
         </p>
 

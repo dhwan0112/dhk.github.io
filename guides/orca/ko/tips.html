@@ -186,8 +186,8 @@
         <h2 id="opt-troubles">최적화가 발산할 때</h2>
         <ol>
           <li><strong>최대 step 줄이기</strong>: <code>%geom MaxStep 0.1 end</code> (단위 bohr). 진동을 잠재운다.</li>
-          <li><strong>좌표계 전환</strong>: <code>!COpt</code>로 데카르트 좌표를 시도한다.</li>
-          <li><strong>초기 헤시안 강화</strong>: 싼 방법으로 헤시안을 계산한 뒤 <code>InHess Read</code>로 읽어 온다.
+          <li><strong>좌표계 전환</strong>: <code>!COpt</code>로 Cartesian 좌표를 시도한다.</li>
+          <li><strong>초기 Hessian 강화</strong>: 싼 방법으로 Hessian을 계산한 뒤 <code>InHess Read</code>로 읽어 온다.
             1단계에서 NumFreq, 2단계에서 OptTS를 돌리는 식이다.</li>
           <li><strong>SCF 임계값 강화</strong>: 평탄한 표면에서는 SCF 잡음이 그래디언트를 흔든다. <code>TightSCF</code> 이상을 권한다.</li>
           <li><strong>적분 격자 강화</strong>: <code>DefGrid3</code>으로 DFT 격자 정밀도를 올린다.</li>
@@ -262,7 +262,7 @@ cd / &amp;&amp; rm -rf $ORCA_SCRDIR</code></pre>
 
         <h3>일반 유기 분자의 정밀 자유에너지</h3>
         <ol>
-          <li><code>r2SCAN-3c Opt Freq</code>로 구조와 깁스 보정을 얻는다.</li>
+          <li><code>r2SCAN-3c Opt Freq</code>로 구조와 Gibbs 보정을 얻는다.</li>
           <li><code>DLPNO-CCSD(T)/cc-pVTZ + Extrapolate(3/4,cc)</code> 단일점으로 전자 에너지를 정밀화한다.</li>
           <li>필요하면 <code>SMD</code>로 용매 효과를 더한다.</li>
         </ol>

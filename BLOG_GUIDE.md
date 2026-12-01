@@ -192,6 +192,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 - 1인칭, 감상, 구어체를 쓰지 않는다("봤다", "볼 만하다", "결론부터" 등).
 - 수치에는 단위를 붙이고, 조건(온도, timestep, 버전)을 같이 적는다.
 - 같은 대상은 같은 용어로 부른다. 처음 나올 때 원어를 괄호로 한 번 적는다.
+- 인명과 인명에서 온 용어는 한글로 옮겨 적지 않고 원어 철자로 쓴다. 이름만 원어로 두고 뒤의 일반 명사는 한국어로 쓴다. 예: Bloch 정리, Bragg 법칙, Maxwell-Boltzmann 분포, Ampère 법칙, L'Hôpital 정리, Cartesian 좌표, Hamiltonian. 조사는 원어 발음에 맞춰 바로 붙인다(Maxwell의, Coulomb은).
 - 그림·표·수식·코드·링크·수치는 형식을 바꿀 때도 빠뜨리지 않는다.
 
 ### 피할 표현
@@ -226,7 +227,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 노트 번호 | 문서 |
 |-----------|------|
 | 11-10-01 | Notes: ε-δ 논법과 극한의 정의 (`epsilon-delta-limit-definition`) |
-| 11-10-02 | Notes: 로피탈 정리가 성립하는 이유 |
+| 11-10-02 | Notes: L'Hôpital 정리가 성립하는 이유 |
 | 11-20-01 | Notes: 다항함수·유리함수 개형 (`polynomial-rational-function-graphing`) |
 | 11-30-01 | Notes: 유수 정리로 실적분 계산 |
 | 12-10-01 | Notes: 함수 변환과 역함수 |
@@ -239,12 +240,12 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 33-01-00 ~ 33-04-00 | 가이드 예제 1~4 |
 | 35-10-01 | Blog: LAMMPS z 밀도 프로파일 (ASE, pandas) |
 | 35-20-01 | Blog: PPPM vs MSM, Cu–벤젠–에탄올 |
-| 44-05-01 | Notes: 밀러 지수 (`miller-indices`) |
-| 44-10-01 | Notes: 브래그 법칙 (`bragg-law`) |
-| 44-10-02 | Notes: 역격자와 에발트 구 (`reciprocal-lattice-ewald-sphere`) |
+| 44-05-01 | Notes: Miller 지수 (`miller-indices`) |
+| 44-10-01 | Notes: Bragg 법칙 (`bragg-law`) |
+| 44-10-02 | Notes: 역격자와 Ewald 구 (`reciprocal-lattice-ewald-sphere`) |
 | 44-10-03 | Notes: 구조 인자와 소멸 규칙 (`structure-factor-systematic-absences`) |
 | 44-20-01 | Notes: 분말 X선 회절 (`powder-x-ray-diffraction`) |
-| 45-10-01 | Notes: 블로흐 정리 (`bloch-theorem`) |
+| 45-10-01 | Notes: Bloch 정리 (`bloch-theorem`) |
 
 ---
 

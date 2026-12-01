@@ -110,7 +110,7 @@ $$F = B_0\sqrt{1 + 3\sin^2\lambda}$$
 
 $$\cos\theta_0 = -\frac{g_1^0}{B_0}, \qquad \tan\phi_0 = \frac{-h_1^1}{-g_1^1}$$
 
-3. 복각극은 식으로 바로 풀리지 않는다. WGS84 타원체 위(측지 위도, 고도 0)에서 $$X = Y = 0$$인 점을 뉴턴법으로 찾는다. 시작점은 앞선 시기의 해를 쓴다.
+3. 복각극은 식으로 바로 풀리지 않는다. WGS84 타원체 위(측지 위도, 고도 0)에서 $$X = Y = 0$$인 점을 Newton법으로 찾는다. 시작점은 앞선 시기의 해를 쓴다.
 4. 1900년부터 2025년까지 5년 간격 계수를 쓰고, 그 사이는 선형 보간한다. 2025–2030년은 IGRF-14가 함께 내놓은 연간 변화율로 연장한 예측이다.
 5. 이웃한 두 시기의 복각극 사이 대원 거리를 5로 나누어 이동 속도(km/yr)를 구한다.
 
@@ -129,10 +129,10 @@ $$\cos\theta_0 = -\frac{g_1^0}{B_0}, \qquad \tan\phi_0 = \frac{-h_1^1}{-g_1^1}$$
 
 | 구간 | 정자극 시기 (Ma) |
 |---|---|
-| 브뤼누(Brunhes) | 0 – 0.781 |
-| 마쓰야마(Matuyama) 안의 하라미요·올두바이 | 0.988 – 1.072, 1.778 – 1.945 |
-| 가우스(Gauss) | 2.581 – 3.032, 3.116 – 3.207, 3.330 – 3.596 |
-| 길버트(Gilbert) 안의 짧은 정자극 | 4.187 – 4.300, 4.493 – 4.631, 4.799 – 4.896, 4.997 – 5.235 |
+| Brunhes | 0 – 0.781 |
+| Matuyama 안의 하라미요·올두바이 | 0.988 – 1.072, 1.778 – 1.945 |
+| Gauss | 2.581 – 3.032, 3.116 – 3.207, 3.330 – 3.596 |
+| Gilbert 안의 짧은 정자극 | 4.187 – 4.300, 4.493 – 4.631, 4.799 – 4.896, 4.997 – 5.235 |
 
 <figure>
 <div class="nv-player" data-nv="earth-stripes" aria-label="Animation: cross-section of a mid-ocean ridge; new crust records normal or reversed polarity and spreads into mirror-image stripes over 5.2 million years, with the polarity timescale below"></div>

@@ -129,11 +129,11 @@ xtb ala.xyz --opt tight     <span class="cmt"># 진동수 계산 전에는 tight
         </div>
 
         <h2 id="hess">진동수와 열화학</h2>
-        <pre data-lang="bash"><code>xtb xtbopt.xyz --hess        <span class="cmt"># 주어진 구조에서 헤시안만</span>
-xtb ala.xyz --ohess tight    <span class="cmt"># 최적화 후 곧바로 헤시안</span></code></pre>
+        <pre data-lang="bash"><code>xtb xtbopt.xyz --hess        <span class="cmt"># 주어진 구조에서 Hessian만</span>
+xtb ala.xyz --ohess tight    <span class="cmt"># 최적화 후 곧바로 Hessian</span></code></pre>
 
         <p>
-          헤시안을 계산하면 영점 에너지, 엔탈피, 엔트로피를 거쳐 <code>TOTAL FREE ENERGY</code>가 출력된다.
+          Hessian을 계산하면 영점 에너지, 엔탈피, 엔트로피를 거쳐 <code>TOTAL FREE ENERGY</code>가 출력된다.
           저주파수 모드는 조화진동자 대신 자유 회전자 쪽으로 보간하는 보정(mRRHO)이 기본으로 들어가서,
           엔트로피가 부풀려지는 문제를 덜어 준다. 구조가 최소가 아니면 허수 진동수가 음수로 찍힌다.
         </p>

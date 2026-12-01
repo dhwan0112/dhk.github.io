@@ -84,12 +84,12 @@
           <div class="toc-title">이 페이지에서 다루는 내용</div>
           <ul>
             <li><a href="#basic">기본 사용법</a></li>
-            <li><a href="#coords-system">좌표계: 데카르트와 redundant internal</a></li>
+            <li><a href="#coords-system">좌표계: Cartesian과 redundant internal</a></li>
             <li><a href="#convergence">수렴 임계값 읽기</a></li>
             <li><a href="#constraints">제약 조건 최적화</a></li>
             <li><a href="#hydrogens">수소만 최적화 · 부분 최적화</a></li>
             <li><a href="#scan">완화 표면 스캔(Relaxed Scan)</a></li>
-            <li><a href="#initial-hessian">초기 헤시안 선택</a></li>
+            <li><a href="#initial-hessian">초기 Hessian 선택</a></li>
             <li><a href="#tips">잘 풀리지 않을 때</a></li>
           </ul>
         </div>
@@ -119,13 +119,13 @@
 <span class="cmt"># 하이브리드는 RIJCOSX와 함께</span>
 <span class="kw">!</span> <span class="kw2">B3LYP D4 def2-TZVP RIJCOSX def2/J Opt</span></code></pre>
 
-        <h2 id="coords-system">좌표계: 데카르트와 redundant internal</h2>
+        <h2 id="coords-system">좌표계: Cartesian과 redundant internal</h2>
         <p>
           ORCA 6의 <code>Opt</code> 키워드는 기본으로 <strong>redundant internal coordinates</strong>를 쓴다.
           이 좌표계는 화학적으로 의미 있는 결합 길이·각도·이면각의 조합이라, 대개 가장 빨리 수렴한다.
         </p>
 
-        <p>데카르트 좌표를 강제할 수도 있는데, 아래 같은 특수한 경우에만 권한다.</p>
+        <p>Cartesian 좌표를 강제할 수도 있는데, 아래 같은 특수한 경우에만 권한다.</p>
 
         <table>
           <thead>
@@ -192,7 +192,7 @@ MAX step             0.0002345678 bohr      0.0040000000      YES
    { <span class="kw">B</span> <span class="num">0 1</span> <span class="num">1.25</span> <span class="kw">C</span> }       <span class="cmt"># 0-1 결합 길이를 1.25 Å로 고정</span>
    { <span class="kw">A</span> <span class="num">2 0 3</span> <span class="num">120.0</span> <span class="kw">C</span> }   <span class="cmt"># 2-0-3 각도를 120°로 고정</span>
    { <span class="kw">D</span> <span class="num">3 1 0 2</span> <span class="num">180.0</span> <span class="kw">C</span> } <span class="cmt"># 3-1-0-2 이면각 180°로 고정</span>
-   { <span class="kw">C</span> <span class="num">5</span> <span class="kw">C</span> }              <span class="cmt"># 5번 원자 데카르트 좌표 전체 고정</span>
+   { <span class="kw">C</span> <span class="num">5</span> <span class="kw">C</span> }              <span class="cmt"># 5번 원자 Cartesian 좌표 전체 고정</span>
 <span class="kw">end</span>
 <span class="kw">end</span>
 
@@ -208,7 +208,7 @@ MAX step             0.0002345678 bohr      0.0040000000      YES
             <tr><td>결합 길이</td><td><code>{ B N1 N2 값 C }</code></td><td>원자 N1-N2 사이 거리를 “값”(Å)으로 고정.</td></tr>
             <tr><td>결합 각도</td><td><code>{ A N1 N2 N3 값 C }</code></td><td>N1-N2-N3 각도를 “값”(°)으로 고정.</td></tr>
             <tr><td>이면각</td><td><code>{ D N1 N2 N3 N4 값 C }</code></td><td>네 원자의 이면각을 고정.</td></tr>
-            <tr><td>데카르트</td><td><code>{ C N1 C }</code></td><td>원자 N1의 (x,y,z)를 모두 고정.</td></tr>
+            <tr><td>Cartesian</td><td><code>{ C N1 C }</code></td><td>원자 N1의 (x,y,z)를 모두 고정.</td></tr>
           </tbody>
         </table>
 
@@ -216,7 +216,7 @@ MAX step             0.0002345678 bohr      0.0040000000      YES
           <div class="note-title">중요한 세부 사항</div>
           <p>
             “값”은 선택이다. 생략하면 입력 구조의 현재 값이 그대로 고정된다.
-            데카르트 제약에는 값을 줄 수 없고 늘 초기 위치가 쓰인다.
+            Cartesian 제약에는 값을 줄 수 없고 늘 초기 위치가 쓰인다.
             원자 번호는 <strong>0부터</strong> 센다(좌표 입력의 “int” 모드와 정반대니 헷갈리지 말 것).
           </p>
         </div>
@@ -227,7 +227,7 @@ MAX step             0.0002345678 bohr      0.0040000000      YES
    { <span class="kw">B</span> <span class="num">3</span> <span class="kw">*</span> <span class="kw">C</span> }        <span class="cmt"># 3번 원자가 관여하는 모든 결합 길이</span>
    { <span class="kw">B</span> <span class="kw">*</span> <span class="kw">*</span> <span class="kw">C</span> }        <span class="cmt"># 모든 결합 길이</span>
    { <span class="kw">A</span> <span class="kw">*</span> <span class="num">5</span> <span class="kw">*</span> <span class="kw">C</span> }      <span class="cmt"># 5번이 중앙인 모든 각도</span>
-   { <span class="kw">C</span> <span class="num">10:17</span> <span class="kw">C</span> }       <span class="cmt"># 10~17번 원자의 데카르트 고정</span>
+   { <span class="kw">C</span> <span class="num">10:17</span> <span class="kw">C</span> }       <span class="cmt"># 10~17번 원자의 Cartesian 고정</span>
 <span class="kw">end</span>
 <span class="kw">end</span></code></pre>
 
@@ -300,10 +300,10 @@ MAX step             0.0002345678 bohr      0.0040000000      YES
           두 스캔을 같은 인덱스끼리 짝지어(15점만) 동시에 돌리고 싶으면 <code>Simul_Scan true</code>를 더한다.
         </p>
 
-        <h2 id="initial-hessian">초기 헤시안 선택</h2>
+        <h2 id="initial-hessian">초기 Hessian 선택</h2>
         <p>
-          최적화 알고리즘은 단계마다 헤시안(2차 미분 행렬)의 근사가 필요하다.
-          기본값은 모델 헤시안(<code>Almloef</code>)이고, 웬만한 유기 분자에서는 이걸로 충분하다.
+          최적화 알고리즘은 단계마다 Hessian(2차 미분 행렬)의 근사가 필요하다.
+          기본값은 모델 Hessian(<code>Almloef</code>)이고, 웬만한 유기 분자에서는 이걸로 충분하다.
           까다로운 시스템이면 아래 옵션을 시도해 볼 수 있다.
         </p>
 
@@ -325,18 +325,18 @@ MAX step             0.0002345678 bohr      0.0040000000      YES
           </tbody>
         </table>
 
-        <h3>이전 헤시안 읽어 오기</h3>
+        <h3>이전 Hessian 읽어 오기</h3>
         <p>
-          싼 방법(예: 준경험적)으로 헤시안을 미리 구해 두면, 까다로운 최적화에서 큰 도움이 된다.
+          싼 방법(예: 준경험적)으로 Hessian을 미리 구해 두면, 까다로운 최적화에서 큰 도움이 된다.
         </p>
 
-        <pre data-lang="orca"><code><span class="cmt"># 1단계: XTB로 헤시안 빠르게 계산</span>
+        <pre data-lang="orca"><code><span class="cmt"># 1단계: XTB로 Hessian 빠르게 계산</span>
 <span class="kw">!</span> <span class="kw2">XTB2 NumFreq</span>
 <span class="kw">*</span> <span class="kw2">xyzfile</span> <span class="num">0 1</span> mol.xyz
 
 <span class="kw">$new_job</span>
 
-<span class="cmt"># 2단계: 위 헤시안을 초기값으로 사용한 정밀 최적화</span>
+<span class="cmt"># 2단계: 위 Hessian을 초기값으로 사용한 정밀 최적화</span>
 <span class="kw">!</span> <span class="kw2">B3LYP D4 def2-TZVP Opt TightSCF</span>
 <span class="kw">%geom</span>
    <span class="kw2">InHess</span>     <span class="kw">Read</span>
@@ -350,8 +350,8 @@ MAX step             0.0002345678 bohr      0.0040000000      YES
         <ul>
           <li><strong>최대 반복 횟수 늘리기</strong>: <code>%geom MaxIter 500 end</code>로 늘려 본다.</li>
           <li><strong>최대 step 크기 줄이기</strong>: <code>%geom MaxStep 0.1 end</code> (bohr 단위).</li>
-          <li><strong>데카르트 좌표로 전환</strong>: <code>!COpt</code>를 시도해 볼 만하다.</li>
-          <li><strong>초기 헤시안을 정밀하게</strong>: 위에서 설명한 <code>InHess Read</code> 패턴.</li>
+          <li><strong>Cartesian 좌표로 전환</strong>: <code>!COpt</code>를 시도해 볼 만하다.</li>
+          <li><strong>초기 Hessian을 정밀하게</strong>: 위에서 설명한 <code>InHess Read</code> 패턴.</li>
           <li><strong>좌표 입력 점검</strong>: 결합 길이가 비현실적으로 짧거나 길지 않은지, 원자가 겹쳐 있지 않은지 확인한다.</li>
         </ul>
 

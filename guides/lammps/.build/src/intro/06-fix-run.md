@@ -88,10 +88,10 @@ velocity        all create 300.0 12345 mom yes rot yes dist gaussian
 
 2. 각 인자의 의미를 확인한다.
     1. `all`: 속도를 줄 그룹 이름 (`group` 명령으로 정의 가능, `all` 은 기본 제공)
-    1. `create 300.0 12345`: 가우시안 분포로 온도 300 K, 시드 12345
+    1. `create 300.0 12345`: Gaussian 분포로 온도 300 K, 시드 12345
     1. `mom yes`: 시스템 전체 운동량을 0으로 보정
     1. `rot yes`: 시스템 전체 각운동량을 0으로 보정 (비주기 시스템이라면 켜 둔다)
-    1. `dist gaussian`: 가우시안 분포 (기본은 `uniform`)
+    1. `dist gaussian`: Gaussian 분포 (기본은 `uniform`)
 
 ### B. timestep: 적분 시간 간격
 

@@ -141,7 +141,7 @@ $end
 $metadyn
    save=100        <span class="cmt"># 기준 구조를 몇 개까지 저장할지</span>
    kpush=0.05      <span class="cmt"># 바이어스 세기 (Eh)</span>
-   alp=1.0         <span class="cmt"># 가우시안 바이어스의 폭 매개변수</span>
+   alp=1.0         <span class="cmt"># Gaussian 바이어스의 폭 매개변수</span>
 $end</code></pre>
 
         <pre data-lang="bash"><code>xtb xtbopt.xyz --alpb water --metadyn --input metad.inp &gt; metad.out</code></pre>
@@ -182,7 +182,7 @@ $end</code></pre>
         </p>
 
         <p>
-          메타다이내믹스 궤적은 바이어스가 걸린 상태라서, 각 영역에 머문 시간을 그대로 볼츠만 분포로 읽으면 안 된다.
+          메타다이내믹스 궤적은 바이어스가 걸린 상태라서, 각 영역에 머문 시간을 그대로 Boltzmann 분포로 읽으면 안 된다.
           넓게 훑어 후보 구조를 모으는 용도로 쓰고, 에너지 순서는 모은 구조를 따로 최적화해서 정한다.
           이 과정을 자동화한 것이 다음 장의 CREST다.
         </p>

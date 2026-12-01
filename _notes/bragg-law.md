@@ -3,14 +3,14 @@ note: "44-10-01"
 subject: Chemistry
 order: 17
 date: 2026-11-30
-title: "브래그 법칙"
+title: "Bragg 법칙"
 tags: [Chemistry, Crystallography, X-ray Diffraction, JavaScript, Simulation]
-description: "평행한 원자면에서 반사된 X선 두 줄기의 경로차가 2d sinθ이고, 이것이 파장의 정수배일 때만 보강 간섭이 일어난다. NaCl (200)면(d = 2.820 Å)에 Cu Kα1을 쬐면 2θ = 31.70°, 66.23°, 110.06°에서 1~3차 반사가 나온다. 밀러 지수로 면을 이름 붙이고 입방정에서 면간 거리를 구한다."
+description: "평행한 원자면에서 반사된 X선 두 줄기의 경로차가 2d sinθ이고, 이것이 파장의 정수배일 때만 보강 간섭이 일어난다. NaCl (200)면(d = 2.820 Å)에 Cu Kα1을 쬐면 2θ = 31.70°, 66.23°, 110.06°에서 1~3차 반사가 나온다. Miller 지수로 면을 이름 붙이고 입방정에서 면간 거리를 구한다."
 prerequisites: [miller-indices]
 related: [maxwell-equations-fdtd]
 ---
 
-NOTE 44-10-01 · 브래그 법칙
+NOTE 44-10-01 · Bragg 법칙
 {: .amm-id}
 
 ## 1. 일반 사항
@@ -21,7 +21,7 @@ NOTE 44-10-01 · 브래그 법칙
 
 $$n\lambda = 2d\sin\theta$$
 
-2. 밀러 지수 $$(hkl)$$로 원자면을 이름 붙이고, 입방정에서 면간 거리 $$d_{hkl}$$를 구한다.
+2. Miller 지수 $$(hkl)$$로 원자면을 이름 붙이고, 입방정에서 면간 거리 $$d_{hkl}$$를 구한다.
 3. 계산한 $$d$$와 2θ를 NaCl 분말 시료의 실측값(NBS Circular 539)과 맞춰 본다.
 
 ### B. 적용 범위
@@ -48,8 +48,8 @@ $$n\lambda = 2d\sin\theta$$
 
 | 참조 | 내용 |
 |---|---|
-| NOTE 44-05-01 | [밀러 지수]({{ '/notes/miller-indices/' | relative_url }}). 면의 지수 $$(hkl)$$의 정의, 방향의 지수, 육방정의 네 지수 |
-| NOTE 41-30-01 | [맥스웰 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 전자기파의 진행과 경계면 반사. X선도 같은 방정식을 따른다 |
+| NOTE 44-05-01 | [Miller 지수]({{ '/notes/miller-indices/' | relative_url }}). 면의 지수 $$(hkl)$$의 정의, 방향의 지수, 육방정의 네 지수 |
+| NOTE 41-30-01 | [Maxwell 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 전자기파의 진행과 경계면 반사. X선도 같은 방정식을 따른다 |
 | Cu Kα1 파장 | 1.540593 Å (International Tables for Crystallography Vol. C, Table 4.2.2.1) |
 | NaCl 격자 상수 | $$a = 5.6402$$ Å, 26 °C (Swanson & Fuyat 1953, NBS Circular 539 Vol. II, p. 41) |
 | 입방정 면간 거리 | $$d_{hkl} = a/\sqrt{h^2 + k^2 + l^2}$$ |
@@ -95,7 +95,7 @@ $$n\lambda = 2d\sin\theta, \qquad n = 1, 2, 3, \dots$$
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-"반사"는 비유다. 실제로는 각 원자의 전자들이 X선을 모든 방향으로 산란하고, 그 산란파들이 특정 방향에서만 보강된다. 보강되는 방향이 마침 거울 반사의 방향과 같아서 이렇게 부른다. 거울과 달리 아무 각도에서나 반사되지 않고, 브래그 조건을 만족하는 각도에서만 반사된다.
+"반사"는 비유다. 실제로는 각 원자의 전자들이 X선을 모든 방향으로 산란하고, 그 산란파들이 특정 방향에서만 보강된다. 보강되는 방향이 마침 거울 반사의 방향과 같아서 이렇게 부른다. 거울과 달리 아무 각도에서나 반사되지 않고, Bragg 조건을 만족하는 각도에서만 반사된다.
 </div>
 
 ### B. 면 여러 장의 합
@@ -104,10 +104,10 @@ $$n\lambda = 2d\sin\theta, \qquad n = 1, 2, 3, \dots$$
 
 $$\frac{I}{I_{\max}} = \frac{1}{N^2}\left|\sum_{j=0}^{N-1} e^{ij\varphi}\right|^2 = \frac{\sin^2(N\varphi/2)}{N^2\sin^2(\varphi/2)}$$
 
-2. $$\varphi$$가 $$2\pi$$의 정수배일 때(브래그 조건) 값이 1이고, 그 사이에서는 거의 0이다.
+2. $$\varphi$$가 $$2\pi$$의 정수배일 때(Bragg 조건) 값이 1이고, 그 사이에서는 거의 0이다.
 3. $$N$$이 클수록 봉우리가 좁아진다. 이 폭에서 결정 크기를 구하는 방법이 Scherrer 식이다(NOTE 44-20-01).
 
-### C. 밀러 지수
+### C. Miller 지수 {#c-밀러-지수}
 
 <figure>
 <div class="nv-player" data-nv="miller-planes" aria-label="Animation: a square lattice viewed along c with plane families (1 0 0), (1 1 0), (2 1 0) and (2 0 0) drawn in turn; the intercepts of the first plane, the plane normal of length d and the d-spacing for NaCl are shown"></div>
@@ -116,7 +116,7 @@ $$\frac{I}{I_{\max}} = \frac{1}{N^2}\left|\sum_{j=0}^{N-1} e^{ij\varphi}\right|^
 </figure>
 
 1. 한 면 가족에서 원점에 가장 가까운 면이 세 축을 자르는 점을 $$a/h,\ b/k,\ c/l$$로 쓴다.
-2. 절편을 격자 상수로 나눈 값의 역수 $$(h, k, l)$$을 정수로 맞춘 것이 밀러 지수다. 축과 평행하면 절편이 무한대라 지수는 0이다.
+2. 절편을 격자 상수로 나눈 값의 역수 $$(h, k, l)$$을 정수로 맞춘 것이 Miller 지수다. 축과 평행하면 절편이 무한대라 지수는 0이다.
 3. 음수 지수는 숫자 위에 줄을 그어 $$(1\bar{1}0)$$처럼 쓴다.
 4. 입방정($$a = b = c$$, 축이 모두 직교)에서 면간 거리는 다음과 같다.
 
@@ -130,7 +130,7 @@ $$\frac{1}{d_{hkl}^2} = \frac{h^2}{a^2} + \frac{k^2}{b^2} + \frac{l^2}{c^2}$$
 
 ### D. 고차 반사
 
-1. 브래그 식을 $$n$$으로 나누면 $$\lambda = 2(d/n)\sin\theta$$다.
+1. Bragg 식을 $$n$$으로 나누면 $$\lambda = 2(d/n)\sin\theta$$다.
 2. 면간 거리 $$d/n$$은 지수를 $$n$$배 한 $$(nh\ nk\ nl)$$면의 면간 거리다. 예: $$d_{200} = d_{100}/2$$.
 3. 따라서 $$(100)$$면의 2차 반사를 $$(200)$$ 반사라 부르고 $$n = 1$$로 다룬다. 그림 1의 세 봉우리가 $$(200)$$, $$(400)$$, $$(600)$$이다.
 4. 그림 2의 $$(200)$$에서 점선 면은 이 단순 격자에서 원자가 없는 면이다. NaCl에서는 이 면에도 원자가 있다. 어떤 $$(hkl)$$ 반사가 실제로 보이는지는 단위 세포 안 원자 배치가 정하며, 이것이 구조 인자다(NOTE 44-10-03).
@@ -139,7 +139,7 @@ $$\frac{1}{d_{hkl}^2} = \frac{h^2}{a^2} + \frac{k^2}{b^2} + \frac{l^2}{c^2}$$
 
 ### A. NaCl 분말 패턴과 비교
 
-1. $$a = 5.6402$$ Å과 3.C.4의 식으로 $$d$$를, Cu Kα1과 브래그 식으로 2θ를 계산한다.
+1. $$a = 5.6402$$ Å과 3.C.4의 식으로 $$d$$를, Cu Kα1과 Bragg 식으로 2θ를 계산한다.
 2. 같은 문헌의 실측 $$d$$와 비교한다. NBS 측정은 Cu 1.5405 Å으로 했고, 표의 $$d$$는 파장과 무관한 값이다.
 
 | hkl | 계산 $$d$$ (Å) | 실측 $$d$$ (Å) | 계산 2θ (°) |
@@ -152,11 +152,11 @@ $$\frac{1}{d_{hkl}^2} = \frac{h^2}{a^2} + \frac{k^2}{b^2} + \frac{l^2}{c^2}$$
 | 400 | 1.4101 | 1.410 | 66.23 |
 
 3. 모든 줄이 0.002 Å 안에서 맞는다. 실측 $$a$$ 자체가 이 선들에서 구한 값이므로, 이 비교는 식과 지수 붙이기의 확인이지 독립 검증은 아니다.
-4. $$(100)$$, $$(110)$$, $$(210)$$은 표에 없다. 브래그 식으로는 각도가 나오지만 NaCl에서는 세기가 0이다. 그 이유는 NOTE 44-10-03에서 다룬다.
+4. $$(100)$$, $$(110)$$, $$(210)$$은 표에 없다. Bragg 식으로는 각도가 나오지만 NaCl에서는 세기가 0이다. 그 이유는 NOTE 44-10-03에서 다룬다.
 
 ### B. 그림 1의 계산
 
-1. 봉우리 위치가 $$2\theta = 31.70°$$, $$66.23°$$, $$110.06°$$인지 확인한다. 브래그 식에 $$n = 1, 2, 3$$을 넣은 값과 같다.
+1. 봉우리 위치가 $$2\theta = 31.70°$$, $$66.23°$$, $$110.06°$$인지 확인한다. Bragg 식에 $$n = 1, 2, 3$$을 넣은 값과 같다.
 2. 면 5장의 합에서 주 봉우리 사이에 작은 봉우리가 $$N - 2 = 3$$개 있는지 확인한다.
 
 ### C. 실제와 다른 점
@@ -169,7 +169,7 @@ $$\frac{1}{d_{hkl}^2} = \frac{h^2}{a^2} + \frac{k^2}{b^2} + \frac{l^2}{c^2}$$
 ### A. 결과 정리
 
 1. 이웃한 원자면의 경로차 $$2d\sin\theta$$가 $$\lambda$$의 정수배일 때만 반사가 일어난다.
-2. 밀러 지수는 면 가족의 이름이고, 입방정의 면간 거리는 $$a/\sqrt{h^2+k^2+l^2}$$다.
+2. Miller 지수는 면 가족의 이름이고, 입방정의 면간 거리는 $$a/\sqrt{h^2+k^2+l^2}$$다.
 3. 고차 반사는 지수를 곱한 면의 1차 반사로 다룬다.
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

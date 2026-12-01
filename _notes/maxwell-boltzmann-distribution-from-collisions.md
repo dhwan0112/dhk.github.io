@@ -3,20 +3,20 @@ note: "31-20-01"
 subject: Chemistry
 order: 9
 date: 2026-11-26
-title: "맥스웰-볼츠만 분포"
+title: "Maxwell-Boltzmann 분포"
 tags: [Chemistry, Physics, Python, Kinetic Theory, Molecular Dynamics]
-description: "모든 입자가 같은 속력에서 출발한 2차원 기체 196개가 충돌만으로 맥스웰-볼츠만 분포에 도달한다. 평형 평균 속력 1.180은 2차원 이론값 1.177과 맞고, 한 순간의 분포가 이론에서 벗어나는 정도는 입자 수의 제곱근에 반비례해 줄어든다."
+description: "모든 입자가 같은 속력에서 출발한 2차원 기체 196개가 충돌만으로 Maxwell-Boltzmann 분포에 도달한다. 평형 평균 속력 1.180은 2차원 이론값 1.177과 맞고, 한 순간의 분포가 이론에서 벗어나는 정도는 입자 수의 제곱근에 반비례해 줄어든다."
 ---
 
-NOTE 31-20-01 · 맥스웰-볼츠만 분포
+NOTE 31-20-01 · Maxwell-Boltzmann 분포
 {: .amm-id}
 
 ## 1. 일반 사항
 
 ### A. 목적
 
-1. 이 노트는 모든 입자가 같은 속력에서 출발해도, 충돌만으로 속력 분포가 맥스웰-볼츠만 분포가 됨을 분자동역학으로 보인다.
-2. 2차원 맥스웰-볼츠만 분포와 평균 속력을 유도하고 시뮬레이션과 비교한다.
+1. 이 노트는 모든 입자가 같은 속력에서 출발해도, 충돌만으로 속력 분포가 Maxwell-Boltzmann 분포가 됨을 분자동역학으로 보인다.
+2. 2차원 Maxwell-Boltzmann 분포와 평균 속력을 유도하고 시뮬레이션과 비교한다.
 
 $$P(v) = \frac{mv}{k_\mathrm{B}T}\exp\!\left(-\frac{mv^2}{2k_\mathrm{B}T}\right), \qquad \langle v\rangle = \sqrt{\frac{\pi k_\mathrm{B}T}{2m}}$$
 
@@ -30,7 +30,7 @@ $$P(v) = \frac{mv}{k_\mathrm{B}T}\exp\!\left(-\frac{mv^2}{2k_\mathrm{B}T}\right)
 
 ### C. 결과 요약
 
-1. 196개 입자가 같은 속력에서 출발해 충돌로 분포를 넓히고, 맥스웰-볼츠만 분포에 도달한다.
+1. 196개 입자가 같은 속력에서 출발해 충돌로 분포를 넓히고, Maxwell-Boltzmann 분포에 도달한다.
 2. 평형 평균 속력은 1.180이고, 2차원 이론값 $$\sqrt{\pi k_\mathrm{B}T/2m} = 1.177$$과 맞는다.
 3. 한 순간의 분포와 이론의 rms 편차는 입자 수가 네 배가 될 때마다 절반이 된다($$1/\sqrt N$$).
 
@@ -39,7 +39,7 @@ $$P(v) = \frac{mv}{k_\mathrm{B}T}\exp\!\left(-\frac{mv^2}{2k_\mathrm{B}T}\right)
 ### A. 필요한 개념
 
 1. 등분배 정리: 2차원에서 입자 하나의 평균 운동 에너지는 $$k_\mathrm{B}T$$다(자유도 2개 × $$k_\mathrm{B}T/2$$).
-2. 가우스 적분 $$\int_0^\infty v^2 e^{-av^2}\,dv = \dfrac{\sqrt\pi}{4a^{3/2}}$$을 쓴다.
+2. Gauss 적분 $$\int_0^\infty v^2 e^{-av^2}\,dv = \dfrac{\sqrt\pi}{4a^{3/2}}$$을 쓴다.
 
 ### B. 참조 자료
 
@@ -74,24 +74,24 @@ $$P(v) = \frac{mv}{k_\mathrm{B}T}\exp\!\left(-\frac{mv^2}{2k_\mathrm{B}T}\right)
 
 ### A. 모형 설정
 
-1. 입자 사이 퍼텐셜로 WCA 퍼텐셜(레너드-존스에서 반발 부분만 남긴 것)을 쓴다.
+1. 입자 사이 퍼텐셜로 WCA 퍼텐셜(Lennard-Jones에서 반발 부분만 남긴 것)을 쓴다.
 
 $$U(r) = \begin{cases} 4\varepsilon\left[\left(\dfrac{\sigma}{r}\right)^{12} - \left(\dfrac{\sigma}{r}\right)^{6}\right] + \varepsilon, & r < 2^{1/6}\sigma \\ 0, & r \ge 2^{1/6}\sigma \end{cases}$$
 
 2. 입자 196개를 14 × 14 격자에 놓는다. 밀도는 $$\rho\sigma^2 = 0.50$$, 상자 한 변은 $$\sqrt{196/0.5} = 19.8\,\sigma$$다. 경계는 주기 경계다.
 3. 모든 입자에 같은 속력 $$\sqrt2$$를 주고 방향만 무작위로 정한다. 전체 운동량은 0으로 맞춘다. 이때 $$k_\mathrm{B}T = \tfrac12 v^2 = 1.00$$이다.
-4. 속도 베를레로 시간 간격 0.004씩 적분하고, 10단계마다 한 프레임을 저장한다.
+4. 속도 Verlet로 시간 간격 0.004씩 적분하고, 10단계마다 한 프레임을 저장한다.
 5. 150프레임 뒤 모든 속도에 $$\sqrt2$$를 곱해 운동 에너지를 두 배로 만들고 90프레임을 더 진행한다.
 
 <figure>
 <div class="cv-player" data-cv="maxwell-boltzmann" data-src="{{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/data/maxwell_boltzmann.json' | relative_url }}" aria-label="Animation: 196 discs in a periodic box shaded by speed, all starting at the same speed; the speed histogram spreads into the two-dimensional Maxwell-Boltzmann curve and shifts right after the gas is heated"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다. 원본은 2.D 의 스크립트로 만들 수 있습니다.</p></noscript>
-<figcaption>위: 주기 상자 안의 입자. 빠른 입자일수록 글자색에 가깝게 칠했다(밝은 테마에서는 어둡게, 어두운 테마에서는 밝게). 아래: 속력 분포(실선, 최근 8프레임 평균)와 그 순간 온도의 2차원 맥스웰-볼츠만 곡선(점선). 처음에는 한 속력에 몰려 있던 분포가 충돌로 넓어지고, 가열 뒤에는 오른쪽으로 옮겨 간다.</figcaption>
+<figcaption>위: 주기 상자 안의 입자. 빠른 입자일수록 글자색에 가깝게 칠했다(밝은 테마에서는 어둡게, 어두운 테마에서는 밝게). 아래: 속력 분포(실선, 최근 8프레임 평균)와 그 순간 온도의 2차원 Maxwell-Boltzmann 곡선(점선). 처음에는 한 속력에 몰려 있던 분포가 충돌로 넓어지고, 가열 뒤에는 오른쪽으로 옮겨 간다.</figcaption>
 </figure>
 
 ### B. 2차원 분포 유도
 
-1. 속도 성분 하나의 분포를 볼츠만 인자로 쓴다. 두 성분은 서로 독립이다.
+1. 속도 성분 하나의 분포를 Boltzmann 인자로 쓴다. 두 성분은 서로 독립이다.
 
 $$f(v_x, v_y) = \frac{m}{2\pi k_\mathrm{B}T}\exp\!\left(-\frac{m(v_x^2 + v_y^2)}{2k_\mathrm{B}T}\right)$$
 
@@ -114,14 +114,14 @@ $$\langle v\rangle = \frac{m}{k_\mathrm{B}T}\int_0^\infty v^2 e^{-av^2}\,dv = \f
 
 ### D. 입자 수에 따른 수렴
 
-1. 입자 수를 25, 100, 400, 1600으로 바꿔 같은 밀도에서 따로 계산한다. 초기 속도는 $$k_\mathrm{B}T = 1$$의 가우스 분포에서 뽑는다.
+1. 입자 수를 25, 100, 400, 1600으로 바꿔 같은 밀도에서 따로 계산한다. 초기 속도는 $$k_\mathrm{B}T = 1$$의 Gauss 분포에서 뽑는다.
 2. 400단계 평형화한 뒤 55프레임을 기록한다.
 3. 각 프레임 하나의 속력 히스토그램과 이론 곡선의 rms 편차를 $$v < 4$$ 구간에서 구하고, 프레임에 걸쳐 평균한다.
 
 <figure>
 <div class="cv-player" data-cv="mb-convergence" data-src="{{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/data/mb_convergence.json' | relative_url }}" aria-label="Four speed histograms of the same gas with 25, 100, 400 and 1600 particles, each a single snapshot drawn over the Maxwell-Boltzmann curve; the histogram fluctuates less around the curve as the particle count grows"></div>
 <noscript><p>이 그림은 JavaScript가 필요합니다. 원본은 2.D 의 스크립트로 만들 수 있습니다.</p></noscript>
-<figcaption>입자 수 25, 100, 400, 1600에서 한 순간의 속력 분포(실선)와 그 온도의 2차원 맥스웰-볼츠만 곡선(점선). 입자가 많을수록 곡선 주위의 흔들림이 작아진다. rms는 55개 순간의 편차를 평균한 값이다(4.D).</figcaption>
+<figcaption>입자 수 25, 100, 400, 1600에서 한 순간의 속력 분포(실선)와 그 온도의 2차원 Maxwell-Boltzmann 곡선(점선). 입자가 많을수록 곡선 주위의 흔들림이 작아진다. rms는 55개 순간의 편차를 평균한 값이다(4.D).</figcaption>
 </figure>
 
 ## 4. 시험 및 검사
@@ -160,7 +160,7 @@ $$\langle v\rangle = \frac{m}{k_\mathrm{B}T}\int_0^\infty v^2 e^{-av^2}\,dv = \f
 
 ### A. 결과 정리
 
-1. 같은 속력에서 출발한 기체도 충돌만으로 맥스웰-볼츠만 분포에 도달한다.
+1. 같은 속력에서 출발한 기체도 충돌만으로 Maxwell-Boltzmann 분포에 도달한다.
 2. 2차원 분포는 $$P(v) \propto v\,e^{-mv^2/2k_\mathrm{B}T}$$이고, 평균 속력 $$\sqrt{\pi k_\mathrm{B}T/2m}$$이 시뮬레이션과 맞는다.
 3. 한 순간의 분포가 이론에서 벗어나는 정도는 $$1/\sqrt N$$로 줄어든다. 거시적인 기체에서는 분포가 사실상 곡선 그대로다.
 

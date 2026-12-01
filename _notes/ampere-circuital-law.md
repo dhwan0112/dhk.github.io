@@ -3,21 +3,21 @@ note: "41-20-01"
 subject: Physics
 order: 13
 date: 2026-11-29
-title: "앙페르 법칙"
+title: "Ampère 법칙"
 tags: [Physics, Electromagnetism, Magnetostatics, Line Integral, JavaScript, Simulation]
 description: "전류 +2와 −1이 흐르는 도선 둘 주위에서 원, 별, 타원, 빈 고리를 따라 ∮B·dl을 수치로 적분한다. 결과는 2.0000, 1.9999, 1.0000, 0.0000으로, 경로 모양과 상관없이 감싼 전류만으로 정해진다."
 prerequisites: [biot-savart-current-element]
 related: [maxwell-equations-fdtd]
 ---
 
-NOTE 41-20-01 · 앙페르 법칙
+NOTE 41-20-01 · Ampère 법칙
 {: .amm-id}
 
 ## 1. 일반 사항
 
 ### A. 목적
 
-1. 이 노트는 앙페르 법칙 $$\oint \mathbf B\cdot d\boldsymbol\ell = \mu_0 I_{\text{enc}}$$를 여러 모양의 닫힌 경로에서 수치로 확인한다.
+1. 이 노트는 Ampère 법칙 $$\oint \mathbf B\cdot d\boldsymbol\ell = \mu_0 I_{\text{enc}}$$를 여러 모양의 닫힌 경로에서 수치로 확인한다.
 2. 적분 도중의 값은 경로마다 다르지만 한 바퀴를 돈 값은 감싼 전류로만 정해지는 이유를 보인다.
 
 ### B. 적용 범위
@@ -42,7 +42,7 @@ NOTE 41-20-01 · 앙페르 법칙
 
 | 참조 | 제목 |
 |---|---|
-| Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 5장 (앙페르 법칙). |
+| Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 5장 (Ampère 법칙). |
 
 ### C. 사용 프로그램
 
@@ -103,6 +103,6 @@ $$\oint \mathbf B\cdot d\boldsymbol\ell = \mu_0 \sum_{\text{감싼 도선}} I_i$
 
 1. 닫힌 경로를 따라 적분한 자기장은 경로 모양이 아니라 경로가 감싼 전류의 합으로 정해진다.
 2. 감싸지 않은 전류도 경로 위 자기장을 바꾸지만, 한 바퀴 돌면 그 몫은 0이 된다.
-3. 전기장이 변하는 곳(충전 중인 축전기 사이 등)에서는 이 법칙에 변위 전류 항을 더해야 한다. 그 결과가 맥스웰의 방정식이다(NOTE 41-30-01).
+3. 전기장이 변하는 곳(충전 중인 축전기 사이 등)에서는 이 법칙에 변위 전류 항을 더해야 한다. 그 결과가 Maxwell의 방정식이다(NOTE 41-30-01).
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

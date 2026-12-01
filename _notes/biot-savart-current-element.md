@@ -3,25 +3,25 @@ note: "41-10-01"
 subject: Physics
 order: 11
 date: 2026-11-29
-title: "비오-사바르 법칙"
+title: "Biot-Savart 법칙"
 tags: [Physics, Electromagnetism, Magnetostatics, JavaScript, Simulation]
 description: "길이 4d인 곧은 도선을 40조각으로 나눠 점 P의 자기장을 하나씩 더한다. 합은 유한 도선의 해석해와 0.009 % 안에서 같고, 도선을 늘리면 무한 도선의 μ₀I/2πd에 다가간다."
 related: [current-loop-magnetic-dipole, ampere-circuital-law]
 ---
 
-NOTE 41-10-01 · 비오-사바르 법칙
+NOTE 41-10-01 · Biot-Savart 법칙
 {: .amm-id}
 
 ## 1. 일반 사항
 
 ### A. 목적
 
-1. 이 노트는 비오-사바르 법칙을 "작은 전류 조각의 기여를 모두 더한다"는 절차로 직접 수행한다.
+1. 이 노트는 Biot-Savart 법칙을 "작은 전류 조각의 기여를 모두 더한다"는 절차로 직접 수행한다.
 2. 곧은 도선 하나에 대해 수치 합과 해석해를 비교하고, 도선이 길어질 때 무한 도선의 결과로 수렴함을 확인한다.
 
 ### B. 적용 범위
 
-1. 시간에 따라 변하지 않는 정상 전류만 다룬다. 전류가 변하면 맥스웰 방정식 전체가 필요하다(NOTE 41-30-01).
+1. 시간에 따라 변하지 않는 정상 전류만 다룬다. 전류가 변하면 Maxwell 방정식 전체가 필요하다(NOTE 41-30-01).
 2. 도선의 굵기는 무시한다.
 
 ### C. 결과 요약
@@ -39,7 +39,7 @@ NOTE 41-10-01 · 비오-사바르 법칙
 
 | 참조 | 제목 |
 |---|---|
-| Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 5장 (비오-사바르 법칙, 곧은 도선 예제). |
+| Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 5장 (Biot-Savart 법칙, 곧은 도선 예제). |
 
 ### C. 사용 프로그램
 
@@ -101,7 +101,7 @@ $$B_\infty = \frac{\mu_0 I}{2\pi d}$$
 
 ### A. 결과 정리
 
-1. 비오-사바르 법칙은 전류 조각마다 $$d\boldsymbol\ell \times \hat{\mathbf r}/r^2$$을 더하는 절차다.
+1. Biot-Savart 법칙은 전류 조각마다 $$d\boldsymbol\ell \times \hat{\mathbf r}/r^2$$을 더하는 절차다.
 2. 곧은 도선에서 수치 합은 해석해와 맞고, 길어질수록 $$\mu_0 I/2\pi d$$로 간다.
 3. 같은 절차를 원형 고리에 쓰면 자기 쌍극자가 나온다(NOTE 41-10-02).
 

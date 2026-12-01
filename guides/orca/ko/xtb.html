@@ -98,7 +98,7 @@
         <h2 id="what">xTB는 무엇인가</h2>
         <p>
           xTB(extended tight-binding)는 Grimme 그룹이 만든 반경험 방법 계열이다. 최소 원자가 기저와 원소별 파라미터로
-          해밀토니안을 근사하기 때문에, 같은 분자를 DFT로 계산할 때보다 보통 두세 자릿수 빠르다.
+          Hamiltonian을 근사하기 때문에, 같은 분자를 DFT로 계산할 때보다 보통 두세 자릿수 빠르다.
           주기율표의 Z = 86(Rn)까지 파라미터가 있어서 유기 분자뿐 아니라 전이금속 착물도 일단 돌아는 간다.
         </p>
         <p>ORCA에서 부를 수 있는 것은 네 가지다.</p>
@@ -164,7 +164,7 @@ ls $(dirname $(which orca))/otool_xtb     <span class="cmt"># 있으면 준비 �
 
         <p>
           최적화, 제약 조건과 표면 스캔, NEB, IRC, MD, QM/MM이 모두 DFT와 같은 문법으로 동작한다.
-          다만 해석적 헤시안이 없어서 <code>Freq</code>는 그래디언트를 여러 번 불러 수치로 계산한다.
+          다만 해석적 Hessian이 없어서 <code>Freq</code>는 그래디언트를 여러 번 불러 수치로 계산한다.
           xTB 그래디언트 하나가 1초도 안 걸리는 크기라면 이 차이는 거의 느껴지지 않는다.
         </p>
 
@@ -207,7 +207,7 @@ ls $(dirname $(which orca))/otool_xtb     <span class="cmt"># 있으면 준비 �
 <span class="kw">!</span> <span class="kw2">XTB2 Opt Freq ALPB(water)</span>
 <span class="kw">*</span> <span class="kw2">xyzfile</span> <span class="num">0 1</span> start.xyz
 
-<span class="cmt"># step2.inp: xTB 구조와 헤시안에서 r2SCAN-3c 최적화 시작</span>
+<span class="cmt"># step2.inp: xTB 구조와 Hessian에서 r2SCAN-3c 최적화 시작</span>
 <span class="kw">!</span> <span class="kw2">r2SCAN-3c Opt Freq CPCM(water)</span>
 <span class="kw">%geom</span>
    <span class="kw2">InHess</span>     <span class="kw">Read</span>
@@ -216,8 +216,8 @@ ls $(dirname $(which orca))/otool_xtb     <span class="cmt"># 있으면 준비 �
 <span class="kw">*</span> <span class="kw2">xyzfile</span> <span class="num">0 1</span> step1.xyz</code></pre>
 
         <p>
-          헤시안을 읽어 오면 최적화기가 처음부터 곡률 정보를 알고 출발한다. 특히 <code>OptTS</code>에서는
-          <a href="transition-states.html">7장</a>에서 말한 초기 헤시안 계산을 xTB 헤시안으로 대신할 수 있어서 비용이 크게 준다.
+          Hessian을 읽어 오면 최적화기가 처음부터 곡률 정보를 알고 출발한다. 특히 <code>OptTS</code>에서는
+          <a href="transition-states.html">7장</a>에서 말한 초기 Hessian 계산을 xTB Hessian으로 대신할 수 있어서 비용이 크게 준다.
         </p>
 
         <h2 id="example">예제: 알라닌 다이펩타이드</h2>
@@ -243,7 +243,7 @@ ls $(dirname $(which orca))/otool_xtb     <span class="cmt"># 있으면 준비 �
         <p>
           두 방법이 같은 C7eq 극소에 도착했고, 이면각 차이는 3° 남짓이다. 둘 다 허수 진동수가 없어서 극소임이 확인된다.
           시간은 약 87배 차이가 난다. r2SCAN-3c 출력 끝의 모듈별 시간을 보면 SCF 반복이 45%, 진동수 계산의 응답 방정식과
-          2차 미분 적분이 합쳐서 31%, 그래디언트가 12%를 차지했다. 이 예제는 xTB 구조만 읽고 헤시안은 읽지 않았으므로,
+          2차 미분 적분이 합쳐서 31%, 그래디언트가 12%를 차지했다. 이 예제는 xTB 구조만 읽고 Hessian은 읽지 않았으므로,
           앞 절처럼 <code>InHess Read</code>를 쓰면 최적화 사이클이 더 줄 여지가 있다.
           최종 에너지는 <a href="#limits">아래</a>에서 말하듯 기준이 달라서 두 방법끼리 뺄 수 없다.
         </p>

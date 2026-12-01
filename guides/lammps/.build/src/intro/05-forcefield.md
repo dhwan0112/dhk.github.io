@@ -27,7 +27,7 @@ nav_order: 6
 ### B. 적용 범위
 
 1. LAMMPS는 원자 사이의 상호작용을 크게 두 갈래로 나눠 표현한다.
-    1. 비결합 상호작용 (non-bonded): `pair_style` 로 정의한다. 두 원자 사이의 거리만으로 정해지는 상호작용(LJ, 쿨롱, EAM 등)이 여기 속한다.
+    1. 비결합 상호작용 (non-bonded): `pair_style` 로 정의한다. 두 원자 사이의 거리만으로 정해지는 상호작용(LJ, Coulomb, EAM 등)이 여기 속한다.
     1. 결합 상호작용 (bonded): `bond_style`, `angle_style`, `dihedral_style`, `improper_style` 로 정의한다. 분자 시스템에서만 쓴다.
 2. 여기에 장거리 정전기를 위한 **`kspace_style`** 이 더해진다.
 
@@ -68,8 +68,8 @@ nav_order: 6
 | pair_style | 용도 |
 |-----------|------|
 | `lj/cut` | 순수 Lennard-Jones, 절단 거리 |
-| `lj/cut/coul/cut` | LJ + 단순 절단 쿨롱 |
-| `lj/cut/coul/long` | LJ + 장거리 쿨롱 (kspace 필요) |
+| `lj/cut/coul/cut` | LJ + 단순 절단 Coulomb |
+| `lj/cut/coul/long` | LJ + 장거리 Coulomb (kspace 필요) |
 | `morse` | Morse 포텐셜 (결합 해리 모델) |
 | `buck` | Buckingham (산화물 등) |
 | `eam`, `eam/alloy`, `eam/fs` | EAM (금속) |
@@ -112,7 +112,7 @@ kspace_style    pppm 1.0e-4
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-`lj/cut/coul/long` 은 단거리 LJ와 단거리 쿨롱을 직접 계산하고, 장거리 쿨롱은 `kspace_style` 에 맡긴다. OPLS-AA, AMBER, CHARMM 계열은 대부분 이 조합을 쓴다.
+`lj/cut/coul/long` 은 단거리 LJ와 단거리 Coulomb을 직접 계산하고, 장거리 Coulomb은 `kspace_style` 에 맡긴다. OPLS-AA, AMBER, CHARMM 계열은 대부분 이 조합을 쓴다.
 </div>
 
 ### D. eam 설정 (금속)
@@ -162,7 +162,7 @@ improper_coeff  1   1.1   0.0
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
-쿨롱 상호작용을 그냥 절단하면(`coul/cut`) 시스템에 따라 큰 인공물이 생긴다. 그래서 정전기가 있는 시스템은 거의 다 장거리 처리를 한다.
+Coulomb 상호작용을 그냥 절단하면(`coul/cut`) 시스템에 따라 큰 인공물이 생긴다. 그래서 정전기가 있는 시스템은 거의 다 장거리 처리를 한다.
 </div>
 
 1. 정전기가 있는 시스템에 `kspace_style` 을 선언한다.

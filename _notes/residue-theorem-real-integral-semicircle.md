@@ -204,7 +204,7 @@ $$
 <figure>
 <div class="nv-player" data-nv="contour-growing" aria-label="Animation: upper semicircular contour for 1 over z squared plus 1 growing from R 0.4 to 20; segment and numerically integrated arc values sum to 0 before the pole i is enclosed and to pi after, with the arc compared with the ML bound on a log plot"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>R 이 1 보다 작으면 극 i 가 경로 밖에 있어 선분과 호의 적분이 서로 상쇄되고, R 이 1 을 넘으면 경로 적분이 π 가 되어 그대로 유지된다. 선분 적분은 2arctan R, 호 적분은 브라우저에서 심프슨 공식(600구간)으로 직접 적분한 값이며 2arctan(1/R) 과 소수 넷째 자리까지 같다. 아래 그래프에서 호 적분은 ML 상한 πR/(R²−1) 아래에서 0 으로 간다.</figcaption>
+<figcaption>R 이 1 보다 작으면 극 i 가 경로 밖에 있어 선분과 호의 적분이 서로 상쇄되고, R 이 1 을 넘으면 경로 적분이 π 가 되어 그대로 유지된다. 선분 적분은 2arctan R, 호 적분은 브라우저에서 Simpson 공식(600구간)으로 직접 적분한 값이며 2arctan(1/R) 과 소수 넷째 자리까지 같다. 아래 그래프에서 호 적분은 ML 상한 πR/(R²−1) 아래에서 0 으로 간다.</figcaption>
 </figure>
 
 <div class="amm-note" markdown="1">

@@ -17,7 +17,7 @@ NOTE 44-10-03 · 구조 인자와 소멸 규칙
 
 ### A. 목적
 
-1. 이 노트는 브래그 조건을 만족하는 반사 가운데 어떤 반사가 실제로 보이고 얼마나 센지를 단위 세포 안의 원자 배치로 계산한다.
+1. 이 노트는 Bragg 조건을 만족하는 반사 가운데 어떤 반사가 실제로 보이고 얼마나 센지를 단위 세포 안의 원자 배치로 계산한다.
 
 $$F_{hkl} = \sum_j f_j \exp\!\left[2\pi i\,(hx_j + ky_j + lz_j)\right]$$
 
@@ -43,15 +43,15 @@ $$I_{hkl} \propto \lvert F_{hkl}\rvert^2$$
 
 ### A. 필요한 개념
 
-1. 브래그 법칙(NOTE 44-10-01)과 역격자, 라우에 조건(NOTE 44-10-02).
+1. Bragg 법칙(NOTE 44-10-01)과 역격자, Laue 조건(NOTE 44-10-02).
 2. 복소수 지수 $$e^{i\phi} = \cos\phi + i\sin\phi$$와 복소평면의 벡터 합(페이저).
 
 ### B. 참조 자료
 
 | 참조 | 내용 |
 |---|---|
-| NOTE 44-10-02 | [역격자와 에발트 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$\mathbf G_{hkl}$$, $$\lvert\mathbf G\rvert = 1/d = 2\sin\theta/\lambda$$ |
-| NOTE 31-10-01 | [러더퍼드 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 알파 입자는 핵에, X선은 전자에 산란된다 |
+| NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$\mathbf G_{hkl}$$, $$\lvert\mathbf G\rvert = 1/d = 2\sin\theta/\lambda$$ |
+| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 알파 입자는 핵에, X선은 전자에 산란된다 |
 | 원자 산란 인자 | $$f(s) = c + \sum_{i=1}^{5} a_i e^{-b_i s^2}$$, $$s = \sin\theta/\lambda$$. Na⁺, Cl⁻, K⁺ 계수는 Waasmaier & Kirfel (1995) |
 | NaCl, KCl 격자 상수 | 5.6402 Å (26 °C), 6.2931 Å (25 °C). NBS Circular 539 |
 | Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 4장 Diffraction II: Intensities. |
@@ -88,7 +88,7 @@ $$\phi_j = 2\pi\,(hx_j + ky_j + lz_j)$$
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-X선은 원자의 전자에 산란되므로 $$f$$는 전자 수에 비례한다. 수소처럼 전자가 적은 원자는 X선으로 잘 보이지 않는다. 같은 산란이지만 러더퍼드 실험의 알파 입자는 핵의 전하에 산란된다(NOTE 31-10-01).
+X선은 원자의 전자에 산란되므로 $$f$$는 전자 수에 비례한다. 수소처럼 전자가 적은 원자는 X선으로 잘 보이지 않는다. 같은 산란이지만 Rutherford 실험의 알파 입자는 핵의 전하에 산란된다(NOTE 31-10-01).
 </div>
 
 ### B. 부호 세기로 본 소멸 규칙
@@ -131,7 +131,7 @@ $$F = \begin{cases} 4(f_+ + f_-), & h,k,l \text{ 모두 짝수} \\ 4(f_+ - f_-),
 
 ### D. 분말 세기
 
-1. 분말 패턴의 상대 세기는 다음으로 계산한다. $$m$$은 다중도(같은 $$d$$를 갖는 면의 수, 예: {200}은 6, {111}은 8), LP는 로렌츠-편광 인자다. 유래는 NOTE 44-20-01에서 다룬다.
+1. 분말 패턴의 상대 세기는 다음으로 계산한다. $$m$$은 다중도(같은 $$d$$를 갖는 면의 수, 예: {200}은 6, {111}은 8), LP는 Lorentz-편광 인자다. 유래는 NOTE 44-20-01에서 다룬다.
 
 $$I_{hkl} \propto m\,\lvert F_{hkl}\rvert^2\,\mathrm{LP}(\theta)\,e^{-2B s^2}$$
 

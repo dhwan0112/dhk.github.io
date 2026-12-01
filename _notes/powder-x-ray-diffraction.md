@@ -5,7 +5,7 @@ order: 20
 date: 2026-11-30
 title: "분말 X선 회절"
 tags: [Chemistry, Crystallography, X-ray Diffraction, PXRD, Scherrer, JavaScript, Simulation]
-description: "무작위 방향의 결정 20,000개에 X선을 쬐면 각 역격자점이 반지름 1/d인 구로 퍼지고, 에발트 구와 만나는 원을 따라 회절 원뿔이 생겨 검출기에 Debye–Scherrer 고리가 그려진다. 고리를 한 바퀴 더하면 1차원 패턴이 되고, 세어 본 세기는 m|F|²P/sinθ와 2~7 % 안에서 맞는다. 봉우리 폭에서 결정 크기를 구하는 Scherrer 식의 상수는 원자면 기둥 모형에서 0.886이다."
+description: "무작위 방향의 결정 20,000개에 X선을 쬐면 각 역격자점이 반지름 1/d인 구로 퍼지고, Ewald 구와 만나는 원을 따라 회절 원뿔이 생겨 검출기에 Debye–Scherrer 고리가 그려진다. 고리를 한 바퀴 더하면 1차원 패턴이 되고, 세어 본 세기는 m|F|²P/sinθ와 2~7 % 안에서 맞는다. 봉우리 폭에서 결정 크기를 구하는 Scherrer 식의 상수는 원자면 기둥 모형에서 0.886이다."
 prerequisites: [bragg-law, structure-factor-systematic-absences]
 related: [reciprocal-lattice-ewald-sphere]
 ---
@@ -18,7 +18,7 @@ NOTE 44-20-01 · 분말 X선 회절
 ### A. 목적
 
 1. 이 노트는 작은 결정이 무작위 방향으로 모인 분말 시료에서 단결정의 회절점이 어떻게 고리가 되고, 고리가 어떻게 1차원 패턴 $$I(2\theta)$$가 되는지를 보인다.
-2. 분말 패턴의 상대 세기에 들어가는 다중도와 로렌츠-편광 인자가 어디서 오는지를 시뮬레이션으로 확인한다.
+2. 분말 패턴의 상대 세기에 들어가는 다중도와 Lorentz-편광 인자가 어디서 오는지를 시뮬레이션으로 확인한다.
 3. 봉우리 폭과 결정 크기를 잇는 Scherrer 식을 유도하고 상수 $$K$$를 수치로 구한다.
 
 $$\beta = \frac{K\lambda}{L\cos\theta}$$
@@ -40,7 +40,7 @@ $$\beta = \frac{K\lambda}{L\cos\theta}$$
 
 ### A. 필요한 개념
 
-1. 브래그 법칙(NOTE 44-10-01), 역격자와 에발트 구(NOTE 44-10-02), 구조 인자(NOTE 44-10-03).
+1. Bragg 법칙(NOTE 44-10-01), 역격자와 Ewald 구(NOTE 44-10-02), 구조 인자(NOTE 44-10-03).
 2. 구면 좌표에서 입체각과 원뿔.
 
 ### B. 참조 자료
@@ -48,7 +48,7 @@ $$\beta = \frac{K\lambda}{L\cos\theta}$$
 | 참조 | 내용 |
 |---|---|
 | NOTE 44-10-03 | [구조 인자와 소멸 규칙]({{ '/notes/structure-factor-systematic-absences/' | relative_url }}). NaCl의 $$F_{hkl}$$, 분말 세기 식 |
-| NOTE 44-10-02 | [역격자와 에발트 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$\mathbf k - \mathbf k_0 = \mathbf G$$ |
+| NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$\mathbf k - \mathbf k_0 = \mathbf G$$ |
 | 다중도 $$m$$ (입방정) | {111} 8, {200} 6, {220} 12, {311} 24, {222} 8 |
 | NaCl 격자 상수 | 5.6402 Å (Swanson & Fuyat 1953, NBS Circular 539 Vol. II) |
 | Debye & Scherrer | Debye, P. & Scherrer, P. (1916). Interferenzen an regellos orientierten Teilchen im Röntgenlicht. *Phys. Z.* 17, 277–283. (원문 미확인, 서지만 기재) |
@@ -77,12 +77,12 @@ $$\beta = \frac{K\lambda}{L\cos\theta}$$
 <figure>
 <div class="nv-player" data-nv="powder-rings" aria-label="Animation: the number of randomly oriented NaCl crystallites grows from 1 to 20,000; left, a slice of reciprocal space where G vectors spread over circles of radius 1/d that cross the Ewald circle; right, a flat detector where isolated spots merge into Debye–Scherrer rings; below, the weighted spot count per 2θ bin converges to the expected ring totals"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 1. 왼쪽 위: 빔을 지나는 역격자 단면. 결정이 늘수록 각 \(\mathbf G\)가 반지름 \(1/d\)인 원(실제로는 구) 위에 퍼지고, 빨간 점이 그 구와 에발트 구(파랑)의 교선이다. 오른쪽 위: 시료 뒤 평판 검출기. 고리 반지름은 \(D\tan 2\theta\)이고 진한 점일수록 그 반사의 \(\lvert F\rvert^2\)이 크다. 아래: 2θ 0.25° 칸마다 더한 회절점 세기(막대)와 기댓값(빨간 원).</figcaption>
+<figcaption>그림 1. 왼쪽 위: 빔을 지나는 역격자 단면. 결정이 늘수록 각 \(\mathbf G\)가 반지름 \(1/d\)인 원(실제로는 구) 위에 퍼지고, 빨간 점이 그 구와 Ewald 구(파랑)의 교선이다. 오른쪽 위: 시료 뒤 평판 검출기. 고리 반지름은 \(D\tan 2\theta\)이고 진한 점일수록 그 반사의 \(\lvert F\rvert^2\)이 크다. 아래: 2θ 0.25° 칸마다 더한 회절점 세기(막대)와 기댓값(빨간 원).</figcaption>
 </figure>
 
-1. 단결정에서는 에발트 구 위에 놓인 역격자점만 반사한다. 회절점은 띄엄띄엄 생긴다(NOTE 44-10-02).
+1. 단결정에서는 Ewald 구 위에 놓인 역격자점만 반사한다. 회절점은 띄엄띄엄 생긴다(NOTE 44-10-02).
 2. 분말에서는 결정마다 방향이 다르다. 같은 $$\{hkl\}$$의 $$\mathbf G$$ 벡터들이 결정 수만큼 여러 방향을 향해, 반지름 $$\lvert\mathbf G\rvert = 1/d$$인 구 위에 고르게 퍼진다.
-3. 이 구와 에발트 구가 만나는 곳은 원이다. 그 원 위의 점마다 $$\mathbf k = \mathbf k_0 + \mathbf G$$가 입사 방향과 $$2\theta$$를 이루므로, 회절 X선은 반각이 $$2\theta$$인 원뿔(Debye–Scherrer 원뿔)을 이룬다.
+3. 이 구와 Ewald 구가 만나는 곳은 원이다. 그 원 위의 점마다 $$\mathbf k = \mathbf k_0 + \mathbf G$$가 입사 방향과 $$2\theta$$를 이루므로, 회절 X선은 반각이 $$2\theta$$인 원뿔(Debye–Scherrer 원뿔)을 이룬다.
 4. 빔에 수직인 평판 검출기는 원뿔을 반지름 $$D\tan 2\theta$$인 고리로 자른다($$D$$는 시료와 검출기 거리).
 5. 고리 위의 위치(방위각)는 결정의 방향 정보다. 분말에서는 이것이 무작위라 버리고, 고리를 한 바퀴 더하거나(2차원 검출기), 고리의 일부를 가로지르며 세어(회절계) $$I(2\theta)$$만 남긴다.
 
@@ -95,7 +95,7 @@ $$\beta = \frac{K\lambda}{L\cos\theta}$$
 
 ### C. 세기의 기댓값
 
-1. 방향이 무작위인 $$\mathbf G$$가 에발트 구 둘레 두께 $$2\varepsilon$$ 껍질에 들어갈 확률은 $$\varepsilon/\lvert\mathbf G\rvert$$다. 반사 가족 하나에 $$m$$개의 $$\mathbf G$$가 있으므로 고리 하나의 기댓값은 다음과 같다.
+1. 방향이 무작위인 $$\mathbf G$$가 Ewald 구 둘레 두께 $$2\varepsilon$$ 껍질에 들어갈 확률은 $$\varepsilon/\lvert\mathbf G\rvert$$다. 반사 가족 하나에 $$m$$개의 $$\mathbf G$$가 있으므로 고리 하나의 기댓값은 다음과 같다.
 
 $$I_{\text{ring}} \propto N_g\, m\,\frac{\varepsilon}{\lvert\mathbf G\rvert}\,\lvert F\rvert^2 P$$
 
@@ -106,11 +106,11 @@ $$\frac{\varepsilon}{\lvert\mathbf G\rvert} = \frac{\varepsilon\lambda}{2\sin\th
 
 $$\frac{1}{\sin\theta\,\sin 2\theta} = \frac{1}{2\sin^2\theta\cos\theta}$$
 
-4. 3.C.3에 편광 인자를 곱한 것이 NOTE 44-10-03에서 쓴 로렌츠-편광 인자 $$(1+\cos^2 2\theta)/(\sin^2\theta\cos\theta)$$다(상수배 제외).
+4. 3.C.3에 편광 인자를 곱한 것이 NOTE 44-10-03에서 쓴 Lorentz-편광 인자 $$(1+\cos^2 2\theta)/(\sin^2\theta\cos\theta)$$다(상수배 제외).
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-교재는 보통 로렌츠 인자를 결정 하나가 반사 위치를 지나는 시간($$1/\sin 2\theta$$), 반사 위치에 있는 결정의 비율($$\cos\theta$$), 고리 둘레($$1/\sin 2\theta$$) 세 부분으로 나눠 설명한다. 3.C는 앞의 두 부분이 껍질 두께 $$\varepsilon$$ 하나로 한꺼번에 나온다는 것을 보인다.
+교재는 보통 Lorentz 인자를 결정 하나가 반사 위치를 지나는 시간($$1/\sin 2\theta$$), 반사 위치에 있는 결정의 비율($$\cos\theta$$), 고리 둘레($$1/\sin 2\theta$$) 세 부분으로 나눠 설명한다. 3.C는 앞의 두 부분이 껍질 두께 $$\varepsilon$$ 하나로 한꺼번에 나온다는 것을 보인다.
 </div>
 
 ### D. 봉우리 폭과 Scherrer 식
@@ -179,8 +179,8 @@ $$L = \frac{0.886 \times 1.5406\ \text{Å}}{0.003491 \times \cos 15.85^\circ}$$
 
 ### A. 결과 정리
 
-1. 분말에서는 각 역격자점이 반지름 $$1/d$$인 구로 퍼지고, 에발트 구와의 교선이 회절 원뿔과 Debye–Scherrer 고리를 만든다.
-2. 고리를 더한 1차원 패턴의 세기에는 다중도와 로렌츠-편광 인자가 들어가며, 이 둘은 무작위 방향을 세는 것만으로 나온다.
+1. 분말에서는 각 역격자점이 반지름 $$1/d$$인 구로 퍼지고, Ewald 구와의 교선이 회절 원뿔과 Debye–Scherrer 고리를 만든다.
+2. 고리를 더한 1차원 패턴의 세기에는 다중도와 Lorentz-편광 인자가 들어가며, 이 둘은 무작위 방향을 세는 것만으로 나온다.
 3. 봉우리 반치폭은 결정 크기에 반비례하고, 원자면 기둥 모형의 Scherrer 상수는 0.886이다.
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

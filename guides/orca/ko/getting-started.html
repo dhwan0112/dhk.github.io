@@ -94,7 +94,7 @@
 
         <h2 id="about">ORCA란 무엇인가</h2>
         <p>
-          ORCA는 막스 플랑크 석탄연구소(Max-Planck-Institut für Kohlenforschung)에서 개발하는
+          ORCA는 Max Planck 석탄연구소(Max-Planck-Institut für Kohlenforschung)에서 개발하는
           범용 양자화학 패키지로, 전이금속 화학과 분광학(CASSCF, NEVPT2, DLPNO-CCSD(T) 등)에
           특히 강하고 학술용은 무료다. 프로그램 소개·다운로드·공식 매뉴얼은 모두
           <a href="https://orcaforum.kofo.mpg.de">공식 포럼</a>에 있으니, 배경이나 버전별 변경점은
@@ -149,7 +149,7 @@ which orca</code></pre>
 
         <ul>
           <li><code>!</code>로 시작하는 줄이 <strong>키워드 라인</strong>이다. 여기서 방법(<code>B3LYP</code>)과 기저집합(<code>def2-SVP</code>)를 지정한다.</li>
-          <li><code>*</code>로 둘러싼 블록이 <strong>좌표 입력부</strong>다. <code>xyz</code>는 데카르트 좌표, <code>0 1</code>은 총 전하 0과 다중도 1(닫힌 껍질)을 뜻한다.</li>
+          <li><code>*</code>로 둘러싼 블록이 <strong>좌표 입력부</strong>다. <code>xyz</code>는 Cartesian 좌표, <code>0 1</code>은 총 전하 0과 다중도 1(닫힌 껍질)을 뜻한다.</li>
           <li><code>#</code>으로 시작하는 줄은 주석이다.</li>
         </ul>
 
@@ -203,10 +203,10 @@ orca my_first.inp &gt; my_first.out</code></pre>
           <tbody>
             <tr><td><code>basename.out</code></td><td>표준 출력을 리디렉션한 파일. 사람이 읽는 주 결과물.</td></tr>
             <tr><td><code>basename.gbw</code></td><td>이진 형식의 분자 궤도 파일(Geometry-Basis-Wavefunction). 재시작이나 후속 계산의 입력으로 쓰인다.</td></tr>
-            <tr><td><code>basename.xyz</code></td><td>최적화된 구조의 데카르트 좌표 파일.</td></tr>
+            <tr><td><code>basename.xyz</code></td><td>최적화된 구조의 Cartesian 좌표 파일.</td></tr>
             <tr><td><code>basename_trj.xyz</code></td><td>최적화 과정의 모든 중간 구조를 담은 trajectory.</td></tr>
             <tr><td><code>basename.engrad</code></td><td>에너지와 그래디언트가 저장된 텍스트 파일.</td></tr>
-            <tr><td><code>basename.hess</code></td><td>진동수 계산 시 생성되는 헤시안 파일.</td></tr>
+            <tr><td><code>basename.hess</code></td><td>진동수 계산 시 생성되는 Hessian 파일.</td></tr>
             <tr><td><code>basename.property.txt</code></td><td>각종 분자 특성(쌍극자, 분극도 등)을 정리한 파일.</td></tr>
             <tr><td><code>basename.*.tmp</code></td><td>임시 파일. 정상 종료 시 자동으로 지워진다.</td></tr>
           </tbody>

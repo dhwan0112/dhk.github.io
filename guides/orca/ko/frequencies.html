@@ -76,7 +76,7 @@
       <header class="page-header">
         <div class="page-eyebrow">CHAPTER 06 · 자주 쓰는 계산</div>
         <h1 class="page-title">진동수 · 열화학</h1>
-        <p class="page-lede">최적화한 구조가 정말 최소인지 검증하고, 깁스 자유에너지까지 한 번에 얻는 작업.</p>
+        <p class="page-lede">최적화한 구조가 정말 최소인지 검증하고, Gibbs 자유에너지까지 한 번에 얻는 작업.</p>
       </header>
 
       <article class="content">
@@ -88,7 +88,7 @@
             <li><a href="#combined">최적화와 동시에</a></li>
             <li><a href="#interpret">출력 해석</a></li>
             <li><a href="#imaginary">허수 진동수 처리</a></li>
-            <li><a href="#thermo">열역학량과 깁스 자유에너지</a></li>
+            <li><a href="#thermo">열역학량과 Gibbs 자유에너지</a></li>
             <li><a href="#ir-raman">IR · Raman 스펙트럼 그리기</a></li>
             <li><a href="#options">자주 쓰는 옵션</a></li>
           </ul>
@@ -99,7 +99,7 @@
 
         <ol>
           <li><strong>임계점의 성격 확인</strong>: 모든 진동수가 양수이면 안정한 최소, 허수 진동수가 하나 있으면 전이 상태다.</li>
-          <li><strong>열역학 보정량 산출</strong>: 영점 진동에너지(ZPE), 열용량 보정, 엔트로피 → 깁스 자유에너지 G.</li>
+          <li><strong>열역학 보정량 산출</strong>: 영점 진동에너지(ZPE), 열용량 보정, 엔트로피 → Gibbs 자유에너지 G.</li>
           <li><strong>IR·Raman 스펙트럼 예측</strong>: 실험과 직접 비교 가능한 진동 스펙트럼.</li>
         </ol>
 
@@ -209,7 +209,7 @@ orca_pltvib mol.hess 6</code></pre>
           </p>
         </div>
 
-        <h2 id="thermo">열역학량과 깁스 자유에너지</h2>
+        <h2 id="thermo">열역학량과 Gibbs 자유에너지</h2>
         <p>
           진동수 계산이 끝나면 ORCA가 열역학량을 자동으로 계산해 출력한다. 기본 조건은 298.15 K, 1 atm이다.
         </p>
@@ -263,7 +263,7 @@ G-E(el)                            ...   0.00219978 Eh       1.38 kcal/mol</code
 
         <h2 id="ir-raman">IR · Raman 스펙트럼 그리기</h2>
         <p>
-          진동수 계산은 IR 강도를 자동으로 같이 출력한다. 라만 강도는 <code>!NumFreq</code>나 polarizability 계산이 같이 켜져 있어야 나온다.
+          진동수 계산은 IR 강도를 자동으로 같이 출력한다. Raman 강도는 <code>!NumFreq</code>나 polarizability 계산이 같이 켜져 있어야 나온다.
         </p>
 
         <p>스펙트럼을 그리려면 <code>orca_mapspc</code> 유틸리티를 쓴다.</p>
@@ -277,7 +277,7 @@ orca_mapspc mol.out raman -w50
 <span class="cmt"># 출력 파일 mol.out.ir.dat 또는 mol.out.raman.dat을 gnuplot, matplotlib 등으로 시각화</span></code></pre>
 
         <p>
-          <code>-w</code> 옵션은 로렌츠 / 가우스 라인폭(cm⁻¹)을 정한다.
+          <code>-w</code> 옵션은 Lorentz / Gauss 라인폭(cm⁻¹)을 정한다.
           <code>orca_mapspc</code>를 인수 없이 실행하면 전체 옵션 목록이 나온다.
         </p>
 

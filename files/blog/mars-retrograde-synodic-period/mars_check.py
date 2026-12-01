@@ -1,7 +1,7 @@
 """화성 역행 노트의 수치를 계산하고 JPL Horizons와 대조한다.
 
 1) 원궤도·같은 평면 모형: 회합 주기, 정류 시각, 역행 기간과 역행 호.
-2) JPL 케플러 궤도 요소(Standish & Williams, Table 1, J2000 황도, 1800-2050 유효)
+2) JPL Kepler 궤도 요소(Standish & Williams, Table 1, J2000 황도, 1800-2050 유효)
    https://ssd.jpl.nasa.gov/planets/approx_pos.html
    로 지구 중심 황경·황위를 계산하고(빛 전파 시간 1회 보정), 2003-2035년의
    충, 정류, 역행 기간, 역행 호를 구한다. 사이트의 notesviz.js(mars-sky,

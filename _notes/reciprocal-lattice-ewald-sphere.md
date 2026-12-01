@@ -3,24 +3,24 @@ note: "44-10-02"
 subject: Chemistry
 order: 18
 date: 2026-11-30
-title: "역격자와 에발트 구"
+title: "역격자와 Ewald 구"
 tags: [Chemistry, Crystallography, X-ray Diffraction, Single Crystal, JavaScript, Simulation]
-description: "원자면 가족 (hkl) 하나를 역격자 벡터 G 하나로 바꾸면, 방향은 면의 법선이고 길이는 1/d다. 회절 조건은 k − k₀ = G가 되고, 반지름 1/λ인 에발트 구 위에 역격자점이 놓일 때 반사가 나온다. 단결정을 180° 돌리는 2차원 모형에서 한계 구 안의 점 120개가 모두 한 번씩 구를 지나며 반사 120개를 남긴다."
+description: "원자면 가족 (hkl) 하나를 역격자 벡터 G 하나로 바꾸면, 방향은 면의 법선이고 길이는 1/d다. 회절 조건은 k − k₀ = G가 되고, 반지름 1/λ인 Ewald 구 위에 역격자점이 놓일 때 반사가 나온다. 단결정을 180° 돌리는 2차원 모형에서 한계 구 안의 점 120개가 모두 한 번씩 구를 지나며 반사 120개를 남긴다."
 prerequisites: [miller-indices, bragg-law]
 ---
 
-NOTE 44-10-02 · 역격자와 에발트 구
+NOTE 44-10-02 · 역격자와 Ewald 구
 {: .amm-id}
 
 ## 1. 일반 사항
 
 ### A. 목적
 
-1. 이 노트는 원자면 가족을 역격자의 점 하나로 바꿔, 브래그 법칙을 벡터 한 줄로 다시 쓴다.
+1. 이 노트는 원자면 가족을 역격자의 점 하나로 바꿔, Bragg 법칙을 벡터 한 줄로 다시 쓴다.
 
 $$\mathbf k - \mathbf k_0 = \mathbf G_{hkl}, \qquad \lvert\mathbf k\rvert = \lvert\mathbf k_0\rvert = \frac{1}{\lambda}$$
 
-2. 에발트 구로 어떤 반사가 어느 방향에 나오는지를 그림으로 정한다.
+2. Ewald 구로 어떤 반사가 어느 방향에 나오는지를 그림으로 정한다.
 3. 단결정 회절에서 결정을 돌려 가며 반사를 모으는 이유와, 측정할 수 있는 가장 작은 면간 거리 $$\lambda/2$$를 보인다.
 
 ### B. 적용 범위
@@ -32,22 +32,22 @@ $$\mathbf k - \mathbf k_0 = \mathbf G_{hkl}, \qquad \lvert\mathbf k\rvert = \lve
 ### C. 결과 요약
 
 1. 역격자 벡터 $$\mathbf G_{hkl} = h\mathbf a^* + k\mathbf b^* + l\mathbf c^*$$는 $$(hkl)$$면에 수직이고 길이가 $$1/d_{hkl}$$이다(그림 1).
-2. $$\mathbf k - \mathbf k_0 = \mathbf G$$의 크기를 비교하면 $$2\sin\theta/\lambda = 1/d$$, 곧 브래그 법칙이다.
-3. 2차원 모형에서 결정을 180° 돌리면 한계 구($$2/\lambda$$) 안의 점 120개가 모두 에발트 구를 한 번씩 지나며 반사 120개가 기록된다(그림 2).
+2. $$\mathbf k - \mathbf k_0 = \mathbf G$$의 크기를 비교하면 $$2\sin\theta/\lambda = 1/d$$, 곧 Bragg 법칙이다.
+3. 2차원 모형에서 결정을 180° 돌리면 한계 구($$2/\lambda$$) 안의 점 120개가 모두 Ewald 구를 한 번씩 지나며 반사 120개가 기록된다(그림 2).
 4. 반사가 나오려면 $$\lvert\mathbf G\rvert \le 2/\lambda$$, 곧 $$d \ge \lambda/2$$여야 한다. Cu Kα1에서 0.770 Å이다.
 
 ## 2. 준비 정보
 
 ### A. 필요한 개념
 
-1. 브래그 법칙과 밀러 지수(NOTE 44-10-01).
+1. Bragg 법칙과 Miller 지수(NOTE 44-10-01).
 2. 벡터의 내적, 외적, 평행육면체의 부피 $$V = \mathbf a\cdot(\mathbf b\times\mathbf c)$$.
 
 ### B. 참조 자료
 
 | 참조 | 내용 |
 |---|---|
-| NOTE 44-10-01 | [브래그 법칙]({{ '/notes/bragg-law/' | relative_url }}). $$n\lambda = 2d\sin\theta$$, 밀러 지수 |
+| NOTE 44-10-01 | [Bragg 법칙]({{ '/notes/bragg-law/' | relative_url }}). $$n\lambda = 2d\sin\theta$$, Miller 지수 |
 | 역격자 정의 | $$\mathbf a^* = (\mathbf b\times\mathbf c)/V$$, $$\mathbf b^* = (\mathbf c\times\mathbf a)/V$$, $$\mathbf c^* = (\mathbf a\times\mathbf b)/V$$ |
 | Cu Kα1 파장 | 1.540593 Å (International Tables Vol. C, Table 4.2.2.1) |
 | Ewald | Ewald, P. P. (1921). Das „reziproke Gitter“ in der Strukturtheorie. *Z. Kristallogr.* 56, 129–156. doi:10.1524/zkri.1921.56.1.129 |
@@ -58,7 +58,7 @@ $$\mathbf k - \mathbf k_0 = \mathbf G_{hkl}, \qquad \lvert\mathbf k\rvert = \lve
 
 | 항목 | 용도 |
 |---|---|
-| 브라우저 JavaScript | 역격자 벡터와 에발트 구 교차를 페이지를 열 때 계산해 SVG로 그린다 |
+| 브라우저 JavaScript | 역격자 벡터와 Ewald 구 교차를 페이지를 열 때 계산해 SVG로 그린다 |
 
 ### D. 관련 파일
 
@@ -90,10 +90,10 @@ $$d_{hkl} = \frac{\mathbf a}{h}\cdot\frac{\mathbf G}{\lvert\mathbf G\rvert} = \f
 <figcaption>그림 1. 위: 축이 직교하지 않는 2차원 격자(\(a = 1\), \(b = 1.3\), \(\gamma = 108°\))의 면 가족. 빨간 화살표는 원점에서 가장 가까운 면까지의 법선(길이 \(d\))이다. 아래: 같은 격자의 역격자. 빨간 화살표 \(\mathbf G\)가 위 법선과 같은 방향이고 길이가 \(1/d\)다. 축이 직교하지 않아 \(\mathbf a^*\)는 \(\mathbf a\)와 평행하지 않다.</figcaption>
 </figure>
 
-### B. 라우에 조건과 에발트 구
+### B. Laue 조건과 Ewald 구 {#b-라우에-조건과-에발트-구}
 
 1. 입사 X선의 파동 벡터를 $$\mathbf k_0$$, 산란된 X선을 $$\mathbf k$$로 둔다. 탄성 산란이므로 $$\lvert\mathbf k\rvert = \lvert\mathbf k_0\rvert = 1/\lambda$$다.
-2. 격자점 하나하나에서 산란된 파가 모두 같은 위상이려면, 모든 격자 벡터 $$\mathbf r$$에 대해 $$(\mathbf k - \mathbf k_0)\cdot\mathbf r$$이 정수여야 한다. 이를 만족하는 벡터가 바로 역격자 벡터다(라우에 조건).
+2. 격자점 하나하나에서 산란된 파가 모두 같은 위상이려면, 모든 격자 벡터 $$\mathbf r$$에 대해 $$(\mathbf k - \mathbf k_0)\cdot\mathbf r$$이 정수여야 한다. 이를 만족하는 벡터가 바로 역격자 벡터다(Laue 조건).
 
 $$\mathbf k - \mathbf k_0 = \mathbf G_{hkl}$$
 
@@ -101,7 +101,7 @@ $$\mathbf k - \mathbf k_0 = \mathbf G_{hkl}$$
 
 $$\frac{2\sin\theta}{\lambda} = \frac{1}{d_{hkl}} \quad\Longleftrightarrow\quad \lambda = 2d_{hkl}\sin\theta$$
 
-4. 에발트 작도: 역격자 원점 O에서 $$-\mathbf k_0$$만큼 떨어진 점 C를 중심으로 반지름 $$1/\lambda$$인 구를 그린다. O는 구 위에 있다.
+4. Ewald 작도: 역격자 원점 O에서 $$-\mathbf k_0$$만큼 떨어진 점 C를 중심으로 반지름 $$1/\lambda$$인 구를 그린다. O는 구 위에 있다.
 5. 역격자점 $$\mathbf G$$가 이 구 위에 있으면 C에서 그 점으로 가는 벡터가 $$\mathbf k$$다. 반사는 C에서 그 점을 향하는 방향으로 나간다.
 6. 결정을 돌리면 역격자도 원점 O를 중심으로 같이 돈다. 점이 구 표면을 지나는 순간마다 반사가 하나씩 나온다.
 
@@ -110,12 +110,12 @@ $$\frac{2\sin\theta}{\lambda} = \frac{1}{d_{hkl}} \quad\Longleftrightarrow\quad 
 <figure>
 <div class="nv-player" data-nv="ewald-rotation" aria-label="Animation: a square two-dimensional reciprocal lattice rotates about the origin through 180 degrees; whenever a point crosses the Ewald circle it turns red and a diffracted ray is drawn from the circle centre through it, and a counter records the reflections"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 2. 원점 O를 중심으로 도는 정사각 역격자(\(1/\lambda = 3.15\,a^*\))와 고정된 에발트 원(파랑), 반지름 \(2/\lambda\)인 한계 원(점선). 점이 에발트 원을 지나는 순간 빨갛게 바뀌고, C에서 그 점을 지나는 빨간 선이 회절 X선이다. 아래 줄은 회전각 ω와 지금까지 기록된 반사 수다. 한계 원 밖의 점은 그리지 않았다.</figcaption>
+<figcaption>그림 2. 원점 O를 중심으로 도는 정사각 역격자(\(1/\lambda = 3.15\,a^*\))와 고정된 Ewald 원(파랑), 반지름 \(2/\lambda\)인 한계 원(점선). 점이 Ewald 원을 지나는 순간 빨갛게 바뀌고, C에서 그 점을 지나는 빨간 선이 회절 X선이다. 아래 줄은 회전각 ω와 지금까지 기록된 반사 수다. 한계 원 밖의 점은 그리지 않았다.</figcaption>
 </figure>
 
-1. 결정이 정지해 있으면 에발트 구 위에 우연히 놓인 점만 반사한다. 대개 거의 없다.
+1. 결정이 정지해 있으면 Ewald 구 위에 우연히 놓인 점만 반사한다. 대개 거의 없다.
 2. 단결정 회절계는 결정을 한 축(또는 여러 축) 둘레로 돌리며 검출기에 반사를 기록한다. 기록된 각 반사는 $$(hkl)$$ 하나와 그 세기 하나다.
-3. 원점 O를 중심으로 돌 때 에발트 구와 만날 수 있는 점은 O에서 $$2/\lambda$$(구의 지름) 이내의 점뿐이다. 이 범위를 한계 구(limiting sphere)라 한다.
+3. 원점 O를 중심으로 돌 때 Ewald 구와 만날 수 있는 점은 O에서 $$2/\lambda$$(구의 지름) 이내의 점뿐이다. 이 범위를 한계 구(limiting sphere)라 한다.
 
 $$\lvert\mathbf G\rvert \le \frac{2}{\lambda} \quad\Longleftrightarrow\quad d \ge \frac{\lambda}{2}$$
 
@@ -138,7 +138,7 @@ $$\lvert\mathbf G\rvert \le \frac{2}{\lambda} \quad\Longleftrightarrow\quad d \g
 
 1. 한계 원 안의 역격자점(원점 제외)을 센다. $$\sqrt{h^2+k^2} < 6.3$$인 점은 120개다.
 2. 180° 회전 동안 기록된 반사 수가 120개인지 확인한다. 각 점이 정확히 한 번씩 구를 지났다는 뜻이다.
-3. 모든 반사에서 $$\lvert\mathbf G\rvert = 2\sin\theta/\lambda$$가 성립한다. 코드가 2θ를 $$\mathbf k = \mathbf k_0 + \mathbf G$$의 방향으로 계산하므로, 이 식과 브래그 식이 같은 내용임을 수치로 다시 보이는 것이다.
+3. 모든 반사에서 $$\lvert\mathbf G\rvert = 2\sin\theta/\lambda$$가 성립한다. 코드가 2θ를 $$\mathbf k = \mathbf k_0 + \mathbf G$$의 방향으로 계산하므로, 이 식과 Bragg 식이 같은 내용임을 수치로 다시 보이는 것이다.
 
 ### C. 실제와 다른 점
 
@@ -150,7 +150,7 @@ $$\lvert\mathbf G\rvert \le \frac{2}{\lambda} \quad\Longleftrightarrow\quad d \g
 ### A. 결과 정리
 
 1. $$(hkl)$$면 가족은 역격자점 $$\mathbf G_{hkl}$$ 하나로 대표되며, $$\mathbf G$$는 면의 법선 방향이고 길이가 $$1/d$$다.
-2. 브래그 법칙은 $$\mathbf k - \mathbf k_0 = \mathbf G$$와 같고, 에발트 구 위의 역격자점이 반사를 낸다.
+2. Bragg 법칙은 $$\mathbf k - \mathbf k_0 = \mathbf G$$와 같고, Ewald 구 위의 역격자점이 반사를 낸다.
 3. 결정을 돌려야 여러 반사를 얻으며, 측정 가능한 범위는 $$d \ge \lambda/2$$다.
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

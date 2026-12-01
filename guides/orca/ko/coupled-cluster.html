@@ -240,7 +240,7 @@
         </p>
 
         <ol>
-          <li><strong>구조 최적화 + 진동수</strong>: B3LYP-D4/def2-TZVP 또는 r2SCAN-3c로 수행. 깁스 보정 ΔG<sub>therm</sub> 확보.</li>
+          <li><strong>구조 최적화 + 진동수</strong>: B3LYP-D4/def2-TZVP 또는 r2SCAN-3c로 수행. Gibbs 보정 ΔG<sub>therm</sub> 확보.</li>
           <li><strong>DLPNO-CCSD(T) 단일점</strong>: 위 구조에서 CBS 외삽 또는 F12로 정밀 전자 에너지 E<sub>elec</sub><sup>CC</sup> 산출.</li>
           <li><strong>용매 보정</strong>: 필요 시 (DFT/SMD) − (DFT/gas) 차이로 ΔG<sub>solv</sub> 계산.</li>
           <li><strong>최종 자유에너지</strong>: G<sub>final</sub> = E<sub>elec</sub><sup>CC</sup> + ΔG<sub>therm</sub><sup>DFT</sup> + ΔG<sub>solv</sub>.</li>
@@ -292,7 +292,7 @@
         <h2 id="multiref">다중참조가 필요한 경우 (CASSCF · NEVPT2)</h2>
         <p>
           결합이 끊어지는 도중의 분자,
-          전이금속·란타나이드의 비공선 자기 상태, 단일항 디라디칼처럼 슬레이터 행렬식이 둘 이상
+          전이금속·란타나이드의 비공선 자기 상태, 단일항 디라디칼처럼 Slater 행렬식이 둘 이상
           비슷한 가중치를 가지는 영역에서는 단일참조 가정 자체가 깨진다. 거기서부터는 활성 공간을
           직접 푸는 CASSCF가 출발점이고, 그 위에 NEVPT2로 동적 상관을 얹는다.
         </p>

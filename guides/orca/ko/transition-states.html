@@ -102,7 +102,7 @@
           </thead>
           <tbody>
             <tr><td><code>NEB-TS</code></td><td>반응물 + 생성물 구조</td><td><strong>가장 강건</strong>. 초기 추정 없이도 작동. 다소 비쌈.</td></tr>
-            <tr><td><code>OptTS</code></td><td>TS 초기 추정 구조 + 헤시안</td><td>빠르지만 좋은 추정과 헤시안 필요. 발산 위험.</td></tr>
+            <tr><td><code>OptTS</code></td><td>TS 초기 추정 구조 + Hessian</td><td>빠르지만 좋은 추정과 Hessian 필요. 발산 위험.</td></tr>
             <tr><td><code>ScanTS</code></td><td>반응 좌표 정의</td><td>1차원 반응에서 자연스럽고 직관적.</td></tr>
           </tbody>
         </table>
@@ -190,11 +190,11 @@ Image Dist.(Ang.)    E(Eh)        dE(kcal/mol)     max(|Fp|)
 
         <h2 id="optts">OptTS (초기 추정이 좋을 때)</h2>
         <p>
-          이미 TS에 가까운 초기 구조와 정밀한 헤시안이 있으면 OptTS가 가장 효율적이다.
-          단, 헤시안은 반드시 <strong>같은 메소드의 진동수 계산</strong>으로 먼저 만들어 둬야 한다.
+          이미 TS에 가까운 초기 구조와 정밀한 Hessian이 있으면 OptTS가 가장 효율적이다.
+          단, Hessian은 반드시 <strong>같은 메소드의 진동수 계산</strong>으로 먼저 만들어 둬야 한다.
         </p>
 
-        <pre data-lang="orca"><code><span class="cmt"># 1단계: 초기 추정 구조에서 헤시안 계산</span>
+        <pre data-lang="orca"><code><span class="cmt"># 1단계: 초기 추정 구조에서 Hessian 계산</span>
 <span class="kw">!</span> <span class="kw2">B3LYP D4 def2-SVP NumFreq</span>
 <span class="kw">*</span> <span class="kw2">xyzfile</span> <span class="num">0 1</span> ts_guess.xyz
 
@@ -205,7 +205,7 @@ Image Dist.(Ang.)    E(Eh)        dE(kcal/mol)     max(|Fp|)
 <span class="kw">%geom</span>
    <span class="kw2">InHess</span>     <span class="kw">Read</span>
    <span class="kw2">InHessName</span> <span class="str">"job1.hess"</span>
-   <span class="kw2">Calc_Hess</span>  <span class="kw">true</span>          <span class="cmt"># 매 5 step마다 헤시안 재계산</span>
+   <span class="kw2">Calc_Hess</span>  <span class="kw">true</span>          <span class="cmt"># 매 5 step마다 Hessian 재계산</span>
    <span class="kw2">Recalc_Hess</span> <span class="num">5</span>
 <span class="kw">end</span>
 <span class="kw">*</span> <span class="kw2">xyzfile</span> <span class="num">0 1</span></code></pre>
@@ -214,7 +214,7 @@ Image Dist.(Ang.)    E(Eh)        dE(kcal/mol)     max(|Fp|)
           <div class="note-title">OptTS는 까다롭다</div>
           <p>
             OptTS는 초기 구조가 TS와 같은 “골짜기”에 있어야 수렴한다.
-            초기 헤시안에 음의 고유값이 정확히 하나 있어야 하고,
+            초기 Hessian에 음의 고유값이 정확히 하나 있어야 하고,
             그 모드가 반응 좌표를 가리켜야 한다.
             확신이 없으면 처음부터 NEB-TS로 가는 게 안전하다.
           </p>
@@ -237,7 +237,7 @@ Image Dist.(Ang.)    E(Eh)        dE(kcal/mol)     max(|Fp|)
 
         <p>
           스캔이 최대를 지나는 순간 자동으로 OptTS로 넘어간다.
-          스캔 중간에 헤시안을 한 번 계산해 두면 정확도가 올라간다.
+          스캔 중간에 Hessian을 한 번 계산해 두면 정확도가 올라간다.
           전체 스캔이 끝날 때까지 기다리게 하고 싶으면 <code>fullScan true</code>를 더한다.
         </p>
 
@@ -280,7 +280,7 @@ Image Dist.(Ang.)    E(Eh)        dE(kcal/mol)     max(|Fp|)
         <ol>
           <li><strong>반응물·생성물 구조 최적화</strong>: 가벼운 방법(예: r2SCAN-3c 또는 XTB)으로.</li>
           <li><strong>XTB-NEB-TS</strong>: 대략적인 TS를 빠르게 잡는다. 보통 몇 분이면 끝난다.</li>
-          <li><strong>DFT OptTS</strong>: 위에서 얻은 TS 구조를 초기값으로 정밀 수렴. 헤시안은 함께 계산.</li>
+          <li><strong>DFT OptTS</strong>: 위에서 얻은 TS 구조를 초기값으로 정밀 수렴. Hessian은 함께 계산.</li>
           <li><strong>AnFreq</strong>: 허수 진동수가 정확히 하나인지 확인.</li>
           <li><strong>IRC</strong>: 양방향 IRC로 반응물·생성물에 도달하는지 검증.</li>
           <li><strong>단일점 정밀화</strong>: 필요하면 DLPNO-CCSD(T)/cc-pVTZ 등으로 최종 에너지를 다듬는다.</li>

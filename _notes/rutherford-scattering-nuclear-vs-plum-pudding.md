@@ -3,12 +3,12 @@ note: "31-10-01"
 subject: Chemistry
 order: 8
 date: 2026-11-26
-title: "러더퍼드 산란"
+title: "Rutherford 산란"
 tags: [Chemistry, Physics, Python, Atomic Structure, Simulation]
 description: "같은 알파 입자 빔 4,000개를 건포도 푸딩 원자와 핵 원자에 쏘아 비교한다. 푸딩 모형은 최대 3.87°만 휘고 90°를 넘는 입자가 없지만, 핵 모형에서는 20개(이론값 22.5개)가 뒤로 튕기고 분포가 1/sin⁴(θ/2)을 따른다."
 ---
 
-NOTE 31-10-01 · 러더퍼드 산란
+NOTE 31-10-01 · Rutherford 산란
 {: .amm-id}
 
 ## 1. 일반 사항
@@ -16,7 +16,7 @@ NOTE 31-10-01 · 러더퍼드 산란
 ### A. 목적
 
 1. 이 노트는 같은 알파 입자 빔을 두 원자 모형에 쏘아, 각 모형이 예측하는 산란각 분포를 비교한다.
-2. 핵 모형의 수치 결과를 러더퍼드 공식과 맞춰 본다.
+2. 핵 모형의 수치 결과를 Rutherford 공식과 맞춰 본다.
 
 $$\frac{dN}{d\Omega} \propto \frac{1}{\sin^4(\theta/2)}$$
 
@@ -24,7 +24,7 @@ $$\frac{dN}{d\Omega} \propto \frac{1}{\sin^4(\theta/2)}$$
 
 ### B. 적용 범위
 
-1. 고정된 점전하(핵 모형) 또는 고정된 균일 대전 구(건포도 푸딩 모형)와 알파 입자 하나 사이의 쿨롱 반발만 다룬다.
+1. 고정된 점전하(핵 모형) 또는 고정된 균일 대전 구(건포도 푸딩 모형)와 알파 입자 하나 사이의 Coulomb 반발만 다룬다.
 2. 2차원 평면 안의 궤적을 계산하고, 입사 위치는 원판 위에 고르게 놓아 3차원 빔의 통계를 흉내 낸다(3.B).
 3. 핵의 되튐, 전자의 가림, 금박 안의 다중 산란은 다루지 않는다(4.C).
 
@@ -38,7 +38,7 @@ $$\frac{dN}{d\Omega} \propto \frac{1}{\sin^4(\theta/2)}$$
 
 ### A. 필요한 개념
 
-1. 쿨롱 힘, 충돌 매개변수(impact parameter) $$b$$, 입체각 $$d\Omega = 2\pi\sin\theta\,d\theta$$를 알아야 한다.
+1. Coulomb 힘, 충돌 매개변수(impact parameter) $$b$$, 입체각 $$d\Omega = 2\pi\sin\theta\,d\theta$$를 알아야 한다.
 2. 균일하게 대전된 구 안에서는 전기장이 중심으로부터의 거리에 비례한다는 사실을 쓴다.
 
 ### B. 참조 자료
@@ -108,8 +108,8 @@ $$b = R\sqrt{u}, \qquad u \sim \mathrm{Uniform}(0, 1)$$
 
 $$\ddot{\mathbf r} = k\,\frac{\mathbf r}{r^3}, \qquad k = d\,v_0^2,\quad d = 0.15$$
 
-2. 속도 베를레(velocity Verlet)로 시간 간격 0.005, 전체 시간 24까지 적분한다.
-3. 쿨롱 산란의 해석해로 충돌 매개변수와 산란각을 잇는다.
+2. 속도 Verlet(velocity Verlet)로 시간 간격 0.005, 전체 시간 24까지 적분한다.
+3. Coulomb 산란의 해석해로 충돌 매개변수와 산란각을 잇는다.
 
 $$b = d\cot\frac{\theta}{2}$$
 
