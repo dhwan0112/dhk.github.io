@@ -89,7 +89,7 @@
       en: Electromagnetism
       topics:
         - code: "41-10"
-          name: 자기장의 근원
+          name: 자기장이란
           blurb: "전류 요소를 더해 자기장을 구하는 비오-사바르 법칙과, 원형 전류 고리가 멀리서 자기 쌍극자가 되는 과정."
         - code: "41-20"
           name: 앙페르 법칙
