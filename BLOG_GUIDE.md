@@ -116,6 +116,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 42 | 분광학 |
 | 43 | 반응속도론 |
 | 44 | 결정학 |
+| 51 | 생물학: 세포 (세포 분열) |
 
 ### 문서 구성
 
@@ -230,6 +231,8 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 12-10-01 | Notes: 함수 변환과 역함수 |
 | 12-20-01 | Notes: 조립제법과 Horner 방법 (`synthetic-division-and-horner-method`) |
 | 21-10-01 | Notes: 화성 역행과 회합 주기 |
+| 51-10-01 | Notes: 체세포분열 (`mitosis`) |
+| 51-10-02 | Notes: 감수분열 (`meiosis`) |
 | 31-00-00 ~ 31-08-00 | 가이드 LAMMPS 기초: 개요, 1~8장 |
 | 32-00-00 ~ 32-08-00 | 가이드 Cu 응용: 개요, 1~8장 |
 | 33-01-00 ~ 33-04-00 | 가이드 예제 1~4 |

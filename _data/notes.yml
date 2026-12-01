@@ -87,3 +87,17 @@
         - code: "41-30"
           name: 맥스웰 방정식
           blurb: "두 회전 방정식을 격자에서 번갈아 풀어 전자기파가 나아가고 반사·굴절되는 모습을 확인."
+
+- key: Biology
+  slug: biology
+  name: Biology
+  ko: 생물학
+  lede: "세포 분열처럼 개수와 양을 세는 개념을 모형 세포로 직접 세어 본 생물학 노트."
+  chapters:
+    - code: "51"
+      name: 세포
+      en: Cell Biology
+      topics:
+        - code: "51-10"
+          name: 세포 분열
+          blurb: "체세포분열과 감수분열에서 단계마다 염색체, 염색 분체, DNA 양을 세는 법."
