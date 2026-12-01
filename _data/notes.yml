@@ -67,6 +67,16 @@
         - code: "31-20"
           name: 기체 분자 운동론
           blurb: "같은 속력에서 출발한 기체가 충돌로 맥스웰-볼츠만 분포에 도달하는 과정과 입자 수에 따른 수렴."
+    - code: "44"
+      name: 결정학
+      en: Crystallography
+      topics:
+        - code: "44-10"
+          name: 회절 원리
+          blurb: "원자면에서 반사된 X선의 경로차, 역격자와 에발트 구, 단위 세포 안 원자 배치가 정하는 반사 세기와 소멸 규칙."
+        - code: "44-20"
+          name: 분말 회절
+          blurb: "무작위 방향의 결정이 만드는 Debye–Scherrer 고리와 1차원 패턴, 봉우리 폭으로 구하는 결정 크기."
 
 - key: Physics
   slug: physics

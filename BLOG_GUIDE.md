@@ -238,6 +238,10 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 33-01-00 ~ 33-04-00 | 가이드 예제 1~4 |
 | 35-10-01 | Blog: LAMMPS z 밀도 프로파일 (ASE, pandas) |
 | 35-20-01 | Blog: PPPM vs MSM, Cu–벤젠–에탄올 |
+| 44-10-01 | Notes: 브래그 법칙 (`bragg-law`) |
+| 44-10-02 | Notes: 역격자와 에발트 구 (`reciprocal-lattice-ewald-sphere`) |
+| 44-10-03 | Notes: 구조 인자와 소멸 규칙 (`structure-factor-systematic-absences`) |
+| 44-20-01 | Notes: 분말 X선 회절 (`powder-x-ray-diffraction`) |
 
 ---
 
