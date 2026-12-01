@@ -96,7 +96,7 @@ X선은 원자의 전자에 산란되므로 $$f$$는 전자 수에 비례한다.
 <figure>
 <div class="nv-player" data-nv="structure-factor-phasors" aria-label="Animation: for body-centred cubic, face-centred cubic and NaCl unit cells, the atoms of the cell are sorted by phase for three reflections; phase 0 adds +f and phase π adds −f, the two columns are summed to the structure factor F, and a bar chart of |F|² for the reflections 100 to 220 builds up below"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 1. 왼쪽 위: 단위 세포. 진한 원자가 세포에 속하는 원자다. 오른쪽 위: 원자마다 위상 \(2\pi(hx+ky+lz)\)가 0이면 \(+f\) 칸, π이면 \(-f\) 칸에 놓고, 두 칸을 더한 값이 \(F\)다. 이 세 격자에서는 위상이 0과 π뿐이라 덧셈이 부호 세기가 된다. 아래: 계산한 반사의 \(\lvert F\rvert^2\). ×는 \(F\)가 정확히 0인 반사다. BCC와 FCC는 $$f = 1$$, NaCl은 이온마다 그 반사의 \(\sin\theta/\lambda\)에서 계산한 \(f\)를 쓴다.</figcaption>
+<figcaption>그림 1. 왼쪽 위: 단위 세포. 진한 원자가 세포에 속하는 원자다. 오른쪽 위: 원자마다 위상 \(2\pi(hx+ky+lz)\)가 0이면 \(+f\) 칸, π이면 \(-f\) 칸에 놓고, 두 칸을 더한 값이 \(F\)다. 이 세 격자에서는 위상이 0과 π뿐이라 덧셈이 부호 세기가 된다. 아래: 계산한 반사의 \(\lvert F\rvert^2\). ×는 \(F\)가 정확히 0인 반사다. BCC와 FCC는 \(f = 1\), NaCl은 이온마다 그 반사의 \(\sin\theta/\lambda\)에서 계산한 \(f\)를 쓴다.</figcaption>
 </figure>
 
 1. BCC: 원자가 $$(0,0,0)$$과 $$(\tfrac12,\tfrac12,\tfrac12)$$에 있다.

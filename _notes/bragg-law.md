@@ -75,7 +75,7 @@ $$n\lambda = 2d\sin\theta$$
 <figure>
 <div class="nv-player" data-nv="bragg-path" aria-label="Animation: X-ray waves reflecting from five NaCl (200) planes as the angle increases; the extra path of the second wave is highlighted, an inset shows the two waves and their sum, and the plot below traces the intensity summed over the five planes, peaking at the first, second and third orders"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 1. 위: NaCl (200)면 5장과 두 X선(파랑, 주황). 빨간 굵은 선이 둘째 X선이 더 가는 길 $$2d\sin\theta$$다. 오른쪽 상자: 두 파동과 그 합. 아래: 면 5장의 반사를 더한 세기. 면이 5장뿐이라 봉우리가 넓고, 사이에 작은 봉우리 3개가 있다. 실제 결정은 면이 수천 장 이상이라 봉우리가 훨씬 좁다(NOTE 44-20-01).</figcaption>
+<figcaption>그림 1. 위: NaCl (200)면 5장과 두 X선(파랑, 주황). 빨간 굵은 선이 둘째 X선이 더 가는 길 \(2d\sin\theta\)다. 오른쪽 상자: 두 파동과 그 합. 아래: 면 5장의 반사를 더한 세기. 면이 5장뿐이라 봉우리가 넓고, 사이에 작은 봉우리 3개가 있다. 실제 결정은 면이 수천 장 이상이라 봉우리가 훨씬 좁다(NOTE 44-20-01).</figcaption>
 </figure>
 
 1. 간격이 $$d$$인 평행한 원자면에 X선이 면과 각 $$\theta$$(빗각, glancing angle)를 이루며 들어온다고 둔다. 면에 수직인 선과 이루는 각이 아니다.

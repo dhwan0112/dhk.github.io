@@ -97,6 +97,13 @@
         - code: "41-30"
           name: 맥스웰 방정식
           blurb: "두 회전 방정식을 격자에서 번갈아 풀어 전자기파가 나아가고 반사·굴절되는 모습을 확인."
+    - code: "45"
+      name: 고체물리
+      en: Solid State Physics
+      topics:
+        - code: "45-10"
+          name: 결정 속 전자
+          blurb: "주기 퍼텐셜 속 전자의 파동함수가 칸마다 위상만 바뀌는 이유와, 브릴루앙 영역 경계에서 열리는 띠 간격."
 
 - key: Biology
   slug: biology

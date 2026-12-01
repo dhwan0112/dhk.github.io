@@ -9,6 +9,7 @@
  *
  * Markup: <div class="nv-player" data-nv="scene-name" [data-src="data.json"] aria-label="..."></div>
  * Scenes are functions (node, data) returning { frames, poster, build(svg), draw(frame) }.
+ * A scene may also return height (viewBox height, default 800) to use a shorter canvas.
  * data is the parsed data-src JSON, or null when the scene computes everything itself.
  */
 (function (root) {
@@ -39,6 +40,7 @@
       'dominant-baseline': 'central', fill: 'var(--nv-ink)' };
     if (extra) for (var k in extra) a[k] = extra[k];
     var n = el('text', a, parent);
+    n.style.whiteSpace = 'pre';   // keep the runs of spaces that separate readout fields
     if (content !== undefined) n.textContent = content;
     return n;
   }
@@ -126,7 +128,8 @@
     var self = this;
     this.node = node; this.scene = scene; this.frame = 0; this.playing = false;
     node.classList.add('nv-ready');
-    var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': node.getAttribute('aria-label') || '', class: 'nv-svg' });
+    var h = scene.height || H;
+    var svg = el('svg', { viewBox: '0 0 ' + W + ' ' + h, role: 'img', 'aria-label': node.getAttribute('aria-label') || '', class: 'nv-svg' });
     node.appendChild(svg);
     this.svg = svg;
     var bar = document.createElement('div'); bar.className = 'nv-controls';
@@ -138,7 +141,7 @@
     this.button = b; this.range = rg; this.clock = ck;
     b.addEventListener('click', function () { if (self.playing) self.pause(); else self.play(true); });
     rg.addEventListener('input', function () { self.pause(); self.seek(Number(rg.value)); });
-    el('rect', { x: 0, y: 0, width: W, height: H, fill: 'var(--nv-paper)' }, svg);
+    el('rect', { x: 0, y: 0, width: W, height: h, fill: 'var(--nv-paper)' }, svg);
     scene.build(svg);
     this.total = scene.frames;
     rg.max = String(this.total - 1);

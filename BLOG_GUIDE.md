@@ -116,6 +116,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 42 | 분광학 |
 | 43 | 반응속도론 |
 | 44 | 결정학 |
+| 45 | 고체물리 |
 | 51 | 생물학: 세포 (세포 분열) |
 
 ### 문서 구성
@@ -242,6 +243,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 44-10-02 | Notes: 역격자와 에발트 구 (`reciprocal-lattice-ewald-sphere`) |
 | 44-10-03 | Notes: 구조 인자와 소멸 규칙 (`structure-factor-systematic-absences`) |
 | 44-20-01 | Notes: 분말 X선 회절 (`powder-x-ray-diffraction`) |
+| 45-10-01 | Notes: 블로흐 정리 (`bloch-theorem`) |
 
 ---
 

@@ -87,7 +87,7 @@ $$d_{hkl} = \frac{\mathbf a}{h}\cdot\frac{\mathbf G}{\lvert\mathbf G\rvert} = \f
 <figure>
 <div class="nv-player" data-nv="real-reciprocal" aria-label="Animation: an oblique two-dimensional lattice with plane families (1 0), (0 1), (1 1), (1 −1), (2 1) and (1 2) drawn in turn above, and the matching reciprocal lattice vector G growing from the origin below; G is parallel to the plane normal and its length is 1/d"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 1. 위: 축이 직교하지 않는 2차원 격자($$a = 1$$, $$b = 1.3$$, $$\gamma = 108°$$)의 면 가족. 빨간 화살표는 원점에서 가장 가까운 면까지의 법선(길이 $$d$$)이다. 아래: 같은 격자의 역격자. 빨간 화살표 $$\mathbf G$$가 위 법선과 같은 방향이고 길이가 $$1/d$$다. 축이 직교하지 않아 $$\mathbf a^*$$는 $$\mathbf a$$와 평행하지 않다.</figcaption>
+<figcaption>그림 1. 위: 축이 직교하지 않는 2차원 격자(\(a = 1\), \(b = 1.3\), \(\gamma = 108°\))의 면 가족. 빨간 화살표는 원점에서 가장 가까운 면까지의 법선(길이 \(d\))이다. 아래: 같은 격자의 역격자. 빨간 화살표 \(\mathbf G\)가 위 법선과 같은 방향이고 길이가 \(1/d\)다. 축이 직교하지 않아 \(\mathbf a^*\)는 \(\mathbf a\)와 평행하지 않다.</figcaption>
 </figure>
 
 ### B. 라우에 조건과 에발트 구

@@ -77,7 +77,7 @@ $$\beta = \frac{K\lambda}{L\cos\theta}$$
 <figure>
 <div class="nv-player" data-nv="powder-rings" aria-label="Animation: the number of randomly oriented NaCl crystallites grows from 1 to 20,000; left, a slice of reciprocal space where G vectors spread over circles of radius 1/d that cross the Ewald circle; right, a flat detector where isolated spots merge into Debye–Scherrer rings; below, the weighted spot count per 2θ bin converges to the expected ring totals"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 1. 왼쪽 위: 빔을 지나는 역격자 단면. 결정이 늘수록 각 $$\mathbf G$$가 반지름 $$1/d$$인 원(실제로는 구) 위에 퍼지고, 빨간 점이 그 구와 에발트 구(파랑)의 교선이다. 오른쪽 위: 시료 뒤 평판 검출기. 고리 반지름은 $$D\tan 2\theta$$이고 진한 점일수록 그 반사의 $$\lvert F\rvert^2$$이 크다. 아래: 2θ 0.25° 칸마다 더한 회절점 세기(막대)와 기댓값(빨간 원).</figcaption>
+<figcaption>그림 1. 왼쪽 위: 빔을 지나는 역격자 단면. 결정이 늘수록 각 \(\mathbf G\)가 반지름 \(1/d\)인 원(실제로는 구) 위에 퍼지고, 빨간 점이 그 구와 에발트 구(파랑)의 교선이다. 오른쪽 위: 시료 뒤 평판 검출기. 고리 반지름은 \(D\tan 2\theta\)이고 진한 점일수록 그 반사의 \(\lvert F\rvert^2\)이 크다. 아래: 2θ 0.25° 칸마다 더한 회절점 세기(막대)와 기댓값(빨간 원).</figcaption>
 </figure>
 
 1. 단결정에서는 에발트 구 위에 놓인 역격자점만 반사한다. 회절점은 띄엄띄엄 생긴다(NOTE 44-10-02).
@@ -118,7 +118,7 @@ $$\frac{1}{\sin\theta\,\sin 2\theta} = \frac{1}{2\sin^2\theta\cos\theta}$$
 <figure>
 <div class="nv-player" data-nv="scherrer-width" aria-label="Animation: a column of NaCl (200) planes shrinks from 60 planes to 4; the computed (200) peak broadens, with its full width at half maximum compared with the Scherrer equation using K = 0.886"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 2. 위: NaCl (200)면 $$N$$장으로 된 결정 기둥. 아래: 그 기둥의 (200) 봉우리(파랑)와 $$N = 60$$일 때의 봉우리(회색), 빨간 화살표가 반치폭(FWHM)이다. 숫자는 계산한 반치폭과 $$K = 0.886$$인 Scherrer 식의 값이다.</figcaption>
+<figcaption>그림 2. 위: NaCl (200)면 \(N\)장으로 된 결정 기둥. 아래: 그 기둥의 (200) 봉우리(파랑)와 \(N = 60\)일 때의 봉우리(회색), 빨간 화살표가 반치폭(FWHM)이다. 숫자는 계산한 반치폭과 \(K = 0.886\)인 Scherrer 식의 값이다.</figcaption>
 </figure>
 
 1. 면 $$N$$장의 반사 세기는 NOTE 44-10-01, 3.B.1의 식이다. 면간 위상차는 $$\varphi = 2\pi\cdot 2d\sin\theta/\lambda$$다.
