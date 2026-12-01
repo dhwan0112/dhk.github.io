@@ -6,6 +6,7 @@ date: 2026-11-30
 title: "브래그 법칙"
 tags: [Chemistry, Crystallography, X-ray Diffraction, JavaScript, Simulation]
 description: "평행한 원자면에서 반사된 X선 두 줄기의 경로차가 2d sinθ이고, 이것이 파장의 정수배일 때만 보강 간섭이 일어난다. NaCl (200)면(d = 2.820 Å)에 Cu Kα1을 쬐면 2θ = 31.70°, 66.23°, 110.06°에서 1~3차 반사가 나온다. 밀러 지수로 면을 이름 붙이고 입방정에서 면간 거리를 구한다."
+prerequisites: [miller-indices]
 related: [maxwell-equations-fdtd]
 ---
 
@@ -47,6 +48,7 @@ $$n\lambda = 2d\sin\theta$$
 
 | 참조 | 내용 |
 |---|---|
+| NOTE 44-05-01 | [밀러 지수]({{ '/notes/miller-indices/' | relative_url }}). 면의 지수 $$(hkl)$$의 정의, 방향의 지수, 육방정의 네 지수 |
 | NOTE 41-30-01 | [맥스웰 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 전자기파의 진행과 경계면 반사. X선도 같은 방정식을 따른다 |
 | Cu Kα1 파장 | 1.540593 Å (International Tables for Crystallography Vol. C, Table 4.2.2.1) |
 | NaCl 격자 상수 | $$a = 5.6402$$ Å, 26 °C (Swanson & Fuyat 1953, NBS Circular 539 Vol. II, p. 41) |

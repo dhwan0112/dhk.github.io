@@ -6,7 +6,7 @@ date: 2026-11-30
 title: "역격자와 에발트 구"
 tags: [Chemistry, Crystallography, X-ray Diffraction, Single Crystal, JavaScript, Simulation]
 description: "원자면 가족 (hkl) 하나를 역격자 벡터 G 하나로 바꾸면, 방향은 면의 법선이고 길이는 1/d다. 회절 조건은 k − k₀ = G가 되고, 반지름 1/λ인 에발트 구 위에 역격자점이 놓일 때 반사가 나온다. 단결정을 180° 돌리는 2차원 모형에서 한계 구 안의 점 120개가 모두 한 번씩 구를 지나며 반사 120개를 남긴다."
-prerequisites: [bragg-law]
+prerequisites: [miller-indices, bragg-law]
 ---
 
 NOTE 44-10-02 · 역격자와 에발트 구
