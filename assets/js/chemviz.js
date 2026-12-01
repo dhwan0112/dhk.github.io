@@ -921,65 +921,50 @@
     };
   }
 
+  /* Four snapshot histograms side by side: a static figure, so no controls. */
   function convergenceScene(data) {
-    var stages = data.stages.map(function (s) {
-      var raw = decodeUint16(s.speeds);
-      var speeds = new Float64Array(raw.length);
-      for (var i = 0; i < raw.length; i++) speeds[i] = raw[i] / 65535 * data.speedScale;
-      return { count: s.count, box: s.box, temperature: s.temperature, running: s.runningDeviation, positions: decodeUint16(s.positions), raw: raw, speeds: speeds };
-    });
     var edges = linspace(0, data.speedMax, data.binCount + 1);
     var centres = [];
     for (var j = 0; j < data.binCount; j++) centres.push(0.5 * (edges[j] + edges[j + 1]));
-    var fine = linspace(0, data.speedMax, 300);
-    var F = data.framesPerStage;
-    var total = stages.length * F;
-    var HOLD = Math.round(2.5 * FPS);
-    var ui = {};
+    var fine = linspace(0, data.speedMax, 200);
+    var HEIGHT = 486;
+    var ymax = 0;
+    data.stages.forEach(function (s) { s.snapshot.forEach(function (v) { ymax = Math.max(ymax, v); }); });
+    ymax = Math.max(0.8, Math.ceil(ymax * 5) / 5);
+    var yticks = [];
+    for (var t = 0; t <= ymax + 1e-9; t += 0.4) yticks.push(Math.round(t * 10) / 10);
+    var PANELS = [
+      { x: 84, y: 40, w: 222, h: 150 }, { x: 352, y: 40, w: 222, h: 150 },
+      { x: 84, y: 262, w: 222, h: 150 }, { x: 352, y: 262, w: 222, h: 150 }
+    ];
 
     function build(svg) {
-      el('rect', { x: 0, y: 0, width: W, height: H, fill: 'var(--cv-paper)' }, svg);
-      ui.disks = diskLayer(svg, 25);
-      frameRect(svg, BOX, 1.4);
-      text(svg, figX(0.12), figY(0.968), 13, 'start', 'central', '(a)');
-      ui.count = text(svg, figX(0.2), figY(0.968), 12, 'start', 'central', '');
-      ui.speedKey = text(svg, figX(0.88), figY(0.968), 11, 'end', 'central', '');
-      ui.boxNote = text(svg, figX(0.88), figY(0.366), 10, 'end', 'central', '');
-      text(svg, figX(0.14), figY(0.336), 13, 'start', 'central', '(b) P(v)');
-      text(svg, figX(0.86), figY(0.336), 10, 'end', 'central', 'dashed: Maxwell–Boltzmann, solid: one snapshot');
-      formulaFooter(svg);
-      ui.axis = linearAxis(svg, PLOT, 0, data.speedMax, 0, 1, [0, 1, 2, 3, 4, 5], [0, 0.2, 0.4, 0.6, 0.8, 1.0], 'v / (ε/m)½', 'P(v)', function (t) { return t.toFixed(1); });
-      var clip = clipFor(svg, PLOT, nextId('cvplot'));
-      var g = el('g', { 'clip-path': clip }, svg);
-      ui.theory = el('path', { fill: 'none', stroke: 'var(--cv-ink)', 'stroke-width': 1.0 * PT, 'stroke-dasharray': '7 4.2' }, g);
-      ui.measured = el('path', { fill: 'none', stroke: 'var(--cv-ink)', 'stroke-width': 1.8 * PT }, g);
-      ui.stage = text(svg, PLOT.x + 0.97 * PLOT.w, PLOT.y + 0.1 * PLOT.h, 13, 'end', 'hanging', '');
-      ui.deviation = text(svg, PLOT.x + 0.97 * PLOT.w, PLOT.y + 0.3 * PLOT.h, 11, 'end', 'hanging', '');
-    }
-
-    function draw(frame) {
-      frame = Math.min(frame, total - 1);
-      var stage = stages[Math.floor(frame / F)];
-      var local = frame % F;
-      var n = stage.count;
-      ui.disks.draw(stage.positions, stage.raw, local * n, n, stage.box, data.shadeSpeed, data.speedScale, n <= 400 ? 0.7 : 0.3);
-      var h = histogramDensity(stage.speeds, local * n, n, edges);
-      ui.measured.setAttribute('d', stepsMid(centres, h, ui.axis.sx, ui.axis.sy));
-      ui.theory.setAttribute('d', 'M' + fine.map(function (v) {
-        return ui.axis.sx(v).toFixed(1) + ' ' + ui.axis.sy(mbTheory(v, stage.temperature)).toFixed(1);
-      }).join('L'));
-      ui.speedKey.textContent = speedKey();
-      ui.count.textContent = 'N = ' + n;
-      ui.boxNote.textContent = 'periodic box, ρσ² = ' + data.density.toFixed(2) + ', kʙT/ε = ' + stage.temperature.toFixed(2);
-      ui.stage.textContent = 'N = ' + n;
-      ui.deviation.textContent = 'rms deviation = ' + stage.running[local].toFixed(3);
+      svg.setAttribute('viewBox', '0 0 ' + W + ' ' + HEIGHT);
+      el('rect', { x: 0, y: 0, width: W, height: HEIGHT, fill: 'var(--cv-paper)' }, svg);
+      data.stages.forEach(function (stage, i) {
+        var r = PANELS[i];
+        var left = i % 2 === 0, bottom = i >= 2;
+        var ax = linearAxis(svg, r, 0, data.speedMax, 0, ymax, [0, 1, 2, 3, 4, 5], yticks,
+          bottom ? 'v / (ε/m)½' : '', left ? 'P(v)' : '', function (v) { return v.toFixed(1); });
+        var g = el('g', { 'clip-path': clipFor(svg, r, nextId('cvconv')) }, svg);
+        el('path', {
+          d: 'M' + fine.map(function (v) { return ax.sx(v).toFixed(1) + ' ' + ax.sy(mbTheory(v, stage.temperature)).toFixed(1); }).join('L'),
+          fill: 'none', stroke: 'var(--cv-ink)', 'stroke-width': 1.0 * PT, 'stroke-dasharray': '7 4.2'
+        }, g);
+        el('path', { d: stepsMid(centres, stage.snapshot, ax.sx, ax.sy), fill: 'none', stroke: 'var(--cv-ink)', 'stroke-width': 1.6 * PT }, g);
+        text(svg, r.x + r.w - 8, r.y + 14, 12, 'end', 'central', 'N = ' + stage.count, { 'font-weight': 600 });
+        text(svg, r.x + r.w - 8, r.y + 34, 10, 'end', 'central', 'rms ' + stage.deviation.toFixed(3));
+      });
+      text(svg, W / 2, HEIGHT - 14, 10, 'middle', 'central', 'solid: one snapshot;  dashed: Maxwell–Boltzmann;  rms: deviation averaged over ' + data.snapshots + ' snapshots');
     }
 
     return {
+      static: true,
+      height: HEIGHT,
       build: build,
-      draw: draw,
-      totalFrames: function () { return total + HOLD; },
-      posterFrame: function () { return total - 1; }
+      draw: function () {},
+      totalFrames: function () { return 1; },
+      posterFrame: function () { return 0; }
     };
   }
 
@@ -1009,6 +994,12 @@
         return Promise.resolve(scene.prepare ? scene.prepare(false) : null).then(function () {
           player.scene = scene;
           player.ready();
+          if (scene.static) {
+            player.userPaused = true;
+            root.classList.add('cv-static');
+            player.root.querySelector('.cv-controls').style.display = 'none';
+            return;
+          }
           if (visible && !reduced && !player.userPaused) player.play(false);
         });
       })

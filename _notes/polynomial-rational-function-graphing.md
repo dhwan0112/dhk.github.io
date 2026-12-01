@@ -172,9 +172,9 @@ $$\frac{2}{(x-3)^2}$$ 처럼 지수가 짝수면 분모가 양쪽에서 모두 �
 </div>
 
 <figure>
-<div class="nv-player" data-nv="rational-five-steps" aria-label="Animation: five-step sketch of a rational function: horizontal asymptote y equals 1, zeros at minus 1 and 2, hole at 3 and one third, vertical asymptotes at minus 3 and 1, intercept two thirds, signs, then the curve, with a sign chart"></div>
+<div class="nv-player" data-nv="rational-five-steps" aria-label="Animation: five-step sketch of a rational function: horizontal asymptote y equals 1, zeros at minus 1 and 2, hole at 3 and one third, vertical asymptotes at minus 3 and 1, intercept two thirds, signs, then the curve"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>다섯 가지 특성을 차례로 구해 좌표평면에 하나씩 올린 다음, 마지막에 곡선을 잇는다. 빈 원이 구멍 (3, 1/3), 점선이 점근선이다. 곡선은 수평 점근선 y = 1 을 x = 1/3 에서 한 번 가로지른다. 아래는 인수별 부호표다.</figcaption>
+<figcaption>다섯 가지 특성을 차례로 구해 좌표평면에 하나씩 올린 다음, 마지막에 곡선을 잇는다. 빈 원이 구멍 (3, 1/3), 점선이 점근선이다. 곡선은 수평 점근선 y = 1 을 x = 1/3 에서 한 번 가로지른다. 인수별 부호표는 G의 그림에서 따로 다룬다.</figcaption>
 </figure>
 
 ### G. 다항함수에서 부호표로 관통과 접함 검산

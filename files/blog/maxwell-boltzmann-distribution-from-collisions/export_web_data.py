@@ -1,8 +1,9 @@
-"""Export the Maxwell-Boltzmann runs as small JSON files for the in-browser SVG players.
+"""Export the Maxwell-Boltzmann runs as small JSON files for the in-browser SVG figures.
 
 Physics, seeds and parameters come from maxwell_boltzmann.py and mb_convergence.py
-in the same folder. Positions and speeds are stored as 16-bit integers
-(positions as a fraction of the box, speeds as a fraction of SPEED_SCALE).
+in the same folder. For the 196-particle run, positions and speeds are stored as
+16-bit integers (positions as a fraction of the box, speeds as a fraction of
+SPEED_SCALE). For the particle-count comparison only the histograms are stored.
 
     python export_web_data.py --out data
 """
@@ -61,6 +62,10 @@ def export_maxwell_boltzmann(out):
 
 
 def export_convergence(out):
+    """One snapshot histogram per particle count, plus the rms deviation averaged over all snapshots.
+
+    The page draws these as four small static plots; positions are not needed.
+    """
     rng = np.random.default_rng(23)
     stages = [conv.run_stage(side_count, rng) for side_count in conv.SIDE_COUNTS]
     edges = np.linspace(0.0, conv.SPEED_MAX, conv.BIN_COUNT + 1)
@@ -71,30 +76,23 @@ def export_convergence(out):
         theory = mb.maxwell_boltzmann_2d(centres, stage["temperature"])
         histograms = [np.histogram(s, bins=edges, density=True)[0] for _, s in stage["snapshots"]]
         deviations = [float(np.sqrt(np.mean((h[compared] - theory[compared]) ** 2))) for h in histograms]
-        running = np.cumsum(deviations) / (np.arange(len(deviations)) + 1)
-        positions = np.stack([p for p, _ in stage["snapshots"]]) / stage["box"] * 65535.0
-        speeds = np.stack([s for _, s in stage["snapshots"]]) / SPEED_SCALE * 65535.0
         exported.append(
             dict(
                 count=stage["count"],
-                box=stage["box"],
-                temperature=stage["temperature"],
-                runningDeviation=rounded(running, 4),
-                positions=pack_uint16(positions),
-                speeds=pack_uint16(speeds),
+                temperature=round(float(stage["temperature"]), 4),
+                deviation=round(float(np.mean(deviations)), 4),
+                snapshot=rounded(histograms[-1], 4),
             )
         )
     payload = dict(
         density=conv.DENSITY,
-        framesPerStage=conv.FRAMES_PER_STAGE,
         speedMax=conv.SPEED_MAX,
         binCount=conv.BIN_COUNT,
-        shadeSpeed=conv.SHADE_SPEED,
-        speedScale=SPEED_SCALE,
+        snapshots=conv.FRAMES_PER_STAGE,
         stages=exported,
     )
     (out / "mb_convergence.json").write_text(json.dumps(payload, separators=(",", ":")))
-    return [(s["count"], s["temperature"], s["runningDeviation"][-1]) for s in exported]
+    return [(s["count"], s["temperature"], s["deviation"]) for s in exported]
 
 
 def main():

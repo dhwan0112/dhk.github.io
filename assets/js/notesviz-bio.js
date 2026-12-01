@@ -249,6 +249,17 @@
 
   /* ---------- division player ---------- */
 
+  var CLIP_ID = 0;
+  // region of cell j in a layout: halfway to every other cell centre that shares its row or column
+  function cellRegion(list, j) {
+    var c = list[j], r = { x0: 0, x1: W, y0: 0, y1: H };
+    list.forEach(function (o) {
+      if (o.x === c.x && o.y !== c.y) { if (o.y < c.y) r.y0 = Math.max(r.y0, (o.y + c.y) / 2); else r.y1 = Math.min(r.y1, (o.y + c.y) / 2); }
+      if (o.y === c.y && o.x !== c.x) { if (o.x < c.x) r.x0 = Math.max(r.x0, (o.x + c.x) / 2); else r.x1 = Math.min(r.x1, (o.x + c.x) / 2); }
+    });
+    return r;
+  }
+
   function division(keys, opt) {
     var N = keys.length, t = 0;
     keys.forEach(function (k) { k.t0 = t; k.t1 = t + k.trans; t = k.t1 + k.hold; k.end = t; });
@@ -274,9 +285,17 @@
     function build(svg) {
       ui.title = txt(svg, W / 2, 22, 16, 'middle', '', { 'font-weight': 600 });
       var gc = el('g', null, svg);
-      ui.cellFill = [0, 1, 2, 3].map(function () { return el('ellipse', { fill: 'var(--nv-ink)', 'fill-opacity': 0.018 }, gc); });
-      ui.cellLine = [3, 2, 1, 0].map(function () { return el('ellipse', { fill: 'none', stroke: 'var(--nv-ink)' }, gc); }).reverse();
-      ui.nuc = [0, 1, 2, 3].map(function () { return el('ellipse', { fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 1.2, 'stroke-dasharray': '5 4' }, gc); });
+      // each cell is clipped to its own side of the cleavage line, so dividing cells pinch apart instead of overlapping
+      var defs = svg.querySelector('defs') || el('defs', null, svg);
+      ui.cellClip = [0, 1, 2, 3].map(function (j) {
+        var id = 'nvbio-cell-' + (++CLIP_ID);
+        var cp = el('clipPath', { id: id }, defs);
+        return { rect: el('rect', { x: 0, y: 0, width: W, height: H }, cp), url: 'url(#' + id + ')' };
+      });
+      var gcell = ui.cellClip.map(function (c) { return el('g', { 'clip-path': c.url }, gc); });
+      ui.cellFill = [0, 1, 2, 3].map(function (j) { return el('ellipse', { fill: 'var(--nv-ink)', 'fill-opacity': 0.018 }, gcell[j]); });
+      ui.cellLine = [0, 1, 2, 3].map(function (j) { return el('ellipse', { fill: 'none', stroke: 'var(--nv-ink)' }, gcell[j]); });
+      ui.nuc = [0, 1, 2, 3].map(function (j) { return el('ellipse', { fill: 'none', stroke: 'var(--nv-ink)', 'stroke-width': 1.2, 'stroke-dasharray': '5 4' }, gcell[j]); });
       ui.fib = IDS.map(function () { return el('line', { stroke: 'var(--nv-ink)', 'stroke-width': 0.9 }, gc); });
       ui.pole = [0, 1, 2, 3].map(function () { return el('circle', { r: 4.5, fill: 'var(--nv-ink)' }, gc); });
       var gch = el('g', null, svg);
@@ -357,11 +376,15 @@
       var i = stageAt(f), k = keys[i], prev = keys[Math.max(0, i - 1)];
       var s = k.trans ? smooth((f - k.t0) / k.trans) : 1, inHold = f >= k.t1;
       var g = lerpKey(prev, k, s);
-      ui.title.textContent = k.name;
+      var late = inHold || s >= 0.5;   // title and counts switch halfway through a transition
+      ui.title.textContent = late ? k.name : prev.name;
       // cells, nuclei, spindle
       [0, 1, 2, 3].forEach(function (j) {
         var a = prev.cells[j], b = k.cells[j];
         var c = { x: lerp(a.x, b.x, s), y: lerp(a.y, b.y, s), rx: lerp(a.rx, b.rx, s), ry: lerp(a.ry, b.ry, s) };
+        var reg = cellRegion(k.cells, j);
+        ui.cellClip[j].rect.setAttribute('x', reg.x0); ui.cellClip[j].rect.setAttribute('y', reg.y0);
+        ui.cellClip[j].rect.setAttribute('width', reg.x1 - reg.x0); ui.cellClip[j].rect.setAttribute('height', reg.y1 - reg.y0);
         [ui.cellFill[j], ui.cellLine[j]].forEach(function (n) { n.setAttribute('cx', c.x); n.setAttribute('cy', c.y); n.setAttribute('rx', c.rx); n.setAttribute('ry', c.ry); });
         var hl = j === k.counted && k.cells.length && f >= k.t1;
         ui.cellLine[j].setAttribute('stroke-width', hl ? 2.6 : 1.3);
@@ -409,7 +432,7 @@
         b.setAttribute('transform', 'translate(' + (x / u.length).toFixed(1) + ' ' + (y / u.length).toFixed(1) + ')');
       });
       // panel values
-      var c = inHold ? k.counts : prev.counts, cht = c[1], dna = c[2];
+      var c = late ? k.counts : prev.counts, cht = c[1], dna = c[2];
       if (k.ramp && !inHold) { cht = null; dna = lerp(prev.counts[2], k.counts[2], s); }
       ui.val[0].textContent = String(c[0]);
       ui.val[1].textContent = cht === null ? '4→8' : String(cht);

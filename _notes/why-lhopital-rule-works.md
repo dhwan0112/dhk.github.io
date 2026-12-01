@@ -240,9 +240,9 @@ $$0\cdot\infty$$ 꼴에서는 어느 쪽을 분모로 내리는지에 따라 계
 5. 판정: 두 기울기 모두 $$x \to 0$$ 에서 0으로 간다. 3.E 의 해석과 일치한다.
 
 <figure>
-<div class="nv-player" data-nv="secant-tangent" aria-label="Animation: curve (x^2, x^3): the secant from the origin with slope x and the parallel tangent at c equal to 2x over 3, while the view zooms in as x goes from 1 to 0.02"></div>
+<div class="nv-player" data-nv="secant-tangent" aria-label="Animation: curve (x^2, x^3): the secant from the origin with slope x and the parallel tangent at c equal to 2x over 3, as x goes from 1 to 0.04 in three steps inside a fixed view, the view zooming once between steps"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>곡선 (x², x³) 위의 점이 원점으로 갈 때 할선 기울기 x 와, 그와 평행한 접선의 접점 c = 2x/3 이 함께 0 으로 간다. 화면은 x² 비율로 확대된다. 점선은 같은 점 x 에서의 접선(기울기 3x/2)으로, c 가 x 와 다른 점임을 보여 준다.</figcaption>
+<figcaption>곡선 (x², x³) 위의 점이 원점으로 갈 때 할선 기울기 x 와, 그와 평행한 접선의 접점 c = 2x/3 이 함께 0 으로 간다. x 는 1, 0.35, 0.12, 0.04 세 단계로 줄고, 단계 안에서는 화면이 고정되어 점이 원점 쪽으로 움직이는 것이 보인다. 단계 사이에 화면을 한 번씩 확대한다. 점선은 같은 점 x 에서의 접선(기울기 3x/2)으로, c 가 x 와 다른 점임을 보여 준다.</figcaption>
 </figure>
 
 ### B. 부정형이 아닌 경우

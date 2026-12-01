@@ -54,7 +54,7 @@ $$P(v) = \frac{mv}{k_\mathrm{B}T}\exp\!\left(-\frac{mv^2}{2k_\mathrm{B}T}\right)
 |---|---|
 | Python, numpy ≥ 1.26, matplotlib ≥ 3.8 | 원본 시뮬레이션과 웹용 데이터 추출 |
 | ffmpeg (PATH에 필요) | 원본 스크립트로 영상 파일을 만들 때만 필요 |
-| 브라우저 JavaScript | 이 페이지의 애니메이션. 저장된 위치와 속력으로 SVG를 그리고 분포를 계산한다 |
+| 브라우저 JavaScript | 이 페이지의 그림. 저장된 위치와 속력(입자 수 비교는 히스토그램)으로 SVG를 그린다 |
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
@@ -67,8 +67,8 @@ $$P(v) = \frac{mv}{k_\mathrm{B}T}\exp\!\left(-\frac{mv^2}{2k_\mathrm{B}T}\right)
 |---|---|
 | [`maxwell_boltzmann.py`]({{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/maxwell_boltzmann.py' | relative_url }}) | 196개 입자의 분포 형성과 가열. 평균 속력과 에너지 보존을 출력한다. |
 | [`mb_convergence.py`]({{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/mb_convergence.py' | relative_url }}) | 입자 수 25, 100, 400, 1600의 수렴 비교. 같은 폴더의 `maxwell_boltzmann.py`를 import한다. |
-| [`export_web_data.py`]({{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/export_web_data.py' | relative_url }}) | 위 두 스크립트의 같은 시드와 매개변수로 웹 애니메이션용 데이터를 만든다. |
-| [`maxwell_boltzmann.json`]({{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/data/maxwell_boltzmann.json' | relative_url }}), [`mb_convergence.json`]({{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/data/mb_convergence.json' | relative_url }}) | 프레임별 위치와 속력(16비트 정수로 저장, 약 0.4 MB와 0.9 MB). |
+| [`export_web_data.py`]({{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/export_web_data.py' | relative_url }}) | 위 두 스크립트의 같은 시드와 매개변수로 웹 그림용 데이터를 만든다. |
+| [`maxwell_boltzmann.json`]({{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/data/maxwell_boltzmann.json' | relative_url }}), [`mb_convergence.json`]({{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/data/mb_convergence.json' | relative_url }}) | 앞의 것은 프레임별 위치와 속력(16비트 정수로 저장, 약 0.4 MB), 뒤의 것은 입자 수별 히스토그램 하나와 rms 편차(약 1 KB). |
 
 ## 3. 절차
 
@@ -119,9 +119,9 @@ $$\langle v\rangle = \frac{m}{k_\mathrm{B}T}\int_0^\infty v^2 e^{-av^2}\,dv = \f
 3. 각 프레임 하나의 속력 히스토그램과 이론 곡선의 rms 편차를 $$v < 4$$ 구간에서 구하고, 프레임에 걸쳐 평균한다.
 
 <figure>
-<div class="cv-player" data-cv="mb-convergence" data-src="{{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/data/mb_convergence.json' | relative_url }}" aria-label="Animation: the same gas with 25, 100, 400 and 1600 particles; the single-snapshot speed histogram fluctuates less around the Maxwell-Boltzmann curve as the particle count grows"></div>
-<noscript><p>이 애니메이션은 JavaScript가 필요합니다. 원본은 2.D 의 스크립트로 만들 수 있습니다.</p></noscript>
-<figcaption>입자 수 25 → 100 → 400 → 1600. 아래 그래프의 실선은 평균하지 않은 한 순간의 분포다. 입자가 많을수록 점선 곡선 주위의 흔들림이 작아진다.</figcaption>
+<div class="cv-player" data-cv="mb-convergence" data-src="{{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/data/mb_convergence.json' | relative_url }}" aria-label="Four speed histograms of the same gas with 25, 100, 400 and 1600 particles, each a single snapshot drawn over the Maxwell-Boltzmann curve; the histogram fluctuates less around the curve as the particle count grows"></div>
+<noscript><p>이 그림은 JavaScript가 필요합니다. 원본은 2.D 의 스크립트로 만들 수 있습니다.</p></noscript>
+<figcaption>입자 수 25, 100, 400, 1600에서 한 순간의 속력 분포(실선)와 그 온도의 2차원 맥스웰-볼츠만 곡선(점선). 입자가 많을수록 곡선 주위의 흔들림이 작아진다. rms는 55개 순간의 편차를 평균한 값이다(4.D).</figcaption>
 </figure>
 
 ## 4. 시험 및 검사

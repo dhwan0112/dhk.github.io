@@ -1685,3 +1685,7 @@ math {
     padding: 0 0.3rem;
     white-space: nowrap;
 }
+
+.cv-player.cv-static {
+    max-width: 560px;
+}

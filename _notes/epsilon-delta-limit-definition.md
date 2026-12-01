@@ -167,9 +167,9 @@ $$
    4. 둘을 곱하면 $$\lvert x^2 - 9 \rvert < \varepsilon$$ 이다.
 
 <figure>
-<div class="nv-player" data-nv="eps-delta-game" aria-label="Animation: x squared near 3 with an epsilon band and a delta strip; epsilon shrinks from 6 to 0.05 while the view zooms in, and a log plot compares the worst error 6 delta plus delta squared with epsilon"></div>
+<div class="nv-player" data-nv="eps-delta-game" aria-label="Animation: x squared near 3 with an epsilon band and a delta strip; epsilon shrinks in three steps, 6, 1, 0.17, 0.05, inside a fixed view, the view zooming once between steps, and a log plot compares the worst error 6 delta plus delta squared with epsilon"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>lim x→3 x² = 9 에서 ε 이 6 에서 0.05 로 줄어드는 동안 δ = min(1, ε/7) 로 답한다. 화면도 ε 에 맞춰 확대된다. δ 구간 안의 최대 오차는 x = 3 + δ 에서의 6δ + δ² 이고, 아래 그래프처럼 언제나 ε 보다 작다. ε 이 작아지면 둘의 비는 6/7 로 간다.</figcaption>
+<figcaption>lim x→3 x² = 9 에서 ε 이 6 에서 0.05 로 줄어드는 동안 δ = min(1, ε/7) 로 답한다. ε 은 6, 1, 0.17, 0.05 세 단계로 줄고, 한 단계가 끝날 때마다 화면을 한 번 확대한다. 단계 안에서는 화면이 고정되어 띠가 좁아지는 것이 그대로 보인다. δ 구간 안의 최대 오차는 x = 3 + δ 에서의 6δ + δ² 이고, 아래 그래프처럼 언제나 ε 보다 작다. ε 이 작아지면 둘의 비는 6/7 로 간다.</figcaption>
 </figure>
 
 <div class="amm-note" markdown="1">

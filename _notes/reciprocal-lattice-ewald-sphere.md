@@ -108,9 +108,9 @@ $$\frac{2\sin\theta}{\lambda} = \frac{1}{d_{hkl}} \quad\Longleftrightarrow\quad 
 ### C. 회전법과 한계 구
 
 <figure>
-<div class="nv-player" data-nv="ewald-rotation" aria-label="Animation: a square two-dimensional reciprocal lattice rotates about the origin through 180 degrees; whenever a point crosses the Ewald circle it turns red and a diffracted ray is drawn from the circle centre through it; the plot below records each reflection at its rotation angle and scattering angle"></div>
+<div class="nv-player" data-nv="ewald-rotation" aria-label="Animation: a square two-dimensional reciprocal lattice rotates about the origin through 180 degrees; whenever a point crosses the Ewald circle it turns red and a diffracted ray is drawn from the circle centre through it, and a counter records the reflections"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 2. 위: 원점 O를 중심으로 도는 정사각 역격자($$1/\lambda = 3.15\,a^*$$)와 고정된 에발트 원(파랑), 반지름 $$2/\lambda$$인 한계 원(점선). 점이 에발트 원을 지나는 순간 빨갛게 바뀌고, C에서 그 점을 지나는 빨간 선이 회절 X선이다. 아래: 각 반사를 기록한 회전각 ω와 산란각 2θ(위쪽이 +).</figcaption>
+<figcaption>그림 2. 원점 O를 중심으로 도는 정사각 역격자(\(1/\lambda = 3.15\,a^*\))와 고정된 에발트 원(파랑), 반지름 \(2/\lambda\)인 한계 원(점선). 점이 에발트 원을 지나는 순간 빨갛게 바뀌고, C에서 그 점을 지나는 빨간 선이 회절 X선이다. 아래 줄은 회전각 ω와 지금까지 기록된 반사 수다. 한계 원 밖의 점은 그리지 않았다.</figcaption>
 </figure>
 
 1. 결정이 정지해 있으면 에발트 구 위에 우연히 놓인 점만 반사한다. 대개 거의 없다.

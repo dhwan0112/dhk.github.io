@@ -208,14 +208,15 @@
      ===================================================================== */
 
   scenes['miller-planes'] = function () {
-    var LIST = [[1, 0], [0, 1], [1, 1], [2, 1], [1, 2], [3, 1], [2, 0]];
-    var STEP = 3.2 * FPS, END = STEP * LIST.length + FPS;
+    var LIST = [[1, 0], [1, 1], [2, 1], [2, 0]];
+    var STEP = 3.6 * FPS, END = STEP * LIST.length + FPS, HEIGHT = 640;
     var CELL = 60, NC = 7;
     var OX = BOX.x + 18, OY = BOX.y + BOX.h - 18;
     var ui = {};
     function sx(u) { return OX + u * CELL; }
     function sy(v) { return OY - v * CELL; }
     function build(svg) {
+      svg.setAttribute('viewBox', '0 0 ' + W + ' ' + HEIGHT);
       var clip = clipFor(svg, { x: OX - 14, y: OY - NC * CELL - 14, w: NC * CELL + 28, h: NC * CELL + 28 });
       ui.planes = el('g', { 'clip-path': clip }, svg);
       for (var i = 0; i <= NC; i++) for (var j = 0; j <= NC; j++)
@@ -235,14 +236,6 @@
       ui.r2 = txt(svg, 40, 556, 14, 'start', '');
       ui.r3 = txt(svg, 40, 582, 14, 'start', '');
       ui.r4 = txt(svg, 40, 608, 13, 'start', '', { 'fill-opacity': 0.8 });
-      // running table of what has been shown
-      txt(svg, 40, 650, 12, 'start', 'cubic, a = 5.6402 Å (NaCl), Cu Kα1', { 'fill-opacity': 0.7 });
-      ui.rows = LIST.map(function (hk, i) {
-        var x = 40 + (i % 4) * 135, y = 680 + Math.floor(i / 4) * 26;
-        var d = A_NACL / Math.sqrt(hk[0] * hk[0] + hk[1] * hk[1]);
-        return txt(svg, x, y, 12, 'start', '(' + hk[0] + ' ' + hk[1] + ' 0)  d = ' + num(d, 3) + ' Å');
-      });
-      ui.caption = txt(svg, 40, 760, 12, 'start', '', { 'fill-opacity': 0.8 });
     }
     function draw(f) {
       var i = clamp(Math.floor(f / STEP), 0, LIST.length - 1), part = (f - i * STEP) / STEP;
@@ -272,13 +265,11 @@
       ui.title.textContent = '(' + h + ' ' + k + ' 0) planes, viewed along c';
       ui.r1.textContent = 'intercepts:  ' + (h ? (h === 1 ? 'a' : 'a/' + h) : '∞ (parallel to a)') + ',  ' + (k ? (k === 1 ? 'b' : 'b/' + k) : '∞ (parallel to b)') + ',  ∞ along c';
       ui.r2.textContent = 'reciprocals of the intercepts → (h k l) = (' + h + ' ' + k + ' 0)';
-      ui.r3.textContent = 'd = a / √(h² + k² + l²) = a / √' + q + ' = ' + num(d, 3) + ' Å   →   2θ = ' + num(tt, 2) + '°';
-      ui.r4.textContent = (h === 2 && k === 0) ? 'dashed: (2 0 0) planes halfway between atoms of this primitive lattice; in NaCl they hold atoms' :
+      ui.r3.textContent = 'd = a / √(h² + k² + l²) = a / √' + q + ' = ' + num(d, 3) + ' Å   (NaCl, a = 5.6402 Å)';
+      ui.r4.textContent = (h === 2 && k === 0) ? 'parallel to (1 0 0) at half the spacing; dashed planes hold no atoms here' :
         'the arrow is the plane normal: it points along (h, k) and its length is d';
-      ui.rows.forEach(function (r, j) { r.style.fill = j === i ? WARM : INK; r.style.fillOpacity = j <= i ? 1 : 0.3; r.style.fontWeight = j === i ? 600 : 400; });
-      ui.caption.textContent = '(2 0 0) planes: parallel to (1 0 0), spaced d/2 → second order of (1 0 0)';
     }
-    return { frames: END, poster: STEP * 3 + STEP - 1, build: build, draw: draw };
+    return { frames: END, poster: STEP * 2 - 1, height: HEIGHT, build: build, draw: draw };
   };
 
   /* =====================================================================
@@ -364,10 +355,10 @@
     var R = 100;                 // 1/lambda in px
     var AS = R / 3.15;           // a* in px (square reciprocal lattice)
     var O = [330, 262], C = [O[0] - R, O[1]];
-    var W0 = 0, W1 = 180, SWEEP = 18 * FPS, END = SWEEP + 3 * FPS;
+    var W0 = 0, W1 = 180, SWEEP = 18 * FPS, END = SWEEP + 3 * FPS, HEIGHT = 560;
     var NMAX = 7;
     var pts = [];
-    for (var h = -NMAX; h <= NMAX; h++) for (var k = -NMAX; k <= NMAX; k++) if (h || k) pts.push({ h: h, k: k, r: Math.sqrt(h * h + k * k) * AS });
+    for (var h = -NMAX; h <= NMAX; h++) for (var k = -NMAX; k <= NMAX; k++) if ((h || k) && Math.sqrt(h * h + k * k) * AS <= 2 * R) pts.push({ h: h, k: k, r: Math.sqrt(h * h + k * k) * AS });
     // events: omega at which a point crosses the sphere, found on a fine grid then refined by bisection
     function rot(p, w) { var c = Math.cos(w * DEG), s = Math.sin(w * DEG); return [p.h * AS * c - p.k * AS * s, p.h * AS * s + p.k * AS * c]; }
     function dist(p, w) { var g = rot(p, w); return Math.hypot(g[0] + R, g[1]) - R; }
@@ -391,6 +382,7 @@
     var ui = {};
     function wAt(f) { return lerp(W0, W1, clamp(f / SWEEP, 0, 1)); }
     function build(svg) {
+      svg.setAttribute('viewBox', '0 0 ' + W + ' ' + HEIGHT);
       var clip = clipFor(svg, { x: 30, y: 40, w: 540, h: 440 });
       txt(svg, 40, 24, 14, 'start', 'Ewald construction, crystal rotating about the origin O', halo({ 'font-weight': 600 }));
       el('circle', { cx: O[0], cy: O[1], r: 2 * R, fill: 'none', stroke: INK, 'stroke-width': 1, 'stroke-dasharray': '6 5', 'stroke-opacity': 0.6 }, svg);
@@ -410,11 +402,6 @@
       ui.flash = el('g', null, svg);
       ui.r1 = txt(svg, 40, 500, 14, 'start', '');
       ui.r2 = txt(svg, 40, 524, 13, 'start', '');
-      var ax = axes(svg, PLOT, { x0: W0, x1: W1, y0: -180, y1: 180, xticks: [0, 30, 60, 90, 120, 150, 180], yticks: [-180, -90, 0, 90, 180], xlabel: 'crystal rotation ω (deg)', ylabel: '2θ (deg)' });
-      ui.ax = ax;
-      el('line', { x1: PLOT.x, x2: PLOT.x + PLOT.w, y1: ax.sy(0), y2: ax.sy(0), stroke: INK, 'stroke-width': 0.6, 'stroke-opacity': 0.4 }, svg);
-      ui.marks = events.map(function (e) { return el('circle', { cx: ax.sx(e.w), cy: ax.sy(e.tt), r: 2.6, fill: WARM }, svg); });
-      ui.cursor = el('line', { y1: PLOT.y, y2: PLOT.y + PLOT.h, stroke: ACC, 'stroke-width': 1.2 }, svg);
     }
     function draw(f) {
       var w = wAt(f);
@@ -424,28 +411,26 @@
         var near = Math.abs(Math.hypot(g[0] + R, g[1]) - R) < 3;
         ui.dots[i].setAttribute('r', near ? 6 : 3.4);
         ui.dots[i].style.fill = near ? WARM : INK;
-        ui.dots[i].style.fillOpacity = p.r > 2 * R ? 0.25 : 0.85;
+        ui.dots[i].style.fillOpacity = 0.85;
       });
       var ga = rot({ h: 1, k: 0 }, w);
       setLine(ui.axA, O[0], O[1], O[0] + ga[0], O[1] - ga[1]);
       while (ui.rays.firstChild) ui.rays.removeChild(ui.rays.firstChild);
       var shown = 0, last = null;
-      events.forEach(function (e, i) {
-        show(ui.marks[i], e.w <= w);
+      events.forEach(function (e) {
         var age = (w - e.w) / (W1 - W0) * SWEEP / FPS;   // seconds since the crossing
-        if (age >= 0 && age < 1.2) {
-          var a = e.tt * DEG, L = 230, op = 1 - age / 1.2;
+        if (age >= 0 && age < 0.6) {
+          var a = e.tt * DEG, L = 230, op = 1 - age / 0.6;
           el('line', { x1: C[0], y1: C[1], x2: C[0] + L * Math.cos(a), y2: C[1] - L * Math.sin(a), stroke: WARM, 'stroke-width': 2, 'stroke-opacity': op }, ui.rays);
           shown++; last = e;
         }
       });
-      setLine(ui.cursor, ui.ax.sx(w), PLOT.y, ui.ax.sx(w), PLOT.y + PLOT.h);
       var count = 0; events.forEach(function (e) { if (e.w <= w) count++; });
       ui.r1.textContent = 'ω = ' + num(w, 1) + '°    reflections recorded: ' + count + ' / ' + events.length;
       ui.r2.textContent = last ? '(' + hklStr([last.p.h, last.p.k]) + ') on the sphere: |G| = 2 sinθ / λ, diffracted beam at 2θ = ' + num(Math.abs(last.tt), 1) + '°' :
         'a reciprocal lattice point on the sphere means k = k₀ + G: the Bragg condition holds';
     }
-    return { frames: END, poster: END - 1, build: build, draw: draw, events: events };
+    return { frames: END, poster: Math.round(SWEEP * 0.47), height: HEIGHT, build: build, draw: draw, events: events };
   };
 
   /* =====================================================================
@@ -455,13 +440,14 @@
   scenes['structure-factor-phasors'] = function () {
     var HKL = [[1, 0, 0], [1, 1, 0], [1, 1, 1], [2, 0, 0], [2, 1, 0], [2, 1, 1], [2, 2, 0]];
     var STRUCTS = [
-      { name: 'body-centred cubic (BCC), f = 1', atoms: [[0, 0, 0, 1, 'A'], [0.5, 0.5, 0.5, 1, 'A']] },
-      { name: 'face-centred cubic (FCC), f = 1', atoms: [[0, 0, 0, 1, 'A'], [0.5, 0.5, 0, 1, 'A'], [0.5, 0, 0.5, 1, 'A'], [0, 0.5, 0.5, 1, 'A']] },
-      { name: 'NaCl: Na⁺ on FCC + Cl⁻ shifted by (½ 0 0), f(sinθ/λ) for each ion', nacl: true,
+      { name: 'body-centred cubic (BCC), f = 1', reps: [0, 1, 2], atoms: [[0, 0, 0, 1, 'A'], [0.5, 0.5, 0.5, 1, 'A']] },
+      { name: 'face-centred cubic (FCC), f = 1', reps: [0, 1, 2], atoms: [[0, 0, 0, 1, 'A'], [0.5, 0.5, 0, 1, 'A'], [0.5, 0, 0.5, 1, 'A'], [0, 0.5, 0.5, 1, 'A']] },
+      { name: 'NaCl: Na⁺ on FCC + Cl⁻ shifted by (½ 0 0), f(sinθ/λ) for each ion', nacl: true, reps: [0, 2, 3],
         atoms: [[0, 0, 0, 0, 'Na'], [0.5, 0.5, 0, 0, 'Na'], [0.5, 0, 0.5, 0, 'Na'], [0, 0.5, 0.5, 0, 'Na'],
                 [0.5, 0, 0, 0, 'Cl'], [0, 0.5, 0, 0, 'Cl'], [0, 0, 0.5, 0, 'Cl'], [0.5, 0.5, 0.5, 0, 'Cl']] }
     ];
-    var STEP = 1.5 * FPS, PAUSE = 1.5 * FPS, PER = STEP * HKL.length + PAUSE, END = PER * STRUCTS.length;
+    // Every atom here sits at 0 or 1/2 along each axis, so each phase is 0 or π and each term is +f or −f.
+    var STEP = 1.8 * FPS, PAUSE = 2.2 * FPS, PER = STEP * 3 + PAUSE, END = PER * STRUCTS.length;
     var ui = {};
     function fOf(st, at, hkl) {
       if (!st.nacl) return at[3];
@@ -472,7 +458,8 @@
       var re = 0, im = 0, parts = [];
       st.atoms.forEach(function (at) {
         var ph = 2 * Math.PI * (hkl[0] * at[0] + hkl[1] * at[1] + hkl[2] * at[2]), f = fOf(st, at, hkl);
-        parts.push({ f: f, ph: ph, kind: at[4] });
+        var sign = Math.cos(ph) > 0 ? 1 : -1;
+        parts.push({ f: f, ph: ph, sign: sign, kind: at[4] });
         re += f * Math.cos(ph); im += f * Math.sin(ph);
       });
       return { re: re, im: im, abs: Math.hypot(re, im), parts: parts };
@@ -484,7 +471,16 @@
     // oblique projection of the unit cube
     var S = 150, CX = 70, CY = 300;
     function pr(x, y, z) { return [CX + x * S + y * S * 0.42, CY - z * S - y * S * 0.32]; }
-    var PX = 445, PY = 190;   // phasor diagram origin
+    var TX = 452, TY = 78, TW = 120;   // tally: zero line, first row, half width
+    function sumText(st, F) {
+      if (!st.nacl) {
+        var v = 0;
+        return 'F = ' + F.parts.map(function (p) { v += p.sign; return p.sign > 0 ? '+1' : '−1'; }).join(' ') + ' = ' + num(v, 0);
+      }
+      var kNa = 0, kCl = 0, fNa = 0, fCl = 0;
+      F.parts.forEach(function (p) { if (p.kind === 'Na') { kNa += p.sign; fNa = p.f; } else { kCl += p.sign; fCl = p.f; } });
+      return 'F = (' + num(kNa, 0) + ') × ' + num(fNa, 2) + ' + (' + num(kCl, 0) + ') × ' + num(fCl, 2) + ' = ' + num(F.re, 2);
+    }
     function build(svg) {
       ui.title = txt(svg, 40, 24, 15, 'start', '', halo({ 'font-weight': 600 }));
       var E = [[0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 1], [1, 0, 0, 1, 1, 0], [1, 0, 0, 1, 0, 1], [0, 1, 0, 1, 1, 0], [0, 1, 0, 0, 1, 1], [0, 0, 1, 1, 0, 1], [0, 0, 1, 0, 1, 1], [1, 1, 0, 1, 1, 1], [1, 0, 1, 1, 1, 1], [0, 1, 1, 1, 1, 1]];
@@ -493,15 +489,14 @@
       txt(svg, pr(0, 1, 0)[0] - 6, pr(0, 1, 0)[1] - 8, 12, 'end', 'y', halo());
       txt(svg, pr(0, 0, 1)[0] - 8, pr(0, 0, 1)[1], 12, 'end', 'z', halo());
       ui.cell = el('g', null, svg);
-      // phasor axes
-      el('line', { x1: PX - 120, x2: PX + 120, y1: PY, y2: PY, stroke: INK, 'stroke-width': 0.7, 'stroke-opacity': 0.4 }, svg);
-      el('line', { x1: PX, x2: PX, y1: PY - 130, y2: PY + 130, stroke: INK, 'stroke-width': 0.7, 'stroke-opacity': 0.4 }, svg);
-      txt(svg, PX + 118, PY + 12, 10, 'end', 'Re', { 'fill-opacity': 0.6 });
-      txt(svg, PX + 6, PY - 124, 10, 'start', 'Im', { 'fill-opacity': 0.6 });
-      txt(svg, PX, 48, 12, 'middle', 'F = Σ f exp(2πi(hx + ky + lz))', halo());
+      // tally: each atom adds +f (phase 0) or −f (phase π)
+      txt(svg, TX, 50, 12, 'middle', 'phase 0 → +f,   phase π → −f', halo());
+      el('line', { x1: TX, x2: TX, y1: TY - 14, y2: 318, stroke: INK, 'stroke-width': 1, 'stroke-dasharray': '3 3', 'stroke-opacity': 0.6 }, svg);
+      txt(svg, TX, 334, 11, 'middle', '0', { 'fill-opacity': 0.7 });
       ui.ph = el('g', null, svg);
       ui.mk = { Na: arrowMarker(svg, WARM2), Cl: arrowMarker(svg, ACC), A: arrowMarker(svg, INK) };
-      ui.res = el('line', { stroke: WARM, 'stroke-width': 3.2, 'marker-end': arrowMarker(svg, WARM) }, svg);
+      ui.res = el('line', { stroke: WARM, 'stroke-width': 4 }, svg);
+      ui.resLab = txt(svg, 0, 0, 12, 'start', '', halo({ fill: WARM, 'font-weight': 600 }));
       ui.hkl = txt(svg, 40, 362, 18, 'start', '', { 'font-weight': 600 });
       ui.r1 = txt(svg, 40, 390, 13, 'start', '');
       ui.r2 = txt(svg, 40, 414, 13, 'start', '');
@@ -518,13 +513,15 @@
           cross: txt(svg, x, by + bh - 12, 16, 'middle', '×', { fill: WARM, 'font-weight': 600 }),
           val: txt(svg, x, 0, 11, 'middle', '') };
       });
-      ui.cap = txt(svg, 40, 770, 12, 'start', '', { 'fill-opacity': 0.8 });
+      ui.cap = txt(svg, 40, 770, 12, 'start', 'bars: |F|² relative to the largest in this list;  × = F is exactly zero', { 'fill-opacity': 0.8 });
     }
     function draw(f) {
       var si = clamp(Math.floor(f / PER), 0, STRUCTS.length - 1), st = STRUCTS[si];
-      var g = f - si * PER, hi = clamp(Math.floor(g / STEP), 0, HKL.length - 1), part = clamp((g - hi * STEP) / STEP, 0, 1);
-      if (g >= STEP * HKL.length) { hi = HKL.length - 1; part = 1; }
-      var hkl = HKL[hi], F = st.F[hi];
+      var g = f - si * PER, ri = clamp(Math.floor(g / STEP), 0, 2), part = clamp((g - ri * STEP) / STEP, 0, 1);
+      var allDone = g >= STEP * 3;
+      if (allDone) { ri = 2; part = 1; }
+      var hi = st.reps[ri], hkl = HKL[hi], F = st.F[hi];
+      var turn = smooth(clamp(part * 3, 0, 1));
       ui.title.textContent = st.name;
       while (ui.cell.firstChild) ui.cell.removeChild(ui.cell.firstChild);
       while (ui.ph.firstChild) ui.ph.removeChild(ui.ph.firstChild);
@@ -544,7 +541,7 @@
         var col = p.kind === 'Na' ? WARM2 : (p.kind === 'Cl' ? ACC : INK);
         el('circle', { cx: c[0], cy: c[1], r: big ? 13 : 10, fill: col, 'fill-opacity': p.main ? 0.85 : 0.3, stroke: 'var(--nv-paper)', 'stroke-width': 1.5 }, ui.cell);
         if (p.main) {
-          var ph = 2 * Math.PI * (hkl[0] * p.x + hkl[1] * p.y + hkl[2] * p.z) * smooth(part * 3);
+          var ph = 2 * Math.PI * (hkl[0] * p.x + hkl[1] * p.y + hkl[2] * p.z) * turn;
           el('line', { x1: c[0], y1: c[1], x2: c[0] + 11 * Math.cos(ph), y2: c[1] - 11 * Math.sin(ph), stroke: 'var(--nv-paper)', 'stroke-width': 2.4, 'stroke-linecap': 'round' }, ui.cell);
         }
       });
@@ -552,38 +549,43 @@
         el('circle', { cx: 300, cy: 330, r: 7, fill: WARM2 }, ui.cell); txt(ui.cell, 312, 330, 12, 'start', 'Na⁺');
         el('circle', { cx: 300, cy: 352, r: 9, fill: ACC }, ui.cell); txt(ui.cell, 312, 352, 12, 'start', 'Cl⁻');
       }
-      // phasors head to tail
-      var sc = st.nacl ? 1.1 : 26, x = PX, y = PY, t = smooth(clamp(part * 3 - 0.6, 0, 1));
-      F.parts.forEach(function (p) {
-        var ang = p.ph * smooth(part * 3);
-        var nx = x + p.f * sc * Math.cos(ang) * t, ny = y - p.f * sc * Math.sin(ang) * t;
+      // tally rows, one per atom in the cell
+      var n = F.parts.length, dy = Math.min(30, 200 / n), sc = st.nacl ? 1.35 : 28;
+      var shown = clamp(Math.floor((part - 0.33) / 0.45 * n) + 1, 0, n), x = TX;
+      F.parts.forEach(function (p, j) {
+        if (j >= shown) return;
+        var y = TY + j * dy, nx = x + p.sign * p.f * sc;
         var col = p.kind === 'Na' ? WARM2 : (p.kind === 'Cl' ? ACC : INK);
-        el('line', { x1: x, y1: y, x2: nx, y2: ny, stroke: col, 'stroke-width': 2, 'marker-end': ui.mk[p.kind] }, ui.ph);
-        x = nx; y = ny;
+        if (j) el('line', { x1: x, x2: x, y1: y - dy, y2: y, stroke: INK, 'stroke-width': 0.8, 'stroke-dasharray': '2 2', 'stroke-opacity': 0.5 }, ui.ph);
+        el('line', { x1: x, y1: y, x2: nx, y2: y, stroke: col, 'stroke-width': 2.2, 'marker-end': ui.mk[p.kind] }, ui.ph);
+        x = nx;
       });
-      var showRes = part > 0.7 || g >= STEP * HKL.length;
-      show(ui.res, showRes && F.abs > 1e-6);
-      setLine(ui.res, PX, PY, x, y);
+      var done = part > 0.8;
+      var yRes = TY + n * dy + 8;
+      show(ui.res, done && F.abs > 1e-6); show(ui.resLab, done);
+      setLine(ui.res, TX, yRes, TX + F.re * sc, yRes);
+      ui.resLab.setAttribute('x', (Math.max(TX, TX + F.re * sc) + 8).toFixed(1)); ui.resLab.setAttribute('y', (yRes + 4).toFixed(1));
+      ui.resLab.textContent = F.abs < 1e-6 ? 'F = 0' : 'F';
       ui.hkl.textContent = '(' + hkl.join(' ') + ')';
       var s = Math.sqrt(hkl[0] * hkl[0] + hkl[1] * hkl[1] + hkl[2] * hkl[2]) / (2 * A_NACL);
       ui.r1.textContent = st.nacl ? 'sinθ/λ = ' + num(s, 3) + ' Å⁻¹:  f(Na⁺) = ' + num(f0('Na+', s), 2) + ',  f(Cl⁻) = ' + num(f0('Cl-', s), 2) : 'phase of each atom: 2π(hx + ky + lz)';
-      ui.r2.textContent = showRes ? '|F| = ' + num(F.abs, 2) + (F.abs < 1e-6 ? '   → systematically absent' : '') : '';
+      ui.r2.textContent = done ? sumText(st, F) + (F.abs < 1e-6 ? '   → systematically absent' : '') : '';
       ui.rule.textContent = si === 0 ? 'BCC: F = f[1 + (−1)^(h+k+l)] → present only if h + k + l is even' :
         si === 1 ? 'FCC: present only if h, k, l are all even or all odd' :
         'NaCl: all even → 4(f_Na + f_Cl), all odd → 4(f_Na − f_Cl), mixed → 0';
       var B = ui.bars;
       ui.barEls.forEach(function (b, i) {
-        var done = i < hi || (i === hi && showRes);
-        var v = st.F[i].abs * st.F[i].abs / st.maxF2, hpx = done ? v * (B.h - 20) : 0;
+        var k = st.reps.indexOf(i);
+        var shownBar = allDone || (k >= 0 && (k < ri || (k === ri && done)));
+        var v = st.F[i].abs * st.F[i].abs / st.maxF2, hpx = shownBar ? v * (B.h - 20) : 0;
         b.rect.setAttribute('y', (B.y + B.h - hpx).toFixed(1)); b.rect.setAttribute('height', hpx.toFixed(1));
-        show(b.cross, done && v < 1e-9);
+        show(b.cross, shownBar && v < 1e-9);
         b.val.setAttribute('x', b.x); b.val.setAttribute('y', (B.y + B.h - hpx - 10).toFixed(1));
-        b.val.textContent = done && v > 1e-9 ? num(st.F[i].abs, 1) : '';
-        b.rect.style.fill = i === hi ? WARM : ACC;
+        b.val.textContent = shownBar && v > 1e-9 ? num(st.F[i].abs, 1) : '';
+        b.rect.style.fill = (i === hi && !allDone) ? WARM : ACC;
       });
-      ui.cap.textContent = 'bars: |F|² relative to the largest in this list; × = F is exactly zero';
     }
-    return { frames: END, poster: PER * 2 + STEP * HKL.length, build: build, draw: draw };
+    return { frames: END, poster: PER * 2 + STEP * 2 + Math.round(STEP * 0.9), build: build, draw: draw };
   };
 
   /* =====================================================================

@@ -65,7 +65,7 @@ $$I_{hkl} \propto \lvert F_{hkl}\rvert^2$$
 
 | 항목 | 용도 |
 |---|---|
-| 브라우저 JavaScript | 페이저 합과 분말 패턴을 페이지를 열 때 계산해 SVG로 그린다 |
+| 브라우저 JavaScript | 구조 인자와 분말 패턴을 페이지를 열 때 계산해 SVG로 그린다 |
 | Python 3, xraydb 4.6.2 | Waasmaier–Kirfel 계수를 읽고, 그림과 별도로 같은 세기를 계산해 확인했다 |
 
 ### D. 관련 파일
@@ -91,12 +91,12 @@ $$\phi_j = 2\pi\,(hx_j + ky_j + lz_j)$$
 X선은 원자의 전자에 산란되므로 $$f$$는 전자 수에 비례한다. 수소처럼 전자가 적은 원자는 X선으로 잘 보이지 않는다. 같은 산란이지만 러더퍼드 실험의 알파 입자는 핵의 전하에 산란된다(NOTE 31-10-01).
 </div>
 
-### B. 페이저로 본 소멸 규칙
+### B. 부호 세기로 본 소멸 규칙
 
 <figure>
-<div class="nv-player" data-nv="structure-factor-phasors" aria-label="Animation: for body-centred cubic, face-centred cubic and NaCl unit cells, each atom gets a phase hand 2π(hx+ky+lz) for the reflections 100, 110, 111, 200, 210, 211 and 220; the atomic contributions are added head to tail as arrows and the resultant structure factor is shown, with a bar chart of |F|² below"></div>
+<div class="nv-player" data-nv="structure-factor-phasors" aria-label="Animation: for body-centred cubic, face-centred cubic and NaCl unit cells, the atoms of the cell are sorted by phase for three reflections; phase 0 adds +f and phase π adds −f, the two columns are summed to the structure factor F, and a bar chart of |F|² for the reflections 100 to 220 builds up below"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 1. 왼쪽 위: 단위 세포. 진한 원자가 세포에 속하는 원자이고, 원자 위의 흰 바늘이 그 원자의 위상 $$2\pi(hx+ky+lz)$$다. 오른쪽 위: 원자들의 기여를 화살표로 이어 더한 것과 그 합 $$F$$(빨강). 아래: 지금까지 계산한 반사의 $$\lvert F\rvert^2$$. ×는 $$F$$가 정확히 0인 반사다. BCC와 FCC는 $$f = 1$$, NaCl은 이온마다 그 반사의 $$\sin\theta/\lambda$$에서 계산한 $$f$$를 쓴다.</figcaption>
+<figcaption>그림 1. 왼쪽 위: 단위 세포. 진한 원자가 세포에 속하는 원자다. 오른쪽 위: 원자마다 위상 \(2\pi(hx+ky+lz)\)가 0이면 \(+f\) 칸, π이면 \(-f\) 칸에 놓고, 두 칸을 더한 값이 \(F\)다. 이 세 격자에서는 위상이 0과 π뿐이라 덧셈이 부호 세기가 된다. 아래: 계산한 반사의 \(\lvert F\rvert^2\). ×는 \(F\)가 정확히 0인 반사다. BCC와 FCC는 $$f = 1$$, NaCl은 이온마다 그 반사의 \(\sin\theta/\lambda\)에서 계산한 \(f\)를 쓴다.</figcaption>
 </figure>
 
 1. BCC: 원자가 $$(0,0,0)$$과 $$(\tfrac12,\tfrac12,\tfrac12)$$에 있다.
@@ -105,7 +105,7 @@ $$F = f\left[1 + e^{\pi i(h+k+l)}\right]$$
 
    $$e^{\pi i n} = (-1)^n$$이므로 $$F = f\,[1 + (-1)^{h+k+l}]$$이다.
 
-2. $$h+k+l$$이 짝수면 $$F = 2f$$, 홀수면 두 화살표가 정반대라 $$F = 0$$이다. 그림 1의 (100), (111), (210)이 0이다.
+2. $$h+k+l$$이 짝수면 $$F = 2f$$, 홀수면 두 원자가 $$+f$$와 $$-f$$로 갈려 $$F = 0$$이다. 그림 1의 (100), (111), (210)이 0이다.
 3. FCC: 원자가 $$(0,0,0)$$, $$(\tfrac12,\tfrac12,0)$$, $$(\tfrac12,0,\tfrac12)$$, $$(0,\tfrac12,\tfrac12)$$에 있다.
 
 $$\frac{F}{f} = 1 + (-1)^{h+k} + (-1)^{h+l} + (-1)^{k+l}$$

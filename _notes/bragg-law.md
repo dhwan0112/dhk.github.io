@@ -108,9 +108,9 @@ $$\frac{I}{I_{\max}} = \frac{1}{N^2}\left|\sum_{j=0}^{N-1} e^{ij\varphi}\right|^
 ### C. 밀러 지수
 
 <figure>
-<div class="nv-player" data-nv="miller-planes" aria-label="Animation: a square lattice viewed along c with plane families (1 0 0), (0 1 0), (1 1 0), (2 1 0), (1 2 0), (3 1 0) and (2 0 0) drawn in turn; the intercepts of the first plane, the plane normal of length d and the d-spacing for NaCl are shown"></div>
+<div class="nv-player" data-nv="miller-planes" aria-label="Animation: a square lattice viewed along c with plane families (1 0 0), (1 1 0), (2 1 0) and (2 0 0) drawn in turn; the intercepts of the first plane, the plane normal of length d and the d-spacing for NaCl are shown"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 2. c축 방향에서 본 정사각 격자와 여러 면 가족. 빨간 면이 원점에서 가장 가까운 면이고, 동그라미가 그 면의 축 절편, 파란 화살표가 길이 $$d$$인 면의 법선이다. 아래 숫자는 NaCl($$a = 5.6402$$ Å)의 $$d$$와 Cu Kα1의 2θ다.</figcaption>
+<figcaption>그림 2. c축 방향에서 본 정사각 격자와 면 가족 (100), (110), (210), (200). 빨간 면이 원점에서 가장 가까운 면이고, 동그라미가 그 면의 축 절편, 파란 화살표가 길이 \(d\)인 면의 법선이다. 아래 줄의 \(d\)는 NaCl(\(a = 5.6402\) Å) 값이다.</figcaption>
 </figure>
 
 1. 한 면 가족에서 원점에 가장 가까운 면이 세 축을 자르는 점을 $$a/h,\ b/k,\ c/l$$로 쓴다.

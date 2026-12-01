@@ -21,6 +21,7 @@
   function setPos(n, x, y) { n.setAttribute('cx', x); n.setAttribute('cy', y); }
   function setXY(n, x, y) { n.setAttribute('x', x); n.setAttribute('y', y); }
   function setRect(n, x, y, w, h) { n.setAttribute('x', Math.min(x, x + w)); n.setAttribute('y', Math.min(y, y + h)); n.setAttribute('width', Math.abs(w)); n.setAttribute('height', Math.abs(h)); }
+  function sig(v, n) { return (+(+v).toPrecision(n || 3)).toString().replace('-', '−'); }
   function num(v, d) { var s = (+v).toFixed(d); if (/^-0(\.0*)?$/.test(s)) s = s.slice(1); return s.replace('-', '−'); }
 
   // Cartesian plane with grid, axes through the origin and tick labels. view = {x0,x1,y0,y1}
@@ -42,7 +43,7 @@
     this.view = view;
     var self = this, v = view, o = this.o;
     function step(span) { var raw = span / 7, p = Math.pow(10, Math.floor(Math.log10(raw))), m = raw / p; return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * p; }
-    var dx = o.dx || step(v.x1 - v.x0), dy = o.dy || step(v.y1 - v.y0);
+    var dx = o.dx || Math.max(step(v.x1 - v.x0), o.minStep || 0), dy = o.dy || Math.max(step(v.y1 - v.y0), o.minStep || 0);
     var d = '';
     for (var x = Math.ceil(v.x0 / dx) * dx; x <= v.x1 + 1e-9; x += dx) d += 'M' + this.sx(x).toFixed(1) + ' ' + this.r.y + 'V' + (this.r.y + this.r.h);
     for (var y = Math.ceil(v.y0 / dy) * dy; y <= v.y1 + 1e-9; y += dy) d += 'M' + this.r.x + ' ' + this.sy(y).toFixed(1) + 'H' + (this.r.x + this.r.w);
@@ -50,6 +51,7 @@
     var ox = clamp(this.sx(0), this.r.x, this.r.x + this.r.w), oy = clamp(this.sy(0), this.r.y, this.r.y + this.r.h);
     this.axes.setAttribute('d', 'M' + this.r.x + ' ' + oy.toFixed(1) + 'H' + (this.r.x + this.r.w) + 'M' + ox.toFixed(1) + ' ' + this.r.y + 'V' + (this.r.y + this.r.h));
     while (this.labels.firstChild) this.labels.removeChild(this.labels.firstChild);
+    if (o.noLabels) return;
     var dig = function (s) { return Math.max(0, -Math.floor(Math.log10(s) + 1e-9)); };
     var lx = clamp(oy + 13, this.r.y + 10, this.r.y + this.r.h - 8), ly = clamp(ox - 6, this.r.x + 26, this.r.x + this.r.w);
     for (x = Math.ceil(v.x0 / dx) * dx; x <= v.x1 + 1e-9; x += dx) {
@@ -59,7 +61,7 @@
     }
     for (y = Math.ceil(v.y0 / dy) * dy; y <= v.y1 + 1e-9; y += dy) {
       if (Math.abs(y) < dy / 2) continue;
-      if (this.sy(y) < this.r.y + 8 || this.sy(y) > this.r.y + this.r.h - 8) continue;
+      if (this.sy(y) < this.r.y + (o.topGap || 8) || this.sy(y) > this.r.y + this.r.h - 8) continue;
       txt(this.labels, ly, this.sy(y), 11, 'end', num(y, dig(dy)), halo({ 'fill-opacity': 0.75 }));
     }
   };
@@ -91,16 +93,27 @@
      ===================================================================== */
 
   scenes['eps-delta-game'] = function () {
-    var A = 3, Lm = 9, E0 = 6, E1 = 0.05;
-    var RUN0 = 1.5 * FPS, RUN1 = 15 * FPS, END = 17.5 * FPS;
+    var A = 3, Lm = 9, E0 = 6;
+    // three stages: epsilon shrinks inside a fixed view, then the view zooms once to the new epsilon
+    var EPS = [6, 1, 0.17, 0.05], SH = 3.2 * FPS, ZM = 0.9 * FPS;
+    var RUN0 = 1.5 * FPS, END = Math.round(RUN0 + 3 * SH + 2 * ZM + 2.5 * FPS);
     var ui = {};
-    function epsAt(f) { return logLerp(E0, E1, smooth(seg(f, RUN0, RUN1))); }
+    function state(f) {
+      var t = f - RUN0;
+      if (t < 0) return { e: EPS[0], v: EPS[0], stage: -1 };
+      for (var i = 0; i < 3; i++) {
+        if (t < SH) return { e: logLerp(EPS[i], EPS[i + 1], smooth(t / SH)), v: EPS[i], stage: i };
+        t -= SH;
+        if (i < 2) { if (t < ZM) return { e: EPS[i + 1], v: logLerp(EPS[i], EPS[i + 1], smooth(t / ZM)), stage: i, zooming: true }; t -= ZM; }
+      }
+      return { e: EPS[3], v: EPS[2], stage: 3 };
+    }
     function delta(e) { return Math.min(1, e / 7); }
     function worst(d) { return 6 * d + d * d; } // sup |x^2 - 9| on |x - 3| < delta (attained at x = 3 + delta)
     function view(e) { var hy = 2.3 * e; return { x0: A - hy / 6, x1: A + hy / 6, y0: Lm - hy, y1: Lm + hy }; }
 
     function build(svg) {
-      ui.p = new Plane(svg, svg, BOX, view(E0), {});
+      ui.p = new Plane(svg, svg, BOX, view(E0), { topGap: 30 });
       var p = ui.p;
       ui.band = el('rect', { fill: ACC, 'fill-opacity': 0.13 }, p.layer);
       ui.bandT = el('line', { stroke: ACC, 'stroke-width': 1.2, 'stroke-dasharray': '6 4' }, p.layer);
@@ -115,7 +128,7 @@
       ui.lab = txt(p.layer, 0, 0, 12, 'end', '', halo({ fill: ACC }));
       ui.labd = txt(p.layer, 0, 0, 12, 'middle', '', halo({ fill: WARM }));
       txt(svg, BOX.x + 10, BOX.y + 18, 14, 'start', 'lim x² = 9 as x → 3,   δ = min(1, ε/7)', halo());
-      ui.zoom = txt(svg, BOX.x + 10, BOX.y + 38, 11, 'start', '', halo());
+      ui.zoom = txt(svg, BOX.x + BOX.w - 10, BOX.y + 18, 12, 'end', '', halo());
       ui.readout = txt(svg, BOX.x, BOX.y + BOX.h + 22, 13, 'start', '');
       var ax = axes(svg, PLOT, { x0: 0.03, x1: 20, y0: 0.01, y1: 30, xlog: true, ylog: true,
         xticks: [{ v: 0.1, l: '0.1' }, { v: 1, l: '1' }, { v: 7, l: '7' }, { v: 10, l: '10' }],
@@ -134,7 +147,7 @@
     }
 
     function draw(f) {
-      var e = epsAt(f), d = delta(e), v = view(Math.max(e, 0.05));
+      var st = state(f), e = st.e, d = delta(e), v = view(st.v);
       var p = ui.p;
       p.set(v);
       setRect(ui.band, p.r.x, p.sy(Lm + e), p.r.w, p.sy(Lm - e) - p.sy(Lm + e));
@@ -149,16 +162,17 @@
       setPos(ui.worst, p.sx(A + d), p.sy(sq(A + d)));
       setPos(ui.limit, p.sx(A), p.sy(Lm));
       setXY(ui.lab, p.r.x + p.r.w - 8, p.sy(Lm + e) - 10); ui.lab.textContent = '9 + ε';
-      setXY(ui.labd, p.sx(A + d), p.r.y + p.r.h - 14); ui.labd.textContent = '3 + δ';
-      ui.zoom.textContent = 'view height ' + num(v.y1 - v.y0, e < 1 ? 2 : 1) + '  (zooms with ε)';
+      setXY(ui.labd, p.sx(A + d), p.r.y + p.r.h - 30); ui.labd.textContent = '3 + δ';
+      ui.zoom.textContent = 'zoom ×' + sig(EPS[0] / st.v, 2);
       var w = worst(d);
-      ui.readout.textContent = 'ε = ' + num(e, 3) + '   δ = ' + num(d, 4) + '   max |x² − 9| = 6δ + δ² = ' + num(w, 4) + ' < ε';
+      ui.readout.textContent = 'ε = ' + sig(e) + ',  δ = ' + sig(d) + ',  worst case 6δ + δ² = ' + sig(w) + ' < ε';
       setPos(ui.edot, ui.ax.sx(e), ui.ax.sy(w));
-      ui.caption.textContent = f < RUN0 ? 'The challenger picks ε; we answer with δ'
-        : e > 1 ? 'Every ε gets a δ: the graph over the δ-strip stays inside the ε-band'
-        : 'Zooming in: worst case 6δ + δ² stays below ε (ratio → 6/7)';
+      ui.caption.textContent = st.stage < 0 ? 'The challenger picks ε; we answer with δ'
+        : st.zooming ? 'Zoom in to the smaller ε'
+        : st.stage === 0 ? 'Smaller ε, smaller δ: the curve over the strip stays in the band'
+        : 'Still inside: the worst case 6δ + δ² stays below ε';
     }
-    return { frames: END, poster: Math.round(RUN0 + 0.25 * (RUN1 - RUN0)), build: build, draw: draw,
+    return { frames: END, poster: Math.round(RUN0 + 0.5 * SH), build: build, draw: draw,
       check: { r: worst(delta(6)) / 6, small: worst(delta(0.05)) / 0.05 } };
   };
 
@@ -305,14 +319,16 @@
   };
 
   scenes['horizontal-line-test'] = function () {
-    var END = 16 * FPS, C0 = -0.6, C1 = 4.2;
-    var L = { x: BOX.x, y: BOX.y + 40, w: 220, h: 300 }, R = { x: BOX.x + 236, y: BOX.y + 40, w: 220, h: 300 };
+    var HEIGHT = 640, END = 12 * FPS, C0 = -0.6, C1 = 5.2, RUN0 = FPS, RUN1 = 9.5 * FPS;
+    var V = { x0: -2.4, x1: 2.4, y0: -0.8, y1: 6.2 };
+    var L = { x: BOX.x, y: BOX.y + 40, w: 220, h: 440 }, R = { x: BOX.x + 236, y: BOX.y + 40, w: 220, h: 440 };
     var ui = {};
-    function cAt(f) { var t = f / (END - 1); var s = t < 0.45 ? smooth(t / 0.45) : t < 0.6 ? 1 : 1 - 0.47 * smooth((t - 0.6) / 0.25); return lerp(C0, C1, s); }
+    function cAt(f) { return lerp(C0, C1, smooth(seg(f, RUN0, RUN1))); }
 
     function build(svg) {
-      ui.pl = new Plane(svg, svg, L, { x0: -2.4, x1: 2.4, y0: -0.8, y1: 4.6 }, { dx: 1, dy: 1 });
-      ui.pr = new Plane(svg, svg, R, { x0: -2.4, x1: 2.4, y0: -0.8, y1: 4.6 }, { dx: 1, dy: 1 });
+      svg.setAttribute('viewBox', '0 0 ' + W + ' ' + HEIGHT);
+      ui.pl = new Plane(svg, svg, L, V, { dx: 1, dy: 1 });
+      ui.pr = new Plane(svg, svg, R, V, { dx: 1, dy: 1 });
       var sq = function (x) { return x * x; };
       ui.pl.path({ d: ui.pl.fn(sq), stroke: INK, 'stroke-width': 2.2 });
       ui.pr.path({ d: ui.pr.fn(sq, -2.4, 0), stroke: INK, 'stroke-width': 1.3, 'stroke-dasharray': '4 4', 'stroke-opacity': 0.4 });
@@ -326,32 +342,13 @@
         p.d1 = p.dot(5, WARM); p.d2 = p.dot(5, WARM);
         p.cnt = txt(p.layer, p.r.x + p.r.w - 8, p.r.y + p.r.h - 14, 13, 'end', '', halo({ fill: WARM }));
       });
-      ui.readout = txt(svg, BOX.x, L.y + L.h + 28, 13, 'start', '');
-      ui.readout2 = txt(svg, BOX.x, L.y + L.h + 48, 13, 'start', '');
-      var ax = axes(svg, PLOT, { x0: C0, x1: C1, y0: 0, y1: 2.5, xticks: [0, 1, 2, 3, 4], yticks: [0, 1, 2], xlabel: 'height c of the line y = c', ylabel: 'intersections' });
-      ui.ax = ax;
-      ui.trL = el('path', { fill: 'none', stroke: INK, 'stroke-width': 2 }, svg);
-      ui.trR = el('path', { fill: 'none', stroke: WARM, 'stroke-width': 2, 'stroke-dasharray': '6 3' }, svg);
-      txt(svg, ax.sx(3.9), ax.sy(2) - 10, 11, 'end', 'all real x', halo());
-      txt(svg, ax.sx(3.9), ax.sy(1) - 10, 11, 'end', 'x ≥ 0', halo({ fill: WARM }));
-      ui.cdot = el('line', { stroke: ACC, 'stroke-width': 1.2, y1: PLOT.y, y2: PLOT.y + PLOT.h }, svg);
-      ui.caption = txt(svg, W / 2, H - 22, 13, 'middle', '');
+      ui.readout = txt(svg, BOX.x, L.y + L.h + 30, 13, 'start', '');
+      ui.readout2 = txt(svg, BOX.x, L.y + L.h + 52, 13, 'start', '');
+      ui.caption = txt(svg, W / 2, HEIGHT - 22, 13, 'middle', '');
     }
     function count(c, half) { return c < 0 ? 0 : c === 0 ? 1 : half ? 1 : 2; }
-    function step(maxc, half) {
-      var pts = [], ax = ui.ax;
-      var n = function (c) { return count(c, half); };
-      var cs = [C0, -1e-9, 0, 1e-9, maxc];
-      var d = '';
-      // piecewise: 0 on [C0,0), value at 0, then constant
-      if (maxc < 0) return 'M' + ax.sx(C0) + ' ' + ax.sy(0) + 'H' + ax.sx(maxc);
-      d = 'M' + ax.sx(C0) + ' ' + ax.sy(0) + 'H' + ax.sx(0);
-      d += 'M' + ax.sx(0) + ' ' + ax.sy(n(1)) + 'H' + ax.sx(maxc);
-      return d;
-    }
     function draw(f) {
-      var c = cAt(f), cmax = -1;
-      for (var g = 0; g <= f; g++) cmax = Math.max(cmax, cAt(g));
+      var c = cAt(f);
       [ui.pl, ui.pr].forEach(function (p, i) {
         setLine(p.hl, p.r.x, p.sy(c), p.r.x + p.r.w, p.sy(c));
         var r = c >= 0 ? Math.sqrt(c) : NaN, n = count(c, i === 1);
@@ -359,17 +356,14 @@
         if (c >= 0) { setPos(p.d1, p.sx(-r), p.sy(c)); setPos(p.d2, p.sx(r), p.sy(c)); }
         p.cnt.textContent = n + (n === 1 ? ' point' : ' points');
       });
-      ui.trL.setAttribute('d', step(cmax, false));
-      ui.trR.setAttribute('d', step(cmax, true));
-      setLine(ui.cdot, ui.ax.sx(c), PLOT.y, ui.ax.sx(c), PLOT.y + PLOT.h);
       var r = Math.sqrt(Math.max(c, 0));
-      ui.readout.textContent = 'y = ' + num(c, 2) + (c >= 0 ? ':  x² = ' + num(c, 2) + '  →  x = ±' + num(r, 3) : ':  no solution');
-      ui.readout2.textContent = c >= 0 ? 'restricted to x ≥ 0  →  x = ' + num(r, 3) + ' only, so x = √y is the inverse' : '';
+      ui.readout.textContent = 'y = ' + num(c, 2) + (c >= 0 ? ':  x² = ' + num(c, 2) + '  →  x = ±' + num(r, 2) : ':  no solution');
+      ui.readout2.textContent = c >= 0 ? 'restricted to x ≥ 0  →  x = ' + num(r, 2) + ' only, so x = √y is the inverse' : '';
       ui.caption.textContent = c < 0 ? 'Below the vertex no height is reached'
-        : 'Two intersections means two inputs share an output: no inverse';
-      if (c >= 0 && f > END * 0.6) ui.caption.textContent = 'Cutting the domain at x = 0 leaves one input per output';
+        : f < (RUN0 + RUN1) / 2 ? 'Two intersections: two inputs share an output, so no inverse'
+        : 'Cutting the domain at x = 0 leaves one input per output';
     }
-    return { frames: END, poster: Math.round(END * 0.62), build: build, draw: draw };
+    return { frames: END, poster: Math.round(RUN0 + 0.55 * (RUN1 - RUN0)), height: HEIGHT, build: build, draw: draw };
   };
 
   scenes['inverse-reflection'] = function () {
@@ -444,11 +438,13 @@
 
   scenes['rational-five-steps'] = function () {
     var ST = [1, 3.5, 6, 8.5, 11, 13.5].map(function (s) { return s * FPS; }), END = 19 * FPS;
-    var ui = {};
+    var ui = {}, HEIGHT = 740;
+    var PB = { x: BOX.x, y: BOX.y, w: BOX.w, h: 560 }, YH = 7 * PB.h / PB.w; // same scale on both axes
     var B = [-3, -1, 1, 2]; // sign changes; x = 3 is the hole
     var cross = 1 / 3; // reduced(x) = 1  <=>  x^2 - x - 2 = x^2 + 2x - 3
     function build(svg) {
-      ui.p = new Plane(svg, svg, BOX, { x0: -7, x1: 7, y0: -6, y1: 6 }, { dx: 1, dy: 1 });
+      svg.setAttribute('viewBox', '0 0 ' + W + ' ' + HEIGHT);
+      ui.p = new Plane(svg, svg, PB, { x0: -7, x1: 7, y0: -YH, y1: YH }, { dx: 1, dy: 1, topGap: 30 });
       var p = ui.p;
       ui.g = [0, 1, 2, 3, 4, 5].map(function () { return el('g', null, p.layer); });
       // 1 ends
@@ -467,7 +463,6 @@
       var edges = [-7].concat(B).concat([7]);
       for (var i = 0; i < edges.length - 1; i++) {
         var m = (edges[i] + edges[i + 1]) / 2, s = rational(m) > 0;
-        el('rect', { x: p.sx(edges[i]), width: p.sx(edges[i + 1]) - p.sx(edges[i]), y: s ? p.sy(6) : p.sy(0), height: p.sy(0) - p.sy(6), fill: s ? ACC : WARM, 'fill-opacity': 0.08 }, ui.g[4]);
         txt(ui.g[4], p.sx(m), s ? p.r.y + 52 : p.r.y + p.r.h - 18, 14, 'middle', s ? '+' : '−', halo({ fill: s ? ACC : WARM }));
       }
       ui.curve = p.path({ stroke: INK, 'stroke-width': 2.4 });
@@ -476,30 +471,15 @@
       txt(svg, BOX.x + 10, BOX.y + 18, 13, 'start', 'f(x) = (x+1)(x−2)(x−3) / ((x−1)(x+3)(x−3))', halo());
       // checklist below
       ui.items = ['1 ends: x → ±∞, f → 1', '2 zeros: x = −1, 2 (odd, crossing)', '3 breaks: hole (3, 1/3), asymptotes x = −3, 1', '4 intercept: f(0) = 2/3', '5 signs change at −3, −1, 1, 2'].map(function (s, i) {
-        return txt(svg, BOX.x, BOX.y + BOX.h + 20 + i * 19, 12, 'start', s);
+        return txt(svg, PB.x, PB.y + PB.h + 22 + i * 19, 12, 'start', s);
       });
-      // sign chart rows
-      var SC = { x: PLOT.x, y: PLOT.y + 76, w: PLOT.w, h: 90 };
-      ui.sc = SC;
-      var fac = ['x + 1', 'x − 2', 'x − 1', 'x + 3', 'f'];
-      ui.chart = el('g', null, svg);
-      var xs = function (x) { return SC.x + 60 + (SC.w - 60) * (x + 5) / 9; };
-      [-3, -1, 1, 2, 3].forEach(function (b) { el('line', { x1: xs(b), x2: xs(b), y1: SC.y - 4, y2: SC.y + 5 * 17, stroke: INK, 'stroke-width': 0.6, 'stroke-opacity': 0.5, 'stroke-dasharray': b === 3 ? '2 2' : '' }, ui.chart); txt(ui.chart, xs(b), SC.y - 12, 11, 'middle', num(b, 0)); });
-      var cells = [-4.5, -2, 0, 1.5, 2.5, 4];
-      var fn = [function (x) { return x + 1; }, function (x) { return x - 2; }, function (x) { return x - 1; }, function (x) { return x + 3; }, rational];
-      fac.forEach(function (name, r) {
-        txt(ui.chart, SC.x + 50, SC.y + 8 + r * 17, 11, 'end', name, r === 4 ? { 'font-weight': 600 } : {});
-        cells.forEach(function (c) { var v = fn[r](c) > 0; txt(ui.chart, xs(c), SC.y + 8 + r * 17, 13, 'middle', v ? '+' : '−', { fill: v ? ACC : WARM, 'font-weight': r === 4 ? 700 : 400 }); });
-      });
-      txt(ui.chart, SC.x + SC.w, SC.y + 5 * 17 + 4, 11, 'end', 'x − 3 cancels: no sign change at 3', { 'fill-opacity': 0.7 });
-      ui.caption = txt(svg, W / 2, H - 22, 13, 'middle', '');
+      ui.caption = txt(svg, W / 2, HEIGHT - 22, 13, 'middle', '');
     }
     function draw(f) {
       var p = ui.p, step = 0;
       ST.forEach(function (s, i) { if (f >= s) step = i + 1; });
       ui.g.forEach(function (g, i) { g.style.opacity = f >= ST[i] ? Math.min(1, (f - ST[i]) / 8) : 0; });
       ui.items.forEach(function (t, i) { t.style.opacity = step > i ? 1 : 0.25; t.style.fontWeight = step === i + 1 ? 600 : 400; });
-      ui.chart.style.opacity = step >= 5 ? 1 : 0.15;
       var t = smooth(seg(f, ST[5], END - 2 * FPS)), xm = lerp(-7, 7, t), d = '';
       if (t > 0) {
         var parts = [[-7, -3.0001], [-2.9999, 0.9999], [1.0001, 2.9999], [3.0001, 7]];
@@ -511,7 +491,7 @@
       ui.caption.textContent = step < 6 ? ['Five properties first, curve last', 'Ends: leading terms give y = 1', 'Zeros of the reduced numerator', 'Cancelled factor gives a hole, the rest asymptotes', 'One point pins the middle branch', 'Signs decide above or below'][step]
         : 'Join the pieces: every branch obeys the five marks';
     }
-    return { frames: END, poster: END - 1, build: build, draw: draw, check: { hole: reduced(3), y0: rational(0), cross: reduced(cross) } };
+    return { frames: END, poster: END - 1, height: HEIGHT, build: build, draw: draw, check: { hole: reduced(3), y0: rational(0), cross: reduced(cross) } };
   };
 
   scenes['sign-chart'] = function () {
@@ -636,7 +616,7 @@
     function seg2(f) { return smooth(U.seg(f, RUN0, RUN1)); }
     function build(svg) {
       var C = { x: BOX.x, y: BOX.y, w: BOX.w, h: 300 };
-      ui.p = new Plane(svg, svg, C, { x0: -2.4, x1: 2.4, y0: -0.5, y1: 2.65 }, { dx: 1, dy: 1 });
+      ui.p = new Plane(svg, svg, C, { x0: -2.4, x1: 2.4, y0: -0.5, y1: 2.65 }, { minStep: 1, topGap: 30 });
       var p = ui.p, arr = arrowMarker(svg, WARM);
       ui.segL = el('line', { stroke: ACC, 'stroke-width': 3 }, p.layer);
       ui.arc = el('path', { fill: 'none', stroke: WARM, 'stroke-width': 3 }, p.layer);
@@ -850,12 +830,23 @@
      ===================================================================== */
 
   scenes['secant-tangent'] = function () {
-    var T0 = 1, T1 = 0.02, RUN0 = FPS, RUN1 = 14 * FPS, END = 17 * FPS;
+    // three stages: the point slides toward the origin inside a fixed view, then the view zooms once
+    var TS = [1, 0.35, 0.12, 0.04], SH = 3.4 * FPS, ZM = 0.9 * FPS, RUN0 = FPS;
+    var END = Math.round(RUN0 + 3 * SH + 2 * ZM + 2.5 * FPS);
     var ui = {};
-    function tAt(f) { return logLerp(T0, T1, smooth(seg(f, RUN0, RUN1))); }
+    function state(f) {
+      var t = f - RUN0;
+      if (t < 0) return { t: TS[0], v: TS[0] };
+      for (var i = 0; i < 3; i++) {
+        if (t < SH) return { t: logLerp(TS[i], TS[i + 1], smooth(t / SH)), v: TS[i] };
+        t -= SH;
+        if (i < 2) { if (t < ZM) return { t: TS[i + 1], v: logLerp(TS[i], TS[i + 1], smooth(t / ZM)), zooming: true }; t -= ZM; }
+      }
+      return { t: TS[3], v: TS[2] };
+    }
     function view(t) { var s = Math.max(t * t, 1e-6); return { x0: -0.2 * s, x1: 1.45 * s, y0: -0.35 * s * t, y1: 1.3 * s * t }; }
     function build(svg) {
-      ui.p = new Plane(svg, svg, BOX, view(1), {});
+      ui.p = new Plane(svg, svg, BOX, view(1), { noLabels: true });
       var p = ui.p;
       ui.curve = p.path({ stroke: INK, 'stroke-width': 2.2 });
       ui.sec = el('line', { stroke: ACC, 'stroke-width': 1.8 }, p.layer);
@@ -863,7 +854,7 @@
       ui.ptan = el('line', { stroke: INK, 'stroke-width': 1, 'stroke-dasharray': '2 3', 'stroke-opacity': 0.6 }, p.layer);
       ui.O = p.dot(4, INK); ui.P = p.dot(5, ACC); ui.C = p.dot(5, WARM);
       ui.lP = txt(p.layer, 0, 0, 12, 'start', '', halo({ fill: ACC }));
-      ui.lC = txt(p.layer, 0, 0, 12, 'start', '', halo({ fill: WARM }));
+      ui.lC = txt(p.layer, 0, 0, 12, 'end', '', halo({ fill: WARM }));
       txt(svg, BOX.x + 10, BOX.y + 18, 13, 'start', 'curve (g, f) = (x², x³),  f(0) = g(0) = 0', halo());
       ui.zoom = txt(svg, BOX.x + BOX.w - 10, BOX.y + BOX.h - 14, 11, 'end', '', halo());
       ui.r1 = txt(svg, BOX.x, BOX.y + BOX.h + 22, 13, 'start', '');
@@ -877,7 +868,7 @@
       ui.caption = txt(svg, W / 2, H - 22, 13, 'middle', '');
     }
     function draw(f) {
-      var t = tAt(f), p = ui.p, v = view(t);
+      var st = state(f), t = st.t, p = ui.p, v = view(st.v);
       p.set(v);
       var pts = [];
       for (var i = 0; i <= 200; i++) { var s = -0.1 * t + 1.25 * t * i / 200; pts.push([p.sx(s * s), p.sy(s * s * s)]); }
@@ -890,13 +881,15 @@
       setLine(ui.ptan, p.sx(gx - L), p.sy(fx - L * mt), p.sx(gx + L), p.sy(fx + L * mt));
       setPos(ui.O, p.sx(0), p.sy(0)); setPos(ui.P, p.sx(gx), p.sy(fx)); setPos(ui.C, p.sx(gc), p.sy(fc));
       setXY(ui.lP, p.sx(gx) + 9, p.sy(fx) + 14); ui.lP.textContent = 'x = ' + num(t, 3);
-      setXY(ui.lC, p.sx(gc) + 9, p.sy(fc) - 12); ui.lC.textContent = 'c = 2x/3 = ' + num(c, 3);
-      ui.zoom.textContent = 'view width ' + (L < 0.01 ? L.toExponential(1) : num(L, 3)) + ' (zooms with x²)';
-      ui.r1.textContent = 'secant slope f/g = ' + num(fx / gx, 4) + '    tangent at c: 3c/2 = ' + num(1.5 * c, 4);
+      var cx = p.sx(gc), nearL = cx < BOX.x + 150;
+      ui.lC.setAttribute('text-anchor', nearL ? 'start' : 'end');
+      setXY(ui.lC, nearL ? cx + 6 : cx - 9, nearL ? p.sy(fc) + 22 : p.sy(fc) - 12); ui.lC.textContent = 'c = 2x/3 = ' + num(c, 3);
+      ui.zoom.textContent = 'view width ' + sig(L, 2);
+      ui.r1.textContent = 'secant slope f/g = ' + sig(fx / gx) + ',  tangent slope at c = ' + sig(1.5 * c);
       setPos(ui.m1, ui.ax.sx(t), ui.ax.sy(t));
-      ui.caption.textContent = 'Secant from the origin is parallel to the tangent at c; c is squeezed to 0 with x';
+      ui.caption.textContent = st.zooming ? 'Zoom in' : 'Secant from the origin is parallel to the tangent at c; c is squeezed to 0 with x';
     }
-    return { frames: END, poster: Math.round(RUN0 + 0.3 * (RUN1 - RUN0)), build: build, draw: draw };
+    return { frames: END, poster: Math.round(RUN0 + 0.6 * SH), build: build, draw: draw };
   };
 
   scenes['gprime-zero'] = function () {

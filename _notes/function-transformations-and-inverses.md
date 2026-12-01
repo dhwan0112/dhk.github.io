@@ -199,9 +199,9 @@ $$
 </div>
 
 <figure>
-<div class="nv-player" data-nv="horizontal-line-test" aria-label="Animation: a horizontal line y equals c sweeps over y equals x squared on all reals and on x at least 0, counting intersections, with a plot of the count against c"></div>
+<div class="nv-player" data-nv="horizontal-line-test" aria-label="Animation: a horizontal line y equals c rises once from below over y equals x squared on all reals and on x at least 0, counting intersections in each panel"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>수평선 y = c 를 위아래로 움직이며 교점 수를 기록한다. 전체 정의역의 y = x² 은 c &gt; 0 인 모든 높이에서 두 점과 만나고, x ≥ 0 으로 제한한 그래프는 c ≥ 0 인 모든 높이에서 한 점과 만난다. 그래서 제한한 쪽에만 역함수 x = √y 가 있다.</figcaption>
+<figcaption>수평선 y = c 를 아래에서 위로 한 번 올리며 두 그래프의 교점 수를 센다. 전체 정의역의 y = x² 은 c &gt; 0 인 모든 높이에서 두 점과 만나고, x ≥ 0 으로 제한한 그래프는 c ≥ 0 인 모든 높이에서 한 점과 만난다. 그래서 제한한 쪽에만 역함수 x = √y 가 있다.</figcaption>
 </figure>
 
 ### G. 정의역 제한
