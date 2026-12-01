@@ -51,6 +51,12 @@ $$\beta = \frac{K\lambda}{L\cos\theta}$$
 | NOTE 44-10-02 | [역격자와 에발트 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$\mathbf k - \mathbf k_0 = \mathbf G$$ |
 | 다중도 $$m$$ (입방정) | {111} 8, {200} 6, {220} 12, {311} 24, {222} 8 |
 | NaCl 격자 상수 | 5.6402 Å (Swanson & Fuyat 1953, NBS Circular 539 Vol. II) |
+| Debye & Scherrer | Debye, P. & Scherrer, P. (1916). Interferenzen an regellos orientierten Teilchen im Röntgenlicht. *Phys. Z.* 17, 277–283. (원문 미확인, 서지만 기재) |
+| Scherrer | Scherrer, P. (1918). Bestimmung der Größe und der inneren Struktur von Kolloidteilchen mittels Röntgenstrahlen. *Nachr. Ges. Wiss. Göttingen, Math.-Phys. Kl.* 1918, 98–100. |
+| Patterson | Patterson, A. L. (1939). The Scherrer formula for X-ray particle size determination. *Phys. Rev.* 56, 978–982. doi:10.1103/PhysRev.56.978 |
+| Langford & Wilson | Langford, J. I. & Wilson, A. J. C. (1978). Scherrer after sixty years: a survey and some new results in the determination of crystallite size. *J. Appl. Cryst.* 11, 102–113. doi:10.1107/S0021889878012844 |
+| Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 4장 Diffraction II: Intensities, 5장 Diffraction III: Real Samples. |
+| Swanson & Fuyat | Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43. |
 
 ### C. 사용 프로그램
 
@@ -176,15 +182,6 @@ $$L = \frac{0.886 \times 1.5406\ \text{Å}}{0.003491 \times \cos 15.85^\circ}$$
 1. 분말에서는 각 역격자점이 반지름 $$1/d$$인 구로 퍼지고, 에발트 구와의 교선이 회절 원뿔과 Debye–Scherrer 고리를 만든다.
 2. 고리를 더한 1차원 패턴의 세기에는 다중도와 로렌츠-편광 인자가 들어가며, 이 둘은 무작위 방향을 세는 것만으로 나온다.
 3. 봉우리 반치폭은 결정 크기에 반비례하고, 원자면 기둥 모형의 Scherrer 상수는 0.886이다.
-
-### B. 출처
-
-1. Debye, P. & Scherrer, P. (1916). Interferenzen an regellos orientierten Teilchen im Röntgenlicht. *Phys. Z.* 17, 277–283. (원문 미확인, 서지만 기재)
-2. Scherrer, P. (1918). Bestimmung der Größe und der inneren Struktur von Kolloidteilchen mittels Röntgenstrahlen. *Nachr. Ges. Wiss. Göttingen, Math.-Phys. Kl.* 1918, 98–100.
-3. Patterson, A. L. (1939). The Scherrer formula for X-ray particle size determination. *Phys. Rev.* 56, 978–982. doi:10.1103/PhysRev.56.978
-4. Langford, J. I. & Wilson, A. J. C. (1978). Scherrer after sixty years: a survey and some new results in the determination of crystallite size. *J. Appl. Cryst.* 11, 102–113. doi:10.1107/S0021889878012844
-5. Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 4장 Diffraction II: Intensities, 5장 Diffraction III: Real Samples.
-6. Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43.
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-xrd.js' | relative_url }}"></script>

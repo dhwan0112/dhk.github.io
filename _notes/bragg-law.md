@@ -51,6 +51,10 @@ $$n\lambda = 2d\sin\theta$$
 | Cu Kα1 파장 | 1.540593 Å (International Tables for Crystallography Vol. C, Table 4.2.2.1) |
 | NaCl 격자 상수 | $$a = 5.6402$$ Å, 26 °C (Swanson & Fuyat 1953, NBS Circular 539 Vol. II, p. 41) |
 | 입방정 면간 거리 | $$d_{hkl} = a/\sqrt{h^2 + k^2 + l^2}$$ |
+| Bragg & Bragg | Bragg, W. H. & Bragg, W. L. (1913). The reflection of X-rays by crystals. *Proc. R. Soc. Lond. A* 88, 428–438. doi:10.1098/rspa.1913.0040 |
+| Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 2장(결정의 기하), 3장 Diffraction I: Geometry. |
+| Swanson & Fuyat | Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43 (Sodium chloride). |
+| Prince | Prince, E. (ed.) *International Tables for Crystallography*, Vol. C, Table 4.2.2.1 (Cu Kα1 파장). |
 
 ### C. 사용 프로그램
 
@@ -165,13 +169,6 @@ $$\frac{1}{d_{hkl}^2} = \frac{h^2}{a^2} + \frac{k^2}{b^2} + \frac{l^2}{c^2}$$
 1. 이웃한 원자면의 경로차 $$2d\sin\theta$$가 $$\lambda$$의 정수배일 때만 반사가 일어난다.
 2. 밀러 지수는 면 가족의 이름이고, 입방정의 면간 거리는 $$a/\sqrt{h^2+k^2+l^2}$$다.
 3. 고차 반사는 지수를 곱한 면의 1차 반사로 다룬다.
-
-### B. 출처
-
-1. Bragg, W. H. & Bragg, W. L. (1913). The reflection of X-rays by crystals. *Proc. R. Soc. Lond. A* 88, 428–438. doi:10.1098/rspa.1913.0040
-2. Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 2장(결정의 기하), 3장 Diffraction I: Geometry.
-3. Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43 (Sodium chloride).
-4. Prince, E. (ed.) *International Tables for Crystallography*, Vol. C, Table 4.2.2.1 (Cu Kα1 파장).
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-xrd.js' | relative_url }}"></script>

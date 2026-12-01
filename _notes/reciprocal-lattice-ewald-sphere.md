@@ -50,6 +50,9 @@ $$\mathbf k - \mathbf k_0 = \mathbf G_{hkl}, \qquad \lvert\mathbf k\rvert = \lve
 | NOTE 44-10-01 | [브래그 법칙]({{ '/notes/bragg-law/' | relative_url }}). $$n\lambda = 2d\sin\theta$$, 밀러 지수 |
 | 역격자 정의 | $$\mathbf a^* = (\mathbf b\times\mathbf c)/V$$, $$\mathbf b^* = (\mathbf c\times\mathbf a)/V$$, $$\mathbf c^* = (\mathbf a\times\mathbf b)/V$$ |
 | Cu Kα1 파장 | 1.540593 Å (International Tables Vol. C, Table 4.2.2.1) |
+| Ewald | Ewald, P. P. (1921). Das „reziproke Gitter“ in der Strukturtheorie. *Z. Kristallogr.* 56, 129–156. doi:10.1524/zkri.1921.56.1.129 |
+| Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 3장 Diffraction I: Geometry. |
+| Prince | Prince, E. (ed.) *International Tables for Crystallography*, Vol. C, Table 4.2.2.1 (Cu Kα1 파장). |
 
 ### C. 사용 프로그램
 
@@ -149,11 +152,6 @@ $$\lvert\mathbf G\rvert \le \frac{2}{\lambda} \quad\Longleftrightarrow\quad d \g
 1. $$(hkl)$$면 가족은 역격자점 $$\mathbf G_{hkl}$$ 하나로 대표되며, $$\mathbf G$$는 면의 법선 방향이고 길이가 $$1/d$$다.
 2. 브래그 법칙은 $$\mathbf k - \mathbf k_0 = \mathbf G$$와 같고, 에발트 구 위의 역격자점이 반사를 낸다.
 3. 결정을 돌려야 여러 반사를 얻으며, 측정 가능한 범위는 $$d \ge \lambda/2$$다.
-
-### B. 출처
-
-1. Ewald, P. P. (1921). Das „reziproke Gitter“ in der Strukturtheorie. *Z. Kristallogr.* 56, 129–156. doi:10.1524/zkri.1921.56.1.129
-2. Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 3장 Diffraction I: Geometry.3. Prince, E. (ed.) *International Tables for Crystallography*, Vol. C, Table 4.2.2.1 (Cu Kα1 파장).
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-xrd.js' | relative_url }}"></script>

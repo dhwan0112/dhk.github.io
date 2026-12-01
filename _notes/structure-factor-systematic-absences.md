@@ -54,6 +54,12 @@ $$I_{hkl} \propto \lvert F_{hkl}\rvert^2$$
 | NOTE 31-10-01 | [러더퍼드 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 알파 입자는 핵에, X선은 전자에 산란된다 |
 | 원자 산란 인자 | $$f(s) = c + \sum_{i=1}^{5} a_i e^{-b_i s^2}$$, $$s = \sin\theta/\lambda$$. Na⁺, Cl⁻, K⁺ 계수는 Waasmaier & Kirfel (1995) |
 | NaCl, KCl 격자 상수 | 5.6402 Å (26 °C), 6.2931 Å (25 °C). NBS Circular 539 |
+| Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 4장 Diffraction II: Intensities. |
+| Waasmaier & Kirfel | Waasmaier, D. & Kirfel, A. (1995). New analytical scattering-factor functions for free atoms and ions. *Acta Cryst.* A51, 416–431. doi:10.1107/S0108767394013292 |
+| Swanson & Fuyat | Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43 (Sodium chloride). |
+| Swanson & Tatge | Swanson, H. E. & Tatge, E. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. I, p. 65 (Potassium chloride). |
+| Jayalakshmi & Viswamitra | Jayalakshmi, K. & Viswamitra, M. A. (1970). Debye-Waller factors of potassium chloride. *Phys. Lett. A* 32, 83–84. doi:10.1016/0375-9601(70)90100-3 (초록의 값 사용) |
+| Newville | Newville, M. *xraydb* 4.6.2 (Python 패키지). Waasmaier–Kirfel 계수를 읽는 데 사용. |
 
 ### C. 사용 프로그램
 
@@ -179,15 +185,6 @@ NaCl의 $$B$$ 2.2 Å²는 이 비교를 위해 맞춘 값이며 문헌값이 아
 1. 반사 세기는 단위 세포 안 원자들의 산란파를 위상과 함께 더한 $$\lvert F\rvert^2$$에 비례한다.
 2. BCC는 $$h+k+l$$ 홀수, FCC는 홀짝이 섞인 반사가 계통적으로 사라진다.
 3. 암염 구조의 홀수 반사는 두 이온의 산란 인자 차이에 비례하므로, 전자 수가 같은 K⁺와 Cl⁻의 KCl에서는 거의 보이지 않는다.
-
-### B. 출처
-
-1. Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 4장 Diffraction II: Intensities.
-2. Waasmaier, D. & Kirfel, A. (1995). New analytical scattering-factor functions for free atoms and ions. *Acta Cryst.* A51, 416–431. doi:10.1107/S0108767394013292
-3. Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43 (Sodium chloride).
-4. Swanson, H. E. & Tatge, E. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. I, p. 65 (Potassium chloride).
-5. Jayalakshmi, K. & Viswamitra, M. A. (1970). Debye-Waller factors of potassium chloride. *Phys. Lett. A* 32, 83–84. doi:10.1016/0375-9601(70)90100-3 (초록의 값 사용)
-6. Newville, M. *xraydb* 4.6.2 (Python 패키지). Waasmaier–Kirfel 계수를 읽는 데 사용.
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-xrd.js' | relative_url }}"></script>
