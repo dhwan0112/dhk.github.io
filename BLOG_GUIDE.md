@@ -119,6 +119,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 45 | 고체물리 |
 | 46 | 양자역학 |
 | 47 | 핵물리 |
+| 48 | 상대성이론 |
 | 51 | 생물학: 세포 (세포 분열) |
 
 ### 문서 구성
@@ -268,6 +269,10 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 46-07-01 | Notes: Schrödinger 방정식 (`schrodinger-equation`) |
 | 46-10-01 | Notes: Bell 부등식 (`bell-inequality`) |
 | 47-10-01 | Notes: Chadwick 중성자 실험 (`chadwick-neutron-experiment`) |
+| 48-10-01 | Notes: 특수상대성이론 (`special-relativity`) |
+| 48-10-02 | Notes: Lorentz 변환 (`lorentz-transformation`) |
+| 48-10-03 | Notes: 길이 수축과 시간 팽창 (`length-contraction-and-time-dilation`) |
+| 48-20-01 | Notes: 일반상대성이론 (`general-relativity`) |
 
 ---
 

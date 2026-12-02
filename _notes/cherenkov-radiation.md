@@ -7,7 +7,7 @@ title: "Cherenkov 복사"
 tags: [Physics, Electromagnetism, Cherenkov Radiation, Particle Detection, JavaScript, Simulation]
 description: "굴절률 n인 매질에서 전하가 빛의 위상 속도 c/n보다 빠르게 움직이면, 궤적의 각 점에서 나온 파면이 원뿔 위에서 겹쳐 cos θc = 1/βn 방향으로 빛이 나간다. 물에서 β → 1이면 θc = 41.4°이고, 400–700 nm 광자가 1 cm마다 약 215개 나온다. 길이 L인 궤적에서 원뿔의 각 폭은 0.886 λ/(L sin θc)이고, 문턱 운동 에너지는 전자 0.262 MeV, 뮤온 54.1 MeV, 양성자 481 MeV다."
 prerequisites: [maxwell-equations-fdtd]
-related: [powder-x-ray-diffraction]
+related: [powder-x-ray-diffraction, special-relativity]
 ---
 
 NOTE 41-40-01 · Cherenkov 복사
@@ -46,13 +46,14 @@ $$\cos\theta_c = \frac{1}{\beta n}, \qquad \beta = \frac{v}{c}$$
 
 1. 매질 속 전자기파의 위상 속도 $$c/n$$(NOTE 41-30-01).
 2. Huygens 원리, 평면파의 파수 벡터.
-3. 특수 상대론의 $$\gamma = 1/\sqrt{1-\beta^2}$$, 운동 에너지 $$T = (\gamma - 1)mc^2$$.
+3. 특수상대성이론의 $$\gamma = 1/\sqrt{1-\beta^2}$$, 운동 에너지 $$T = (\gamma - 1)mc^2$$(NOTE 48-10-01, 3.D–3.E).
 
 ### B. 참조 자료
 
 | 참조 | 내용 |
 |---|---|
 | NOTE 41-30-01 | [Maxwell 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 굴절률 $$n$$인 판 안에서 펄스가 $$c/n$$으로 진행함을 수치로 확인 |
+| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). Lorentz 인자와 운동 에너지 |
 | NOTE 44-20-01 | [분말 X선 회절]({{ '/notes/powder-x-ray-diffraction/' | relative_url }}). 유한한 크기에서 오는 봉우리 폭과 상수 0.886(Scherrer 식) |
 | Cherenkov | Čerenkov, P. A. (1937). Visible Radiation Produced by Electrons Moving in a Medium with Velocities Exceeding that of Light. *Phys. Rev.* 52, 378–379. doi:10.1103/PhysRev.52.378 |
 | Frank & Tamm | Frank, I. M. & Tamm, I. E. (1937). Coherent Visible Radiation of Fast Electrons Passing Through Matter. 재수록: Tamm, I. E. *Selected Papers* (Springer, 1991), pp. 29–35. doi:10.1007/978-3-642-74626-0_2. 원 게재지 *C. R. Acad. Sci. URSS* 14, 109 <span class="ref-unverified">(원 게재지 권·쪽 미확인)</span> |

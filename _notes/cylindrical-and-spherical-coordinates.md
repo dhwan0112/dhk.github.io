@@ -6,7 +6,7 @@ date: 2026-12-02
 title: "원통좌표계와 구좌표계"
 tags: [Math, Coordinates, Cylindrical Coordinates, Spherical Coordinates, Solid Angle, JavaScript]
 prerequisites: [polar-coordinates, trigonometric-functions]
-related: [coordinate-plane-and-graph-sketching, plane-transformations-and-rotation]
+related: [coordinate-plane-and-graph-sketching, plane-transformations-and-rotation, general-relativity]
 description: "공간의 점을 Cartesian 좌표 (x, y, z), 원통좌표 (ρ, φ, z), 구좌표 (r, θ, φ)로 나타내고 서로 바꾸는 식을 유도한다. 구좌표의 변환식 x = r sin θ cos φ, y = r sin θ sin φ, z = r cos θ는 극좌표 변환을 두 번 한 것이다. 물리와 수학에서 θ와 φ의 뜻이 서로 바뀌는 표기 관례, 좌표 하나만 바꿀 때 점이 그리는 곡선, 위도·경도와의 관계, 넓이 요소 r² sin θ dθ dφ와 입체각, 부피 요소를 다룬다."
 ---
 

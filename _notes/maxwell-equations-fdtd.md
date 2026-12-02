@@ -7,6 +7,7 @@ title: "Maxwell 방정식"
 tags: [Physics, Electromagnetism, Electromagnetic Waves, FDTD, JavaScript, Simulation]
 description: "1차원 Yee 격자에서 Faraday 법칙과 Ampère-Maxwell 법칙만 번갈아 풀어 전자기파 펄스를 보낸다. 굴절률 2인 판에서 반사 −0.334(이론 −1/3), 투과 0.667(2/3), 판 안 속도 0.502c(c/2)가 나온다."
 prerequisites: [ampere-circuital-law, nabla-operator]
+related: [special-relativity, lorentz-transformation]
 ---
 
 NOTE 41-30-01 · Maxwell 방정식

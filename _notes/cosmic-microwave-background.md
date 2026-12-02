@@ -7,7 +7,7 @@ title: "우주배경복사"
 tags: [Physics, Astronomy, Cosmology, Blackbody Radiation, JavaScript, Simulation]
 description: "우주배경복사는 온도 2.7255 K의 흑체 복사다. COBE/FIRAS가 잰 43개 채널의 스펙트럼은 Planck 법칙에서 봉우리 세기의 0.02 % 안쪽으로만 벗어난다. 우주가 팽창하면 흑체 스펙트럼은 모양을 지킨 채 온도만 T₀(1+z)로 바뀌므로, 이 복사는 z ≈ 1090, 약 2970 K에서 수소가 중성 원자가 되며 풀려난 빛이다. 광자 수 밀도, 재결합 온도, 그때의 우주 나이, 쌍극자에서 구한 태양의 속도를 직접 계산해 표준값과 맞춘다."
 prerequisites: [blackbody-radiation]
-related: [planck-constant, maxwell-boltzmann-distribution-from-collisions, fermi-dirac-distribution, maxwell-equations-fdtd]
+related: [planck-constant, maxwell-boltzmann-distribution-from-collisions, fermi-dirac-distribution, maxwell-equations-fdtd, general-relativity]
 ---
 
 NOTE 21-20-01 · 우주배경복사

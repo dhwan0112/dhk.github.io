@@ -157,6 +157,16 @@
         - code: "47-10"
           name: 중성자
           blurb: "베릴륨 방사선이 파라핀에서 쳐 낸 양성자와 질소 되튐 원자의 속력으로, 감마선 가설을 배제하고 중성자의 질량을 구한 Chadwick의 실험."
+    - code: "48"
+      name: 상대성이론
+      en: Relativity
+      topics:
+        - code: "48-10"
+          name: 특수상대성이론
+          blurb: "모든 관성계에서 빛의 속력이 같다는 가정에서 나오는 동시성의 상대성, Lorentz 변환, 길이 수축과 시간 팽창."
+        - code: "48-20"
+          name: 일반상대성이론
+          blurb: "등가 원리에서 나오는 중력 시간 팽창과, Schwarzschild 해가 주는 빛의 휨, 근일점 이동, 위성 시계의 보정."
 
 - key: Biology
   slug: biology
