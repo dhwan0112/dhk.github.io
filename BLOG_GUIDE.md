@@ -232,6 +232,8 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 11-10-02 | Notes: L'Hôpital 정리가 성립하는 이유 |
 | 11-20-01 | Notes: 다항함수·유리함수 개형 (`polynomial-rational-function-graphing`) |
 | 11-30-01 | Notes: 유수 정리로 실적분 계산 |
+| 12-05-01 | Notes: 좌표평면과 그래프 작도 (`coordinate-plane-and-graph-sketching`) |
+| 12-05-02 | Notes: 도형의 이동과 회전 (`plane-transformations-and-rotation`) |
 | 12-10-01 | Notes: 함수 변환과 역함수 |
 | 12-20-01 | Notes: 조립제법과 Horner 방법 (`synthetic-division-and-horner-method`) |
 | 12-30-01 | Notes: 지수함수 (`exponential-function`) |
