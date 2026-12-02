@@ -107,6 +107,13 @@
         - code: "45-10"
           name: 결정 속 전자
           blurb: "주기 퍼텐셜 속 전자의 파동함수가 칸마다 위상만 바뀌는 이유와, Brillouin 영역 경계에서 열리는 띠 간격."
+    - code: "46"
+      name: 양자역학
+      en: Quantum Mechanics
+      topics:
+        - code: "46-10"
+          name: 얽힘
+          blurb: "떨어진 두 입자의 측정 상관이 국소 숨은 변수로는 넘지 못하는 한계와, 양자역학이 그 한계를 넘는 정도."
 
 - key: Biology
   slug: biology
