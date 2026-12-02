@@ -51,6 +51,7 @@ $$f(E) = \frac{1}{e^{(E-\mu)/k_BT} + 1}$$
 |---|---|
 | NOTE 31-20-01 | [Maxwell-Boltzmann 분포]({{ '/notes/maxwell-boltzmann-distribution-from-collisions/' | relative_url }}). 고전 기체의 속력 분포 |
 | NOTE 45-10-01 | [Bloch 정리]({{ '/notes/bloch-theorem/' | relative_url }}). 결정 속 전자의 상태 $$E_n(k)$$, 띠 하나의 상태 수 $$2N$$ |
+| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). $$\mu = 0$$인 Bose 입자(광자)의 점유수와 흑체 스펙트럼 |
 | Fermi | Fermi, E. (1926). Zur Quantelung des idealen einatomigen Gases. *Z. Physik* 36, 902–912. doi:10.1007/BF01400221 |
 | Dirac | Dirac, P. A. M. (1926). On the theory of quantum mechanics. *Proc. R. Soc. Lond. A* 112, 661–677. doi:10.1098/rspa.1926.0133 |
 | Sommerfeld | Sommerfeld, A. (1928). Zur Elektronentheorie der Metalle auf Grund der Fermischen Statistik. *Z. Physik* 47, 1–32. doi:10.1007/BF01391052. 금속 전자에 대한 적용과 저온 전개 |
@@ -117,7 +118,7 @@ $$f(E) \approx e^{-(E-\mu)/k_BT}$$
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-한 상태에 입자가 몇 개든 들어갈 수 있는 보손은 같은 계산에서 $$\mathcal{Z}$$가 등비급수가 되고, 평균 점유수는 분모의 부호만 바뀐 $$1/(e^{(E-\mu)/k_BT} - 1)$$(Bose-Einstein 분포)이다. 이 식도 $$E - \mu \gg k_BT$$에서 같은 Boltzmann 인자로 넘어간다.
+한 상태에 입자가 몇 개든 들어갈 수 있는 보손은 같은 계산에서 $$\mathcal{Z}$$가 등비급수가 되고, 평균 점유수는 분모의 부호만 바뀐 $$1/(e^{(E-\mu)/k_BT} - 1)$$(Bose-Einstein 분포)이다. 광자처럼 $$\mu = 0$$인 경우가 Planck 법칙의 점유수다(NOTE 46-05-03의 3.A.6). 이 식도 $$E - \mu \gg k_BT$$에서 같은 Boltzmann 인자로 넘어간다.
 </div>
 
 ### C. 자유 전자 기체의 Fermi 에너지

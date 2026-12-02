@@ -6,7 +6,8 @@ date: 2026-12-02
 title: "우주배경복사"
 tags: [Physics, Astronomy, Cosmology, Blackbody Radiation, JavaScript, Simulation]
 description: "우주배경복사는 온도 2.7255 K의 흑체 복사다. COBE/FIRAS가 잰 43개 채널의 스펙트럼은 Planck 법칙에서 봉우리 세기의 0.02 % 안쪽으로만 벗어난다. 우주가 팽창하면 흑체 스펙트럼은 모양을 지킨 채 온도만 T₀(1+z)로 바뀌므로, 이 복사는 z ≈ 1090, 약 2970 K에서 수소가 중성 원자가 되며 풀려난 빛이다. 광자 수 밀도, 재결합 온도, 그때의 우주 나이, 쌍극자에서 구한 태양의 속도를 직접 계산해 표준값과 맞춘다."
-related: [maxwell-boltzmann-distribution-from-collisions, fermi-dirac-distribution, maxwell-equations-fdtd]
+prerequisites: [blackbody-radiation]
+related: [planck-constant, maxwell-boltzmann-distribution-from-collisions, fermi-dirac-distribution, maxwell-equations-fdtd]
 ---
 
 NOTE 21-20-01 · 우주배경복사
@@ -41,7 +42,7 @@ $$B_\nu(T) = \frac{2h\nu^3}{c^2}\,\frac{1}{e^{h\nu/k_BT} - 1}, \qquad T_0 = 2.72
 
 ### A. 필요한 개념
 
-1. 열평형에서의 분포 함수. 기체 분자의 속력 분포는 NOTE 31-20-01에서 다룬다. 광자는 수가 보존되지 않는 Bose 입자여서 Planck 분포를 따른다. Fermi 입자의 분포는 NOTE 45-20-01에서 다룬다.
+1. 열평형에서의 분포 함수. 기체 분자의 속력 분포는 NOTE 31-20-01에서 다룬다. 광자는 수가 보존되지 않는 Bose 입자여서 Planck 분포를 따른다. 흑체 복사의 정의와 Planck 법칙의 유도는 NOTE 46-05-01과 NOTE 46-05-03에서 다룬다. Fermi 입자의 분포는 NOTE 45-20-01에서 다룬다.
 2. 전자기파의 진동수와 파장, $$\lambda\nu = c$$(NOTE 41-30-01).
 3. 적색편이 $$1 + z = \lambda_\text{관측}/\lambda_\text{방출}$$와 척도 인자(scale factor) $$a$$. 팽창하는 우주에서 $$1 + z = a_0/a$$다.
 
@@ -49,6 +50,9 @@ $$B_\nu(T) = \frac{2h\nu^3}{c^2}\,\frac{1}{e^{h\nu/k_BT} - 1}, \qquad T_0 = 2.72
 
 | 참조 | 내용 |
 |---|---|
+| NOTE 46-05-01 | [흑체 복사]({{ '/notes/blackbody-radiation/' | relative_url }}). Kirchhoff 법칙, Stefan-Boltzmann 법칙, Wien 변위 법칙 |
+| NOTE 46-05-02 | [Rayleigh-Jeans 법칙]({{ '/notes/rayleigh-jeans-law/' | relative_url }}). 낮은 진동수 근사와 그것이 맞는 범위 |
+| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). Planck 법칙의 유도 |
 | NOTE 31-20-01 | [Maxwell-Boltzmann 분포]({{ '/notes/maxwell-boltzmann-distribution-from-collisions/' | relative_url }}). 충돌로 열평형 분포에 도달하는 과정 |
 | NOTE 45-20-01 | [Fermi-Dirac 분포]({{ '/notes/fermi-dirac-distribution/' | relative_url }}). 분모의 부호만 다른 Fermi 입자의 점유수 |
 | NOTE 41-30-01 | [Maxwell 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 전자기파의 전파 |
@@ -85,7 +89,7 @@ $$B_\nu(T) = \frac{2h\nu^3}{c^2}\,\frac{1}{e^{h\nu/k_BT} - 1}, \qquad T_0 = 2.72
 
 1. Alpher와 Herman은 1949년에 뜨거웠던 초기 우주의 복사가 지금 약 5 K로 남아 있다고 계산했다(Wilson 강연).
 2. Penzias와 Wilson은 1965년에 파장 7.35 cm(4080 MHz)에서 초과 안테나 온도 3.5 K를 보고했다. 같은 호의 Dicke 외 논문이 이것을 우주 흑체 복사로 해석했다.
-3. 4080 MHz는 $$h\nu/k_BT_0 = 0.07$$로 스펙트럼의 낮은 진동수 끝이다. 이 영역에서는 $$B_\nu \approx 2\nu^2k_BT/c^2$$(Rayleigh-Jeans 근사)여서 한 진동수의 세기만으로는 흑체인지 가릴 수 없다. 봉우리와 그 너머까지 재야 한다.
+3. 4080 MHz는 $$h\nu/k_BT_0 = 0.07$$로 스펙트럼의 낮은 진동수 끝이다. 이 영역에서는 $$B_\nu \approx 2\nu^2k_BT/c^2$$(Rayleigh-Jeans 근사, NOTE 46-05-02)여서 한 진동수의 세기만으로는 흑체인지 가릴 수 없다. 봉우리와 그 너머까지 재야 한다.
 4. COBE 위성의 FIRAS는 2~21 cm⁻¹ 구간을 43개 채널로 쟀다. 스펙트럼은 측정 오차 안에서 Planck 법칙과 같다(Mather 외, Fixsen 외).
 5. 현재 쓰는 온도는 FIRAS와 다른 측정을 종합한 $$T_0 = 2.72548 \pm 0.00057$$ K다(Fixsen). PDG 표는 2.7255(6) K로 적는다.
 

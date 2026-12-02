@@ -250,6 +250,9 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 44-20-01 | Notes: 분말 X선 회절 (`powder-x-ray-diffraction`) |
 | 45-10-01 | Notes: Bloch 정리 (`bloch-theorem`) |
 | 45-20-01 | Notes: Fermi-Dirac 분포 (`fermi-dirac-distribution`) |
+| 46-05-01 | Notes: 흑체 복사 (`blackbody-radiation`) |
+| 46-05-02 | Notes: Rayleigh-Jeans 법칙 (`rayleigh-jeans-law`) |
+| 46-05-03 | Notes: Planck 상수 (`planck-constant`) |
 | 46-10-01 | Notes: Bell 부등식 (`bell-inequality`) |
 
 ---
