@@ -6,7 +6,7 @@ date: 2026-12-02
 title: "Bell 부등식"
 tags: [Physics, Quantum Mechanics, Entanglement, Bell Inequality, JavaScript, Simulation]
 description: "멀리 떨어진 두 입자의 측정 결과가 미리 정해진 값(숨은 변수)과 각자의 측정 방향만으로 결정된다면, 네 가지 방향 조합의 상관을 더한 CHSH 값은 2를 넘지 못한다. 양자역학의 singlet 상태는 방향을 45° 간격으로 잡을 때 2√2 = 2.828을 준다. 숨은 변수 모형과 양자역학의 확률로 각각 2만 쌍을 뽑으면 1.983과 2.833이 나온다."
-related: [maxwell-boltzmann-distribution-from-collisions, bloch-theorem]
+related: [maxwell-boltzmann-distribution-from-collisions, bloch-theorem, schrodinger-equation]
 ---
 
 NOTE 46-10-01 · Bell 부등식

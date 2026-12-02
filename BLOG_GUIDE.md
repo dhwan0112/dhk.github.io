@@ -265,6 +265,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 46-05-01 | Notes: 흑체 복사 (`blackbody-radiation`) |
 | 46-05-02 | Notes: Rayleigh-Jeans 법칙 (`rayleigh-jeans-law`) |
 | 46-05-03 | Notes: Planck 상수 (`planck-constant`) |
+| 46-07-01 | Notes: Schrödinger 방정식 (`schrodinger-equation`) |
 | 46-10-01 | Notes: Bell 부등식 (`bell-inequality`) |
 | 47-10-01 | Notes: Chadwick 중성자 실험 (`chadwick-neutron-experiment`) |
 

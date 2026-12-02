@@ -6,7 +6,7 @@ date: 2026-12-01
 title: "Bloch 정리"
 tags: [Physics, Solid State Physics, Band Structure, Quantum Mechanics, JavaScript, Simulation]
 description: "주기 퍼텐셜 속 전자의 파동함수는 한 칸 옮기면 위상 e^{ika}만 바뀐다. 그래서 k는 2π/a를 더해도 같은 상태를 가리키고, 에너지는 k의 함수인 띠가 된다. 영역 경계 k = π/a에서는 전자의 파장이 2a가 되어 Bragg 반사가 일어나고 띠 간격이 열린다. 코사인 퍼텐셜에서 계산한 띠 끝 에너지는 Mathieu 방정식의 특성값과 소수 여섯째 자리까지 같다."
-prerequisites: [reciprocal-lattice-ewald-sphere]
+prerequisites: [reciprocal-lattice-ewald-sphere, schrodinger-equation]
 related: [bragg-law]
 ---
 
@@ -45,7 +45,7 @@ $$\psi_k(x+a) = e^{ika}\,\psi_k(x)
 ### A. 필요한 개념
 
 1. 역격자와 역격자 벡터(NOTE 44-10-02), Bragg 법칙(NOTE 44-10-01).
-2. 시간에 무관한 Schrödinger 방정식, 교환하는 연산자의 동시 고유 상태.
+2. 시간에 무관한 Schrödinger 방정식(NOTE 46-07-01의 3.G), 교환하는 연산자의 동시 고유 상태.
 3. 주기 함수의 Fourier 급수, 대칭 행렬의 고유값 문제.
 
 ### B. 참조 자료
@@ -54,6 +54,7 @@ $$\psi_k(x+a) = e^{ika}\,\psi_k(x)
 |---|---|
 | NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). 역격자 벡터 $$\mathbf G$$, 면 가족과의 관계 |
 | NOTE 44-10-01 | [Bragg 법칙]({{ '/notes/bragg-law/' | relative_url }}). $$n\lambda = 2d\sin\theta$$ |
+| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 시간 비의존 방정식 $$\hat{H}\varphi = E\varphi$$와 자유 전자의 $$E = \hbar^2k^2/2m$$ |
 | Bloch | Bloch, F. (1929). Über die Quantenmechanik der Elektronen in Kristallgittern. *Z. Physik* 52, 555–600. doi:10.1007/BF01339455 |
 | Floquet | Floquet, G. (1883). Sur les équations différentielles linéaires à coefficients périodiques. *Ann. Sci. Éc. Norm. Supér.* 12, 47–88. doi:10.24033/asens.220. 1차원 주기 계수 미분방정식에 대한 같은 결과 |
 | Kittel | Kittel, C. *Introduction to Solid State Physics*, 8th ed. (Wiley, 2005), 7장 Energy Bands: 거의 자유 전자 모형, 간격의 기원, Bloch functions(p. 167) |

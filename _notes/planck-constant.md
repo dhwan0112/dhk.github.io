@@ -7,7 +7,7 @@ title: "Planck 상수"
 tags: [Physics, Quantum Mechanics, Thermal Radiation, Blackbody Radiation, Planck Constant, JavaScript, Simulation]
 description: "진동수 ν인 진동자의 에너지가 hν의 정수배만 될 수 있다고 두면 평균 에너지는 hν/(e^{hν/k_BT} − 1)이 되고, 흑체 스펙트럼은 Planck 법칙이 된다. 이 식은 낮은 진동수에서 Rayleigh-Jeans 법칙, 높은 진동수에서 Wien 분포식으로 넘어간다. Planck는 1901년에 전체 복사량과 봉우리 파장의 측정값 두 개에서 h = 6.55×10⁻³⁴ J·s, k = 1.346×10⁻²³ J/K를 얻었다. 지금의 h = 6.626 070 15×10⁻³⁴ J·s는 2019년부터 SI의 정의값이다."
 prerequisites: [blackbody-radiation, rayleigh-jeans-law]
-related: [cosmic-microwave-background, fermi-dirac-distribution, bell-inequality, millikan-oil-drop-experiment]
+related: [cosmic-microwave-background, fermi-dirac-distribution, bell-inequality, millikan-oil-drop-experiment, schrodinger-equation]
 ---
 
 NOTE 46-05-03 · Planck 상수
@@ -247,7 +247,7 @@ $$h = 6.626\,070\,15\times10^{-34}\ \mathrm{J\,s} = 4.135\,667\,696\ldots\times1
 
 ### C. 이 노트의 유도가 가정한 것
 
-1. 3.A는 에너지 준위 $$nh\nu$$와 Boltzmann 인자를 가정으로 받아들인다. 준위가 왜 그런지는 양자역학의 조화 진동자 풀이에서 나오고, 이 노트의 범위 밖이다.
+1. 3.A는 에너지 준위 $$nh\nu$$와 Boltzmann 인자를 가정으로 받아들인다. 준위가 왜 그런지는 양자역학의 조화 진동자 풀이에서 나오고, 이 노트의 범위 밖이다. 그 풀이가 출발하는 방정식은 NOTE 46-07-01에 있다.
 2. Planck의 1901년 논문은 $$\varepsilon = h\nu$$를 진동자들이 나눠 갖는 에너지의 셈 단위로 도입했다. 빛 자체가 $$h\nu$$의 덩어리라는 해석은 3.F.1의 Einstein에서 나왔다.
 
 ## 5. 종료
