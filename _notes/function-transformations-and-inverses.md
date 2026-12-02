@@ -5,6 +5,7 @@ order: 2
 date: 2026-09-30
 title: "함수의 변환과 역함수"
 tags: [Math, Functions, Transformations, Inverse]
+related: [trigonometric-functions]
 description: "y = f(ax + b)에서 입력 변수에 가해진 일차변환은 그래프에 역변환으로 작용한다. f(2x + 3)의 그래프가 왼쪽으로 3이 아니라 1.5만큼 이동하는 이유를 이 원리로 설명하고, 같은 원리가 일대일 조건, 정의역 제한, y = x 대칭, 역함수 검산으로 이어지는 구조를 애니메이션과 함께 다룬다."
 ---
 

@@ -29,6 +29,9 @@
         - code: "12-20"
           name: 다항식
           blurb: "다항식 나눗셈과 다항식의 값을 계산하는 알고리즘."
+        - code: "12-40"
+          name: 삼각함수
+          blurb: "단위원 위 점의 좌표로 정의한 sin, cos, tan의 부호·대칭·주기·그래프와 덧셈정리."
 
 - key: Earth Science
   slug: earth-science

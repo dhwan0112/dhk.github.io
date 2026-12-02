@@ -234,6 +234,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 11-30-01 | Notes: 유수 정리로 실적분 계산 |
 | 12-10-01 | Notes: 함수 변환과 역함수 |
 | 12-20-01 | Notes: 조립제법과 Horner 방법 (`synthetic-division-and-horner-method`) |
+| 12-40-01 | Notes: 삼각함수 (`trigonometric-functions`) |
 | 21-10-01 | Notes: 화성 역행과 회합 주기 |
 | 21-20-01 | Notes: 우주배경복사 (`cosmic-microwave-background`) |
 | 51-10-01 | Notes: 체세포분열 (`mitosis`) |
