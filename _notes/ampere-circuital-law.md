@@ -7,7 +7,7 @@ title: "Ampère 법칙"
 tags: [Physics, Electromagnetism, Magnetostatics, Line Integral, JavaScript, Simulation]
 description: "전류 +2와 −1이 흐르는 도선 둘 주위에서 원, 별, 타원, 빈 고리를 따라 ∮B·dl을 수치로 적분한다. 결과는 2.0000, 1.9999, 1.0000, 0.0000으로, 경로 모양과 상관없이 감싼 전류만으로 정해진다."
 prerequisites: [biot-savart-current-element]
-related: [maxwell-equations-fdtd]
+related: [maxwell-equations-fdtd, nabla-operator]
 ---
 
 NOTE 41-20-01 · Ampère 법칙

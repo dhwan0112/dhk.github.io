@@ -25,6 +25,9 @@
         - code: "11-30"
           name: 복소적분
           blurb: "유수 정리로 실축 위 이상적분을 닫힌 경로 적분으로 바꿔 계산하는 방법과, 반원 호 적분이 0으로 가는 조건."
+        - code: "11-60"
+          name: 다변수와 벡터 미적분
+          blurb: "한 변수만 움직이는 편미분에서 접평면과 전미분을 얻고, 나블라 연산자로 gradient, divergence, curl, Laplacian을 정의."
     - code: "12"
       name: 대수
       en: Algebra
