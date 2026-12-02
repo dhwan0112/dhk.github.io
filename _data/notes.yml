@@ -107,6 +107,9 @@
         - code: "45-10"
           name: 결정 속 전자
           blurb: "주기 퍼텐셜 속 전자의 파동함수가 칸마다 위상만 바뀌는 이유와, Brillouin 영역 경계에서 열리는 띠 간격."
+        - code: "45-20"
+          name: 전자 기체
+          blurb: "한 상태에 하나까지만 들어가는 전자의 Fermi-Dirac 분포와, 자유 전자 기체의 Fermi 에너지·화학 퍼텐셜·열용량."
     - code: "46"
       name: 양자역학
       en: Quantum Mechanics

@@ -247,6 +247,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 44-10-03 | Notes: 구조 인자와 소멸 규칙 (`structure-factor-systematic-absences`) |
 | 44-20-01 | Notes: 분말 X선 회절 (`powder-x-ray-diffraction`) |
 | 45-10-01 | Notes: Bloch 정리 (`bloch-theorem`) |
+| 45-20-01 | Notes: Fermi-Dirac 분포 (`fermi-dirac-distribution`) |
 | 46-10-01 | Notes: Bell 부등식 (`bell-inequality`) |
 
 ---

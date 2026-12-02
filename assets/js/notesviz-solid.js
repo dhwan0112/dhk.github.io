@@ -1,5 +1,6 @@
 /*
  * NotesViz solid-state scenes (Physics 45: solid state physics).
+ * 45-10 Bloch theorem (cosine potential, below); 45-20 Fermi-Dirac distribution (near the end).
  * Load after notesviz.js; uses its player shell and helpers (NotesViz.util)
  * and mounts the players on this page again once registered.
  *
@@ -297,6 +298,150 @@
       ui.note.textContent = k > 0.995 ? 'λ = 2a: Bragg reflection, two standing waves, gap ' + num(ev[1].E - ev[0].E, 3) + ' E_R' : '';
     }
     return { frames: END, poster: END - 1, height: 470, build: build, draw: draw };
+  };
+
+  /* =====================================================================
+     45-20-01 Fermi-Dirac distribution.
+     f(E) = 1 / (exp((E - mu)/kT) + 1). Free electron gas in 3D: g(E) ∝ sqrt(E),
+     energies in E_F, temperature in T_F; mu(T) follows from keeping N fixed:
+       integral_0^inf sqrt(E) f(E) dE = 2/3.
+     ===================================================================== */
+
+  function fermi(x) { return x > 500 ? 0 : x < -500 ? 1 : 1 / (Math.exp(x) + 1); }
+
+  // integral_0^inf E^(p) f(E) dE for p = 1/2 (pw = 2) or 3/2 (pw = 4), by Simpson in u = sqrt(E)
+  function fdInt(pw, mu, t) {
+    var umax = Math.sqrt(Math.max(mu, 0) + 45 * t + 1e-9), n = 2400, h = umax / n, s = 0;
+    for (var i = 0; i <= n; i++) {
+      var u = i * h, w = (i === 0 || i === n) ? 1 : (i % 2 ? 4 : 2);
+      s += w * 2 * Math.pow(u, pw) * fermi((u * u - mu) / t);
+    }
+    return s * h / 3;
+  }
+
+  // chemical potential in E_F at temperature t = T/T_F
+  function muOf(t) {
+    if (t < 1e-4) return 1;
+    var lo = -60 * t - 5, hi = 1.0001;
+    for (var i = 0; i < 60; i++) {
+      var mid = 0.5 * (lo + hi);
+      if (fdInt(2, mid, t) > 2 / 3) hi = mid; else lo = mid;
+    }
+    return 0.5 * (lo + hi);
+  }
+  NV.fermi = { muOf: muOf, fdInt: fdInt };
+
+  /* ---------- Fig. 1: the step at T = 0 smears over a few kT ---------- */
+
+  scenes['fermi-step'] = function () {
+    var TMAX = 0.25, HOLD0 = FPS, RAMP = 8 * FPS, END = HOLD0 + RAMP + 2 * FPS;
+    var P = { x: 84, y: 40, w: 456, h: 300 };
+    var HALF = Math.log(9);                    // f = 0.9 and 0.1 lie at mu -/+ kT ln 9
+    var ui = {};
+    function tauAt(f) { return TMAX * smooth(seg(f, HOLD0, HOLD0 + RAMP)); }
+    function build(svg) {
+      var ax = axes(svg, P, { x0: 0, x1: 2, y0: 0, y1: 1.08,
+        xticks: [{ v: 0, l: '0' }, { v: 0.5, l: 'μ/2' }, { v: 1, l: 'μ' }, { v: 1.5, l: '3μ/2' }, { v: 2, l: '2μ' }],
+        yticks: [0, 0.1, 0.5, 0.9, 1], xlabel: 'E', ylabel: 'f(E)' });
+      ui.ax = ax;
+      ui.band = el('rect', { y: P.y, height: P.h, fill: WARM, 'fill-opacity': 0.13 }, svg);
+      el('path', { d: 'M' + ax.sx(0) + ' ' + ax.sy(1) + 'L' + ax.sx(1) + ' ' + ax.sy(1) + 'L' + ax.sx(1) + ' ' + ax.sy(0) + 'L' + ax.sx(2) + ' ' + ax.sy(0),
+        fill: 'none', stroke: INK, 'stroke-width': 1, 'stroke-dasharray': '4 4', 'stroke-opacity': 0.6 }, svg);
+      ui.curve = el('path', { fill: 'none', stroke: ACC, 'stroke-width': 2.6 }, svg);
+      el('circle', { cx: ax.sx(1), cy: ax.sy(0.5), r: 4.5, fill: ACC }, svg);
+      txt(svg, ax.sx(1) + 10, ax.sy(0.5) - 12, 13, 'start', 'f(μ) = 1/2', halo());
+      txt(svg, ax.sx(0.04), ax.sy(0.8), 13, 'start', 'dashed: T = 0', halo({ 'fill-opacity': 0.75 }));
+      ui.r1 = txt(svg, P.x, P.y + P.h + 66, 15, 'start', '');
+      ui.r2 = txt(svg, P.x, P.y + P.h + 92, 14, 'start', '', { fill: WARM });
+    }
+    function draw(f) {
+      var tau = tauAt(f), ax = ui.ax;
+      if (tau < 1e-4) {
+        ui.curve.setAttribute('d', 'M' + ax.sx(0) + ' ' + ax.sy(1) + 'L' + ax.sx(1) + ' ' + ax.sy(1) + 'L' + ax.sx(1) + ' ' + ax.sy(0) + 'L' + ax.sx(2) + ' ' + ax.sy(0));
+      } else {
+        ui.curve.setAttribute('d', fnD(function (E) { return fermi((E - 1) / tau); }, 0, 2, 400, ax.sx, ax.sy));
+      }
+      var w = HALF * tau, x0 = ax.sx(Math.max(0, 1 - w)), x1 = ax.sx(Math.min(2, 1 + w));
+      ui.band.setAttribute('x', x0.toFixed(1)); ui.band.setAttribute('width', Math.max(0, x1 - x0).toFixed(1));
+      ui.r1.textContent = 'kT = ' + num(tau, 3) + ' μ';
+      ui.r2.textContent = 'f falls from 0.9 to 0.1 across 2 ln 9 · kT = ' + num(2 * w, 3) + ' μ';
+    }
+    return { frames: END, poster: HOLD0 + Math.round(0.6 * RAMP), height: 460, build: build, draw: draw };
+  };
+
+  /* ---------- Fig. 2: far above mu the Fermi-Dirac function is the Boltzmann factor ---------- */
+
+  scenes['fermi-boltzmann'] = function () {
+    var XA = -3, XB = 7, RUN = 10 * FPS, END = RUN + 2 * FPS;
+    var P = { x: 84, y: 40, w: 456, h: 320 };
+    var ui = {};
+    function xAt(f) { return lerp(XA, XB, seg(f, 0, RUN)); }
+    function build(svg) {
+      var ax = axes(svg, P, { x0: -4, x1: 8, y0: 1e-4, y1: 100, ylog: true,
+        xticks: [-4, -2, 0, 2, 4, 6, 8].map(function (v) { return { v: v, l: String(v).replace('-', '−') }; }),
+        yticks: [{ v: 1e-4, l: '10⁻⁴' }, { v: 1e-2, l: '10⁻²' }, { v: 1, l: '1' }, { v: 100, l: '10²' }],
+        xlabel: '(E − μ) / kT', ylabel: 'mean occupation' });
+      ui.ax = ax;
+      el('line', { x1: P.x, x2: P.x + P.w, y1: ax.sy(1), y2: ax.sy(1), stroke: INK, 'stroke-width': 0.8, 'stroke-opacity': 0.35 }, svg);
+      el('path', { d: fnD(function (x) { return Math.exp(-x); }, -4, 8, 60, ax.sx, ax.sy, 1e-4, 100),
+        fill: 'none', stroke: WARM, 'stroke-width': 2, 'stroke-dasharray': '6 4' }, svg);
+      el('path', { d: fnD(fermi, -4, 8, 240, ax.sx, ax.sy), fill: 'none', stroke: ACC, 'stroke-width': 2.6 }, svg);
+      txt(svg, ax.sx(-3.7), ax.sy(0.25), 13, 'start', 'Fermi-Dirac', halo({ fill: ACC }));
+      txt(svg, ax.sx(-1.9), ax.sy(22), 13, 'start', 'Boltzmann factor', halo({ fill: WARM }));
+      ui.line = el('line', { y1: P.y, y2: P.y + P.h, stroke: INK, 'stroke-width': 1, 'stroke-opacity': 0.55 }, svg);
+      ui.d1 = el('circle', { r: 4.5, fill: ACC }, svg);
+      ui.d2 = el('circle', { r: 4.5, fill: WARM }, svg);
+      ui.r1 = txt(svg, P.x, P.y + P.h + 66, 15, 'start', '');
+      ui.r2 = txt(svg, P.x, P.y + P.h + 92, 14, 'start', '');
+    }
+    function draw(f) {
+      var x = xAt(f), ax = ui.ax, a = fermi(x), b = Math.exp(-x);
+      ui.line.setAttribute('x1', ax.sx(x).toFixed(1)); ui.line.setAttribute('x2', ax.sx(x).toFixed(1));
+      ui.d1.setAttribute('cx', ax.sx(x).toFixed(1)); ui.d1.setAttribute('cy', ax.sy(a).toFixed(1));
+      ui.d2.setAttribute('cx', ax.sx(x).toFixed(1)); ui.d2.setAttribute('cy', ax.sy(b).toFixed(1));
+      ui.r1.textContent = '(E − μ)/kT = ' + num(x, 2) + ' · Fermi-Dirac ' + a.toPrecision(3) + ' · Boltzmann ' + b.toPrecision(3);
+      ui.r2.textContent = 'Boltzmann / Fermi-Dirac = 1 + e⁻ˣ = ' + (1 + b).toPrecision(4);
+    }
+    return { frames: END, poster: Math.round(RUN * (3 - XA) / (XB - XA)), height: 480, build: build, draw: draw };
+  };
+
+  /* ---------- Fig. 3: free electron gas, occupied states g(E) f(E) as T rises ---------- */
+
+  scenes['fermi-gas'] = function () {
+    var TMAX = 1.0, HOLD0 = FPS, RAMP = 10 * FPS, END = HOLD0 + RAMP + 2 * FPS;
+    var P = { x: 84, y: 40, w: 456, h: 300 };
+    var ui = {}, cache = {};
+    function tAt(f) { return TMAX * seg(f, HOLD0, HOLD0 + RAMP); }
+    function build(svg) {
+      var ax = axes(svg, P, { x0: 0, x1: 3.5, y0: 0, y1: 2,
+        xticks: [{ v: 0, l: '0' }, { v: 1, l: 'E_F' }, { v: 2, l: '2E_F' }, { v: 3, l: '3E_F' }],
+        yticks: [], xlabel: 'E', ylabel: 'g(E) f(E)' });
+      ui.ax = ax; ui.clip = clipFor(svg, P);
+      el('path', { d: fnD(Math.sqrt, 0, 3.5, 300, ax.sx, ax.sy), fill: 'none', stroke: INK, 'stroke-width': 1, 'stroke-dasharray': '4 4', 'stroke-opacity': 0.6 }, svg);
+      txt(svg, ax.sx(2.55), ax.sy(1.78), 13, 'start', 'g(E) ∝ √E', halo({ 'fill-opacity': 0.75 }));
+      ui.area = el('path', { fill: ACC, 'fill-opacity': 0.3, stroke: ACC, 'stroke-width': 2.2, 'clip-path': ui.clip }, svg);
+      ui.mu = el('line', { y1: P.y, y2: P.y + P.h, stroke: WARM, 'stroke-width': 1.6 }, svg);
+      ui.mulab = txt(svg, 0, P.y + 14, 14, 'start', 'μ', halo({ fill: WARM }));
+      ui.r1 = txt(svg, P.x, P.y + P.h + 66, 15, 'start', '');
+      ui.r2 = txt(svg, P.x, P.y + P.h + 92, 14, 'start', 'shaded area = N, the same at every T', { 'fill-opacity': 0.75 });
+    }
+    function draw(f) {
+      var t = tAt(f), ax = ui.ax;
+      var mu = cache[f] !== undefined ? cache[f] : (cache[f] = muOf(t));
+      var d = 'M' + ax.sx(0).toFixed(1) + ' ' + ax.sy(0).toFixed(1), n = 350;
+      for (var i = 0; i <= n; i++) {
+        var E = 3.5 * i / n;
+        var occ = t < 1e-4 ? (E <= 1 ? 1 : 0) : fermi((E - mu) / t);
+        if (t < 1e-4 && i > 0 && E > 1 && 3.5 * (i - 1) / n <= 1) d += 'L' + ax.sx(1).toFixed(1) + ' ' + ax.sy(1).toFixed(1) + 'L' + ax.sx(1).toFixed(1) + ' ' + ax.sy(0).toFixed(1);
+        d += 'L' + ax.sx(E).toFixed(1) + ' ' + ax.sy(Math.sqrt(E) * occ).toFixed(1);
+      }
+      ui.area.setAttribute('d', d + 'L' + ax.sx(3.5).toFixed(1) + ' ' + ax.sy(0).toFixed(1) + 'Z');
+      var mx = ax.sx(clamp(mu, 0, 3.5));
+      ui.mu.setAttribute('x1', mx.toFixed(1)); ui.mu.setAttribute('x2', mx.toFixed(1));
+      ui.mulab.setAttribute('x', (mx + 7).toFixed(1));
+      ui.r1.textContent = 'T = ' + num(t, 2) + ' T_F · μ = ' + num(mu, 3) + ' E_F';
+    }
+    return { frames: END, poster: HOLD0 + Math.round(0.2 * RAMP), height: 460, build: build, draw: draw };
   };
 
   if (typeof document !== 'undefined') {
