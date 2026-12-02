@@ -126,6 +126,13 @@
         - code: "46-10"
           name: 얽힘
           blurb: "떨어진 두 입자의 측정 상관이 국소 숨은 변수로는 넘지 못하는 한계와, 양자역학이 그 한계를 넘는 정도."
+    - code: "47"
+      name: 핵물리
+      en: Nuclear Physics
+      topics:
+        - code: "47-10"
+          name: 중성자
+          blurb: "베릴륨 방사선이 파라핀에서 쳐 낸 양성자와 질소 되튐 원자의 속력으로, 감마선 가설을 배제하고 중성자의 질량을 구한 Chadwick의 실험."
 
 - key: Biology
   slug: biology

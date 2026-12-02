@@ -118,6 +118,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 44 | 결정학 |
 | 45 | 고체물리 |
 | 46 | 양자역학 |
+| 47 | 핵물리 |
 | 51 | 생물학: 세포 (세포 분열) |
 
 ### 문서 구성
@@ -255,6 +256,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 46-05-02 | Notes: Rayleigh-Jeans 법칙 (`rayleigh-jeans-law`) |
 | 46-05-03 | Notes: Planck 상수 (`planck-constant`) |
 | 46-10-01 | Notes: Bell 부등식 (`bell-inequality`) |
+| 47-10-01 | Notes: Chadwick 중성자 실험 (`chadwick-neutron-experiment`) |
 
 ---
 
