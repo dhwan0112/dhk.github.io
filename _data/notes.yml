@@ -100,6 +100,9 @@
         - code: "41-30"
           name: Maxwell 방정식
           blurb: "두 회전 방정식을 격자에서 번갈아 풀어 전자기파가 나아가고 반사·굴절되는 모습을 확인."
+        - code: "41-40"
+          name: 매질 속 전하의 복사
+          blurb: "전하가 매질 속 빛의 위상 속도보다 빠를 때 나오는 Cherenkov 복사의 방출각, 광자 수, 문턱 에너지."
     - code: "45"
       name: 고체물리
       en: Solid State Physics

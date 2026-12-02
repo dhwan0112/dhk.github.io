@@ -241,6 +241,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 33-01-00 ~ 33-04-00 | 가이드 예제 1~4 |
 | 35-10-01 | Blog: LAMMPS z 밀도 프로파일 (ASE, pandas) |
 | 35-20-01 | Blog: PPPM vs MSM, Cu–벤젠–에탄올 |
+| 41-40-01 | Notes: Cherenkov 복사 (`cherenkov-radiation`) |
 | 44-05-01 | Notes: Miller 지수 (`miller-indices`) |
 | 44-10-01 | Notes: Bragg 법칙 (`bragg-law`) |
 | 44-10-02 | Notes: 역격자와 Ewald 구 (`reciprocal-lattice-ewald-sphere`) |
