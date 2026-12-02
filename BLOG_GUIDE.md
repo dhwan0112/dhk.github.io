@@ -237,6 +237,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 21-20-01 | Notes: 우주배경복사 (`cosmic-microwave-background`) |
 | 51-10-01 | Notes: 체세포분열 (`mitosis`) |
 | 51-10-02 | Notes: 감수분열 (`meiosis`) |
+| 31-10-02 | Notes: Millikan 기름방울 실험 (`millikan-oil-drop-experiment`) |
 | 31-00-00 ~ 31-08-00 | 가이드 LAMMPS 기초: 개요, 1~8장 |
 | 32-00-00 ~ 32-08-00 | 가이드 Cu 응용: 개요, 1~8장 |
 | 33-01-00 ~ 33-04-00 | 가이드 예제 1~4 |

@@ -7,7 +7,7 @@ title: "Planck 상수"
 tags: [Physics, Quantum Mechanics, Thermal Radiation, Blackbody Radiation, Planck Constant, JavaScript, Simulation]
 description: "진동수 ν인 진동자의 에너지가 hν의 정수배만 될 수 있다고 두면 평균 에너지는 hν/(e^{hν/k_BT} − 1)이 되고, 흑체 스펙트럼은 Planck 법칙이 된다. 이 식은 낮은 진동수에서 Rayleigh-Jeans 법칙, 높은 진동수에서 Wien 분포식으로 넘어간다. Planck는 1901년에 전체 복사량과 봉우리 파장의 측정값 두 개에서 h = 6.55×10⁻³⁴ J·s, k = 1.346×10⁻²³ J/K를 얻었다. 지금의 h = 6.626 070 15×10⁻³⁴ J·s는 2019년부터 SI의 정의값이다."
 prerequisites: [blackbody-radiation, rayleigh-jeans-law]
-related: [cosmic-microwave-background, fermi-dirac-distribution, bell-inequality]
+related: [cosmic-microwave-background, fermi-dirac-distribution, bell-inequality, millikan-oil-drop-experiment]
 ---
 
 NOTE 46-05-03 · Planck 상수
@@ -56,6 +56,7 @@ $$u_\nu(T) = \frac{8\pi h\nu^3}{c^3}\,\frac{1}{e^{h\nu/k_BT} - 1}$$
 | NOTE 21-20-01 | [우주배경복사]({{ '/notes/cosmic-microwave-background/' | relative_url }}). Planck 법칙이 봉우리 세기의 0.02 % 안에서 확인된 측정 |
 | NOTE 45-20-01 | [Fermi-Dirac 분포]({{ '/notes/fermi-dirac-distribution/' | relative_url }}). 분모의 부호가 반대인 Fermi 입자의 점유수 |
 | NOTE 46-10-01 | [Bell 부등식]({{ '/notes/bell-inequality/' | relative_url }}). 양자역학의 예측이 고전적 설명의 한계를 넘는 다른 예 |
+| NOTE 31-10-02 | [Millikan 기름방울 실험]({{ '/notes/millikan-oil-drop-experiment/' | relative_url }}). 기본 전하를 직접 잰 값과, 거기서 거꾸로 구한 $$k$$와 $$h$$ |
 | Planck 1901 | Planck, M. (1901). Ueber das Gesetz der Energieverteilung im Normalspectrum. *Ann. Phys.* 309, 553–563. doi:10.1002/andp.19013090310. 독일어 Wikisource의 전문으로 읽었다. 3절 $$\varepsilon$$의 도입, 식 (6), 10절 $$\varepsilon = h\nu$$, 식 (11)~(13), 11~12절의 수치와 식 (14)~(16) |
 | Planck 1900 | Planck, M. (1900). *Verh. Dtsch. Phys. Ges.* 2, 202(10월 19일)와 237(12월 14일). 서지는 Planck 1901의 머리말에서 확인 <span class="ref-unverified">(두 발표문의 제목과 본문은 원문 미확인)</span> |
 | Kurlbaum | Kurlbaum, F. (1898). *Wied. Ann.* 65, 759. 0 °C와 100 °C 흑체의 전체 복사량 차이. Planck 1901의 11절에서 인용한 값을 썼다 <span class="ref-unverified">(원문 미확인)</span> |
@@ -201,7 +202,7 @@ $$h = 6.55\times10^{-27}\ \mathrm{erg\,s}, \qquad k = 1.346\times10^{-16}\ \math
 | $$k$$ | $$1.346\times10^{-23}$$ J/K | $$1.381\times10^{-23}$$ | −2.5 % |
 
 6. $$h \propto \sigma b^4$$이어서 $$\sigma$$의 −6.6 %와 $$b^4$$의 +6.0 %가 대부분 상쇄된다. 입력값보다 $$h$$가 더 정확하게 나온 까닭이다. $$k \propto \sigma b^3$$은 상쇄가 덜 되어 −2.5 %가 남는다.
-7. $$k$$를 알면 기체 상수에서 Avogadro 수가, Faraday 상수에서 기본 전하가 나온다. Planck는 1900년 12월 발표에서 이렇게 구한 기본 전하를 $$4.69\times10^{-10}$$ esu로 적었다 <span class="ref-unverified">(Planck 1900의 값, 원문 미확인)</span>. 지금의 값 $$4.803\times10^{-10}$$ esu보다 2.4 % 작다. 3.E.5에서 $$k$$가 2.5 % 작은 것과 맞는다.
+7. $$k$$를 알면 기체 상수에서 Avogadro 수가, Faraday 상수에서 기본 전하가 나온다. Planck는 1900년 12월 발표에서 이렇게 구한 기본 전하를 $$4.69\times10^{-10}$$ esu로 적었다 <span class="ref-unverified">(Planck 1900의 값, 원문 미확인)</span>. 지금의 값 $$4.803\times10^{-10}$$ esu보다 2.4 % 작다. 3.E.5에서 $$k$$가 2.5 % 작은 것과 맞는다. Millikan이 1913년에 기름방울로 직접 잰 값은 $$4.774\times10^{-10}$$ esu다(NOTE 31-10-02).
 
 <figure>
 <div class="nv-player" data-nv="planck-hk" aria-label="Animation: in the plane of h and k, a straight line shows the pairs allowed by the measured peak wavelength and a second, flatter curve shows the pairs allowed by the measured total radiation; a marker slides up the straight line while the readout gives h, k and the Stefan-Boltzmann constant that the pair implies, and stops where the two curves cross at h equal to 6.55 and k equal to 1.346; an open circle marks the present SI values 6.626 and 1.381"></div>

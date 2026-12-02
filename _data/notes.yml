@@ -66,7 +66,7 @@
       topics:
         - code: "31-10"
           name: 원자 구조
-          blurb: "Rutherford 산란을 건포도 푸딩 모형의 예측과 핵 모형의 관측으로 나눠 비교."
+          blurb: "Rutherford 산란을 건포도 푸딩 모형의 예측과 핵 모형의 관측으로 나눠 비교하고, Millikan의 기름방울 측정값에서 기본 전하를 다시 계산."
         - code: "31-20"
           name: 기체 분자 운동론
           blurb: "같은 속력에서 출발한 기체가 충돌로 Maxwell-Boltzmann 분포에 도달하는 과정과 입자 수에 따른 수렴."
