@@ -38,7 +38,7 @@ $$\cos\theta_c = \frac{1}{\beta n}, \qquad \beta = \frac{v}{c}$$
 2. 파면의 진행 방향은 궤적과 $$\theta_c = \arccos(1/\beta n)$$을 이룬다. 물에서 $$\beta \to 1$$이면 41.4°다.
 3. 길이 $$L$$인 궤적이 내는 빛의 각 분포는 $$\theta_c$$에 봉우리를 가진 $$\mathrm{sinc}^2$$ 꼴이고, 반치폭은 $$0.886\,\lambda/(L\sin\theta_c)$$다. $$L = 100\lambda$$에서 0.77°다(그림 3, 4.C).
 4. 단위 길이·단위 파장당 광자 수는 $$2\pi\alpha z^2\sin^2\theta_c/\lambda^2$$이다(Frank–Tamm). 물에서 $$\beta = 1$$인 단위 전하는 400–700 nm 광자를 1 cm마다 약 215개 낸다(4.B).
-5. 문턱은 속력 $$\beta_t = 1/n$$으로 정해지므로 문턱 운동 에너지는 정지 질량에 비례한다. 물에서 전자 0.262 MeV, 뮤온 54.1 MeV, 양성자 481 MeV다(그림 4).
+5. 문턱은 속력 $$\beta_t = 1/n$$으로 정해지므로 문턱 운동 에너지는 정지 질량에 비례한다. 물에서 전자 0.262 MeV, 뮤온 54.1 MeV, 양성자 481 MeV다(그림 5).
 
 ## 2. 준비 정보
 
@@ -60,6 +60,7 @@ $$\cos\theta_c = \frac{1}{\beta n}, \qquad \beta = \frac{v}{c}$$
 | PDG | Navas, S. et al. (Particle Data Group) (2024). Review of Particle Physics. *Phys. Rev. D* 110, 030001. 34장 Passage of Particles Through Matter, §34.7.1 Optical Cherenkov radiation: 식 (34.41) 방출각, (34.43)–(34.44) 광자 수. pdg.lbl.gov |
 | Jackson | Jackson, J. D. *Classical Electrodynamics*, 3rd ed. (Wiley, 1998), §13.4 Cherenkov Radiation <span class="ref-unverified">(절 번호 미확인)</span> |
 | Daimon & Masumura | Daimon, M. & Masumura, A. (2007). Measurement of the refractive index of distilled water from the near-infrared region to the ultraviolet region. *Appl. Opt.* 46, 3811–3820. doi:10.1364/AO.46.003811. 20.0 °C 분산식 계수는 refractiveindex.info 데이터베이스에 실린 값을 썼다 |
+| NRC 사진 | United States Nuclear Regulatory Commission. Cerenkov Effect(Reed Research Reactor 노심). Wikimedia Commons, File:Cerenkov_Effect.jpg, 퍼블릭 도메인(PD-USGov). 그림 4 |
 | Nobel | The Nobel Prize in Physics 1958. Cherenkov, Frank, Tamm, "for the discovery and the interpretation of the Cherenkov effect". nobelprize.org/prizes/physics/1958/summary |
 | CODATA | $$\alpha^{-1} = 137.035\,999$$, $$\hbar c = 197.326\,980$$ MeV·fm, $$m_ec^2 = 0.510\,998\,95$$ MeV, $$m_\mu c^2 = 105.658\,376$$ MeV, $$m_pc^2 = 938.272\,088$$ MeV (NIST CODATA 권장값) |
 
@@ -161,6 +162,11 @@ $$\frac{d^2E}{dx\,d\omega} = \frac{z^2e^2}{4\pi\varepsilon_0c^2}\,\omega\left(1 
 $$\frac{d^2N}{dx\,dE_\gamma} = \frac{\alpha z^2}{\hbar c}\sin^2\theta_c, \qquad \frac{d^2N}{dx\,d\lambda_0} = \frac{2\pi\alpha z^2}{\lambda_0^2}\sin^2\theta_c$$
 
 4. 단위 파장당 광자 수가 $$1/\lambda_0^2$$에 비례한다. $$n$$이 같다면 400 nm 근처의 광자는 700 nm 근처보다 $$(700/400)^2 = 3.06$$배 많다. 물속 Cherenkov 빛이 푸르게 보이는 까닭이다.
+<figure>
+<img src="{{ '/images/notes/cherenkov-reed-research-reactor.jpg' | relative_url }}" alt="Photograph from above of a research reactor core under water, surrounded by a blue glow" width="800" height="1013" loading="lazy" style="max-width: 420px; width: 100%;">
+<figcaption>그림 4. 물에 잠긴 Reed Research Reactor(미국 Oregon주 Reed College) 노심 둘레의 Cherenkov 빛. 사진: United States Nuclear Regulatory Commission, 퍼블릭 도메인(미국 연방 정부 저작물), <a href="https://commons.wikimedia.org/wiki/File:Cerenkov_Effect.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+
 5. $$n$$을 상수로 두고 $$\lambda_1$$에서 $$\lambda_2$$까지 적분하면 단위 길이당 광자 수가 된다.
 
 $$\frac{dN}{dx} = 2\pi\alpha z^2\sin^2\theta_c\left(\frac{1}{\lambda_1} - \frac{1}{\lambda_2}\right)$$
@@ -185,7 +191,7 @@ $$\frac{dN}{dx} = 2\pi\alpha z^2\sin^2\theta_c\left(\frac{1}{\lambda_1} - \frac{
 <figure>
 <div class="nv-player" data-nv="cherenkov-particles" aria-label="Animation: Cherenkov angle in water against kinetic energy from 0.1 MeV to 10 GeV for the electron, the muon and the proton; each curve starts at its threshold, 0.262, 54.1 and 481 MeV, and rises to the same limit 41.4 degrees; a cursor sweeps the energy axis and the readout lists the three angles"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 4. 물(\(n = 1.333\))에서 전자, 뮤온, 양성자의 운동 에너지에 따른 \(\theta_c\). 곡선이 가로축과 만나는 곳이 문턱 에너지다. 세 곡선 모두 \(\beta \to 1\)의 극한 41.4°(점선)로 모인다.</figcaption>
+<figcaption>그림 5. 물(\(n = 1.333\))에서 전자, 뮤온, 양성자의 운동 에너지에 따른 \(\theta_c\). 곡선이 가로축과 만나는 곳이 문턱 에너지다. 세 곡선 모두 \(\beta \to 1\)의 극한 41.4°(점선)로 모인다.</figcaption>
 </figure>
 
 ## 4. 시험 및 검사
@@ -236,7 +242,7 @@ $$\frac{dN}{dx} = 2\pi\alpha z^2\sin^2\theta_c\left(\frac{1}{\lambda_1} - \frac{
 
 1. 그림 1의 읽음 줄이 4.A.2의 41.4°와 같은지 본다.
 2. 그림 2에서 공통 접선이 $$\beta n = 1$$을 넘는 순간부터 나타나는지 본다.
-3. 그림 4에서 200 MeV일 때 전자 41.4°, 뮤온 36.9°, 양성자는 문턱 아래인지 본다. 1 GeV에서 양성자는 31.0°다.
+3. 그림 5에서 200 MeV일 때 전자 41.4°, 뮤온 36.9°, 양성자는 문턱 아래인지 본다. 1 GeV에서 양성자는 31.0°다.
 
 ### E. 실제와 다른 점
 
