@@ -234,6 +234,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 12-10-01 | Notes: 함수 변환과 역함수 |
 | 12-20-01 | Notes: 조립제법과 Horner 방법 (`synthetic-division-and-horner-method`) |
 | 21-10-01 | Notes: 화성 역행과 회합 주기 |
+| 21-20-01 | Notes: 우주배경복사 (`cosmic-microwave-background`) |
 | 51-10-01 | Notes: 체세포분열 (`mitosis`) |
 | 51-10-02 | Notes: 감수분열 (`meiosis`) |
 | 31-00-00 ~ 31-08-00 | 가이드 LAMMPS 기초: 개요, 1~8장 |
