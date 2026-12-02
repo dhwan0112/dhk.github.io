@@ -230,7 +230,10 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 |-----------|------|
 | 11-10-01 | Notes: ε-δ 논법과 극한의 정의 (`epsilon-delta-limit-definition`) |
 | 11-10-02 | Notes: L'Hôpital 정리가 성립하는 이유 |
+| 11-15-01 | Notes: 미분의 정의 (`derivative-definition`) |
 | 11-20-01 | Notes: 다항함수·유리함수 개형 (`polynomial-rational-function-graphing`) |
+| 11-25-01 | Notes: 구분구적법 (`mensuration-by-parts`) |
+| 11-25-02 | Notes: 정적분의 정의 (`definite-integral-definition`) |
 | 11-30-01 | Notes: 유수 정리로 실적분 계산 |
 | 12-05-01 | Notes: 좌표평면과 그래프 작도 (`coordinate-plane-and-graph-sketching`) |
 | 12-05-02 | Notes: 도형의 이동과 회전 (`plane-transformations-and-rotation`) |
