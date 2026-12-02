@@ -5,6 +5,7 @@ order: 5
 date: 2026-09-30
 title: "L'Hôpital 정리의 증명과 반례"
 tags: [Math, Calculus, Limit]
+prerequisites: [epsilon-delta-limit-definition, derivative-definition]
 description: "L'Hôpital 정리의 증명은 분자와 분모에 같은 점 c를 쓰는 Cauchy 평균값 정리 한 줄이다. 평균값 정리를 두 번 쓰면 안 되는 이유와, 그 한 줄을 곡선의 할선과 접선으로 기하학적으로 해석하는 법을 다룬다. f'/g'의 극한이 없거나 g'이 0이 되는 반례를 통해 L'Hôpital 정리가 적용되지 않는 조건도 짚는다."
 ---
 
