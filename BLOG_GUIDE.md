@@ -239,6 +239,8 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 12-30-01 | Notes: 지수함수 (`exponential-function`) |
 | 12-30-02 | Notes: 로그함수 (`logarithmic-function`) |
 | 12-40-01 | Notes: 삼각함수 (`trigonometric-functions`) |
+| 12-50-01 | Notes: 극좌표계 (`polar-coordinates`) |
+| 12-50-02 | Notes: 원통좌표계와 구좌표계 (`cylindrical-and-spherical-coordinates`) |
 | 21-10-01 | Notes: 화성 역행과 회합 주기 |
 | 21-20-01 | Notes: 우주배경복사 (`cosmic-microwave-background`) |
 | 51-10-01 | Notes: 체세포분열 (`mitosis`) |

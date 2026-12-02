@@ -6,6 +6,7 @@ date: 2026-12-02
 title: "흑체 복사"
 tags: [Physics, Quantum Mechanics, Thermal Radiation, Blackbody Radiation, JavaScript, Simulation]
 description: "들어온 빛을 모두 흡수하는 물체가 열평형에서 내는 복사는 재질과 무관하고 온도만으로 정해진다. 작은 구멍이 뚫린 공동이 그런 물체다. 열역학만으로 전체 세기는 σT⁴(Stefan-Boltzmann 법칙), 봉우리 파장은 b/T(Wien 변위 법칙)임을 알 수 있고, σ = 5.670×10⁻⁸ W m⁻² K⁻⁴, b = 2.898×10⁻³ m·K다. 5772 K의 태양은 502 nm에서 봉우리를 갖고 표면 1 m²에서 62.9 MW를 낸다. 스펙트럼의 모양 자체는 열역학으로 정해지지 않는다."
+prerequisites: [cylindrical-and-spherical-coordinates]
 related: [rayleigh-jeans-law, planck-constant, cosmic-microwave-background, maxwell-equations-fdtd]
 ---
 

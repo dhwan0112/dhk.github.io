@@ -6,7 +6,7 @@ date: 2026-11-30
 title: "분말 X선 회절"
 tags: [Chemistry, Crystallography, X-ray Diffraction, PXRD, Scherrer, JavaScript, Simulation]
 description: "무작위 방향의 결정 20,000개에 X선을 쬐면 각 역격자점이 반지름 1/d인 구로 퍼지고, Ewald 구와 만나는 원을 따라 회절 원뿔이 생겨 검출기에 Debye–Scherrer 고리가 그려진다. 고리를 한 바퀴 더하면 1차원 패턴이 되고, 세어 본 세기는 m|F|²P/sinθ와 2~7 % 안에서 맞는다. 봉우리 폭에서 결정 크기를 구하는 Scherrer 식의 상수는 원자면 기둥 모형에서 0.886이다."
-prerequisites: [bragg-law, structure-factor-systematic-absences]
+prerequisites: [bragg-law, structure-factor-systematic-absences, cylindrical-and-spherical-coordinates]
 related: [reciprocal-lattice-ewald-sphere]
 ---
 

@@ -6,7 +6,7 @@ date: 2026-11-29
 title: "지구 자기장과 자극"
 tags: [Earth Science, Geomagnetism, IGRF, JavaScript, Simulation]
 description: "지구 자기장을 자전축에서 9.2° 기운 쌍극자로 보면 복각은 tan I = 2 tan λ를 따른다. 자북(복각극)과 지자기극은 다른 점이며, IGRF-14로 계산하면 복각극은 1900년 캐나다 북부에서 2025년 시베리아 쪽까지 움직였고 2000–2005년에는 연 56 km로 가장 빨랐다."
-prerequisites: [biot-savart-current-element, current-loop-magnetic-dipole]
+prerequisites: [biot-savart-current-element, current-loop-magnetic-dipole, cylindrical-and-spherical-coordinates]
 related: [ampere-circuital-law, maxwell-equations-fdtd]
 ---
 

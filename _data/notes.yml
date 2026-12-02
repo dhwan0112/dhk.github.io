@@ -38,6 +38,9 @@
         - code: "12-40"
           name: 삼각함수
           blurb: "단위원 위 점의 좌표로 정의한 sin, cos, tan의 부호·대칭·주기·그래프와 덧셈정리."
+        - code: "12-50"
+          name: 좌표계
+          blurb: "같은 점을 Cartesian 좌표, 극좌표, 원통좌표, 구좌표로 나타내고 서로 바꾸는 식과, 좌표계마다 달라지는 넓이·부피 요소."
 
 - key: Earth Science
   slug: earth-science

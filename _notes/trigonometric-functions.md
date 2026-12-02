@@ -6,7 +6,7 @@ date: 2026-12-02
 title: "삼각함수"
 tags: [Math, Functions, Trigonometry, Unit Circle]
 prerequisites: [coordinate-plane-and-graph-sketching, function-transformations-and-inverses]
-related: [plane-transformations-and-rotation, exponential-function, bragg-law, cherenkov-radiation]
+related: [plane-transformations-and-rotation, polar-coordinates, exponential-function, bragg-law, cherenkov-radiation]
 description: "cos θ와 sin θ는 단위원 위에서 각 θ에 놓인 점의 x좌표와 y좌표다. 이 정의 하나에서 호도법, 사분면별 부호, 대칭 공식, 주기, 그래프, tan θ의 점근선, 덧셈정리가 차례로 나온다. 단위원 위를 도는 점이 sin, cos, tan 그래프를 그려 가는 과정을 애니메이션으로 확인한다."
 ---
 

@@ -7,7 +7,7 @@ title: "도형의 이동과 회전"
 tags: [Math, Coordinates, Transformations, Rotation, JavaScript]
 description: "점 (x, y)를 원점 둘레로 θ만큼 돌리면 (x cos θ − y sin θ, x sin θ + y cos θ)가 된다. 방정식 F(x, y) = 0으로 주어진 도형을 옮기면 새 방정식은 역변환을 대입한 식이다. 이 원리로 x² − y² = 2를 45° 돌린 도형이 xy = 1임을 보이고, y = x²은 0°와 180°가 아닌 어떤 각으로 돌려도 함수의 그래프가 아니게 됨을 판별식으로 확인한다. 한 점 둘레의 회전과 축의 회전도 같은 식으로 다룬다."
 prerequisites: [coordinate-plane-and-graph-sketching]
-related: [function-transformations-and-inverses, trigonometric-functions]
+related: [function-transformations-and-inverses, trigonometric-functions, polar-coordinates]
 ---
 
 NOTE 12-05-02 · 도형의 이동과 회전
@@ -399,7 +399,8 @@ $$
 
 ### B. 후속 작업
 
-1. 회전 식을 행렬과 벡터로 쓰는 방법, 극좌표처럼 다른 좌표계로 옮기는 방법은 이후 노트에서 다룬다.
+1. 극좌표로 옮기면 회전은 각에 상수를 더하는 것이 된다. [극좌표계]({{ '/notes/polar-coordinates/' | relative_url }}) 3.F 에서 다룬다.
+2. 회전 식을 행렬과 벡터로 쓰는 방법은 이후 노트에서 다룬다.
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-graph.js' | relative_url }}"></script>
