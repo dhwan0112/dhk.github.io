@@ -7,7 +7,7 @@ title: "Schrödinger 방정식"
 tags: [Physics, Quantum Mechanics, Schrödinger Equation, Matter Wave, de Broglie, Wave Function, JavaScript, Simulation]
 description: "자유 입자의 평면파 e^{i(kx − ωt)}에 de Broglie 관계 p = ħk와 Planck-Einstein 관계 E = ħω를 넣으면, 시간 미분은 에너지를, 공간 미분은 운동량을 꺼내는 연산이 된다. 이 대응을 E = p²/2m + V에 넣은 것이 시간 의존 Schrödinger 방정식이고, 변수 분리로 시간 비의존 방정식이 나온다. 이 과정은 방정식이 그럴듯함을 보이는 논증이며 더 기본적인 원리에서 끌어낸 유도가 아니다. 자유 Gaussian 파동 묶음과 무한 우물에서 식을 수치로 확인한다."
 prerequisites: [planck-constant, partial-derivatives, trigonometric-functions, exponential-function]
-related: [nabla-operator, derivative-definition, cylindrical-and-spherical-coordinates, bloch-theorem, fermi-dirac-distribution, bell-inequality]
+related: [nabla-operator, derivative-definition, cylindrical-and-spherical-coordinates, bloch-theorem, fermi-dirac-distribution, bell-inequality, relativistic-effects-in-chemistry]
 ---
 
 NOTE 46-07-01 · Schrödinger 방정식
@@ -350,7 +350,7 @@ $$\langle x\rangle = \frac{L}{2} - \frac{16L}{9\pi^2}\cos\frac{(E_2 - E_1)t}{\hb
 ### C. 이 논증이 가정한 것과 한계
 
 1. 3.C.4의 표에서 계산으로 나온 것은 자유 입자의 방정식 하나다. 나머지는 가정이거나 요구이고, 특히 $$V$$가 있을 때의 식은 추측을 실험으로 확인한 것이다. Feynman은 강의에서 이 방정식이 이미 아는 것에서 유도될 수 없으며 Schrödinger의 머리에서 나왔다는 취지로 말했다(Feynman) <span class="ref-unverified">(원문 미확인)</span>.
-2. $$E = p^2/2m$$은 비상대론적 식이다. $$E^2 = p^2c^2 + m^2c^4$$에 같은 대응을 쓰면 시간에 대해 2계인 Klein-Gordon 방정식이 된다. 이 노트의 방정식은 $$v \ll c$$에서만 쓴다.
+2. $$E = p^2/2m$$은 비상대론적 식이다. $$E^2 = p^2c^2 + m^2c^4$$에 같은 대응을 쓰면 시간에 대해 2계인 Klein-Gordon 방정식이 된다. 이 노트의 방정식은 $$v \ll c$$에서만 쓴다. 무거운 원자의 안쪽 전자에서는 이 조건이 깨지고, 그 결과가 화학적 성질에 나타난다([NOTE 31-15-01]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }})).
 3. 고전 에너지 식에 $$x$$와 $$p$$의 곱이 있으면 연산자로 바꿀 때 순서가 문제가 된다. $$p^2/2m + V(x)$$에는 그런 항이 없다.
 4. 방정식은 $$\psi$$가 어떻게 변하는지만 정한다. $$\lvert\psi\rvert^2$$를 확률로 읽는 것은 별도의 가정이다(3.F.1).
 

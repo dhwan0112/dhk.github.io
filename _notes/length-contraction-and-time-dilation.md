@@ -7,7 +7,7 @@ title: "길이 수축과 시간 팽창"
 tags: [Physics, Relativity, Special Relativity, Time Dilation, Length Contraction, Muon, JavaScript, Simulation]
 description: "움직이는 시계의 두 눈금 사이 시간은 정지한 관성계에서 γ배로 길고(Δt = γΔτ), 움직이는 막대의 길이는 운동 방향으로 1/γ배로 짧다(L = L₀/γ). 두 효과는 같은 사실을 서로 다른 관성계에서 적은 것이다. 0.9952c의 뮤온이 1907 m를 내려오는 동안 살아남는 비율은 지상에서 보면 수명이 10.2배 늘어나서, 뮤온에서 보면 거리가 187 m로 줄어서 똑같이 0.752가 된다. 팽창이 없다면 0.055다."
 prerequisites: [lorentz-transformation]
-related: [special-relativity, general-relativity, cherenkov-radiation, exponential-function]
+related: [special-relativity, general-relativity, cherenkov-radiation, exponential-function, relativistic-effects-in-chemistry]
 ---
 
 NOTE 48-10-03 · 길이 수축과 시간 팽창
@@ -236,6 +236,7 @@ $$\Delta\tau = \int\sqrt{1 - \frac{v(t)^2}{c^2}}\;dt$$
 3. 막대가 눌려서 줄어드는 것이 아니다. 막대에는 수축에 해당하는 응력이 없다.
 4. 시간 팽창과 길이 수축을 한 관성계에서 함께 적용하면 안 된다. 뮤온 계산에서 지상의 관성계는 시간 팽창만, 뮤온의 관성계는 길이 수축만 쓴다(4.B).
 5. $$\Delta t = \gamma\,\Delta\tau$$는 한 시계가 같은 자리에서 잰 두 사건에만 쓴다. 일반적인 두 사건에는 Lorentz 변환 전체를 쓴다(NOTE 48-10-02, 4.E.2).
+6. 무거운 원자에서 전자 궤도가 작아지는 것은 길이 수축이 아니다. 핵이 정지한 한 관성계 안에서 운동량의 식이 $$p = \gamma mv$$로 바뀌어 생기는 변화다([NOTE 31-15-01]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}), 4.C.1).
 
 ## 5. 종료
 

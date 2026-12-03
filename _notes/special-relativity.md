@@ -7,7 +7,7 @@ title: "특수상대성이론"
 tags: [Physics, Relativity, Special Relativity, Simultaneity, JavaScript, Simulation]
 description: "모든 관성계에서 물리 법칙이 같고 진공 속 빛의 속력이 같다는 두 가정을 받아들이면, 한 관성계에서 동시인 두 사건이 다른 관성계에서는 동시가 아니다. β = 0.6인 열차 가운데에서 낸 빛은 열차 안에서 양 끝에 함께 닿지만, 승강장에서는 뒤쪽에 0.50 a/c, 앞쪽에 2.00 a/c에 닿는다. 시간 팽창, 길이 수축, 속도 덧셈은 모두 Lorentz 인자 γ = 1/√(1 − β²)로 적힌다."
 prerequisites: [maxwell-equations-fdtd]
-related: [lorentz-transformation, length-contraction-and-time-dilation, general-relativity, cherenkov-radiation]
+related: [lorentz-transformation, length-contraction-and-time-dilation, general-relativity, cherenkov-radiation, relativistic-effects-in-chemistry]
 ---
 
 NOTE 48-10-01 · 특수상대성이론
@@ -229,6 +229,7 @@ $$\Delta N = \frac{2L\beta^2}{\lambda}$$
 1. 좌표 변환식의 유도: [NOTE 48-10-02 Lorentz 변환]({{ '/notes/lorentz-transformation/' | relative_url }}).
 2. 시간 팽창과 길이 수축: [NOTE 48-10-03]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}).
 3. 중력을 포함한 이론: [NOTE 48-20-01 일반상대성이론]({{ '/notes/general-relativity/' | relative_url }}).
+4. 무거운 원자의 전자에 $$\mathbf p = \gamma m\mathbf v$$를 적용한 결과: [NOTE 31-15-01 화학의 상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}).
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-relativity.js' | relative_url }}"></script>

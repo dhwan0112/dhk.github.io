@@ -7,7 +7,7 @@ title: "Lorentz 변환"
 tags: [Physics, Relativity, Special Relativity, Lorentz Transformation, Spacetime Diagram, JavaScript, Simulation]
 description: "상대성 원리와 광속 불변을 만족하는 선형 좌표 변환은 x′ = γ(x − vt), t′ = γ(t − vx/c²) 하나뿐이다. 이 변환은 (ct)² − x²을 보존하고, 시공간 도표에서는 두 축이 빛의 세계선 쪽으로 같은 각만큼 기우는 쌍곡 회전이다. 신속도 φ = artanh β는 그대로 더해지므로 속도는 (u′ + v)/(1 + u′v/c²)로 더해진다. 0.5c와 0.5c의 합은 0.8c다."
 prerequisites: [special-relativity, plane-transformations-and-rotation]
-related: [length-contraction-and-time-dilation, trigonometric-functions, exponential-function, maxwell-equations-fdtd]
+related: [length-contraction-and-time-dilation, trigonometric-functions, exponential-function, maxwell-equations-fdtd, relativistic-effects-in-chemistry]
 ---
 
 NOTE 48-10-02 · Lorentz 변환
