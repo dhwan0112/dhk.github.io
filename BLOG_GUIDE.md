@@ -112,6 +112,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 32 | LAMMPS 응용: Cu 표면 경쟁 흡착 (가이드 cu) |
 | 33 | LAMMPS 예제 (가이드 examples) |
 | 35 | 분자동역학 결과 분석·비교 |
+| 36 | 무기화학 (전이 금속 착물) |
 | 41 | 양자화학 |
 | 42 | 분광학 |
 | 43 | 반응속도론 |
@@ -252,6 +253,9 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 31-10-02 | Notes: Millikan 기름방울 실험 (`millikan-oil-drop-experiment`) |
 | 31-10-03 | Notes: Bohr 모형 (`bohr-model`) |
 | 31-15-01 | Notes: 화학의 상대론적 효과 (`relativistic-effects-in-chemistry`) |
+| 36-10-01 | Notes: 결정장 이론 (`crystal-field-theory`) |
+| 36-10-02 | Notes: 리간드장 이론 (`ligand-field-theory`) |
+| 36-10-03 | Notes: Jahn-Teller 효과 (`jahn-teller-effect`) |
 | 31-00-00 ~ 31-08-00 | 가이드 LAMMPS 기초: 개요, 1~8장 |
 | 32-00-00 ~ 32-08-00 | 가이드 Cu 응용: 개요, 1~8장 |
 | 33-01-00 ~ 33-04-00 | 가이드 예제 1~4 |

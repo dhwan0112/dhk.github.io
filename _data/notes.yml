@@ -94,6 +94,13 @@
         - code: "31-20"
           name: 기체 분자 운동론
           blurb: "같은 속력에서 출발한 기체가 충돌로 Maxwell-Boltzmann 분포에 도달하는 과정과 입자 수에 따른 수렴."
+    - code: "36"
+      name: 무기화학
+      en: Inorganic Chemistry
+      topics:
+        - code: "36-10"
+          name: 전이 금속 착물의 전자 구조
+          blurb: "리간드를 점전하로 놓은 결정장 이론의 d 준위 갈라짐, 궤도 겹침으로 같은 갈라짐과 분광화학 계열을 설명하는 리간드장 이론, 축퇴된 배치에서 정팔면체가 일그러지는 Jahn-Teller 효과."
     - code: "44"
       name: 결정학
       en: Crystallography
