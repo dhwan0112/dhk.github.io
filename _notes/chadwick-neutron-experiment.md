@@ -7,7 +7,7 @@ title: "Chadwick 중성자 실험"
 tags: [Physics, Nuclear Physics, Neutron, Elastic Collision, JavaScript, Simulation]
 description: "폴로늄 알파 입자를 맞은 베릴륨에서 나오는 투과성 방사선은 파라핀에서 최대 3.3 × 10⁹ cm/s(5.7 MeV)의 양성자를, 질소에서 4.7 × 10⁸ cm/s의 되튐 원자를 만든다. 이를 감마선의 Compton 되튐으로 보면 양성자에는 55 MeV, 질소에는 90 MeV의 양자가 필요해 서로 맞지 않고, 핵반응이 낼 수 있는 14 MeV도 넘는다. 질량 M인 중성 입자의 탄성 충돌로 보면 두 속력의 비 (M + 14)/(M + 1) = 7.0에서 M = 1.16이 나온다."
 prerequisites: [rutherford-scattering-nuclear-vs-plum-pudding]
-related: [maxwell-boltzmann-distribution-from-collisions]
+related: [radioactive-decay, maxwell-boltzmann-distribution-from-collisions]
 ---
 
 NOTE 47-10-01 · Chadwick 중성자 실험
@@ -248,7 +248,7 @@ Chadwick이 논문에 적은 값을 3절의 식으로 다시 계산했다. 상�
 
 ### E. 실제와 다른 점
 
-1. 현재의 질량값(AME2020)으로 중성자는 1.008 665 u, 수소 원자는 1.007 825 u다. 중성자가 0.782 MeV만큼 무겁다. 중성자는 양성자와 전자의 결합체가 아니며, 자유 중성자는 양성자, 전자, 반중성미자로 붕괴한다.
+1. 현재의 질량값(AME2020)으로 중성자는 1.008 665 u, 수소 원자는 1.007 825 u다. 중성자가 0.782 MeV만큼 무겁다. 중성자는 양성자와 전자의 결합체가 아니며, 자유 중성자는 양성자, 전자, 반중성미자로 붕괴한다(NOTE 47-20-01의 3.F).
 2. $$\mathrm{^{16}O} = 16$$인 당시의 단위로 옮기면 현재의 중성자 질량은 1.0090, 수소 원자는 1.0081이다. Chadwick의 1.0067은 0.0023 작고, 그가 제시한 범위 1.005–1.008 밖이다.
 3. 붕소 반응 식에 들어간 값들도 현재 값과 다르다. 현재 질량으로 $$\mathrm{^{11}B}(\alpha, n)\mathrm{^{14}N}$$의 방출 에너지는 0.158 MeV이고, 5.25 MeV 알파 입자에서 0° 방향 중성자의 에너지는 5.0 MeV다. Chadwick이 쓴 값은 0.0035 질량 단위, 곧 3.3 MeV였다.
 4. 현재 질량으로 $$\mathrm{^9Be}(\alpha, n)\mathrm{^{12}C}$$의 방출 에너지는 5.70 MeV다. 5.25 MeV 알파 입자에서 0° 방향 중성자의 에너지는 $$\mathrm{^{12}C}$$가 바닥 상태로 남으면 10.8 MeV, 4.44 MeV의 들뜬 상태<span class="ref-unverified">(준위 에너지 출처 미확인)</span>로 남으면 6.1 MeV다. Chadwick이 읽은 최대 에너지 5.7 MeV는 뒤의 값에 가깝고, 4.B.3에서 맞춘 0.84 MeV는 실제 방출 에너지와 다르다.

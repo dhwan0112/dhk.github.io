@@ -271,6 +271,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 46-07-01 | Notes: Schrödinger 방정식 (`schrodinger-equation`) |
 | 46-10-01 | Notes: Bell 부등식 (`bell-inequality`) |
 | 47-10-01 | Notes: Chadwick 중성자 실험 (`chadwick-neutron-experiment`) |
+| 47-20-01 | Notes: 방사성 붕괴 (`radioactive-decay`) |
 | 48-10-01 | Notes: 특수상대성이론 (`special-relativity`) |
 | 48-10-02 | Notes: Lorentz 변환 (`lorentz-transformation`) |
 | 48-10-03 | Notes: 길이 수축과 시간 팽창 (`length-contraction-and-time-dilation`) |
