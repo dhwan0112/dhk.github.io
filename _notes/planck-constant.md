@@ -7,7 +7,7 @@ title: "Planck 상수"
 tags: [Physics, Quantum Mechanics, Thermal Radiation, Blackbody Radiation, Planck Constant, JavaScript, Simulation]
 description: "진동수 ν인 진동자의 에너지가 hν의 정수배만 될 수 있다고 두면 평균 에너지는 hν/(e^{hν/k_BT} − 1)이 되고, 흑체 스펙트럼은 Planck 법칙이 된다. 이 식은 낮은 진동수에서 Rayleigh-Jeans 법칙, 높은 진동수에서 Wien 분포식으로 넘어간다. Planck는 1901년에 전체 복사량과 봉우리 파장의 측정값 두 개에서 h = 6.55×10⁻³⁴ J·s, k = 1.346×10⁻²³ J/K를 얻었다. 지금의 h = 6.626 070 15×10⁻³⁴ J·s는 2019년부터 SI의 정의값이다."
 prerequisites: [blackbody-radiation, rayleigh-jeans-law]
-related: [cosmic-microwave-background, fermi-dirac-distribution, bell-inequality, millikan-oil-drop-experiment, schrodinger-equation]
+related: [cosmic-microwave-background, fermi-dirac-distribution, bell-inequality, millikan-oil-drop-experiment, schrodinger-equation, bohr-model]
 ---
 
 NOTE 46-05-03 · Planck 상수
@@ -213,7 +213,7 @@ $$h = 6.55\times10^{-27}\ \mathrm{erg\,s}, \qquad k = 1.346\times10^{-16}\ \math
 ### F. 그 뒤의 h
 
 1. Einstein은 1905년에 빛 자체가 에너지 $$h\nu$$의 덩어리로 흡수되고 방출된다고 보고 광전 효과를 설명했다(Einstein).
-2. Millikan은 1916년에 광전 효과의 저지 전압과 진동수의 관계에서 $$h = 6.57\times10^{-27}$$ erg·s를 얻었다(Millikan). 흑체 복사와 무관한 측정에서 같은 상수가 나왔다.
+2. Millikan은 1916년에 광전 효과의 저지 전압과 진동수의 관계에서 $$h = 6.57\times10^{-27}$$ erg·s를 얻었다(Millikan). 흑체 복사와 무관한 측정에서 같은 상수가 나왔다. Bohr는 1913년에 원자가 내는 빛의 진동수를 $$h\nu = E_i - E_f$$로 두어 수소의 선 스펙트럼을 유도했다(NOTE 31-10-03).
 3. 2019년 5월 20일부터 SI는 $$h$$의 값을 고정한다. 킬로그램은 $$h$$, $$c$$, 세슘 진동수 $$\Delta\nu_\mathrm{Cs}$$의 고정값으로 정의된다(SI). 고정값은 Kibble 저울과 규소 구의 원자 수 세기 측정을 모은 2017년 특별 조정에서 정했다(Newell 외).
 
 $$h = 6.626\,070\,15\times10^{-34}\ \mathrm{J\,s} = 4.135\,667\,696\ldots\times10^{-15}\ \mathrm{eV\,s}$$

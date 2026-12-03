@@ -6,7 +6,7 @@ date: 2026-12-02
 title: "Millikan 기름방울 실험"
 tags: [Chemistry, Physics, Atomic Structure, Elementary Charge, Electron, Stokes Law, JavaScript, Simulation]
 description: "기름방울 하나가 중력으로 떨어지는 시간과 전기장 속에서 올라가는 시간을 재면 방울의 전하가 나온다. Millikan의 1913년 논문에 실린 6번 방울의 전하 13개는 모두 4.991×10⁻¹⁰ esu의 16~25배이고, 58개 방울을 Stokes 법칙의 보정이 0인 쪽으로 외삽하면 e = 4.774×10⁻¹⁰ esu(1.592×10⁻¹⁹ C)다. 2019년 SI의 정의값 1.602 176 634×10⁻¹⁹ C보다 0.61 % 작다."
-related: [rutherford-scattering-nuclear-vs-plum-pudding, planck-constant]
+related: [rutherford-scattering-nuclear-vs-plum-pudding, planck-constant, bohr-model]
 ---
 
 NOTE 31-10-02 · Millikan 기름방울 실험
