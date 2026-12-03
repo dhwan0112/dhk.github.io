@@ -7,7 +7,7 @@ title: "Rutherford 산란"
 tags: [Chemistry, Physics, Python, Atomic Structure, Simulation]
 description: "같은 알파 입자 빔 4,000개를 건포도 푸딩 원자와 핵 원자에 쏘아 비교한다. 푸딩 모형은 최대 3.87°만 휘고 90°를 넘는 입자가 없지만, 핵 모형에서는 20개(이론값 22.5개)가 뒤로 튕기고 분포가 1/sin⁴(θ/2)을 따른다."
 prerequisites: [cylindrical-and-spherical-coordinates]
-related: [chadwick-neutron-experiment]
+related: [chadwick-neutron-experiment, bohr-model]
 ---
 
 NOTE 31-10-01 · Rutherford 산란

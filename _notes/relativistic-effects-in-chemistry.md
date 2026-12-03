@@ -7,7 +7,7 @@ title: "화학의 상대론적 효과"
 tags: [Chemistry, Physical Chemistry, Relativistic Effects, Dirac Equation, Gold, Mercury, Spin-Orbit Coupling, Inert Pair Effect, JavaScript, Simulation]
 description: "원자 번호 Z인 핵 가까이에서 1s 전자의 속력은 빛의 속력의 Zα배이고, 금(Z = 79)에서 0.58c다. 이 속력에서 s 궤도와 p₁/₂ 궤도는 수축하며 안정해지고, 그 가림을 받는 d·f 궤도는 팽창하며, 궤도 각운동량이 있는 준위는 스핀-궤도 결합으로 갈라진다. 빛의 속력을 무한대에서 실제 값까지 바꾸는 원자 계산으로 금의 6s 궤도가 17 % 수축함을 확인하고, 금의 색, 수은의 낮은 녹는점, 비활성 전자쌍 효과를 측정값과 맞춰 본다. 란타넘족 수축과는 원인이 다르다."
 prerequisites: [special-relativity, schrodinger-equation]
-related: [lorentz-transformation, length-contraction-and-time-dilation, rutherford-scattering-nuclear-vs-plum-pudding, planck-constant, bloch-theorem]
+related: [bohr-model, lorentz-transformation, length-contraction-and-time-dilation, rutherford-scattering-nuclear-vs-plum-pudding, planck-constant, bloch-theorem]
 ---
 
 NOTE 31-15-01 · 화학의 상대론적 효과
@@ -72,6 +72,7 @@ Rydberg 에너지는 $$\alpha^2mc^2/2 = 13.6057$$ eV, Hartree 에너지는 그 �
 | NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 비상대론적 파동 방정식과 그 한계 |
 | NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). $$E = h\nu$$, 광자 에너지와 파장의 환산 |
 | NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 전하 $$Ze$$가 한 점에 모인 핵 |
+| NOTE 31-10-03 | [Bohr 모형]({{ '/notes/bohr-model/' | relative_url }}). 3.A가 받아 쓰는 두 조건(Coulomb 힘과 각운동량 $$n\hbar$$)과 비상대론 결과 $$r_n = n^2a_0/Z$$, $$v_n = Z\alpha c/n$$ |
 | NOTE 45-10-01 | [Bloch 정리]({{ '/notes/bloch-theorem/' | relative_url }}). 3.F에서 쓰는 고체의 에너지 띠 |
 | Dirac 1928 | Dirac, P. A. M. (1928). The quantum theory of the electron. *Proc. R. Soc. Lond. A* 117(778), 610–624. doi:10.1098/rspa.1928.0023. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
 | Dirac 1929 | Dirac, P. A. M. (1929). Quantum mechanics of many-electron systems. *Proc. R. Soc. Lond. A* 123(792), 714–733. doi:10.1098/rspa.1929.0094. 3.D.1의 인용은 Crossref에 실린 초록에서 확인 |
@@ -111,7 +112,7 @@ Rydberg 에너지는 $$\alpha^2mc^2/2 = 13.6057$$ eV, Hartree 에너지는 그 �
 
 ### A. 1s 전자의 속력
 
-1. 전하 $$Ze$$인 핵 둘레를 전자 하나가 원 궤도로 돈다고 둔다. Bohr 모형의 두 조건을 쓰되, 운동량에 $$p = \gamma mv$$를 넣는다(2.A.2).
+1. 전하 $$Ze$$인 핵 둘레를 전자 하나가 원 궤도로 돈다고 둔다. Bohr 모형의 두 조건(NOTE 31-10-03의 3.D.1)을 쓰되, 운동량에 $$p = \gamma mv$$를 넣는다(2.A.2).
 2. 원운동에서 운동량의 변화율은 크기가 $$pv/r$$이다. 이것이 Coulomb 힘과 같다.
 
 $$\frac{\gamma mv^2}{r} = \frac{Ze^2}{4\pi\varepsilon_0r^2}$$
@@ -511,9 +512,8 @@ $$\frac{dG}{dr} + \frac{\kappa}{r}G = \frac{E + c^2 - V}{c}\,F, \qquad \frac{dF}
 
 ### B. 후속 작업
 
-1. Bohr 모형과 수소 스펙트럼. 3.A가 받아 쓴 각운동량 조건의 배경이다.
-2. 구좌표에서 Schrödinger 방정식을 풀어 얻는 수소 원자의 궤도. 2.A.4의 양자수와 3.B.4의 비상대론 밀도가 나온다.
-3. Dirac 방정식의 구조와 스핀. 3.B와 3.C가 결과만 받아 쓴 해의 유도다.
+1. 구좌표에서 Schrödinger 방정식을 풀어 얻는 수소 원자의 궤도. 2.A.4의 양자수와 3.B.4의 비상대론 밀도가 나온다.
+2. Dirac 방정식의 구조와 스핀. 3.B와 3.C가 결과만 받아 쓴 해의 유도다.
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-relchem.js' | relative_url }}"></script>

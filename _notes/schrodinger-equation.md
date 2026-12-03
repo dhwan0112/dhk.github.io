@@ -7,7 +7,7 @@ title: "Schrödinger 방정식"
 tags: [Physics, Quantum Mechanics, Schrödinger Equation, Matter Wave, de Broglie, Wave Function, JavaScript, Simulation]
 description: "자유 입자의 평면파 e^{i(kx − ωt)}에 de Broglie 관계 p = ħk와 Planck-Einstein 관계 E = ħω를 넣으면, 시간 미분은 에너지를, 공간 미분은 운동량을 꺼내는 연산이 된다. 이 대응을 E = p²/2m + V에 넣은 것이 시간 의존 Schrödinger 방정식이고, 변수 분리로 시간 비의존 방정식이 나온다. 이 과정은 방정식이 그럴듯함을 보이는 논증이며 더 기본적인 원리에서 끌어낸 유도가 아니다. 자유 Gaussian 파동 묶음과 무한 우물에서 식을 수치로 확인한다."
 prerequisites: [planck-constant, partial-derivatives, trigonometric-functions, exponential-function]
-related: [nabla-operator, derivative-definition, cylindrical-and-spherical-coordinates, bloch-theorem, fermi-dirac-distribution, bell-inequality, relativistic-effects-in-chemistry]
+related: [nabla-operator, derivative-definition, cylindrical-and-spherical-coordinates, bloch-theorem, fermi-dirac-distribution, bell-inequality, relativistic-effects-in-chemistry, bohr-model]
 ---
 
 NOTE 46-07-01 · Schrödinger 방정식
@@ -319,7 +319,7 @@ $$\langle x\rangle = \frac{L}{2} - \frac{16L}{9\pi^2}\cos\frac{(E_2 - E_1)t}{\hb
 ### I. Schrödinger의 1926년 경로
 
 1. de Broglie의 학위 논문은 1924년에 제출되어 1925년에 실렸다(de Broglie).
-2. Schrödinger는 1926년에 "고유값 문제로서의 양자화"라는 제목의 논문 네 편을 냈다. 첫 논문은 시간 비의존 방정식을 먼저 세우고 수소 원자의 에너지 준위를 고유값으로 얻었다(Schrödinger I). 출발점은 이 노트의 평면파 논증이 아니라 고전역학의 Hamilton-Jacobi 방정식과 변분 원리였다 <span class="ref-unverified">(원문 미확인)</span>.
+2. Schrödinger는 1926년에 "고유값 문제로서의 양자화"라는 제목의 논문 네 편을 냈다. 첫 논문은 시간 비의존 방정식을 먼저 세우고 수소 원자의 에너지 준위를 고유값으로 얻었다(Schrödinger I). Bohr 모형이 가정에서 얻은 준위 식과 같다(NOTE 31-10-03의 3.D.4). 출발점은 이 노트의 평면파 논증이 아니라 고전역학의 Hamilton-Jacobi 방정식과 변분 원리였다 <span class="ref-unverified">(원문 미확인)</span>.
 3. 시간 의존 방정식은 같은 해의 넷째 논문에 나온다(Schrödinger IV) <span class="ref-unverified">(원문 미확인)</span>. 이 노트의 순서(시간 의존 방정식에서 변수 분리로 비의존 방정식)는 역사의 순서와 반대다.
 4. 3.A~3.C의 평면파 논증은 그 뒤 교과서가 정리한 길이다. 어느 길로 가든 마지막에 방정식을 받아들이는 근거는 실험과의 일치다.
 

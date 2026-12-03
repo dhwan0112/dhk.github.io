@@ -250,6 +250,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 51-10-01 | Notes: 체세포분열 (`mitosis`) |
 | 51-10-02 | Notes: 감수분열 (`meiosis`) |
 | 31-10-02 | Notes: Millikan 기름방울 실험 (`millikan-oil-drop-experiment`) |
+| 31-10-03 | Notes: Bohr 모형 (`bohr-model`) |
 | 31-15-01 | Notes: 화학의 상대론적 효과 (`relativistic-effects-in-chemistry`) |
 | 31-00-00 ~ 31-08-00 | 가이드 LAMMPS 기초: 개요, 1~8장 |
 | 32-00-00 ~ 32-08-00 | 가이드 Cu 응용: 개요, 1~8장 |
@@ -270,6 +271,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 46-07-01 | Notes: Schrödinger 방정식 (`schrodinger-equation`) |
 | 46-10-01 | Notes: Bell 부등식 (`bell-inequality`) |
 | 47-10-01 | Notes: Chadwick 중성자 실험 (`chadwick-neutron-experiment`) |
+| 47-20-01 | Notes: 방사성 붕괴 (`radioactive-decay`) |
 | 48-10-01 | Notes: 특수상대성이론 (`special-relativity`) |
 | 48-10-02 | Notes: Lorentz 변환 (`lorentz-transformation`) |
 | 48-10-03 | Notes: 길이 수축과 시간 팽창 (`length-contraction-and-time-dilation`) |
