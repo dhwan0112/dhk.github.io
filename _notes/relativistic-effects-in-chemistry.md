@@ -24,6 +24,7 @@ $$\frac{v}{c} = Z\alpha, \qquad \gamma = \frac{1}{\sqrt{1 - (Z\alpha)^2}}, \qqua
 2. Dirac 방정식의 수소꼴 해에서 1s 궤도의 수축과 $$n = 2$$ 준위의 갈라짐을 계산한다.
 3. 다전자 원자에서 나타나는 세 가지 효과(s·p 궤도의 수축, d·f 궤도의 팽창, 스핀-궤도 갈라짐)를 구분하고, 빛의 속력을 바꾸는 원자 계산으로 크기를 확인한다.
 4. 금의 색, 수은의 녹는점, 비활성 전자쌍 효과를 측정값에 대어 보고, 란타넘족 수축과의 차이를 밝힌다.
+5. H에서 Ra까지 25개 원자를 같은 방법으로 계산해, 효과가 원자 번호에 따라 커지는 모습을 가벼운 원소부터 비교한다.
 
 ### B. 적용 범위
 
@@ -43,6 +44,7 @@ $$\frac{v}{c} = Z\alpha, \qquad \gamma = \frac{1}{\sqrt{1 - (Z\alpha)^2}}, \qqua
 6. 금의 반사율은 광자 에너지 2.47 eV(파장 502 nm)에서 0.5 아래로 떨어지고, 은은 3.78 eV(328 nm, 자외선)까지 0.5 위에 머문다(그림 6). 금 원자의 5d–6s 간격이 상대론으로 좁아진 결과다.
 7. 13족 바닥 항의 스핀-궤도 갈라짐은 B의 0.0019 eV에서 Tl의 0.966 eV까지 대략 $$Z^{2.2}$$로 커진다(그림 7).
 8. 상대론을 빼고 계산하면 금의 6s 반지름(3.69 $$a_0$$)은 은의 5s 반지름(3.66 $$a_0$$)과 거의 같다. 여기까지가 란타넘족 수축이 하는 일이고, 금이 은보다 작아지는 것은 상대론적 수축 때문이다(3.J).
+9. H에서 Ra까지 25개 원자의 계산에서 원자가 s 궤도의 수축은 Li 0.007 %, Na 0.13 %, K 0.37 %, Rb 1.5 %, Cs 3.5 %, Fr 10.5 %로 대략 $$Z^2$$에 비례해 커진다. Cu 2.1 %, Ag 5.5 %, Au 16.9 %는 같은 주기의 1족보다 네 배에서 여섯 배 크다(그림 8). 1s 궤도 에너지의 변화는 수소꼴 식을 따라 Ra에서 13.5 %에 이른다(그림 9).
 
 ## 2. 준비 정보
 
@@ -94,16 +96,16 @@ Rydberg 에너지는 $$\alpha^2mc^2/2 = 13.6057$$ eV, Hartree 에너지는 그 �
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 수소꼴 식(그림 1~3)을 페이지를 열 때 계산하고, 원자 계산 결과와 측정값(그림 4~7)을 SVG로 그린다 |
-| Python, PySCF 2.15.1 | 3.D의 원자 Hartree-Fock 계산. 노트 작성 때 한 번 계산 |
+| Python, PySCF 2.15.1 | 3.D와 3.K의 원자 Hartree-Fock 계산. 노트 작성 때 한 번 계산 |
 | Python, NumPy, SciPy | 4.A의 대조 계산(Dirac 1s 해의 대입, 수치 적분) |
 
 ### D. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
-| [`notesviz-relchem.js`]({{ '/assets/js/notesviz-relchem.js' | relative_url }}) | `rc-speed`, `rc-radial`, `rc-levels`, `rc-light-speed`, `rc-ionization`, `rc-reflectance`, `rc-spin-orbit` 장면과 그 자료 |
+| [`notesviz-relchem.js`]({{ '/assets/js/notesviz-relchem.js' | relative_url }}) | `rc-speed`, `rc-radial`, `rc-levels`, `rc-light-speed`, `rc-ionization`, `rc-reflectance`, `rc-spin-orbit`, `rc-trend-valence`, `rc-trend-core` 장면과 그 자료 |
 | [`x2c_sweep.py`]({{ '/files/blog/relativistic-effects-in-chemistry/x2c_sweep.py' | relative_url }}) | 빛의 속력을 바꿔 가며 원자 Hartree-Fock 계산을 하는 스크립트 |
-| [`hf_orbitals.json`]({{ '/files/blog/relativistic-effects-in-chemistry/hf_orbitals.json' | relative_url }}) | Cu, Ag, Au, Zn, Cd, Hg의 원자가 궤도 에너지와 평균 반지름 |
+| [`hf_orbitals.json`]({{ '/files/blog/relativistic-effects-in-chemistry/hf_orbitals.json' | relative_url }}) | 3.D의 여섯 원자와 3.K의 25개 원자의 궤도 에너지, 평균 반지름, 전체 에너지 |
 
 ## 3. 절차
 
@@ -399,6 +401,60 @@ $$R = \frac{(n - 1)^2 + k^2}{(n + 1)^2 + k^2}$$
 4. 실험에서도 금이 은보다 작다. 같은 리간드를 가진 2배위 착물 [M(PMes₃)₂]⁺에서 M–P 거리는 금이 은보다 0.09(1) Å 짧다(Bayler 외) <span class="ref-unverified">(초록을 옮긴 자료로만 확인)</span>.
 5. 두 수축은 독립이 아니다. 란타넘족 수축의 크기 자체에도 상대론의 기여가 있다는 보고가 있다(Pyykkö 1988) <span class="ref-unverified">(원문 미확인)</span>. 이 노트의 계산은 4f 껍질을 뺀 가상의 원자를 다루지 않았으므로 그 몫을 따로 나누지 못한다.
 
+### K. 가벼운 원소에서 무거운 원소까지
+
+1. 3.D의 계산을 H에서 Ra까지 25개 원자로 넓힌다. 원자가 s 껍질이 하나 또는 둘 찬 1족, 2족, 11족, 12족과 비활성 기체(18족)를 골랐다. 이 원자들은 전자 밀도가 구대칭이어서 같은 방법으로 계산할 수 있다.
+2. 각 원자를 $$c \to \infty$$와 $$c = c_0$$에서 한 번씩 계산해 세 가지를 비교한다. 가장 바깥 s 궤도의 평균 반지름, 1s 궤도 에너지, 원자의 전체 에너지다.
+
+| $$Z$$ | 원자 | 족 | 궤도 | $$\langle r\rangle$$, $$c \to \infty$$ ($$a_0$$) | $$\langle r\rangle$$, $$c = c_0$$ ($$a_0$$) | 수축 (%) | $$-\varepsilon$$, $$c \to \infty$$ (eV) | $$-\varepsilon$$, $$c = c_0$$ (eV) | 1s 궤도 에너지의 변화 (%) | 전체 에너지의 변화 (%) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | H | 1 | 1s | 1.500 | 1.500 | 0.0027 | 13.605 | 13.605 | 0.0020 | 0.0012 |
+| 2 | He | 18 | 1s | 0.927 | 0.927 | 0.0061 | 24.979 | 24.979 | 0.0022 | 0.0035 |
+| 3 | Li | 1 | 2s | 3.873 | 3.873 | 0.0072 | 5.343 | 5.344 | 0.0057 | 0.0091 |
+| 4 | Be | 2 | 2s | 2.650 | 2.649 | 0.016 | 8.416 | 8.417 | 0.012 | 0.017 |
+| 10 | Ne | 18 | 2s | 0.892 | 0.891 | 0.17 | 52.530 | 52.671 | 0.12 | 0.11 |
+| 11 | Na | 1 | 3s | 4.208 | 4.203 | 0.13 | 4.958 | 4.964 | 0.15 | 0.13 |
+| 12 | Mg | 2 | 3s | 3.253 | 3.248 | 0.15 | 6.886 | 6.896 | 0.17 | 0.15 |
+| 18 | Ar | 18 | 3s | 1.422 | 1.416 | 0.41 | 34.759 | 35.004 | 0.40 | 0.34 |
+| 19 | K | 1 | 4s | 5.241 | 5.222 | 0.37 | 4.018 | 4.033 | 0.45 | 0.38 |
+| 20 | Ca | 2 | 4s | 4.219 | 4.203 | 0.38 | 5.321 | 5.342 | 0.50 | 0.43 |
+| 29 | Cu | 11 | 4s | 3.325 | 3.256 | 2.07 | 6.520 | 6.692 | 1.13 | 0.87 |
+| 30 | Zn | 12 | 4s | 2.898 | 2.849 | 1.68 | 7.960 | 8.124 | 1.21 | 0.93 |
+| 36 | Kr | 18 | 4s | 1.629 | 1.601 | 1.74 | 31.375 | 32.313 | 1.77 | 1.32 |
+| 37 | Rb | 1 | 5s | 5.627 | 5.541 | 1.54 | 3.758 | 3.817 | 1.87 | 1.39 |
+| 38 | Sr | 2 | 5s | 4.633 | 4.565 | 1.47 | 4.856 | 4.932 | 1.98 | 1.46 |
+| 47 | Ag | 11 | 5s | 3.658 | 3.458 | 5.47 | 6.011 | 6.479 | 3.13 | 2.22 |
+| 48 | Cd | 12 | 5s | 3.237 | 3.090 | 4.52 | 7.209 | 7.656 | 3.28 | 2.31 |
+| 54 | Xe | 18 | 5s | 1.983 | 1.907 | 3.83 | 25.698 | 27.478 | 4.24 | 2.93 |
+| 55 | Cs | 1 | 6s | 6.302 | 6.081 | 3.50 | 3.371 | 3.495 | 4.41 | 3.04 |
+| 56 | Ba | 2 | 6s | 5.257 | 5.085 | 3.26 | 4.287 | 4.438 | 4.59 | 3.15 |
+| 79 | Au | 11 | 6s | 3.688 | 3.063 | 16.9 | 6.040 | 7.954 | 10.3 | 6.42 |
+| 80 | Hg | 12 | 6s | 3.329 | 2.851 | 14.4 | 7.109 | 8.902 | 10.6 | 6.60 |
+| 86 | Rn | 18 | 6s | 2.158 | 1.923 | 10.9 | 23.810 | 29.171 | 12.7 | 7.76 |
+| 87 | Fr | 1 | 7s | 6.624 | 5.928 | 10.5 | 3.215 | 3.609 | 13.1 | 7.97 |
+| 88 | Ra | 2 | 7s | 5.572 | 5.042 | 9.50 | 4.050 | 4.508 | 13.5 | 8.19 |
+
+3. 가장 바깥 s 궤도의 수축은 2주기에서 0.007~0.17 %, 3주기에서 0.13~0.41 %, 4주기에서 0.37~2.1 %, 5주기에서 1.5~5.5 %, 6주기에서 3.3~16.9 %, 7주기(Fr, Ra)에서 10 % 안팎이다. $$Z \le 4$$의 값은 계산의 정밀도 한계에 가깝다(4.A.5).
+4. 같은 족 안에서는 수축이 대략 $$Z^2$$로 커진다. 로그 눈금에서 맞춘 기울기는 1족(Na~Fr) 2.13, 2족(Mg~Ra) 2.09, 11족 2.10, 18족(Ne~Rn) 1.94다.
+5. 족 사이에는 차이가 크다. 같은 4주기에서 K는 0.37 %, Cu는 2.07 %다. 6주기에서 Cs는 3.5 %, Au는 16.9 %다. 원자 번호가 더 큰 Fr(10.5 %)과 Ra(9.5 %)도 Au와 Hg(14.4 %)에 못 미친다. d 껍질과 4f 껍질이 채워진 뒤의 s 전자는 덜 가려진 핵전하를 느끼며 핵 근처에 더 오래 머물기 때문이다. 3.D.9의 금 부근 최대가 이 표에서 보인다.
+6. 그림 8의 파선은 같은 $$Z$$의 수소꼴 이온에서 1s 궤도가 수축하는 비율이다(3.B.5). 3주기부터 1족과 2족의 s 궤도는 이 선의 0.5~0.7배, 18족은 0.7~1.0배를 따라가고, 11족과 12족은 선 위로 올라간다. 금의 6s 수축(16.9 %)은 수소꼴 금 이온의 1s 수축(12.2 %)보다 크다.
+7. 1s 궤도 에너지는 다전자 원자에서도 수소꼴 식을 따른다. 궤도 에너지가 깊어지는 비율은 Ne 0.12 %, Ar 0.40 %, Kr 1.77 %, Xe 4.24 %, Rn 12.7 %이고, 3.B.3의 식에서 나오는 값은 0.13, 0.44, 1.79, 4.22, 12.5 %다. $$Z \ge 29$$에서 둘의 차이는 0.3 %포인트 안이다.
+8. 원자의 전체 에너지는 H에서 0.001 %, Ne에서 0.11 %, Kr에서 1.3 %, Ra에서 8.2 % 낮아진다. 절댓값으로는 Ne 0.14 $$E_h$$(3.7 eV), Kr 36 $$E_h$$(0.99 keV), Au 1147 $$E_h$$(31.2 keV), Ra 1890 $$E_h$$(51.4 keV)이고 대략 $$Z^{4.4}$$로 커진다. 이 에너지의 대부분은 안쪽 껍질의 것이어서 화학 결합에서는 거의 상쇄된다. 화학에 남는 것은 3과 5의 원자가 궤도 변화다.
+9. 1족의 $$-\varepsilon(ns)$$는 3.E.5의 측정값과 같은 순서를 낸다. $$c \to \infty$$에서는 Cs 3.371 eV, Fr 3.215 eV로 Fr이 더 작고, $$c = c_0$$에서는 Cs 3.495 eV, Fr 3.609 eV로 Fr이 더 크다. 측정값은 Cs 3.894 eV, Fr 4.073 eV다(NIST ASD).
+10. 화학에서 상대론을 무시해도 되는 범위를 이 표로 가늠할 수 있다. 원자가 s 궤도의 변화가 1 %를 넘는 것은 4주기의 Cu부터이고, 10 %를 넘는 것은 6주기의 Au부터다.
+
+<figure>
+<div class="nv-player" data-nv="rc-trend-valence" aria-label="Animation: on logarithmic axes, the relativistic contraction in percent of the mean radius of the outermost s orbital against atomic number for 25 atoms from hydrogen to radium, from Hartree-Fock calculations; filled and open circles in one colour are groups 1 and 2, filled and open circles in a second colour are groups 11 and 12, squares are the noble gases, and thin lines join the atoms of one group; the points rise from below 0.01 percent for hydrogen to lithium, through 0.1 to 0.2 percent in period 3, to 10 percent for francium, roughly along straight lines of slope 2; copper, silver and gold at 2.1, 5.5 and 16.9 percent and zinc, cadmium and mercury lie well above the other groups; a dashed curve gives the contraction of the 1s orbital of a hydrogen-like ion, which passes above the group 1, 2 and 18 points and below the group 11 and 12 points; a marker steps through the atoms and the readout gives the radius and the orbital energy before and after"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>그림 8. 가장 바깥 s 궤도의 평균 반지름이 상대론으로 줄어드는 비율(Hartree-Fock 계산, 두 축 모두 로그 눈금). 원은 1족·2족과 11족·12족, 네모는 18족이고, 같은 족의 원자를 가는 선으로 이었다. 파선은 같은 \(Z\)의 수소꼴 이온에서 1s 궤도가 줄어드는 비율 \(1 - (1 + 2s)/3\)다.</figcaption>
+</figure>
+
+<figure>
+<div class="nv-player" data-nv="rc-trend-core" aria-label="Animation: on logarithmic axes, two relativistic changes in percent against atomic number for the same 25 atoms; open circles in one colour give the lowering of the 1s orbital energy, which follows the dashed curve of the hydrogen-like Dirac formula closely from neon to radium, 0.12 percent at neon and 13.5 percent at radium; open circles in a second colour give the lowering of the total energy of the atom, which runs below it, 0.11 percent at neon and 8.2 percent at radium; a marker steps through the atoms and the readout gives the 1s orbital energy in kiloelectronvolts and the total energy in hartree before and after"></div>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
+<figcaption>그림 9. 같은 25개 원자에서 1s 궤도 에너지와 원자의 전체 에너지가 상대론으로 낮아지는 비율(두 축 모두 로그 눈금). 파선은 수소꼴 이온의 Dirac 식에서 나오는 1s 결합 에너지의 비율 \(2(1 - s)/(Z\alpha)^2 - 1\)다.</figcaption>
+</figure>
+
 ## 4. 시험 및 검사
 
 ### A. 수치 대조
@@ -422,6 +478,7 @@ $$\frac{dG}{dr} + \frac{\kappa}{r}G = \frac{E + c^2 - V}{c}\,F, \qquad \frac{dF}
 2. Desclaux의 값은 스핀-궤도 결합까지 넣은 Dirac-Fock 계산이고 이 노트의 값은 스핀에 무관한 항만 넣은 계산이다. s 궤도에는 스핀-궤도 갈라짐이 없으므로 직접 비교할 수 있고, d 궤도는 갈라진 두 준위의 가중 평균과 비교했다. 차이는 0.002 $$E_h$$(0.05 eV) 안이다. 다만 Desclaux의 값은 원문을 확인하지 못했다.
 3. $$-\varepsilon(ns)$$와 측정값의 차는 Cu −1.03, Ag −1.10, Au −1.27, Zn −1.27, Cd −1.34, Hg −1.54 eV다. 모두 같은 부호이고 주기에 따른 변화(0.3 eV)는 6주기의 상대론 효과(1.8~1.9 eV)보다 훨씬 작다.
 4. 그림 1~3의 JavaScript 함수와 Python 계산은 표에 적은 자릿수까지 같은 값을 낸다.
+5. 3.K의 가벼운 원자에서는 상대론 효과가 계산의 정밀도와 같은 크기다. 수소의 1s 수축은 계산에서 0.0027 %이고 3.B.5의 정확한 값은 0.0018 %다. 바닥 에너지는 $$c \to \infty$$에서 −0.499 984 $$E_h$$로, 정확한 값 −0.5 $$E_h$$와 0.003 % 다르다. $$Z \le 4$$의 수축 값은 자릿수만 읽는다.
 
 ### B. 계산의 한계
 
@@ -450,6 +507,7 @@ $$\frac{dG}{dr} + \frac{\kappa}{r}G = \frac{E + c^2 - V}{c}\,F, \qquad \frac{dF}
 3. 다전자 원자에서 s, p₁/₂ 궤도는 수축하고 d, f 궤도는 팽창하며, $$l \ge 1$$인 궤도는 스핀-궤도 결합으로 갈라진다. 6주기에서 크기는 15 % 안팎이다.
 4. 금의 6s와 5d 간격이 좁아져 흡수 문턱이 가시광선 안(2.5 eV)으로 들어온다. 수은의 6s² 전자쌍이 깊어져 금속 결합이 약해진다. 탈륨과 납의 6s² 전자쌍이 결합에 덜 참여한다.
 5. 란타넘족 수축은 비상대론 계산에도 나타나는 가림의 효과이고, 금을 은과 같은 크기로 만드는 데까지 설명한다. 금이 은보다 작은 것은 상대론적 수축이다.
+6. 원자가 s 궤도의 수축은 같은 족 안에서 대략 $$Z^2$$로 커진다. 3주기까지는 0.5 % 아래이고, 1 %를 넘는 것은 Cu부터, 10 %를 넘는 것은 Au부터다.
 
 ### B. 후속 작업
 

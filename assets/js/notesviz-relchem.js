@@ -11,7 +11,8 @@
  * Measured data: NIST Atomic Spectra Database (ionization energies, levels);
  * Johnson & Christy 1972 optical constants of Cu, Ag, Au (refractiveindex.info, CC0).
  * Computed data: Hartree-Fock orbital energies and <r> with the spin-free X2C-1e
- * Hamiltonian at a scaled speed of light c = c0 / sqrt(lambda) (PySCF, uncontracted ANO-RCC s/p/d/f).
+ * Hamiltonian at a scaled speed of light c = c0 / sqrt(lambda) (PySCF, uncontracted ANO-RCC s/p/d/f),
+ * for 25 atoms of groups 1, 2, 11, 12 and 18 from H to Ra.
  */
 (function (root) {
   'use strict';
@@ -90,6 +91,36 @@
       r5d: [1.5435, 1.5469, 1.5505, 1.5541, 1.5579, 1.5619, 1.566, 1.5703, 1.5748, 1.5795, 1.5844]
     }
   };
+
+  // light to heavy: [symbol, Z, group, valence s orbital, <r> NR, <r> rel (bohr), eps NR, eps rel (hartree),
+  //                  eps(1s) NR, eps(1s) rel (hartree), total energy NR, rel (hartree)]
+  var TREND = [
+    ["H", 1, 1, "1s", 1.500147, 1.500107, -0.499984, -0.49999, -0.49998, -0.49999, -0.499984, -0.49999],
+    ["He", 2, 18, "1s", 0.927338, 0.927281, -0.917944, -0.917956, -0.91794, -0.91796, -2.861627, -2.861728],
+    ["Li", 3, 1, "2s", 3.873231, 3.872952, -0.196367, -0.19638, -2.47768, -2.47782, -7.432734, -7.433409],
+    ["Be", 4, 2, "2s", 2.649571, 2.649144, -0.309272, -0.309318, -4.73267, -4.73322, -14.572989, -14.575505],
+    ["Ne", 10, 18, "2s", 0.892139, 0.890597, -1.930439, -1.935633, -32.77257, -32.81196, -128.546579, -128.684248],
+    ["Na", 11, 1, "3s", 4.208024, 4.202684, -0.182189, -0.182416, -40.4785, -40.5373, -161.858252, -162.067553],
+    ["Mg", 12, 2, "3s", 3.253206, 3.248429, -0.253058, -0.253434, -49.03172, -49.11654, -199.613956, -199.92116],
+    ["Ar", 18, 18, "3s", 1.422196, 1.416305, -1.277354, -1.286377, -118.61035, -119.08992, -526.81605, -528.630745],
+    ["K", 19, 1, "4s", 5.241146, 5.221699, -0.147649, -0.148198, -133.53295, -134.13603, -599.16464, -601.464985],
+    ["Ca", 20, 2, "4s", 4.219479, 4.203291, -0.195541, -0.196306, -149.36363, -150.11292, -676.757991, -679.637602],
+    ["Cu", 29, 11, "4s", 3.324925, 3.25599, -0.239619, -0.245912, -328.7932, -332.49348, -1638.963444, -1653.197471],
+    ["Zn", 30, 12, "4s", 2.897766, 2.849176, -0.292524, -0.298557, -353.30453, -357.56978, -1777.847284, -1794.321251],
+    ["Kr", 36, 18, "4s", 1.629454, 1.601129, -1.153004, -1.187477, -520.16531, -529.3751, -2752.053165, -2788.294212],
+    ["Rb", 37, 1, "5s", 5.62745, 5.540982, -0.138098, -0.140277, -551.45664, -561.7957, -2938.351601, -2979.171956],
+    ["Sr", 38, 2, "5s", 4.633017, 4.564895, -0.178462, -0.18123, -583.68739, -595.25938, -3131.538374, -3177.377669],
+    ["Ag", 47, 11, "5s", 3.658324, 3.458217, -0.220894, -0.238093, -913.83581, -942.4786, -5197.692775, -5312.974009],
+    ["Cd", 48, 12, "5s", 3.236664, 3.090244, -0.264927, -0.281348, -955.31486, -986.63958, -5465.127487, -5591.503381],
+    ["Xe", 54, 18, "5s", 1.982581, 1.906647, -0.944388, -1.009803, -1224.39767, -1276.26438, -7232.132072, -7443.808664],
+    ["Cs", 55, 1, "6s", 6.301514, 6.080763, -0.123883, -0.128455, -1272.76874, -1328.89378, -7553.930813, -7783.412108],
+    ["Ba", 56, 2, "6s", 5.256689, 5.085448, -0.157539, -0.163098, -1322.09313, -1382.74548, -7883.541402, -8131.987616],
+    ["Au", 79, 11, "6s", 3.688041, 3.063076, -0.22195, -0.29232, -2706.83253, -2984.30494, -17865.389379, -19012.822811],
+    ["Hg", 80, 12, "6s", 3.329359, 2.850751, -0.261267, -0.32713, -2778.6802, -3072.46105, -18408.979489, -19624.406769],
+    ["Rn", 86, 18, "6s", 2.15765, 1.922776, -0.874996, -1.072011, -3230.3139, -3640.10434, -21866.759856, -23564.359536],
+    ["Fr", 87, 1, "7s", 6.623932, 5.927982, -0.118156, -0.132643, -3309.14487, -3741.62603, -22475.848785, -24267.656302],
+    ["Ra", 88, 2, "7s", 5.571745, 5.042302, -0.148848, -0.165676, -3388.94112, -3845.18533, -23094.292733, -24984.706529]
+  ];
 
   // first ionization energies, eV (NIST ASD)
   var IE = { Cu: 7.726380, Ag: 7.576234, Au: 9.225554, Zn: 9.394197, Cd: 8.993820, Hg: 10.437504 };
@@ -475,9 +506,99 @@
     return { frames: END, poster: END - 1, height: 470, build: build, draw: draw };
   };
 
+  /* =====================================================================
+     31-15-01 Fig. 8 and 9: from light to heavy atoms (Hartree-Fock, c -> infinity against c = c0)
+     ===================================================================== */
+
+  var GROUPS = { 1: { col: ACC, open: false, name: 'group 1' }, 2: { col: ACC, open: true, name: 'group 2' },
+    11: { col: WARM, open: false, name: 'group 11' }, 12: { col: WARM, open: true, name: 'group 12' }, 18: { col: INK, open: false, name: 'group 18', sq: true } };
+  function pctTicks(list) { return list.map(function (v) { return { v: v, l: String(v) }; }); }
+  function marker(parent, g, x, y) {
+    var a = { fill: g.open ? PAPER : g.col, stroke: g.open ? g.col : PAPER, 'stroke-width': g.open ? 2 : 1.2 };
+    if (g.sq) { a.x = (x - 4.5).toFixed(1); a.y = (y - 4.5).toFixed(1); a.width = 9; a.height = 9; return el('rect', a, parent); }
+    a.cx = x.toFixed(1); a.cy = y.toFixed(1); a.r = 5; return el('circle', a, parent);
+  }
+  function trendScene(o) {
+    var STEP = 0.56 * FPS, END = Math.round(TREND.length * STEP + 2 * FPS);
+    var P = { x: 84, y: 40, w: 456, h: 320 }, ui = {};
+    function build(svg) {
+      var ax = axes(svg, P, { x0: 0.85, x1: 110, y0: o.y0, y1: o.y1, xlog: true, ylog: true,
+        xticks: [1, 2, 5, 10, 20, 50, 100], yticks: pctTicks(o.yticks), xlabel: 'atomic number Z', ylabel: o.ylabel });
+      ui.ax = ax;
+      var g = el('g', { 'clip-path': clipFor(svg, P) }, svg);
+      el('path', { d: fnD(function (u) { return o.ref(Math.pow(10, u)); }, 0, 2, 120, function (u) { return ax.sx(Math.pow(10, u)); }, ax.sy),
+        fill: 'none', stroke: INK, 'stroke-width': 1.3, 'stroke-dasharray': '6 4' }, g);
+      o.series.forEach(function (s) {
+        Object.keys(GROUPS).forEach(function (k) {
+          if (s.groups && s.groups.indexOf(+k) < 0) return;
+          var pts = TREND.filter(function (r) { return r[2] === +k; }).map(function (r) { return [ax.sx(r[1]), ax.sy(Math.max(s.val(r), o.y0))]; });
+          if (s.join) el('path', { d: polyD(pts), fill: 'none', stroke: s.col || GROUPS[k].col, 'stroke-width': 1, 'stroke-opacity': 0.55 }, g);
+        });
+      });
+      o.series.forEach(function (s) {
+        TREND.forEach(function (r) {
+          var gr = s.col ? { col: s.col, open: true } : GROUPS[r[2]];
+          marker(g, gr, ax.sx(r[1]), ax.sy(Math.max(s.val(r), o.y0)));
+        });
+      });
+      o.legend(svg, P);
+      ui.v = el('line', { y1: P.y, y2: P.y + P.h, stroke: INK, 'stroke-width': 1, 'stroke-dasharray': '4 4' }, svg);
+      ui.ring = el('circle', { r: 10, fill: 'none', stroke: INK, 'stroke-width': 1.4 }, svg);
+      ui.sym = txt(svg, 0, P.y - 14, 14, 'middle', '');
+      ui.r1 = txt(svg, P.x, P.y + P.h + 68, 15, 'start', '');
+      ui.r2 = txt(svg, P.x, P.y + P.h + 94, 15, 'start', '');
+    }
+    function draw(f) {
+      var i = Math.min(TREND.length - 1, Math.floor(f / STEP)), r = TREND[i], ax = ui.ax, x = ax.sx(r[1]);
+      setX(ui.v, x); put(ui.ring, x, ax.sy(Math.max(o.series[0].val(r), o.y0)));
+      ui.sym.setAttribute('x', x.toFixed(1)); ui.sym.textContent = r[0];
+      var t = o.readout(r); ui.r1.textContent = t[0]; ui.r2.textContent = t[1];
+    }
+    return { frames: END, poster: Math.round(20.5 * STEP), height: 470, build: build, draw: draw };
+  }
+  function legendRow(svg, x, y, g, label) { marker(svg, g, x, y); txt(svg, x + 12, y, 12.5, 'start', label, halo()); }
+  function pct(v) { var a = Math.abs(v); return num(v, a < 0.01 ? 4 : (a < 0.1 ? 3 : (a < 10 ? 2 : 1))); }
+
+  function contraction(r) { return (1 - r[5] / r[4]) * 100; }
+  function coreShift(r) { return (r[9] / r[8] - 1) * 100; }
+  function totalShift(r) { return (r[11] / r[10] - 1) * 100; }
+  function h1sContraction(Z) { return (1 - diracRatio(Z)) * 100; }
+  function h1sShift(Z) { return (2 * (1 - sOf(Z)) / (Z * Z * ALPHA * ALPHA) - 1) * 100; }
+
+  scenes['rc-trend-valence'] = function () {
+    return trendScene({ y0: 0.001, y1: 40, yticks: [0.001, 0.01, 0.1, 1, 10], ylabel: 'contraction of valence s ⟨r⟩ (%)',
+      ref: h1sContraction, series: [{ val: contraction, join: true }],
+      legend: function (svg, P) {
+        var x = P.x + 18, y = P.y + 18;
+        [1, 2, 11, 12, 18].forEach(function (k, i) { legendRow(svg, x, y + 20 * i, GROUPS[k], GROUPS[k].name); });
+        el('line', { x1: x - 8, x2: x + 8, y1: y + 100, y2: y + 100, stroke: INK, 'stroke-width': 1.3, 'stroke-dasharray': '6 4' }, svg);
+        txt(svg, x + 12, y + 100, 12.5, 'start', 'hydrogen-like 1s (Dirac)', halo());
+      },
+      readout: function (r) {
+        return [r[0] + ' (Z = ' + r[1] + ') ' + r[3] + ' · ⟨r⟩ = ' + num(r[4], 3) + ' → ' + num(r[5], 3) + ' a₀ (−' + pct(contraction(r)) + ' %)',
+          'ε(' + r[3] + ') = ' + num(r[6] * HARTREE, 3) + ' → ' + num(r[7] * HARTREE, 3) + ' eV'];
+      } });
+  };
+
+  scenes['rc-trend-core'] = function () {
+    return trendScene({ y0: 0.0005, y1: 40, yticks: [0.001, 0.01, 0.1, 1, 10], ylabel: 'relativistic lowering (%)',
+      ref: h1sShift, series: [{ val: coreShift, join: false, col: ACC }, { val: totalShift, join: false, col: WARM }],
+      legend: function (svg, P) {
+        var x = P.x + 18, y = P.y + 18;
+        legendRow(svg, x, y, { col: ACC, open: true }, '1s orbital energy');
+        legendRow(svg, x, y + 20, { col: WARM, open: true }, 'total energy of the atom');
+        el('line', { x1: x - 8, x2: x + 8, y1: y + 40, y2: y + 40, stroke: INK, 'stroke-width': 1.3, 'stroke-dasharray': '6 4' }, svg);
+        txt(svg, x + 12, y + 40, 12.5, 'start', 'hydrogen-like 1s (Dirac)', halo());
+      },
+      readout: function (r) {
+        return [r[0] + ' (Z = ' + r[1] + ') · ε(1s) = ' + num(r[8] * HARTREE / 1000, 4) + ' → ' + num(r[9] * HARTREE / 1000, 4) + ' keV (' + pct(coreShift(r)) + ' %)',
+          'total energy = ' + num(r[10], 3) + ' → ' + num(r[11], 3) + ' Eₕ (' + pct(totalShift(r)) + ' %)'];
+      } });
+  };
+
   NV.relchem = { ALPHA: ALPHA, MC2: MC2, RY: RY, HARTREE: HARTREE, sOf: sOf, beta: beta, gammaOf: gammaOf, bohrRatio: bohrRatio, diracRatio: diracRatio,
     lgamma: lgamma, p1sNR: p1sNR, p1sDirac: p1sDirac, e1sDirac: e1sDirac, e2jHalf: e2jHalf, e2p32: e2p32, eNR: eNR,
-    SWEEP: SWEEP, HF: HF, IE: IE, FS13: FS13, JC_E: JC_E, JC: JC, refl: refl, fitPower: fitPower };
+    SWEEP: SWEEP, HF: HF, TREND: TREND, IE: IE, FS13: FS13, JC_E: JC_E, JC: JC, refl: refl, fitPower: fitPower };
 
   if (typeof document !== 'undefined') {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', NV.mount); else NV.mount();

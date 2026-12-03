@@ -1,6 +1,6 @@
 """Atomic Hartree-Fock with the spin-free X2C-1e Hamiltonian at a scaled speed of light.
 c = c0 / sqrt(lam): lam = 0 is the non-relativistic limit, lam = 1 the physical value.
-Closed-shell atoms use RHF, d10 s1 atoms use UHF (the density stays spherical).
+Closed-shell atoms use RHF, atoms with one s electron outside closed shells use UHF (the density stays spherical).
 Basis: ANO-RCC primitives, uncontracted, s/p/d/f only.
 usage: x2c_sweep.py SYMBOL lam1,lam2,...
 """
@@ -12,7 +12,7 @@ from pyscf.dft import gen_grid, numint
 C0 = 137.035999177
 sym = sys.argv[1]
 lams = [float(x) for x in sys.argv[2].split(',')]
-spin = {'Cu': 1, 'Ag': 1, 'Au': 1, 'Zn': 0, 'Cd': 0, 'Hg': 0}[sym]
+spin = 1 if sym in ('H', 'Li', 'Na', 'K', 'Rb', 'Cs', 'Fr', 'Cu', 'Ag', 'Au') else 0
 
 raw = gto.uncontract(gto.load('ano', sym))
 bas = [b for b in raw if b[0] <= 3]
