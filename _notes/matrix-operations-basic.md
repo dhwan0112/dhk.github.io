@@ -1,7 +1,7 @@
 ---
 note: "13-10-02"
 subject: Math
-order: 54
+order: 57
 date: 2026-12-05
 title: "행렬 연산 기초"
 tags: [Math, Linear Algebra, Matrix, Matrix Multiplication]

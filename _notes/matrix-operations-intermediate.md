@@ -1,7 +1,7 @@
 ---
 note: "13-10-03"
 subject: Math
-order: 55
+order: 58
 date: 2026-12-05
 title: "행렬 연산 중급"
 tags: [Math, Linear Algebra, Determinant, Inverse Matrix, Gaussian Elimination]

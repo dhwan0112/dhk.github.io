@@ -1,7 +1,7 @@
 ---
 note: "13-10-04"
 subject: Math
-order: 56
+order: 59
 date: 2026-12-05
 title: "행렬 연산 고급"
 tags: [Math, Linear Algebra, Trace, Orthogonal Matrix, Similarity, LU Decomposition, Matrix Exponential]

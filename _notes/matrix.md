@@ -1,7 +1,7 @@
 ---
 note: "13-10-01"
 subject: Math
-order: 53
+order: 56
 date: 2026-12-05
 title: "행렬"
 tags: [Math, Linear Algebra, Matrix]

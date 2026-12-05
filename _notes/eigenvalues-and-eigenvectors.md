@@ -1,7 +1,7 @@
 ---
 note: "13-20-01"
 subject: Math
-order: 57
+order: 60
 date: 2026-12-05
 title: "고유값과 고유벡터"
 tags: [Math, Linear Algebra, Eigenvalue, Eigenvector, Diagonalization]
