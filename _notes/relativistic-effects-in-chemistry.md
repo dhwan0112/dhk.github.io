@@ -3,14 +3,14 @@ note: "31-15-01"
 subject: Chemistry
 order: 47
 date: 2026-12-03
-title: "화학의 상대론적 효과"
+title: "상대론적 효과"
 tags: [Chemistry, Physical Chemistry, Relativistic Effects, Dirac Equation, Gold, Mercury, Spin-Orbit Coupling, Inert Pair Effect, JavaScript, Simulation]
 description: "원자 번호 Z인 핵 가까이에서 1s 전자의 속력은 빛의 속력의 Zα배이고, 금(Z = 79)에서 0.58c다. 이 속력에서 s 궤도와 p₁/₂ 궤도는 수축하며 안정해지고, 그 가림을 받는 d·f 궤도는 팽창하며, 궤도 각운동량이 있는 준위는 스핀-궤도 결합으로 갈라진다. 빛의 속력을 무한대에서 실제 값까지 바꾸는 원자 계산으로 금의 6s 궤도가 17 % 수축함을 확인하고, 금의 색, 수은의 낮은 녹는점, 비활성 전자쌍 효과를 측정값과 맞춰 본다. 란타넘족 수축과는 원인이 다르다."
 prerequisites: [special-relativity, schrodinger-equation]
 related: [bohr-model, lorentz-transformation, length-contraction-and-time-dilation, rutherford-scattering-nuclear-vs-plum-pudding, planck-constant, bloch-theorem]
 ---
 
-NOTE 31-15-01 · 화학의 상대론적 효과
+NOTE 31-15-01 · 상대론적 효과
 {: .amm-id}
 
 ## 1. 일반 사항
