@@ -46,25 +46,14 @@ NOTE 12-30-02 · 로그함수
 1. 지수법칙과 지수함수의 그래프를 알아야 한다(NOTE 12-30-01).
 2. 일대일 함수, 역함수, $$y = x$$에 대한 대칭을 알아야 한다(NOTE 12-10-01).
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 4.3절 (Logarithmic Functions), 4.4절 (Laws of Logarithms), 4.5절 (Exponential and Logarithmic Equations), 4.7절 (Logarithmic Scales). |
-| Rudin | Rudin, W. *Principles of Mathematical Analysis*, 3판, 8장. 지수함수의 역함수로 정의한 로그와 그 성질. <span class="ref-unverified">(절 제목 미확인)</span> |
-| Napier | Napier, J. *Mirifici Logarithmorum Canonis Descriptio*, 1614. 로그를 처음 발표한 저작. |
-| Briggs | Briggs, H. *Arithmetica Logarithmica*, 1624. 밑이 10인 로그의 표. |
-| Euler | Euler, L. *Introductio in analysin infinitorum*, 1권, 1748. 로그를 지수로 다룬 서술. <span class="ref-unverified">(장 번호 미확인)</span> |
-| MacTutor | O'Connor, J. J. & Robertson, E. F. "The number e", MacTutor History of Mathematics, University of St Andrews. <https://mathshistory.st-andrews.ac.uk/HistTopics/e/> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 | Node.js | 4절 표의 수치 계산. 배정밀도 부동소수점을 쓴다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -200,7 +189,7 @@ $$
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-곱셈을 덧셈으로 바꾸는 이 성질이 로그가 만들어진 목적이다. Napier가 1614년에 로그를 발표했고 Briggs가 1624년에 밑이 10인 로그의 표를 냈다. Napier의 로그에는 오늘날과 같은 밑의 개념이 없었고, 로그를 지수로 다루는 서술은 Euler에 이르러 자리 잡았다. <span class="ref-unverified">(이 문장의 근거 문헌 미확인)</span>
+곱셈을 덧셈으로 바꾸는 이 성질이 로그가 만들어진 목적이다. Napier[[3]](#ref-3)가 1614년에 로그를 발표했고 Briggs[[4]](#ref-4)가 1624년에 밑이 10인 로그의 표를 냈다. Napier의 로그에는 오늘날과 같은 밑의 개념이 없었고, 로그를 지수로 다루는 서술은 Euler[[5]](#ref-5)에 이르러 자리 잡았다. <span class="ref-unverified">(이 문장의 근거 문헌 미확인)</span>
 </div>
 
 ### E. 밑 변환
@@ -392,6 +381,19 @@ $$
 1. 로그함수의 모든 성질은 지수함수의 성질을 $$y = x$$에 대해 대칭이동한 것이다.
 2. 지수법칙은 로그 법칙이 되고, 지수함수의 가로 방향 성질은 로그함수의 세로 방향 성질이 된다.
 3. 로그는 곱을 합으로 바꾸므로, 비율로 변하는 양을 일정한 간격으로 나타낸다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 4.3절 (Logarithmic Functions), 4.4절 (Laws of Logarithms), 4.5절 (Exponential and Logarithmic Equations), 4.7절 (Logarithmic Scales). |
+| <span id="ref-2">[2]</span> | Rudin | Rudin, W. *Principles of Mathematical Analysis*, 3판, 8장. 지수함수의 역함수로 정의한 로그와 그 성질. <span class="ref-unverified">(절 제목 미확인)</span> |
+| <span id="ref-3">[3]</span> | Napier | Napier, J. *Mirifici Logarithmorum Canonis Descriptio*, 1614. 로그를 처음 발표한 저작. |
+| <span id="ref-4">[4]</span> | Briggs | Briggs, H. *Arithmetica Logarithmica*, 1624. 밑이 10인 로그의 표. |
+| <span id="ref-5">[5]</span> | Euler | Euler, L. *Introductio in analysin infinitorum*, 1권, 1748. 로그를 지수로 다룬 서술. <span class="ref-unverified">(장 번호 미확인)</span> |
+| <span id="ref-6">[6]</span> | MacTutor | O'Connor, J. J. & Robertson, E. F. "The number e", MacTutor History of Mathematics, University of St Andrews. <https://mathshistory.st-andrews.ac.uk/HistTopics/e/> |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-explog.js' | relative_url }}"></script>

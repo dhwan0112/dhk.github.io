@@ -53,21 +53,13 @@ $$
 1. 함수의 극한과 좌극한·우극한을 알아야 한다(NOTE 11-10-01).
 2. 두 점을 지나는 직선의 기울기를 계산할 수 있어야 한다(NOTE 12-05-01).
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| OpenStax §3.1 | Strang, G. & Herman, E. *Calculus Volume 1*, OpenStax, [§3.1 Defining the Derivative](https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative). |
-| OpenStax §3.2 | 같은 책, [§3.2 The Derivative as a Function](https://openstax.org/books/calculus-volume-1/pages/3-2-the-derivative-as-a-function). |
-| Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 2.7절 (Derivatives and Rates of Change), 2.8절 (The Derivative as a Function). <span class="ref-unverified">(절 번호 미확인)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 차분몫을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -336,6 +328,16 @@ $$
 
 1. 넓이를 직사각형의 합으로 구하는 방법은 NOTE 11-25-01 에서, 정적분의 정의는 NOTE 11-25-02 에서 다룬다.
 2. 미분과 정적분이 서로 역연산이라는 미적분의 기본정리는 NOTE 11-25-02 의 3.H 에 진술만 적었다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | OpenStax §3.1 | Strang, G. & Herman, E. *Calculus Volume 1*, OpenStax, [§3.1 Defining the Derivative](https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative). |
+| <span id="ref-2">[2]</span> | OpenStax §3.2 | 같은 책, [§3.2 The Derivative as a Function](https://openstax.org/books/calculus-volume-1/pages/3-2-the-derivative-as-a-function). |
+| <span id="ref-3">[3]</span> | Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 2.7절 (Derivatives and Rates of Change), 2.8절 (The Derivative as a Function). <span class="ref-unverified">(절 번호 미확인)</span> |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-calc.js' | relative_url }}"></script>

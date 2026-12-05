@@ -33,7 +33,7 @@ $$v = H_0 D$$
 
 ### C. 결과 요약
 
-1. Hubble의 1929년 표(은하 24개)에 원점을 지나는 직선을 맞추면 기울기가 424 km/s/Mpc다. Hubble이 태양의 운동까지 함께 풀어 얻은 값은 465 ± 50과 513 ± 60이고, 그는 500을 택했다(그림 1).
+1. Hubble[[1]](#ref-1)의 1929년 표(은하 24개)에 원점을 지나는 직선을 맞추면 기울기가 424 km/s/Mpc다. Hubble이 태양의 운동까지 함께 풀어 얻은 값은 465 ± 50과 513 ± 60이고, 그는 500을 택했다(그림 1).
 2. 모든 거리가 같은 비율 $$a(t)$$로 늘어나면 어느 은하에서 보아도 $$v = HD$$, $$H = \dot a/a$$다. 팽창의 중심은 없다(그림 2).
 3. 지금의 측정값은 67.4 ± 0.5(우주배경복사, Planck)에서 73.04 ± 1.04(세페이드와 초신성, SH0ES) 사이다. 1929년의 값이 7배쯤 컸던 것은 거리를 그만큼 가깝게 잡았기 때문이다.
 4. 은하의 고유 속도는 수백 km/s다. $$H_0D$$가 이보다 커지는 거리는 5~10 Mpc이고, 그 안쪽에서는 M31처럼 다가오는 은하도 있다.
@@ -49,65 +49,33 @@ $$v = H_0 D$$
 2. 거리 단위. 1 pc $$= 3.0857\times10^{16}$$ m $$= 3.2616$$ 광년, 1 Mpc $$= 10^6$$ pc.
 3. 정적분(NOTE 11-25-02). 거리와 나이를 적분으로 구한다.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 21-20-02 | [적색편이와 청색편이]({{ '/notes/redshift-and-blueshift/' | relative_url }}). $$z$$의 정의와 세 원인 |
-| NOTE 21-20-01 | [우주배경복사]({{ '/notes/cosmic-microwave-background/' | relative_url }}). 같은 ΛCDM 매개변수로 계산한 재결합 시기와 나이 |
-| NOTE 40-10-01 | [Doppler 효과]({{ '/notes/doppler-effect/' | relative_url }}). 운동에 의한 적색편이의 식 |
-| NOTE 11-25-02 | [정적분의 정의]({{ '/notes/definite-integral-definition/' | relative_url }}) |
-| Hubble | Hubble, E. (1929). A relation between distance and radial velocity among extra-galactic nebulae. *Proc. Natl. Acad. Sci.* 15(3), 168–173. doi:10.1073/pnas.15.3.168. 표 1이 그림 1의 자료다 |
-| Lemaître | Lemaître, G. (1927). Un Univers homogène de masse constante et de rayon croissant rendant compte de la vitesse radiale des nébuleuses extra-galactiques. *Ann. Soc. Sci. Bruxelles* A47, 49–59 <span class="ref-unverified">(서지와 본문 미확인)</span>. 영문 번역: (1931) *Mon. Not. R. Astron. Soc.* 91, 483–490. doi:10.1093/mnras/91.5.483 |
-| Way & Nussbaumer | Way, M. J. & Nussbaumer, H. (2011). Lemaître's Hubble relationship. *Phys. Today* 64(8), 8. doi:10.1063/PT.3.1194. Lemaître가 1927년에 얻은 575와 670 km/s/Mpc |
-| Kragh | Kragh, H. (2018). Hubble Law or Hubble-Lemaître Law? The IAU Resolution. arXiv:1809.02557. 1931년 번역본의 약 625 km/s/Mpc, 결의안의 역사 서술에 대한 비판 |
-| Livio | Livio, M. (2011). Mystery of the missing text solved. *Nature* 479, 171–173. doi:10.1038/479171a <span class="ref-unverified">(본문 미확인)</span> |
-| IAU | International Astronomical Union (2018-10-29). IAU members vote to recommend renaming the Hubble law as the Hubble–Lemaître law. 보도자료 iau1812. 결의 B4의 전자 투표 결과 |
-| OpenStax Astronomy | Fraknoi, A., Morrison, D. & Wolff, S. C. *Astronomy 2e*. OpenStax. 26.5 The Expanding Universe. Slipher의 관측, Hubble과 Humason의 1931년 결과 <span class="ref-unverified">(저자와 연도 미확인)</span> |
-| Hubble & Humason | Hubble, E. & Humason, M. L. (1931). The Velocity-Distance Relation among Extra-Galactic Nebulae. *Astrophys. J.* 74, 43 <span class="ref-unverified">(서지와 본문 미확인)</span> |
-| Baade | Baade, W. (1956). The Period-Luminosity Relation of the Cepheids. *Publ. Astron. Soc. Pac.* 68, 5. doi:10.1086/126870 <span class="ref-unverified">(본문 미확인)</span> |
-| Sandage | Sandage, A. (1958). Current Problems in the Extragalactic Distance Scale. *Astrophys. J.* 127, 513. doi:10.1086/146483 <span class="ref-unverified">(본문 미확인)</span> |
-| Freedman 외 (2001) | Freedman, W. L. et al. (2001). Final Results from the Hubble Space Telescope Key Project to Measure the Hubble Constant. *Astrophys. J.* 553, 47–72. doi:10.1086/320638. $$H_0 = 72 \pm 8$$ |
-| Planck 2018 VI | Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. *Astron. Astrophys.* 641, A6. doi:10.1051/0004-6361/201833910. $$H_0 = 67.4 \pm 0.5$$, $$\Omega_m = 0.315 \pm 0.007$$ |
-| Riess 외 (2022) | Riess, A. G. et al. (2022). A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km s⁻¹ Mpc⁻¹ Uncertainty from the Hubble Space Telescope and the SH0ES Team. *Astrophys. J. Lett.* 934, L7. doi:10.3847/2041-8213/ac5c5b. $$H_0 = 73.04 \pm 1.04$$ |
-| DESI | DESI Collaboration (2025). DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations. *J. Cosmol. Astropart. Phys.* 02, 021. doi:10.1088/1475-7516/2025/02/021. $$H_0 = 68.52 \pm 0.62$$ |
-| Freedman 외 (2025) | Freedman, W. L. et al. (2025). Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes. *Astrophys. J.* 985, 203. doi:10.3847/1538-4357/adce78. $$H_0 = 70.39 \pm 1.22 \pm 1.33 \pm 0.70$$ |
-| Li 외 | Li, S. et al. (2021). A Sub-2% Distance to M31 from Photometrically Homogeneous Near-infrared Cepheid Period–Luminosity Relations Measured with the Hubble Space Telescope. *Astrophys. J.* 920, 84. doi:10.3847/1538-4357/ac1597. 761 ± 11 kpc <span class="ref-unverified">(권과 쪽 미확인, 값은 초록에서 확인)</span> |
-| Mei 외 | Mei, S. et al. (2007). The ACS Virgo Cluster Survey. XIII. SBF Distance Catalog and the Three-dimensional Structure of the Virgo Cluster. *Astrophys. J.* 655, 144–162. doi:10.1086/509598. 처녀자리 은하단까지 16.5 ± 0.1 ± 1.1 Mpc |
-| Davis & Lineweaver | Davis, T. M. & Lineweaver, C. H. (2004). Expanding Confusion: Common Misconceptions of Cosmological Horizons and the Superluminal Expansion of the Universe. *Publ. Astron. Soc. Aust.* 21, 97–109. doi:10.1071/AS03040 |
-| Hogg | Hogg, D. W. (1999). Distance measures in cosmology. arXiv:astro-ph/9905116. 공변 거리, 광도 거리, 되돌아본 시간의 식 |
-| Riess 외 (1998) | Riess, A. G. et al. (1998). Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant. *Astron. J.* 116, 1009–1038. doi:10.1086/300499 |
-| Perlmutter 외 | Perlmutter, S. et al. (1999). Measurements of Ω and Λ from 42 High-Redshift Supernovae. *Astrophys. J.* 517, 565–586. doi:10.1086/307221 |
-| PDG | Navas, S. et al. (Particle Data Group) (2024). Review of Particle Physics. *Phys. Rev. D* 110, 030001. doi:10.1103/PhysRevD.110.030001. 우주의 나이 13.797(23) Gyr, 국부 은하군의 속도 620 ± 15 km/s |
-| NED | NASA/IPAC Extragalactic Database(2026-12-05 조회). M31 $$z = -0.000991$$, M87 $$z = 0.004283$$ |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 그림 1~4. 최소제곱 기울기와 ΛCDM 적분(Simpson 공식)을 페이지를 열 때 계산한다 |
 | Node.js 22 | 4절의 표. 그림과 같은 함수를 불러 값을 계산했다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
-| [`notesviz-redshift.js`]({{ '/assets/js/notesviz-redshift.js' | relative_url }}) | `hubble-1929`, `hubble-expansion`, `hubble-vz`, `hubble-age` 장면과 Hubble (1929) 표 1의 24개 값 |
+| [`notesviz-redshift.js`]({{ '/assets/js/notesviz-redshift.js' | relative_url }}) | `hubble-1929`, `hubble-expansion`, `hubble-vz`, `hubble-age` 장면과 Hubble (1929) [[1]](#ref-1) 표 1의 24개 값 |
 
 ## 3. 절차
 
 ### A. 관측에서 얻은 비례 관계
 
-1. Slipher는 1912년부터 나선 성운의 스펙트럼을 찍어 시선 속도를 쟀다. 대부분이 적색편이를 보였고, M31을 비롯한 몇 개만 다가오고 있었다(OpenStax Astronomy 26.5).
-2. Lemaître는 1927년에 일반상대성이론의 팽창하는 해에서 속도가 거리에 비례함을 유도했다. 당시의 속도와 거리 자료로 비례 상수를 계산해, 자료를 묶는 방법에 따라 575와 670 km/s/Mpc를 얻었다(Way & Nussbaumer). 1931년의 영문 번역본에는 약 625 km/s/Mpc만 실렸다(Kragh).
-3. Hubble은 1929년에 거리를 추정할 수 있는 은하 24개의 표를 냈다. 거리는 0.032~2.0 Mpc, 속도는 −220~+1090 km/s다. 24개 가운데 5개가 음수(접근)다.
+1. Slipher는 1912년부터 나선 성운의 스펙트럼을 찍어 시선 속도를 쟀다. 대부분이 적색편이를 보였고, M31을 비롯한 몇 개만 다가오고 있었다(OpenStax Astronomy [[7]](#ref-7) 26.5).
+2. Lemaître[[2]](#ref-2)는 1927년에 일반상대성이론의 팽창하는 해에서 속도가 거리에 비례함을 유도했다. 당시의 속도와 거리 자료로 비례 상수를 계산해, 자료를 묶는 방법에 따라 575와 670 km/s/Mpc를 얻었다(Way & Nussbaumer [[3]](#ref-3)). 1931년의 영문 번역본에는 약 625 km/s/Mpc만 실렸다(Kragh [[4]](#ref-4)).
+3. Hubble[[1]](#ref-1)은 1929년에 거리를 추정할 수 있는 은하 24개의 표를 냈다. 거리는 0.032~2.0 Mpc, 속도는 −220~+1090 km/s다. 24개 가운데 5개가 음수(접근)다.
 4. Hubble은 태양의 운동 $$(X, Y, Z)$$를 함께 미지수로 두고 식 $$rK + X\cos\alpha\cos\delta + Y\sin\alpha\cos\delta + Z\sin\delta = v$$를 풀었다. 24개를 따로 쓰면 $$K = 465 \pm 50$$, 9개 무리로 묶으면 $$K = 513 \pm 60$$ km/s/Mpc였고, 어림값으로 500을 택했다.
 5. 같은 표의 거리와 속도만으로 원점을 지나는 직선 $$v = Kr$$을 최소제곱으로 맞추면 다음과 같다.
 
 $$K = \frac{\sum r_iv_i}{\sum r_i^2} = 424\ \mathrm{km\,s^{-1}\,Mpc^{-1}}, \qquad \text{잔차의 rms} = 224\ \mathrm{km/s}$$
 
-6. 잔차가 큰 것은 3.D의 고유 속도 때문이다. 직선 관계는 Hubble과 Humason이 1931년에 20 000 km/s까지 넓힌 자료에서 뚜렷해졌다(OpenStax Astronomy 26.5).
-7. 국제천문연맹(IAU)은 2018년에 이 법칙을 Hubble-Lemaître 법칙으로 부르기를 권고하는 결의 B4를 전자 투표에 부쳤다. 회원 11 072명 가운데 4060명이 투표해 78 %가 찬성, 20 %가 반대, 2 %가 기권했다(IAU). 결의안의 역사 서술에는 반론도 있다(Kragh).
+6. 잔차가 큰 것은 3.D의 고유 속도 때문이다. 직선 관계는 Hubble[[8]](#ref-8)과 Humason이 1931년에 20 000 km/s까지 넓힌 자료에서 뚜렷해졌다(OpenStax Astronomy [[7]](#ref-7) 26.5).
+7. 국제천문연맹(IAU [[6]](#ref-6))은 2018년에 이 법칙을 Hubble-Lemaître 법칙으로 부르기를 권고하는 결의 B4를 전자 투표에 부쳤다. 회원 11 072명 가운데 4060명이 투표해 78 %가 찬성, 20 %가 반대, 2 %가 기권했다(IAU [[6]](#ref-6)). 결의안의 역사 서술에는 반론도 있다(Kragh [[4]](#ref-4)).
 
 <figure>
 <div class="nv-player" data-nv="hubble-1929" aria-label="Animation: the 24 galaxies of Hubble's 1929 table plotted as radial velocity against distance up to 2 megaparsecs, 19 red points with positive velocity and 5 blue points with negative velocity including M31; a straight line through the origin swings from a slope of 150 to 800 and settles at the least-squares value of 424 kilometres per second per megaparsec, where the rms residual is 224 kilometres per second; an amber line then shows the slope 70 for comparison, lying far below the points"></div>
@@ -149,16 +117,16 @@ $$\mathbf v(\mathbf r - \mathbf r_B) = \mathbf v(\mathbf r) - \mathbf v(\mathbf 
 
 | 측정 | $$H_0$$ (km/s/Mpc) | 방법 |
 |---|---|---|
-| Hubble (1929) | 500 | 세페이드와 가장 밝은 별, 은하 24개 |
-| Freedman 외 (2001) | 72 ± 8 | Hubble 우주망원경 Key Project, 세페이드로 눈금을 맞춘 다섯 방법 |
-| Planck 2018 VI | 67.4 ± 0.5 | 우주배경복사, ΛCDM 가정 |
-| Riess 외 (2022) | 73.04 ± 1.04 | 세페이드와 Ia형 초신성(SH0ES) |
-| DESI (2025) | 68.52 ± 0.62 | 바리온 음향 진동, 핵합성과 배경복사의 각 척도 결합, ΛCDM 가정 |
-| Freedman 외 (2025) | 70.39 ± 1.22 ± 1.33 ± 0.70 | 적색거성 가지 끝(TRGB)과 Ia형 초신성(CCHP) |
+| Hubble (1929) [[1]](#ref-1) | 500 | 세페이드와 가장 밝은 별, 은하 24개 |
+| Freedman 외 (2001) [[11]](#ref-11) | 72 ± 8 | Hubble 우주망원경 Key Project, 세페이드로 눈금을 맞춘 다섯 방법 |
+| Planck 2018 VI [[12]](#ref-12) | 67.4 ± 0.5 | 우주배경복사, ΛCDM 가정 |
+| Riess 외 (2022) [[13]](#ref-13) | 73.04 ± 1.04 | 세페이드와 Ia형 초신성(SH0ES) |
+| DESI (2025) [[14]](#ref-14) | 68.52 ± 0.62 | 바리온 음향 진동, 핵합성과 배경복사의 각 척도 결합, ΛCDM 가정 |
+| Freedman 외 (2025) [[15]](#ref-15) | 70.39 ± 1.22 ± 1.33 ± 0.70 | 적색거성 가지 끝(TRGB)과 Ia형 초신성(CCHP) |
 
 3. Planck의 값과 Riess 외의 값은 5.6 km/s/Mpc 다르다. 두 불확도를 제곱해 더한 1.15의 4.9배다. 이 차이를 Hubble 긴장(Hubble tension)이라 부르며, 원인은 정해지지 않았다.
-4. 1929년의 값이 7배쯤 컸던 것은 거리 때문이다. Hubble의 표에서 M31은 0.275 Mpc, 처녀자리 은하단은 2.0 Mpc인데, 지금의 측정값은 각각 0.761 ± 0.011 Mpc(Li 외)와 16.5 Mpc(Mei 외)다. 거리가 2.8배와 8.3배로 늘어난 만큼 기울기가 줄어든다.
-5. 거리 눈금은 세페이드 변광성의 주기-광도 관계를 다시 정하고(Baade), 먼 은하에서 가장 밝은 별로 본 천체가 별이 아니었음을 가려내면서(Sandage) 고쳐졌다. <span class="ref-unverified">(두 논문의 본문 미확인)</span>
+4. 1929년의 값이 7배쯤 컸던 것은 거리 때문이다. Hubble의 표에서 M31은 0.275 Mpc, 처녀자리 은하단은 2.0 Mpc인데, 지금의 측정값은 각각 0.761 ± 0.011 Mpc(Li 외 [[16]](#ref-16))와 16.5 Mpc(Mei 외 [[17]](#ref-17))다. 거리가 2.8배와 8.3배로 늘어난 만큼 기울기가 줄어든다.
+5. 거리 눈금은 세페이드 변광성의 주기-광도 관계를 다시 정하고(Baade [[9]](#ref-9)), 먼 은하에서 가장 밝은 별로 본 천체가 별이 아니었음을 가려내면서(Sandage [[10]](#ref-10)) 고쳐졌다. <span class="ref-unverified">(두 논문의 본문 미확인)</span>
 
 ### D. 고유 속도
 
@@ -166,10 +134,10 @@ $$\mathbf v(\mathbf r - \mathbf r_B) = \mathbf v(\mathbf r) - \mathbf v(\mathbf 
 
 $$v_r \approx H_0D + v_{\text{pec},r}$$
 
-2. 고유 속도의 크기는 수백 km/s다. 우리은하가 속한 국부 은하군은 우주배경복사에 대해 620 ± 15 km/s로 움직인다(PDG).
+2. 고유 속도의 크기는 수백 km/s다. 우리은하가 속한 국부 은하군은 우주배경복사에 대해 620 ± 15 km/s로 움직인다(PDG [[22]](#ref-22)).
 3. $$H_0 = 70$$ km/s/Mpc일 때 $$H_0D$$가 300 km/s가 되는 거리는 4.3 Mpc, 600 km/s가 되는 거리는 8.6 Mpc다. 이보다 가까운 은하에서는 고유 속도가 팽창 항과 비슷하거나 더 커서 부호가 섞인다.
 4. M31은 0.761 Mpc에 있어 $$H_0D = 53$$ km/s뿐이다. 측정된 $$cz = -297$$ km/s는 태양의 은하 회전 운동과 두 은하가 서로 끌려 다가오는 운동에서 온다(NOTE 21-20-02의 3.C.1). 중력으로 묶인 계의 내부는 팽창을 따르지 않는다.
-5. Hubble의 1929년 표는 지금의 거리 눈금으로 모두 약 17 Mpc 안쪽이다. 그림 1에서 점들이 직선 주위로 넓게 흩어진 까닭이다.
+5. Hubble[[1]](#ref-1)의 1929년 표는 지금의 거리 눈금으로 모두 약 17 Mpc 안쪽이다. 그림 1에서 점들이 직선 주위로 넓게 흩어진 까닭이다.
 6. $$H_0$$를 재려면 고유 속도의 몫이 작아지는 먼 은하를 써야 한다. 100 Mpc에서는 $$H_0D = 7000$$ km/s여서 300 km/s의 고유 속도가 4 %다.
 
 ### E. 적색편이, 거리, 후퇴 속도
@@ -189,9 +157,9 @@ $$D \approx \frac{c}{H_0}\left[z - \frac{1 + q_0}{2}\,z^2\right]$$
 
 5. $$z = 0.1$$에서 $$D$$는 $$cz/H_0$$보다 2.4 % 작고, $$z = 1$$에서는 24 % 작다(4.B).
 6. 후퇴 속도는 정의에 따라 $$v = H_0D$$다. $$D$$가 Hubble 거리 $$c/H_0 = 4448$$ Mpc보다 크면 $$v > c$$다. $$z = 1.48$$이 그 경계다.
-7. 이것은 특수상대성이론과 어긋나지 않는다. $$v$$는 한 관성계 안에서 물체가 지나가는 속도가 아니라, 멀리 떨어진 두 점 사이의 거리가 늘어나는 빠르기다. 어느 은하도 자기 근처의 빛을 앞지르지 않는다(Davis & Lineweaver).
+7. 이것은 특수상대성이론과 어긋나지 않는다. $$v$$는 한 관성계 안에서 물체가 지나가는 속도가 아니라, 멀리 떨어진 두 점 사이의 거리가 늘어나는 빠르기다. 어느 은하도 자기 근처의 빛을 앞지르지 않는다(Davis & Lineweaver [[18]](#ref-18)).
 8. 먼 천체의 $$z$$를 Doppler 식에 넣어 구한 속도(NOTE 21-20-02의 3.B.3)는 언제나 $$c$$보다 작지만, 팽창하는 우주의 후퇴 속도와는 다른 양이다(그림 3).
-9. 관측에서는 밝기를 아는 천체의 겉보기 밝기에서 광도 거리 $$d_L = (1 + z)D$$를 구해 $$z$$와 비교한다. Ia형 초신성에서 얻은 $$d_L(z)$$가 감속하는 우주의 예측보다 커서, 팽창이 가속하고 있음이 알려졌다(Riess 외 1998, Perlmutter 외).
+9. 관측에서는 밝기를 아는 천체의 겉보기 밝기에서 광도 거리 $$d_L = (1 + z)D$$를 구해 $$z$$와 비교한다. Ia형 초신성에서 얻은 $$d_L(z)$$가 감속하는 우주의 예측보다 커서, 팽창이 가속하고 있음이 알려졌다(Riess 외 1998 [[20]](#ref-20), Perlmutter 외 [[21]](#ref-21)).
 
 <figure>
 <div class="nv-player" data-nv="hubble-vz" aria-label="Animation: velocity in units of the speed of light against redshift from 0 to 6; a dashed straight line is c times z, a blue curve is the special-relativistic Doppler velocity, which stays below the speed of light, and a red curve is the recession velocity H0 times the proper distance in flat Lambda-CDM, which crosses the speed of light at redshift 1.48 and reaches 1.89 at redshift 6; a marker sweeps across and the readout lists the three values and the proper distance in gigaparsecs"></div>
@@ -223,7 +191,7 @@ $$t_0 = \frac{1}{H_0}\int_0^1\frac{da}{\sqrt{\Omega_ra^{-2} + \Omega_ma^{-1} + \
 
 ### A. 1929년 자료의 재계산
 
-Hubble (1929) 표 1의 24개 값으로 계산했다.
+Hubble (1929) [[1]](#ref-1) 표 1의 24개 값으로 계산했다.
 
 | 맞춤 | 기울기 (km/s/Mpc) | 비고 |
 |---|---|---|
@@ -259,7 +227,7 @@ Hubble (1929) 표 1의 24개 값으로 계산했다.
 |---|---|---|
 | $$c/H_0$$ | 4448 Mpc (145.1억 광년) | |
 | $$1/H_0$$ | 14.51 Gyr | |
-| $$t_0$$ | 13.79 Gyr | 13.797(23) Gyr (PDG) |
+| $$t_0$$ | 13.79 Gyr | 13.797(23) Gyr (PDG [[22]](#ref-22)) |
 | $$H_0t_0$$ | 0.9506 | |
 
 ### D. 주요 오개념
@@ -276,10 +244,49 @@ Hubble (1929) 표 1의 24개 값으로 계산했다.
 ### A. 결과 정리
 
 1. 균일하고 등방인 팽창에서는 $$v = H(t)D$$, $$H = \dot a/a$$가 모든 은하에서 성립하고, 이 꼴이 유일하다.
-2. Hubble의 1929년 자료는 약 500 km/s/Mpc를 주었고, 거리 눈금이 고쳐진 지금의 값은 67~73 km/s/Mpc다. 두 측정 갈래 사이에 약 5σ의 차이가 남아 있다.
+2. Hubble[[1]](#ref-1)의 1929년 자료는 약 500 km/s/Mpc를 주었고, 거리 눈금이 고쳐진 지금의 값은 67~73 km/s/Mpc다. 두 측정 갈래 사이에 약 5σ의 차이가 남아 있다.
 3. 고유 속도 때문에 수 Mpc 안쪽에서는 청색편이를 보이는 은하가 있다.
 4. $$cz = H_0D$$는 $$z \ll 1$$의 근사다. 정확한 거리는 $$c\int dz/H$$이고, 후퇴 속도는 $$z > 1.48$$에서 $$c$$를 넘는다.
 5. $$1/H_0 = 14.51$$ Gyr이고 ΛCDM 모형의 나이는 그 0.95배인 13.79 Gyr다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Hubble | Hubble, E. (1929). A relation between distance and radial velocity among extra-galactic nebulae. *Proc. Natl. Acad. Sci.* 15(3), 168–173. doi:10.1073/pnas.15.3.168. 표 1이 그림 1의 자료다 |
+| <span id="ref-2">[2]</span> | Lemaître | Lemaître, G. (1927). Un Univers homogène de masse constante et de rayon croissant rendant compte de la vitesse radiale des nébuleuses extra-galactiques. *Ann. Soc. Sci. Bruxelles* A47, 49–59 <span class="ref-unverified">(서지와 본문 미확인)</span>. 영문 번역: (1931) *Mon. Not. R. Astron. Soc.* 91, 483–490. doi:10.1093/mnras/91.5.483 |
+| <span id="ref-3">[3]</span> | Way & Nussbaumer | Way, M. J. & Nussbaumer, H. (2011). Lemaître's Hubble relationship. *Phys. Today* 64(8), 8. doi:10.1063/PT.3.1194. Lemaître가 1927년에 얻은 575와 670 km/s/Mpc |
+| <span id="ref-4">[4]</span> | Kragh | Kragh, H. (2018). Hubble Law or Hubble-Lemaître Law? The IAU Resolution. arXiv:1809.02557. 1931년 번역본의 약 625 km/s/Mpc, 결의안의 역사 서술에 대한 비판 |
+| <span id="ref-5">[5]</span> | Livio | Livio, M. (2011). Mystery of the missing text solved. *Nature* 479, 171–173. doi:10.1038/479171a <span class="ref-unverified">(본문 미확인)</span> |
+| <span id="ref-6">[6]</span> | IAU | International Astronomical Union (2018-10-29). IAU members vote to recommend renaming the Hubble law as the Hubble–Lemaître law. 보도자료 iau1812. 결의 B4의 전자 투표 결과 |
+| <span id="ref-7">[7]</span> | OpenStax Astronomy | Fraknoi, A., Morrison, D. & Wolff, S. C. *Astronomy 2e*. OpenStax. 26.5 The Expanding Universe. Slipher의 관측, Hubble과 Humason의 1931년 결과 <span class="ref-unverified">(저자와 연도 미확인)</span> |
+| <span id="ref-8">[8]</span> | Hubble & Humason | Hubble, E. & Humason, M. L. (1931). The Velocity-Distance Relation among Extra-Galactic Nebulae. *Astrophys. J.* 74, 43 <span class="ref-unverified">(서지와 본문 미확인)</span> |
+| <span id="ref-9">[9]</span> | Baade | Baade, W. (1956). The Period-Luminosity Relation of the Cepheids. *Publ. Astron. Soc. Pac.* 68, 5. doi:10.1086/126870 <span class="ref-unverified">(본문 미확인)</span> |
+| <span id="ref-10">[10]</span> | Sandage | Sandage, A. (1958). Current Problems in the Extragalactic Distance Scale. *Astrophys. J.* 127, 513. doi:10.1086/146483 <span class="ref-unverified">(본문 미확인)</span> |
+| <span id="ref-11">[11]</span> | Freedman 외 (2001) | Freedman, W. L. et al. (2001). Final Results from the Hubble Space Telescope Key Project to Measure the Hubble Constant. *Astrophys. J.* 553, 47–72. doi:10.1086/320638. $$H_0 = 72 \pm 8$$ |
+| <span id="ref-12">[12]</span> | Planck 2018 VI | Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. *Astron. Astrophys.* 641, A6. doi:10.1051/0004-6361/201833910. $$H_0 = 67.4 \pm 0.5$$, $$\Omega_m = 0.315 \pm 0.007$$ |
+| <span id="ref-13">[13]</span> | Riess 외 (2022) | Riess, A. G. et al. (2022). A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km s⁻¹ Mpc⁻¹ Uncertainty from the Hubble Space Telescope and the SH0ES Team. *Astrophys. J. Lett.* 934, L7. doi:10.3847/2041-8213/ac5c5b. $$H_0 = 73.04 \pm 1.04$$ |
+| <span id="ref-14">[14]</span> | DESI | DESI Collaboration (2025). DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations. *J. Cosmol. Astropart. Phys.* 02, 021. doi:10.1088/1475-7516/2025/02/021. $$H_0 = 68.52 \pm 0.62$$ |
+| <span id="ref-15">[15]</span> | Freedman 외 (2025) | Freedman, W. L. et al. (2025). Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes. *Astrophys. J.* 985, 203. doi:10.3847/1538-4357/adce78. $$H_0 = 70.39 \pm 1.22 \pm 1.33 \pm 0.70$$ |
+| <span id="ref-16">[16]</span> | Li 외 | Li, S. et al. (2021). A Sub-2% Distance to M31 from Photometrically Homogeneous Near-infrared Cepheid Period–Luminosity Relations Measured with the Hubble Space Telescope. *Astrophys. J.* 920, 84. doi:10.3847/1538-4357/ac1597. 761 ± 11 kpc <span class="ref-unverified">(권과 쪽 미확인, 값은 초록에서 확인)</span> |
+| <span id="ref-17">[17]</span> | Mei 외 | Mei, S. et al. (2007). The ACS Virgo Cluster Survey. XIII. SBF Distance Catalog and the Three-dimensional Structure of the Virgo Cluster. *Astrophys. J.* 655, 144–162. doi:10.1086/509598. 처녀자리 은하단까지 16.5 ± 0.1 ± 1.1 Mpc |
+| <span id="ref-18">[18]</span> | Davis & Lineweaver | Davis, T. M. & Lineweaver, C. H. (2004). Expanding Confusion: Common Misconceptions of Cosmological Horizons and the Superluminal Expansion of the Universe. *Publ. Astron. Soc. Aust.* 21, 97–109. doi:10.1071/AS03040 |
+| <span id="ref-19">[19]</span> | Hogg | Hogg, D. W. (1999). Distance measures in cosmology. arXiv:astro-ph/9905116. 공변 거리, 광도 거리, 되돌아본 시간의 식 |
+| <span id="ref-20">[20]</span> | Riess 외 (1998) | Riess, A. G. et al. (1998). Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant. *Astron. J.* 116, 1009–1038. doi:10.1086/300499 |
+| <span id="ref-21">[21]</span> | Perlmutter 외 | Perlmutter, S. et al. (1999). Measurements of Ω and Λ from 42 High-Redshift Supernovae. *Astrophys. J.* 517, 565–586. doi:10.1086/307221 |
+| <span id="ref-22">[22]</span> | PDG | Navas, S. et al. (Particle Data Group) (2024). Review of Particle Physics. *Phys. Rev. D* 110, 030001. doi:10.1103/PhysRevD.110.030001. 우주의 나이 13.797(23) Gyr, 국부 은하군의 속도 620 ± 15 km/s |
+| <span id="ref-23">[23]</span> | NED | NASA/IPAC Extragalactic Database(2026-12-05 조회). M31 $$z = -0.000991$$, M87 $$z = 0.004283$$ |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 21-20-02 | [적색편이와 청색편이]({{ '/notes/redshift-and-blueshift/' | relative_url }}). $$z$$의 정의와 세 원인 |
+| NOTE 21-20-01 | [우주배경복사]({{ '/notes/cosmic-microwave-background/' | relative_url }}). 같은 ΛCDM 매개변수로 계산한 재결합 시기와 나이 |
+| NOTE 40-10-01 | [Doppler 효과]({{ '/notes/doppler-effect/' | relative_url }}). 운동에 의한 적색편이의 식 |
+| NOTE 11-25-02 | [정적분의 정의]({{ '/notes/definite-integral-definition/' | relative_url }}) |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-redshift.js' | relative_url }}"></script>

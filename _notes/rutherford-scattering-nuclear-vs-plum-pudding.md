@@ -18,7 +18,7 @@ NOTE 31-10-01 · Rutherford 산란
 ### A. 목적
 
 1. 이 노트는 같은 알파 입자 빔을 두 원자 모형에 쏘아, 각 모형이 예측하는 산란각 분포를 비교한다.
-2. 핵 모형의 수치 결과를 Rutherford 공식과 맞춰 본다.
+2. 핵 모형의 수치 결과를 Rutherford 공식[[2]](#ref-2)과 맞춰 본다.
 
 $$\frac{dN}{d\Omega} \propto \frac{1}{\sin^4(\theta/2)}$$
 
@@ -43,15 +43,7 @@ $$\frac{dN}{d\Omega} \propto \frac{1}{\sin^4(\theta/2)}$$
 1. Coulomb 힘, 충돌 매개변수(impact parameter) $$b$$, 입체각 $$d\Omega = 2\pi\sin\theta\,d\theta$$를 알아야 한다.
 2. 균일하게 대전된 구 안에서는 전기장이 중심으로부터의 거리에 비례한다는 사실을 쓴다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Thomson | Thomson, J. J. (1904). On the structure of the atom. *Phil. Mag.* (6) 7, 237–265. |
-| Rutherford | Rutherford, E. (1911). The scattering of α and β particles by matter and the structure of the atom. *Phil. Mag.* (6) 21, 669–688. |
-| Geiger & Marsden | Geiger, H. & Marsden, E. (1913). The laws of deflexion of α particles through large angles. *Phil. Mag.* (6) 25, 604–623. |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
@@ -64,7 +56,7 @@ $$\frac{dN}{d\Omega} \propto \frac{1}{\sin^4(\theta/2)}$$
 원본 스크립트는 그림 글꼴로 `cmr10`을 지정한다. 이 글꼴이 없는 환경에서는 matplotlib이 글꼴 경고를 내지만 계산 결과에는 영향이 없다.
 </div>
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -78,7 +70,7 @@ $$\frac{dN}{d\Omega} \propto \frac{1}{\sin^4(\theta/2)}$$
 
 <figure>
 <div class="cv-player" data-cv="rutherford" data-src="{{ '/files/blog/rutherford-scattering-nuclear-vs-plum-pudding/data/rutherford.json' | relative_url }}" aria-label="Animation: zoom out from a gold nucleus to the atom and the detector screen at real proportions, then alpha particles fired at a plum pudding atom and at a nuclear atom, with the angular distribution of detected particles"></div>
-<noscript><p>이 애니메이션은 JavaScript가 필요합니다. 원본은 2.D 의 스크립트로 만들 수 있습니다.</p></noscript>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다. 원본은 2.C 의 스크립트로 만들 수 있습니다.</p></noscript>
 <figcaption>위: 시뮬레이션 패널, 아래: 같은 순간의 분석 그래프. 처음 장면(a) real proportions만 실제 비율이고, 그 뒤 두 장면은 핵 근처를 크게 확대한 모식도라 비율이 실제와 다르다.</figcaption>
 </figure>
 
@@ -87,7 +79,7 @@ $$\frac{dN}{d\Omega} \propto \frac{1}{\sin^4(\theta/2)}$$
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
-첫 장면의 감지판 거리 2 cm는 "수 cm" 규모를 나타내는 어림값이다. Geiger와 Marsden의 1913년 논문 원문으로 확인한 값이 아니다.
+첫 장면의 감지판 거리 2 cm는 "수 cm" 규모를 나타내는 어림값이다. Geiger[[3]](#ref-3)와 Marsden의 1913년 논문 원문으로 확인한 값이 아니다.
 </div>
 
 3. 이 비율로는 핵도 궤적도 한 화면에 그릴 수 없음을 확인한다. 이후 장면은 핵 근처를 확대한 모식도로 그린다.
@@ -178,5 +170,15 @@ $$\theta \approx \frac{2d}{b}\left[1 - \left(1 - \frac{b^2}{a^2}\right)^{3/2}\ri
 1. 같은 빔을 쏘았을 때 건포도 푸딩 모형은 최대 3.87°의 작은 편향만 만든다.
 2. 핵 모형은 4,000개 중 20개를 90° 너머로 돌려보내고, 분포가 $$1/\sin^4(\theta/2)$$을 따른다.
 3. 큰 각도 산란은 양전하가 아주 작은 영역에 모여 있어야만 가능하다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Thomson | Thomson, J. J. (1904). On the structure of the atom. *Phil. Mag.* (6) 7, 237–265. |
+| <span id="ref-2">[2]</span> | Rutherford | Rutherford, E. (1911). The scattering of α and β particles by matter and the structure of the atom. *Phil. Mag.* (6) 21, 669–688. |
+| <span id="ref-3">[3]</span> | Geiger & Marsden | Geiger, H. & Marsden, E. (1913). The laws of deflexion of α particles through large angles. *Phil. Mag.* (6) 25, 604–623. |
 
 <script defer src="{{ '/assets/js/chemviz.js' | relative_url }}"></script>

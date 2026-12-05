@@ -59,37 +59,14 @@ $$e^{i\theta} = \cos\theta + i\sin\theta, \qquad \frac{d}{d\theta}e^{i\theta} = 
 
 5. 고전역학의 에너지 $$E = p^2/2m + V$$, 운동량 $$p = mv$$.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). $$h$$의 도입과 값, 빛의 에너지 덩어리 $$h\nu$$ |
-| NOTE 11-60-01 | [편미분]({{ '/notes/partial-derivatives/' | relative_url }}). $$\partial/\partial x$$, $$\partial/\partial t$$의 정의와 계산 규칙 |
-| NOTE 11-60-02 | [나블라 연산자]({{ '/notes/nabla-operator/' | relative_url }}). gradient, divergence, Laplacian과 구좌표의 식 |
-| NOTE 12-40-01 | [삼각함수]({{ '/notes/trigonometric-functions/' | relative_url }}). 단위원에 의한 $$\sin$$, $$\cos$$의 정의, 주기와 위상 |
-| NOTE 12-30-01 | [지수함수]({{ '/notes/exponential-function/' | relative_url }}). $$e^x$$와 자연상수 $$e$$ |
-| NOTE 11-15-01 | [미분의 정의]({{ '/notes/derivative-definition/' | relative_url }}). 삼각함수와 지수함수의 미분계수 |
-| NOTE 12-50-02 | [원통좌표계와 구좌표계]({{ '/notes/cylindrical-and-spherical-coordinates/' | relative_url }}). 중심력 문제에 쓰는 구좌표 $$(r, \theta, \varphi)$$ |
-| NOTE 45-10-01 | [Bloch 정리]({{ '/notes/bloch-theorem/' | relative_url }}). 주기 퍼텐셜에서 시간 비의존 방정식을 푼 예 |
-| de Broglie | de Broglie, L. (1925). Recherches sur la théorie des Quanta. *Ann. Phys. (Paris)* 10(3), 22–128. doi:10.1051/anphys/192510030022. 1924년 학위 논문의 게재본. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Schrödinger I | Schrödinger, E. (1926). Quantisierung als Eigenwertproblem (Erste Mitteilung). *Ann. Phys.* 384(4), 361–376. doi:10.1002/andp.19263840404. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.I.2의 내용은 원문 미확인)</span> |
-| Schrödinger IV | Schrödinger, E. (1926). Quantisierung als Eigenwertproblem (Vierte Mitteilung). *Ann. Phys.* 386(18), 109–139. doi:10.1002/andp.19263861802. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.I.3의 내용은 원문 미확인)</span> |
-| Schrödinger PR | Schrödinger, E. (1926). An Undulatory Theory of the Mechanics of Atoms and Molecules. *Phys. Rev.* 28, 1049–1070. doi:10.1103/PhysRev.28.1049. 같은 해의 영어 요약 논문 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Born | Born, M. (1926). Zur Quantenmechanik der Stoßvorgänge. *Z. Phys.* 37, 863–867. doi:10.1007/BF01397477. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.F.1의 확률 해석이 이 논문에서 나왔다는 내용은 원문 미확인)</span> |
-| Davisson & Germer | Davisson, C. & Germer, L. H. (1927). Diffraction of Electrons by a Crystal of Nickel. *Phys. Rev.* 30, 705–740. doi:10.1103/PhysRev.30.705. 서지는 Crossref에서 확인 <span class="ref-unverified">(4.B.1의 54 eV, 0.165 nm는 원문 미확인)</span> |
-| Feynman | Feynman, R. P., Leighton, R. B. & Sands, M. *The Feynman Lectures on Physics*, Vol. III, 16장 The Dependence of Amplitudes on Position <span class="ref-unverified">(장 번호와 4.C.1에 옮긴 취지는 원문 미확인)</span> |
-| OpenStax | Ling, S. J., Sanny, J. & Moebs, W. *University Physics Volume 3* (OpenStax, 2016). 6.5 De Broglie's Matter Waves, 7.1 Wave Functions, 7.3 The Schrӧdinger Equation, 7.4 The Quantum Particle in a Box. 절 제목과 7.3의 변수 분리 서술을 openstax.org에서 확인 |
-| Griffiths | Griffiths, D. J. & Schroeter, D. F. *Introduction to Quantum Mechanics*, 3rd ed. (Cambridge University Press, 2018). 1장(파동함수와 확률), 2장(정상 상태, 무한 우물, 자유 입자) <span class="ref-unverified">(장 구성 미확인)</span> |
-| CODATA 2022 | $$\hbar = 1.054\,571\,817\ldots\times10^{-34}$$ J·s $$= 6.582\,119\,569\ldots\times10^{-16}$$ eV·s, $$m_e = 9.109\,383\,7139\times10^{-31}$$ kg, 1 eV $$= 1.602\,176\,634\times10^{-19}$$ J. NIST 상수 목록(physics.nist.gov/cuu/Constants)에서 읽었다 |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 평면파, 분산 관계, Gaussian 파동 묶음의 해석해, 무한 우물의 상태를 페이지를 열 때 계산해 SVG로 그린다 |
 | Python, NumPy, SciPy | 4.A의 대조 계산(Crank-Nicolson 적분, 유한 차분 고유값). 노트 작성 때 한 번 계산 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -103,7 +80,7 @@ $$e^{i\theta} = \cos\theta + i\sin\theta, \qquad \frac{d}{d\theta}e^{i\theta} = 
 
 $$E = h\nu = \hbar\omega$$
 
-2. de Broglie 관계는 운동량 $$p$$인 입자에 파장 $$\lambda$$인 파동이 따른다는 것이다(de Broglie). 파수 $$k = 2\pi/\lambda$$로 쓴다.
+2. de Broglie 관계는 운동량 $$p$$인 입자에 파장 $$\lambda$$인 파동이 따른다는 것이다(de Broglie [[1]](#ref-1)). 파수 $$k = 2\pi/\lambda$$로 쓴다.
 
 $$p = \frac{h}{\lambda} = \hbar k$$
 
@@ -238,7 +215,7 @@ $$\hat{H} = -\frac{\hbar^2}{2m}\,\nabla^2 + V(\mathbf{r}), \qquad i\hbar\,\frac{
 
 ### F. 확률 밀도의 보존
 
-1. Born 해석은 $$\lvert\psi(x, t)\rvert^2dx$$를 시각 $$t$$에 입자를 $$x$$와 $$x + dx$$ 사이에서 발견할 확률로 읽는다(Born). 그러려면 전체 확률 $$\int\lvert\psi\rvert^2dx = 1$$이 시간이 지나도 유지되어야 한다.
+1. Born 해석은 $$\lvert\psi(x, t)\rvert^2dx$$를 시각 $$t$$에 입자를 $$x$$와 $$x + dx$$ 사이에서 발견할 확률로 읽는다(Born [[5]](#ref-5)). 그러려면 전체 확률 $$\int\lvert\psi\rvert^2dx = 1$$이 시간이 지나도 유지되어야 한다.
 2. $$\rho = \lvert\psi\rvert^2 = \psi^*\psi$$를 시간으로 미분하고, $$\partial\psi/\partial t$$에 3.C.3을, $$\partial\psi^*/\partial t$$에 그 켤레를 넣는다. $$V$$가 실수이면 $$V$$가 든 항이 서로 지워진다.
 
 $$\frac{\partial\rho}{\partial t} = \psi^*\frac{\partial\psi}{\partial t} + \frac{\partial\psi^*}{\partial t}\psi = \frac{i\hbar}{2m}\left(\psi^*\frac{\partial^2\psi}{\partial x^2} - \frac{\partial^2\psi^*}{\partial x^2}\psi\right)$$
@@ -318,9 +295,9 @@ $$\langle x\rangle = \frac{L}{2} - \frac{16L}{9\pi^2}\cos\frac{(E_2 - E_1)t}{\hb
 
 ### I. Schrödinger의 1926년 경로
 
-1. de Broglie의 학위 논문은 1924년에 제출되어 1925년에 실렸다(de Broglie).
-2. Schrödinger는 1926년에 "고유값 문제로서의 양자화"라는 제목의 논문 네 편을 냈다. 첫 논문은 시간 비의존 방정식을 먼저 세우고 수소 원자의 에너지 준위를 고유값으로 얻었다(Schrödinger I). Bohr 모형이 가정에서 얻은 준위 식과 같다(NOTE 31-10-03의 3.D.4). 출발점은 이 노트의 평면파 논증이 아니라 고전역학의 Hamilton-Jacobi 방정식과 변분 원리였다 <span class="ref-unverified">(원문 미확인)</span>.
-3. 시간 의존 방정식은 같은 해의 넷째 논문에 나온다(Schrödinger IV) <span class="ref-unverified">(원문 미확인)</span>. 이 노트의 순서(시간 의존 방정식에서 변수 분리로 비의존 방정식)는 역사의 순서와 반대다.
+1. de Broglie의 학위 논문은 1924년에 제출되어 1925년에 실렸다(de Broglie [[1]](#ref-1)).
+2. Schrödinger는 1926년에 "고유값 문제로서의 양자화"라는 제목의 논문 네 편을 냈다. 첫 논문은 시간 비의존 방정식을 먼저 세우고 수소 원자의 에너지 준위를 고유값으로 얻었다(Schrödinger I [[2]](#ref-2)). Bohr 모형이 가정에서 얻은 준위 식과 같다(NOTE 31-10-03의 3.D.4). 출발점은 이 노트의 평면파 논증이 아니라 고전역학의 Hamilton-Jacobi 방정식과 변분 원리였다 <span class="ref-unverified">(원문 미확인)</span>.
+3. 시간 의존 방정식은 같은 해의 넷째 논문에 나온다(Schrödinger IV [[3]](#ref-3)) <span class="ref-unverified">(원문 미확인)</span>. 이 노트의 순서(시간 의존 방정식에서 변수 분리로 비의존 방정식)는 역사의 순서와 반대다.
 4. 3.A~3.C의 평면파 논증은 그 뒤 교과서가 정리한 길이다. 어느 길로 가든 마지막에 방정식을 받아들이는 근거는 실험과의 일치다.
 
 ## 4. 시험 및 검사
@@ -329,7 +306,7 @@ $$\langle x\rangle = \frac{L}{2} - \frac{16L}{9\pi^2}\cos\frac{(E_2 - E_1)t}{\hb
 
 | 항목 | 계산 | 기준 |
 |---|---|---|
-| $$\hbar^2/2m_e$$ | 0.038 099 8 eV·nm² | 3.810 eV·Å² (NOTE 45-10-01의 2.B) |
+| $$\hbar^2/2m_e$$ | 0.038 099 8 eV·nm² | 3.810 eV·Å² (NOTE 45-10-01의 6.A) |
 | 3.D.5의 해를 3.C.1에 넣은 잔차 | 항 크기의 $$9.1\times10^{-6}$$ 이하 | 0 |
 | $$\int\lvert\psi\rvert^2dx$$, $$t = 0, 2, 4, 8$$ fs | $$1 \pm 10^{-15}$$ | 1 |
 | Crank-Nicolson, 8 fs의 중심 | 9.252 nm | 9.261 nm (3.D.6) |
@@ -344,12 +321,12 @@ $$\langle x\rangle = \frac{L}{2} - \frac{16L}{9\pi^2}\cos\frac{(E_2 - E_1)t}{\hb
 
 ### B. 실험과의 대조
 
-1. 3.A.2에서 운동 에너지 $$K$$인 전자의 파장은 $$\lambda = h/\sqrt{2m_eK}$$다. $$K = 54$$ eV이면 0.167 nm다. Davisson과 Germer는 니켈 결정에서 반사된 54 eV 전자의 회절 봉우리에서 파장 0.165 nm를 얻었다(Davisson & Germer) <span class="ref-unverified">(두 값은 원문 미확인)</span>. 결정면에서의 회절 조건은 NOTE 44-10-01의 Bragg 법칙이다.
+1. 3.A.2에서 운동 에너지 $$K$$인 전자의 파장은 $$\lambda = h/\sqrt{2m_eK}$$다. $$K = 54$$ eV이면 0.167 nm다. Davisson과 Germer는 니켈 결정에서 반사된 54 eV 전자의 회절 봉우리에서 파장 0.165 nm를 얻었다(Davisson & Germer [[6]](#ref-6)) <span class="ref-unverified">(두 값은 원문 미확인)</span>. 결정면에서의 회절 조건은 NOTE 44-10-01의 Bragg 법칙이다.
 2. 주기 퍼텐셜에서 3.G.5를 푼 결과가 고체의 에너지 띠다(NOTE 45-10-01).
 
 ### C. 이 논증이 가정한 것과 한계
 
-1. 3.C.4의 표에서 계산으로 나온 것은 자유 입자의 방정식 하나다. 나머지는 가정이거나 요구이고, 특히 $$V$$가 있을 때의 식은 추측을 실험으로 확인한 것이다. Feynman은 강의에서 이 방정식이 이미 아는 것에서 유도될 수 없으며 Schrödinger의 머리에서 나왔다는 취지로 말했다(Feynman) <span class="ref-unverified">(원문 미확인)</span>.
+1. 3.C.4의 표에서 계산으로 나온 것은 자유 입자의 방정식 하나다. 나머지는 가정이거나 요구이고, 특히 $$V$$가 있을 때의 식은 추측을 실험으로 확인한 것이다. Feynman은 강의에서 이 방정식이 이미 아는 것에서 유도될 수 없으며 Schrödinger의 머리에서 나왔다는 취지로 말했다(Feynman [[7]](#ref-7)) <span class="ref-unverified">(원문 미확인)</span>.
 2. $$E = p^2/2m$$은 비상대론적 식이다. $$E^2 = p^2c^2 + m^2c^4$$에 같은 대응을 쓰면 시간에 대해 2계인 Klein-Gordon 방정식이 된다. 이 노트의 방정식은 $$v \ll c$$에서만 쓴다. 무거운 원자의 안쪽 전자에서는 이 조건이 깨지고, 그 결과가 화학적 성질에 나타난다([NOTE 31-15-01]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }})).
 3. 고전 에너지 식에 $$x$$와 $$p$$의 곱이 있으면 연산자로 바꿀 때 순서가 문제가 된다. $$p^2/2m + V(x)$$에는 그런 항이 없다.
 4. 방정식은 $$\psi$$가 어떻게 변하는지만 정한다. $$\lvert\psi\rvert^2$$를 확률로 읽는 것은 별도의 가정이다(3.F.1).
@@ -368,6 +345,36 @@ $$\langle x\rangle = \frac{L}{2} - \frac{16L}{9\pi^2}\cos\frac{(E_2 - E_1)t}{\hb
 
 1. 조화 진동자의 풀이. 에너지 준위 $$(n + 1/2)h\nu$$가 나오며, NOTE 46-05-03의 3.A.1이 가정으로 받아들인 $$nh\nu$$ 간격의 근거가 된다.
 2. 구좌표에서의 변수 분리와 수소 원자의 에너지 준위.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | de Broglie | de Broglie, L. (1925). Recherches sur la théorie des Quanta. *Ann. Phys. (Paris)* 10(3), 22–128. doi:10.1051/anphys/192510030022. 1924년 학위 논문의 게재본. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-2">[2]</span> | Schrödinger I | Schrödinger, E. (1926). Quantisierung als Eigenwertproblem (Erste Mitteilung). *Ann. Phys.* 384(4), 361–376. doi:10.1002/andp.19263840404. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.I.2의 내용은 원문 미확인)</span> |
+| <span id="ref-3">[3]</span> | Schrödinger IV | Schrödinger, E. (1926). Quantisierung als Eigenwertproblem (Vierte Mitteilung). *Ann. Phys.* 386(18), 109–139. doi:10.1002/andp.19263861802. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.I.3의 내용은 원문 미확인)</span> |
+| <span id="ref-4">[4]</span> | Schrödinger PR | Schrödinger, E. (1926). An Undulatory Theory of the Mechanics of Atoms and Molecules. *Phys. Rev.* 28, 1049–1070. doi:10.1103/PhysRev.28.1049. 같은 해의 영어 요약 논문 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-5">[5]</span> | Born | Born, M. (1926). Zur Quantenmechanik der Stoßvorgänge. *Z. Phys.* 37, 863–867. doi:10.1007/BF01397477. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.F.1의 확률 해석이 이 논문에서 나왔다는 내용은 원문 미확인)</span> |
+| <span id="ref-6">[6]</span> | Davisson & Germer | Davisson, C. & Germer, L. H. (1927). Diffraction of Electrons by a Crystal of Nickel. *Phys. Rev.* 30, 705–740. doi:10.1103/PhysRev.30.705. 서지는 Crossref에서 확인 <span class="ref-unverified">(4.B.1의 54 eV, 0.165 nm는 원문 미확인)</span> |
+| <span id="ref-7">[7]</span> | Feynman | Feynman, R. P., Leighton, R. B. & Sands, M. *The Feynman Lectures on Physics*, Vol. III, 16장 The Dependence of Amplitudes on Position <span class="ref-unverified">(장 번호와 4.C.1에 옮긴 취지는 원문 미확인)</span> |
+| <span id="ref-8">[8]</span> | OpenStax | Ling, S. J., Sanny, J. & Moebs, W. *University Physics Volume 3* (OpenStax, 2016). 6.5 De Broglie's Matter Waves, 7.1 Wave Functions, 7.3 The Schrӧdinger Equation, 7.4 The Quantum Particle in a Box. 절 제목과 7.3의 변수 분리 서술을 openstax.org에서 확인 |
+| <span id="ref-9">[9]</span> | Griffiths | Griffiths, D. J. & Schroeter, D. F. *Introduction to Quantum Mechanics*, 3rd ed. (Cambridge University Press, 2018). 1장(파동함수와 확률), 2장(정상 상태, 무한 우물, 자유 입자) <span class="ref-unverified">(장 구성 미확인)</span> |
+| <span id="ref-10">[10]</span> | CODATA 2022 | $$\hbar = 1.054\,571\,817\ldots\times10^{-34}$$ J·s $$= 6.582\,119\,569\ldots\times10^{-16}$$ eV·s, $$m_e = 9.109\,383\,7139\times10^{-31}$$ kg, 1 eV $$= 1.602\,176\,634\times10^{-19}$$ J. NIST 상수 목록(physics.nist.gov/cuu/Constants)에서 읽었다 |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). $$h$$의 도입과 값, 빛의 에너지 덩어리 $$h\nu$$ |
+| NOTE 11-60-01 | [편미분]({{ '/notes/partial-derivatives/' | relative_url }}). $$\partial/\partial x$$, $$\partial/\partial t$$의 정의와 계산 규칙 |
+| NOTE 11-60-02 | [나블라 연산자]({{ '/notes/nabla-operator/' | relative_url }}). gradient, divergence, Laplacian과 구좌표의 식 |
+| NOTE 12-40-01 | [삼각함수]({{ '/notes/trigonometric-functions/' | relative_url }}). 단위원에 의한 $$\sin$$, $$\cos$$의 정의, 주기와 위상 |
+| NOTE 12-30-01 | [지수함수]({{ '/notes/exponential-function/' | relative_url }}). $$e^x$$와 자연상수 $$e$$ |
+| NOTE 11-15-01 | [미분의 정의]({{ '/notes/derivative-definition/' | relative_url }}). 삼각함수와 지수함수의 미분계수 |
+| NOTE 12-50-02 | [원통좌표계와 구좌표계]({{ '/notes/cylindrical-and-spherical-coordinates/' | relative_url }}). 중심력 문제에 쓰는 구좌표 $$(r, \theta, \varphi)$$ |
+| NOTE 45-10-01 | [Bloch 정리]({{ '/notes/bloch-theorem/' | relative_url }}). 주기 퍼텐셜에서 시간 비의존 방정식을 푼 예 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-schrodinger.js' | relative_url }}"></script>

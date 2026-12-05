@@ -51,24 +51,13 @@ NOTE 11-60-02 · 나블라 연산자
 2. 벡터의 내적과 외적을 계산할 수 있어야 한다.
 3. 선적분과 면적분의 뜻을 알아야 한다. 3.C, 3.D 에서 사용한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| OpenStax §4.6 | Strang, G. & Herman, E. *Calculus Volume 3*, OpenStax, [4.6 Directional Derivatives and the Gradient](https://openstax.org/books/calculus-volume-3/pages/4-6-directional-derivatives-and-the-gradient). |
-| OpenStax §6.5 | 같은 책, [6.5 Divergence and Curl](https://openstax.org/books/calculus-volume-3/pages/6-5-divergence-and-curl). |
-| OpenStax §6.7, §6.8 | 같은 책, [6.7 Stokes' Theorem](https://openstax.org/books/calculus-volume-3/pages/6-7-stokes-theorem), [6.8 The Divergence Theorem](https://openstax.org/books/calculus-volume-3/pages/6-8-the-divergence-theorem). |
-| DLMF §1.6 | NIST Digital Library of Mathematical Functions, [§1.6 Vectors and Vector-Valued Functions](https://dlmf.nist.gov/1.6), (iii) Vector-Valued Functions. |
-| DLMF §1.5 | NIST Digital Library of Mathematical Functions, [§1.5 Calculus of Two or More Variables](https://dlmf.nist.gov/1.5), (ii) Coordinate Systems. |
-| Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 4판, 1장 (Vector Analysis). <span class="ref-unverified">절 번호 1.2 (Differential Calculus), 1.4 (Curvilinear Coordinates) 는 원문 미확인</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 유량과 순환은 상자의 네 변에서 Simpson 공식으로 적분한 값이다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -478,6 +467,19 @@ $$
 3. gradient의 curl과 curl의 divergence는 항상 0이다.
 4. 곡선 좌표에서는 길이 인수와 단위벡터의 미분 때문에 식의 모양이 달라진다. 뜻은 좌표계와 무관하다.
 5. Maxwell 방정식은 전기장과 자기장의 divergence와 curl을 정한 네 식이다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | OpenStax §4.6 | Strang, G. & Herman, E. *Calculus Volume 3*, OpenStax, [4.6 Directional Derivatives and the Gradient](https://openstax.org/books/calculus-volume-3/pages/4-6-directional-derivatives-and-the-gradient). |
+| <span id="ref-2">[2]</span> | OpenStax §6.5 | 같은 책, [6.5 Divergence and Curl](https://openstax.org/books/calculus-volume-3/pages/6-5-divergence-and-curl). |
+| <span id="ref-3">[3]</span> | OpenStax §6.7, §6.8 | 같은 책, [6.7 Stokes' Theorem](https://openstax.org/books/calculus-volume-3/pages/6-7-stokes-theorem), [6.8 The Divergence Theorem](https://openstax.org/books/calculus-volume-3/pages/6-8-the-divergence-theorem). |
+| <span id="ref-4">[4]</span> | DLMF §1.6 | NIST Digital Library of Mathematical Functions, [§1.6 Vectors and Vector-Valued Functions](https://dlmf.nist.gov/1.6), (iii) Vector-Valued Functions. |
+| <span id="ref-5">[5]</span> | DLMF §1.5 | NIST Digital Library of Mathematical Functions, [§1.5 Calculus of Two or More Variables](https://dlmf.nist.gov/1.5), (ii) Coordinate Systems. |
+| <span id="ref-6">[6]</span> | Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 4판, 1장 (Vector Analysis). <span class="ref-unverified">절 번호 1.2 (Differential Calculus), 1.4 (Curvilinear Coordinates) 는 원문 미확인</span> |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-multivar.js' | relative_url }}"></script>

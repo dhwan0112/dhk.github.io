@@ -24,7 +24,7 @@ NOTE 11-25-02 · 정적분의 정의
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-구분구적법(NOTE 11-25-01)은 "n등분하고 오른쪽 끝에서 높이를 잰다"는 한 가지 방식의 합을 계산한다. 이 방식이 넓이를 준다고 믿으려면 다른 방식으로 나누고 다른 점에서 높이를 재도 같은 값이 나와야 한다. Riemann의 정의는 이 요구를 정의 자체에 넣은 것이다.
+구분구적법(NOTE 11-25-01)은 "n등분하고 오른쪽 끝에서 높이를 잰다"는 한 가지 방식의 합을 계산한다. 이 방식이 넓이를 준다고 믿으려면 다른 방식으로 나누고 다른 점에서 높이를 재도 같은 값이 나와야 한다. Riemann[[6]](#ref-6)의 정의는 이 요구를 정의 자체에 넣은 것이다.
 </div>
 
 ### B. 적용 범위
@@ -55,24 +55,13 @@ $$
 1. 구분구적법의 세 단계와 안쪽 합·바깥쪽 합을 알아야 한다(NOTE 11-25-01).
 2. 극한의 ε-δ 정의에서 양화사의 순서를 알아야 한다(NOTE 11-10-01).
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| 연속함수의 적분가능성 | $$[a, b]$$에서 연속인 함수는 $$[a, b]$$에서 적분가능하다. 유계이고 불연속점이 유한 개인 함수도 적분가능하다. 이 노트에서는 증명 없이 쓴다 |
-| OpenStax §5.1 | Strang, G. & Herman, E. *Calculus Volume 1*, OpenStax, [§5.1 Approximating Areas](https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas). |
-| OpenStax §5.2 | 같은 책, [§5.2 The Definite Integral](https://openstax.org/books/calculus-volume-1/pages/5-2-the-definite-integral). |
-| OpenStax §5.3 | 같은 책, [§5.3 The Fundamental Theorem of Calculus](https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus). |
-| Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 5.2절 (The Definite Integral). <span class="ref-unverified">(절 번호 미확인)</span> |
-| Riemann | Riemann, B. Über die Darstellbarkeit einer Function durch eine trigonometrische Reihe. 1854년 교수 자격 논문, 1868년 출판. 이 노트의 정의가 처음 제시된 문헌이다. <span class="ref-unverified">(서지 사항 미확인)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. Riemann 합을 항마다 더해 그린다. 불균등 분할과 표본점은 고정된 씨앗의 의사 난수로 만든다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -181,7 +170,7 @@ $$
 
 ### E. 적분가능성
 
-1. $$[a, b]$$에서 연속인 함수는 적분가능하다(2.B).
+1. $$[a, b]$$에서 연속인 함수는 적분가능하다 [[1]](#ref-1).
 2. 유계이고 불연속점이 유한 개인 함수도 적분가능하다. 계단 함수가 그 예다.
 3. $$[a, b]$$에서 유계가 아닌 함수는 적분가능하지 않다. 값이 한없이 커지는 조각에서 표본점을 옮기면 합을 얼마든지 키울 수 있기 때문이다.
 4. 유계이지만 적분가능하지 않은 예를 확인한다. $$[0, 1]$$에서 다음 함수를 둔다.
@@ -312,6 +301,19 @@ $$
 
 1. 미적분의 기본정리의 증명과 부정적분은 이 노트에서 다루지 않았다.
 2. 복소평면의 경로 위에서 정의한 적분의 계산 예는 NOTE 11-30-01 에 있다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | 연속함수의 적분가능성 | $$[a, b]$$에서 연속인 함수는 $$[a, b]$$에서 적분가능하다. 유계이고 불연속점이 유한 개인 함수도 적분가능하다. 이 노트에서는 증명 없이 쓴다 |
+| <span id="ref-2">[2]</span> | OpenStax §5.1 | Strang, G. & Herman, E. *Calculus Volume 1*, OpenStax, [§5.1 Approximating Areas](https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas). |
+| <span id="ref-3">[3]</span> | OpenStax §5.2 | 같은 책, [§5.2 The Definite Integral](https://openstax.org/books/calculus-volume-1/pages/5-2-the-definite-integral). |
+| <span id="ref-4">[4]</span> | OpenStax §5.3 | 같은 책, [§5.3 The Fundamental Theorem of Calculus](https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus). |
+| <span id="ref-5">[5]</span> | Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 5.2절 (The Definite Integral). <span class="ref-unverified">(절 번호 미확인)</span> |
+| <span id="ref-6">[6]</span> | Riemann | Riemann, B. Über die Darstellbarkeit einer Function durch eine trigonometrische Reihe. 1854년 교수 자격 논문, 1868년 출판. 이 노트의 정의가 처음 제시된 문헌이다. <span class="ref-unverified">(서지 사항 미확인)</span> |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-calc.js' | relative_url }}"></script>

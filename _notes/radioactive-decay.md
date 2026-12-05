@@ -28,7 +28,7 @@ $$N(t) = N_0\,e^{-\lambda t}, \qquad T_{1/2} = \frac{\ln 2}{\lambda}$$
 
 ### B. 적용 범위
 
-1. 반감기, 붕괴 방식, 원자 질량, 준위 에너지는 IAEA LiveChart of Nuclides에서 받은 값을 쓴다(2.B). 이 노트에서 새로 측정한 값은 없다.
+1. 반감기, 붕괴 방식, 원자 질량, 준위 에너지는 IAEA LiveChart of Nuclides [[1]](#ref-1)에서 받은 값을 쓴다. 이 노트에서 새로 측정한 값은 없다.
 2. 알파 붕괴 반감기는 각운동량이 0인 알파 입자가 네모난 우물과 Coulomb 장벽을 지나는 가장 단순한 Gamow 모형으로 계산한다. 알파 입자가 핵 안에 미리 만들어져 있을 확률, 핵의 변형, 껍질 구조는 넣지 않는다.
 3. 베타 스펙트럼은 허용 전이의 위상 공간 인자만 쓴다. 딸핵의 전하가 전자를 끌어당기는 효과(Fermi 함수)와 양성자의 되튐은 넣지 않는다.
 4. 약한 상호작용의 이론, 감마 전이의 선택 규칙, 내부 전환, 자발 핵분열, 방사선이 물질과 인체에 미치는 작용, 선량 단위는 다루지 않는다.
@@ -36,7 +36,7 @@ $$N(t) = N_0\,e^{-\lambda t}, \qquad T_{1/2} = \frac{\ln 2}{\lambda}$$
 ### C. 결과 요약
 
 1. 알파 붕괴는 $$(Z, N)$$을 $$(Z-2, N-2)$$로, $$\beta^-$$ 붕괴는 $$(Z+1, N-1)$$로, $$\beta^+$$ 붕괴와 전자 포획은 $$(Z-1, N+1)$$로 옮긴다. 감마 붕괴는 $$Z$$와 $$N$$을 바꾸지 않는다(그림 1).
-2. LiveChart에 실린 바닥 상태 3,386개 가운데 안정으로 표시된 것은 244개다. 안정 핵종의 띠보다 중성자가 많은 쪽은 $$\beta^-$$, 적은 쪽은 전자 포획과 $$\beta^+$$, 무거운 쪽은 알파 붕괴가 차지한다(그림 2).
+2. LiveChart[[1]](#ref-1)에 실린 바닥 상태 3,386개 가운데 안정으로 표시된 것은 244개다. 안정 핵종의 띠보다 중성자가 많은 쪽은 $$\beta^-$$, 적은 쪽은 전자 포획과 $$\beta^+$$, 무거운 쪽은 알파 붕괴가 차지한다(그림 2).
 3. 원자 질량으로 계산한 $$\mathrm{^{238}U}$$의 알파 붕괴 에너지는 4.270 MeV이고, 그 가운데 알파 입자가 4.198 MeV를 가져간다. 측정된 알파 입자 에너지 4.198 MeV와 같다.
 4. Gamow 모형으로 계산한 $$\mathrm{^{238}U}$$의 반감기는 $$4.6 \times 10^9$$ 년(측정 $$4.468 \times 10^9$$ 년), $$\mathrm{^{212}Po}$$는 63 ns(측정 294 ns)다. 짝수-짝수 알파 방출핵 75개에서 계산값과 측정값의 차이는 로그 눈금으로 평균 0.53자리, 제곱평균제곱근 0.64자리이고, 측정 반감기는 24.6자리에 걸쳐 있다(그림 3).
 5. 자유 중성자의 베타 붕괴에서 전자는 0에서 782 keV 사이의 연속 에너지를 가진다. 위상 공간 인자만으로 계산한 평균은 303 keV다(그림 4).
@@ -54,40 +54,14 @@ $$N(t) = N_0\,e^{-\lambda t}, \qquad T_{1/2} = \frac{\ln 2}{\lambda}$$
 4. 변수 분리형 미분방정식 $$dN/dt = -\lambda N$$의 풀이.
 5. 3.E의 터널링 계산에는 퍼텐셜 장벽 안에서 파동함수가 지수적으로 줄어든다는 것(NOTE 46-07-01)을 쓴다.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 47-10-01 | [Chadwick 중성자 실험]({{ '/notes/chadwick-neutron-experiment/' | relative_url }}). 중성자의 질량, 자유 중성자의 붕괴 |
-| NOTE 12-30-01 | [지수함수]({{ '/notes/exponential-function/' | relative_url }}). 같은 폭마다 같은 비율로 변하는 함수, 반감기 |
-| NOTE 12-30-02 | [로그함수]({{ '/notes/logarithmic-function/' | relative_url }}). 로그 눈금, $$\ln 2$$ |
-| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 알파 입자와 원자핵 사이의 Coulomb 퍼텐셜 |
-| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 정상 상태의 파동함수 |
-| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). 질량과 에너지의 관계 |
-| NOTE 41-40-01 | [Cherenkov 복사]({{ '/notes/cherenkov-radiation/' | relative_url }}). 물에서 전자의 문턱 운동 에너지 0.262 MeV. 이보다 빠른 베타 전자는 물속에서 빛을 낸다 |
-| LiveChart | IAEA Nuclear Data Section. LiveChart of Nuclides, 자료 내려받기 API(nds.iaea.org/relnsd/v1/data). 바닥 상태 3,386개의 반감기, 붕괴 방식, $$Q$$ 값, 원자 질량(`fields=ground_states`), 준위(`fields=levels`), 붕괴 방사선(`fields=decay_rads`). 자료의 추출일은 2023-10-18로 적혀 있다. 이 노트의 모든 반감기, 준위 에너지, 분기비의 출처 |
-| AME2020 | Wang, M., Huang, W. J., Kondev, F. G., Audi, G. & Naimi, S. (2021). The AME 2020 atomic mass evaluation (II). Tables, graphs and references. *Chinese Physics C* 45, 030003. doi:10.1088/1674-1137/abddaf. LiveChart의 원자 질량과 $$Q$$ 값의 원자료 <span class="ref-unverified">(다섯째 저자 이름과 본문 미확인, 값은 LiveChart와 질량표 파일로 확인)</span> |
-| NUBASE2020 | Kondev, F. G., Wang, M., Huang, W. J., Naimi, S. & Audi, G. (2021). The NUBASE2020 evaluation of nuclear physics properties. *Chinese Physics C* 45, 030001. doi:10.1088/1674-1137/abddae <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
-| Rutherford (1899) | Rutherford, E. (1899). Uranium radiation and the electrical conduction produced by it. *Phil. Mag.* 47, 109–163. doi:10.1080/14786449908621245. 투과력이 다른 두 방사선에 α, β라는 이름을 붙인 논문 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
-| Rutherford & Soddy | Rutherford, E. & Soddy, F. (1902). The cause and nature of radioactivity. *Phil. Mag.* 4, 370–396. doi:10.1080/14786440209462856. Rutherford, E. & Soddy, F. (1903). Radioactive change. *Phil. Mag.* 5, 576–591. doi:10.1080/14786440309462960. 방사능이 원소의 변환이며 시간에 따라 지수적으로 줄어든다는 변환 이론 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
-| Rutherford & Royds | Rutherford, E. & Royds, T. (1909). The nature of the α particle from radioactive substances. *Phil. Mag.* 17, 281–286. doi:10.1080/14786440208636599. 알파 입자가 헬륨임을 보인 실험 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
-| Geiger & Nuttall | Geiger, H. & Nuttall, J. M. (1911). The ranges of the α particles from various radioactive substances and a relation between range and period of transformation. *Phil. Mag.* 22, 613–621. doi:10.1080/14786441008637156 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
-| Gamow | Gamow, G. (1928). Zur Quantentheorie des Atomkernes. *Z. Phys.* 51, 204–212. doi:10.1007/BF01343196 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
-| Gurney & Condon | Gurney, R. W. & Condon, E. U. (1928). Wave Mechanics and Radioactive Disintegration. *Nature* 122, 439. doi:10.1038/122439a0 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
-| Ellis & Wooster | Ellis, C. D. & Wooster, W. A. (1927). The average energy of disintegration of radium E. *Proc. R. Soc. Lond. A* 117, 109–123. doi:10.1098/rspa.1927.0168. 베타 붕괴 한 번에 나오는 평균 에너지가 스펙트럼의 최댓값보다 작다는 열량 측정 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
-| Fermi | Fermi, E. (1934). Versuch einer Theorie der β-Strahlen. I. *Z. Phys.* 88, 161–177. doi:10.1007/BF01351864 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
-| Cowan et al. | Cowan, C. L., Reines, F., Harrison, F. B., Kruse, H. W. & McGuire, A. D. (1956). Detection of the Free Neutrino: a Confirmation. *Science* 124, 103–104. doi:10.1126/science.124.3212.103 <span class="ref-unverified">(다섯째 저자 이름과 본문 미확인, 서지만 Crossref로 확인)</span> |
-| Bateman | Bateman, H. (1910). The solution of a system of differential equations occurring in the theory of radio-active transformations. *Proc. Cambridge Philos. Soc.* 15, 423–427 <span class="ref-unverified">(서지와 본문 미확인)</span> |
-| 그 밖의 역사 | Becquerel의 우라늄 방사선 발견(1896), Curie 부부의 폴로늄과 라듐 발견(1898), Villard의 감마선 발견(1900), Chadwick의 연속 베타 스펙트럼 관측(1914), Soddy와 Fajans의 변위 법칙(1913), Pauli의 중성미자 제안(1930) <span class="ref-unverified">(연도와 내용은 원문으로 확인하지 못함)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 모의 붕괴, Gamow 반감기, 베타 스펙트럼, 어미핵과 딸핵의 방사능을 페이지를 열 때 계산해 SVG로 그린다 |
-| Python | LiveChart 자료의 정리와 4절의 대조값(노트 작성 때 한 번 계산) |
+| Python | LiveChart [[1]](#ref-1) 자료의 정리와 4절의 대조값(노트 작성 때 한 번 계산) |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -98,14 +72,14 @@ $$N(t) = N_0\,e^{-\lambda t}, \qquad T_{1/2} = \frac{\ln 2}{\lambda}$$
 ### A. 방사선의 세 종류
 
 1. 1896년 Becquerel은 우라늄 화합물이 외부 자극 없이도 사진 건판을 감광시키는 방사선을 낸다는 것을 발견했다. 1898년 Curie 부부는 우라늄 광석에서 방사능이 훨씬 센 폴로늄과 라듐을 분리했다.
-2. Rutherford는 1899년 우라늄 방사선이 투과력이 다른 두 성분으로 되어 있음을 보이고, 얇은 박에 막히는 쪽을 α, 더 멀리 가는 쪽을 β라고 불렀다. 그보다도 투과력이 큰 세 번째 성분은 γ라는 이름을 얻었다.
+2. Rutherford[[4]](#ref-4)는 1899년 우라늄 방사선이 투과력이 다른 두 성분으로 되어 있음을 보이고, 얇은 박에 막히는 쪽을 α, 더 멀리 가는 쪽을 β라고 불렀다. 그보다도 투과력이 큰 세 번째 성분은 γ라는 이름을 얻었다.
 3. 세 방사선은 자기장에서 다르게 휜다. 질량 $$m$$, 전하 $$q$$, 속력 $$v$$인 입자가 자기장 $$B$$에 수직으로 들어가면 Lorentz 힘이 구심력이 되어 반지름 $$r$$인 원을 그린다.
 
 $$qvB = \frac{mv^2}{r} \quad\Longrightarrow\quad r = \frac{mv}{qB}$$
 
 4. α는 양전하를 띠고 조금 휘며, β는 음전하를 띠고 반대쪽으로 크게 휘고, γ는 휘지 않는다. 같은 속력이라면 반지름의 비는 $$r_\alpha/r_\beta = m_\alpha/(2m_e) = 3647$$이다. 실제 알파 입자와 베타 입자는 속력이 서로 다르므로 이 비는 질량과 전하의 차이만 보여 준다.
-5. α는 헬륨-4의 원자핵(Rutherford와 Royds, 1909), β는 전자, γ는 파장이 짧은 전자기파(광자)다.
-6. Rutherford와 Soddy는 1902년에서 1903년 사이, 방사능이 한 원소가 다른 원소로 바뀌는 과정에서 나오고 그 세기가 시간에 따라 지수적으로 줄어든다는 변환 이론을 세웠다. 3.H의 붕괴 법칙이 여기서 나왔다.
+5. α는 헬륨-4의 원자핵(Rutherford[[6]](#ref-6)와 Royds, 1909), β는 전자, γ는 파장이 짧은 전자기파(광자)다.
+6. Rutherford[[5]](#ref-5)와 Soddy는 1902년에서 1903년 사이, 방사능이 한 원소가 다른 원소로 바뀌는 과정에서 나오고 그 세기가 시간에 따라 지수적으로 줄어든다는 변환 이론을 세웠다. 3.H의 붕괴 법칙이 여기서 나왔다.
 
 ### B. 붕괴의 종류와 변위 법칙
 
@@ -179,7 +153,7 @@ $$T_\alpha = \frac{M_Y}{M_Y + M_\alpha}\,Q \approx \frac{A - 4}{A}\,Q = \frac{23
 
 ### D. 핵종 도표와 안정성
 
-1. 알려진 핵종을 $$N$$–$$Z$$ 평면에 놓은 것이 핵종 도표다. LiveChart의 바닥 상태 3,386개를 붕괴 방식에 따라 칠하면 그림 2가 된다. 이 가운데 178개는 반감기가 실려 있지 않아 측정되지 않은 것으로 분류했다.
+1. 알려진 핵종을 $$N$$–$$Z$$ 평면에 놓은 것이 핵종 도표다. LiveChart[[1]](#ref-1)의 바닥 상태 3,386개를 붕괴 방식에 따라 칠하면 그림 2가 된다. 이 가운데 178개는 반감기가 실려 있지 않아 측정되지 않은 것으로 분류했다.
 2. 안정으로 표시된 핵종은 244개이고 좁은 띠를 이룬다. 가벼운 핵에서는 띠가 $$N = Z$$ 선을 따라가고, 무거워질수록 중성자가 많은 쪽으로 휜다. 양성자끼리의 Coulomb 반발이 $$Z$$가 클수록 커져서, 이를 묽히려면 중성자가 더 많이 필요하기 때문이다. $$\mathrm{^{208}Pb}$$에서 $$N/Z = 1.54$$다.
 3. 띠보다 중성자가 많은 핵종(도표에서 띠의 오른쪽 아래)은 $$\beta^-$$ 붕괴로 중성자를 양성자로 바꾼다. 중성자가 적은 핵종(띠의 왼쪽 위)은 전자 포획이나 $$\beta^+$$ 붕괴로 양성자를 중성자로 바꾼다. 두 경우 모두 띠 쪽으로 간다.
 4. $$Z > 82$$인 핵종 693개 가운데 378개가 알파 붕괴를 한다. 납보다 무거운 원소에는 안정으로 표시된 핵종이 없다. $$\mathrm{^{209}Bi}$$도 반감기 $$2.01 \times 10^{19}$$ 년으로 알파 붕괴를 한다.
@@ -198,7 +172,7 @@ $$T_\alpha = \frac{M_Y}{M_Y + M_\alpha}\,Q \approx \frac{A - 4}{A}\,Q = \frac{23
 $$V(r) = \frac{2Z_d e^2}{4\pi\varepsilon_0\,r} \quad (r > R), \qquad \frac{e^2}{4\pi\varepsilon_0} = 1.440\ \mathrm{MeV\,fm}$$
 
 2. $$\mathrm{^{238}U}$$에서 $$R = 1.2\,(234^{1/3} + 4^{1/3})$$ fm = 9.30 fm로 두면 장벽의 높이는 $$V(R) = 27.9$$ MeV다. 알파 입자의 에너지 $$Q = 4.27$$ MeV는 이보다 훨씬 낮다. 고전역학에서는 이 입자가 핵 밖으로 나올 수 없고, 반대로 4.27 MeV의 알파 입자를 밖에서 쏘면 $$b = 2Z_de^2/(4\pi\varepsilon_0 Q) = 60.7$$ fm에서 되돌아간다.
-3. 1928년 Gamow, 그리고 Gurney와 Condon은 이것을 양자역학의 터널링으로 설명했다. 장벽 안에서 파동함수는 0이 되지 않고 지수적으로 줄어들며, 장벽 바깥에 작은 진폭이 남는다. 장벽을 한 번 두드릴 때 빠져나갈 확률은 다음과 같다. $$\mu$$는 알파 입자와 딸핵의 환산 질량이다.
+3. 1928년 Gamow[[8]](#ref-8), 그리고 Gurney[[9]](#ref-9)와 Condon은 이것을 양자역학의 터널링으로 설명했다. 장벽 안에서 파동함수는 0이 되지 않고 지수적으로 줄어들며, 장벽 바깥에 작은 진폭이 남는다. 장벽을 한 번 두드릴 때 빠져나갈 확률은 다음과 같다. $$\mu$$는 알파 입자와 딸핵의 환산 질량이다.
 
 $$P = e^{-2G}, \qquad G = \frac{1}{\hbar}\int_R^b \sqrt{2\mu\,[V(r) - Q]}\;dr$$
 
@@ -212,7 +186,7 @@ $$\lambda = fP, \qquad T_{1/2} = \frac{\ln 2}{f}\,e^{2G}$$
 
 6. $$\mathrm{^{238}U}$$에서 $$2G = 88.0$$, $$f = 7.8 \times 10^{20}$$ s⁻¹이고 $$T_{1/2} = 1.46 \times 10^{17}$$ s $$= 4.6 \times 10^9$$ 년이다. 측정값은 $$4.468 \times 10^9$$ 년이다.
 7. $$\mathrm{^{212}Po}$$는 $$Q = 8.954$$ MeV로, 장벽의 폭이 $$b - R = 17.4$$ fm로 줄고 $$2G = 32.3$$이다. 계산한 반감기는 63 ns, 측정값은 294 ns다. $$Q$$가 두 배쯤 되는 동안 측정 반감기는 $$5 \times 10^{23}$$분의 1이 된다. 지수 $$2G$$가 $$Q$$에 민감하기 때문이다.
-8. 장벽이 두꺼울 때($$x \ll 1$$) $$G \approx \pi Z_d e^2\sqrt{2\mu/Q}\,/\,(4\pi\varepsilon_0\hbar)$$이므로 $$\log T_{1/2}$$는 $$Z_d/\sqrt{Q}$$에 대해 거의 직선이다. Geiger와 Nuttall은 1911년 알파 입자의 비정이 긴 핵종일수록 반감기가 급격히 짧다는 경험 법칙을 찾았고, 오늘날에는 이 법칙을 위의 꼴로 적는다.
+8. 장벽이 두꺼울 때($$x \ll 1$$) $$G \approx \pi Z_d e^2\sqrt{2\mu/Q}\,/\,(4\pi\varepsilon_0\hbar)$$이므로 $$\log T_{1/2}$$는 $$Z_d/\sqrt{Q}$$에 대해 거의 직선이다. Geiger[[7]](#ref-7)와 Nuttall은 1911년 알파 입자의 비정이 긴 핵종일수록 반감기가 급격히 짧다는 경험 법칙을 찾았고, 오늘날에는 이 법칙을 위의 꼴로 적는다.
 
 <figure>
 <div class="nv-player" data-nv="decay-alpha-barrier" aria-label="Animation: potential energy of an alpha particle and a lead-208 daughter nucleus against distance, a well inside 9.0 fm and the Coulomb barrier 26.2 MeV high outside; as the decay energy Q sweeps from 4.6 to 9.4 MeV and back, the classically forbidden region between R and the outer turning point b narrows and widens; below, the half-life from the Gamow estimate against Q falls from about 10 to the 12 years to tens of nanoseconds, with the measured half-lives of twelve polonium isotopes marked"></div>
@@ -223,8 +197,8 @@ $$\lambda = fP, \qquad T_{1/2} = \frac{\ln 2}{f}\,e^{2G}$$
 ### F. 베타 붕괴와 중성미자
 
 1. 베타 붕괴가 전자 하나만 내는 두 물체 붕괴라면, 3.C.7과 같은 이유로 전자의 에너지는 한 값이어야 한다. 실제로 측정한 전자의 에너지는 0에서 어떤 최댓값까지 연속으로 퍼져 있다.
-2. 1927년 Ellis와 Wooster는 라듐 E($$\mathrm{^{210}Bi}$$)의 붕괴에서 나오는 열을 재어, 붕괴 한 번에 나오는 평균 에너지가 스펙트럼의 최댓값이 아니라 평균값과 같다는 것을 보였다. 전자가 나오다 에너지를 잃는 것이 아니라 처음부터 에너지를 덜 가지고 나온다는 뜻이다.
-3. 1930년 Pauli는 전하가 없고 아주 가벼운 입자가 전자와 함께 나와 나머지 에너지를 가져간다고 제안했다. Fermi는 1934년 이 입자(중성미자)를 넣어 베타 붕괴의 이론을 세웠다. 중성미자는 1956년 Cowan과 Reines의 원자로 실험에서 직접 검출되었다.
+2. 1927년 Ellis[[10]](#ref-10)와 Wooster는 라듐 E($$\mathrm{^{210}Bi}$$)의 붕괴에서 나오는 열을 재어, 붕괴 한 번에 나오는 평균 에너지가 스펙트럼의 최댓값이 아니라 평균값과 같다는 것을 보였다. 전자가 나오다 에너지를 잃는 것이 아니라 처음부터 에너지를 덜 가지고 나온다는 뜻이다.
+3. 1930년 Pauli는 전하가 없고 아주 가벼운 입자가 전자와 함께 나와 나머지 에너지를 가져간다고 제안했다. Fermi[[11]](#ref-11)는 1934년 이 입자(중성미자)를 넣어 베타 붕괴의 이론을 세웠다. 중성미자는 1956년 Cowan[[12]](#ref-12)과 Reines의 원자로 실험에서 직접 검출되었다.
 4. 세 물체로 갈라지면 에너지를 나누는 방법이 하나로 정해지지 않는다. 전자의 운동 에너지 $$T$$는 0에서 $$Q$$ 사이의 값을 가지고, 중성미자가 $$Q - T$$를 가져간다. 무거운 딸핵의 되튐 에너지는 무시할 수 있다.
 5. 허용 전이에서 전자의 에너지 분포는 전자와 중성미자가 가질 수 있는 상태의 수에 비례한다. $$p$$와 $$E = T + m_ec^2$$은 전자의 운동량과 전체 에너지이고, $$(Q - T)^2$$은 질량을 0으로 둔 중성미자의 운동량의 제곱에서 온다.
 
@@ -370,7 +344,7 @@ $$Q = \left[M(\mathrm{^{238}U}) - M(\mathrm{^{206}Pb}) - 8M(\mathrm{^{4}He})\rig
 
 $$\frac{dN_A}{dt} = -\lambda_A N_A, \qquad \frac{dN_B}{dt} = \lambda_A N_A - \lambda_B N_B$$
 
-2. 처음에 A만 $$N_{A0}$$개 있었다면 해는 다음과 같다. 단계가 더 많은 계열로 일반화한 해를 Bateman 방정식이라 한다.
+2. 처음에 A만 $$N_{A0}$$개 있었다면 해는 다음과 같다. 단계가 더 많은 계열로 일반화한 해를 Bateman 방정식[[13]](#ref-13)이라 한다.
 
 $$N_B(t) = \frac{\lambda_A}{\lambda_B - \lambda_A}\,N_{A0}\left(e^{-\lambda_A t} - e^{-\lambda_B t}\right)$$
 
@@ -402,9 +376,9 @@ $$t_m = \frac{\ln(\lambda_B/\lambda_A)}{\lambda_B - \lambda_A}$$
 
 ### A. 원자 질량으로 다시 계산한 붕괴 에너지
 
-LiveChart의 원자 질량에서 3.C의 식으로 $$Q$$를 계산해, 같은 자료의 $$Q$$ 값 칸과 측정된 방사선 에너지에 견주었다. 1 u = 931.494 10 MeV, $$m_ec^2 = 510.999$$ keV를 썼다.
+LiveChart[[1]](#ref-1)의 원자 질량에서 3.C의 식으로 $$Q$$를 계산해, 같은 자료의 $$Q$$ 값 칸과 측정된 방사선 에너지에 견주었다. 1 u = 931.494 10 MeV, $$m_ec^2 = 510.999$$ keV를 썼다.
 
-| 붕괴 | 질량에서 계산 | LiveChart의 $$Q$$ | 견줄 측정값 |
+| 붕괴 | 질량에서 계산 | LiveChart[[1]](#ref-1)의 $$Q$$ | 견줄 측정값 |
 |---|---|---|---|
 | $$\mathrm{^{238}U} \to \mathrm{^{234}Th} + \alpha$$ | 4269.86 keV | 4269.9 keV | $$T_\alpha$$ 계산 4198.1, 측정 4198(3) keV |
 | $$\mathrm{^{226}Ra} \to \mathrm{^{222}Rn} + \alpha$$ | 4870.70 keV | 4870.70 keV | $$T_\alpha$$ 계산 4784.5, 측정 4784.34(25) keV |
@@ -413,10 +387,10 @@ LiveChart의 원자 질량에서 3.C의 식으로 $$Q$$를 계산해, 같은 자
 | $$n \to p$$ ($$\beta^-$$) | 782.347 keV | 782.347 keV | |
 | $$\mathrm{^{60}Co} \to \mathrm{^{60}Ni}$$ ($$\beta^-$$) | 2822.81 keV | 2822.81 keV | 317.06 + 1173.228 + 1332.492 = 2822.78 keV |
 | $$\mathrm{^{22}Na} \to \mathrm{^{22}Ne}$$ (EC) | 2843.32 keV | 2843.33 keV | |
-| $$\mathrm{^{7}Be} \to \mathrm{^{7}Li}$$ (EC) | 861.89 keV | 861.893 keV | 1022 keV보다 작아 $$\beta^+$$ 불가, LiveChart에 EC 100 % |
+| $$\mathrm{^{7}Be} \to \mathrm{^{7}Li}$$ (EC) | 861.89 keV | 861.893 keV | 1022 keV보다 작아 $$\beta^+$$ 불가, LiveChart[[1]](#ref-1)에 EC 100 % |
 
 1. $$\mathrm{^{60}Co}$$ 줄의 317.06 keV는 2822.81 keV에서 준위 에너지 2505.753 keV를 뺀 값이다. 여기에 두 감마선의 에너지를 더하면 $$Q$$보다 0.03 keV 작다. 감마선을 낼 때 핵이 되튀며 가져가는 에너지(두 번을 합해 약 0.03 keV)만큼의 차이다.
-2. LiveChart의 붕괴 방사선 표에는 $$\mathrm{^{60}Co}$$의 이 베타 가지의 최대 에너지가 317.88 keV로 적혀 있어 위 값과 0.8 keV 다르다. 표의 값이 다른 $$Q$$ 평가에 기초한 것으로 보이나 확인하지 못했다. 이 노트는 질량에서 계산한 317.1 keV를 썼다.
+2. LiveChart[[1]](#ref-1)의 붕괴 방사선 표에는 $$\mathrm{^{60}Co}$$의 이 베타 가지의 최대 에너지가 317.88 keV로 적혀 있어 위 값과 0.8 keV 다르다. 표의 값이 다른 $$Q$$ 평가에 기초한 것으로 보이나 확인하지 못했다. 이 노트는 질량에서 계산한 317.1 keV를 썼다.
 3. $$\mathrm{^{22}Na}$$의 $$\beta^+$$ 붕괴는 89.9 %가 $$\mathrm{^{22}Ne}$$의 1274.5 keV 준위로 간다. 양전자의 최대 에너지는 $$2843.3 - 1022.0 - 1274.5 = 546.8$$ keV로 계산된다.
 
 ### B. Gamow 모형과 측정 반감기
@@ -480,9 +454,9 @@ LiveChart의 원자 질량에서 3.C의 식으로 $$Q$$를 계산해, 같은 자
 
 1. 핵종 도표(그림 2)는 바닥 상태의 첫 번째 붕괴 방식만 나타낸다. 두 가지로 붕괴하는 핵종($$\mathrm{^{40}K}$$는 $$\beta^-$$ 89.28 %, 전자 포획과 $$\beta^+$$ 10.72 %)과 이성질체는 구별되지 않는다. 안정으로 표시된 244개 가운데에는 이론상 붕괴할 수 있으나 붕괴가 관측되지 않은 핵종이 들어 있다.
 2. Gamow 모형의 우물 깊이는 반감기에 들어가지 않는다. 그림 3의 우물 바닥은 설명을 위한 그림이고 계산 결과가 아니다.
-3. 베타 스펙트럼(그림 4)에는 Fermi 함수가 없다. 딸핵의 전하가 클수록, 전자의 에너지가 낮을수록 실제 분포는 이 곡선과 달라진다. $$\mathrm{^{14}C}$$에 같은 식을 쓰면 평균이 54.4 keV로 나오는데 LiveChart의 평균 에너지는 49.47 keV다.
-4. 자유 중성자의 반감기 613.9 s는 LiveChart(ENSDF)의 값이다. 이 항목의 평가 기준일은 2005년 10월로 적혀 있다.
-5. $$\mathrm{^{14}C}$$의 반감기는 LiveChart의 5700 ± 30 년을 썼다. 교재에 자주 나오는 5730 년과 0.5 % 다르다.
+3. 베타 스펙트럼(그림 4)에는 Fermi 함수가 없다. 딸핵의 전하가 클수록, 전자의 에너지가 낮을수록 실제 분포는 이 곡선과 달라진다. $$\mathrm{^{14}C}$$에 같은 식을 쓰면 평균이 54.4 keV로 나오는데 LiveChart[[1]](#ref-1)의 평균 에너지는 49.47 keV다.
+4. 자유 중성자의 반감기 613.9 s는 LiveChart [[1]](#ref-1)(ENSDF)의 값이다. 이 항목의 평가 기준일은 2005년 10월로 적혀 있다.
+5. $$\mathrm{^{14}C}$$의 반감기는 LiveChart[[1]](#ref-1)의 5700 ± 30 년을 썼다. 교재에 자주 나오는 5730 년과 0.5 % 다르다.
 6. 붕괴 상수는 원자핵의 성질이어서 온도, 압력, 화학 결합에 거의 영향받지 않는다. 다만 전자 포획은 핵 위치의 전자 밀도에 비례하므로 원자의 전자 상태에 따라 조금 달라질 수 있다. 이 효과의 크기는 이 노트에서 확인하지 않았다.
 
 ## 5. 종료
@@ -494,6 +468,39 @@ LiveChart의 원자 질량에서 3.C의 식으로 $$Q$$를 계산해, 같은 자
 3. 베타 붕괴의 전자는 연속 스펙트럼을 가진다. 에너지를 중성미자와 나눠 갖기 때문이다.
 4. 핵 하나의 붕괴 확률이 일정하다는 가정에서 $$N = N_0 e^{-\lambda t}$$, $$T_{1/2} = \ln 2/\lambda$$, $$\tau = 1/\lambda$$가 나온다. 개수가 유한하면 남은 수는 이항 분포를 따르고, 상대 요동은 $$1/\sqrt{N}$$ 정도로 준다.
 5. $$\mathrm{^{238}U}$$는 알파 붕괴 8번과 $$\beta^-$$ 붕괴 6번으로 $$\mathrm{^{206}Pb}$$가 된다. 어미핵의 반감기가 더 길면 딸핵의 방사능은 어미핵의 방사능과 일정한 비를 이루고, 훨씬 길면 같아진다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | LiveChart | IAEA Nuclear Data Section. LiveChart of Nuclides, 자료 내려받기 API(nds.iaea.org/relnsd/v1/data). 바닥 상태 3,386개의 반감기, 붕괴 방식, $$Q$$ 값, 원자 질량(`fields=ground_states`), 준위(`fields=levels`), 붕괴 방사선(`fields=decay_rads`). 자료의 추출일은 2023-10-18로 적혀 있다. 이 노트의 모든 반감기, 준위 에너지, 분기비의 출처 |
+| <span id="ref-2">[2]</span> | AME2020 | Wang, M., Huang, W. J., Kondev, F. G., Audi, G. & Naimi, S. (2021). The AME 2020 atomic mass evaluation (II). Tables, graphs and references. *Chinese Physics C* 45, 030003. doi:10.1088/1674-1137/abddaf. LiveChart의 원자 질량과 $$Q$$ 값의 원자료 <span class="ref-unverified">(다섯째 저자 이름과 본문 미확인, 값은 LiveChart와 질량표 파일로 확인)</span> |
+| <span id="ref-3">[3]</span> | NUBASE2020 | Kondev, F. G., Wang, M., Huang, W. J., Naimi, S. & Audi, G. (2021). The NUBASE2020 evaluation of nuclear physics properties. *Chinese Physics C* 45, 030001. doi:10.1088/1674-1137/abddae <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
+| <span id="ref-4">[4]</span> | Rutherford (1899) | Rutherford, E. (1899). Uranium radiation and the electrical conduction produced by it. *Phil. Mag.* 47, 109–163. doi:10.1080/14786449908621245. 투과력이 다른 두 방사선에 α, β라는 이름을 붙인 논문 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
+| <span id="ref-5">[5]</span> | Rutherford & Soddy | Rutherford, E. & Soddy, F. (1902). The cause and nature of radioactivity. *Phil. Mag.* 4, 370–396. doi:10.1080/14786440209462856. Rutherford, E. & Soddy, F. (1903). Radioactive change. *Phil. Mag.* 5, 576–591. doi:10.1080/14786440309462960. 방사능이 원소의 변환이며 시간에 따라 지수적으로 줄어든다는 변환 이론 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
+| <span id="ref-6">[6]</span> | Rutherford & Royds | Rutherford, E. & Royds, T. (1909). The nature of the α particle from radioactive substances. *Phil. Mag.* 17, 281–286. doi:10.1080/14786440208636599. 알파 입자가 헬륨임을 보인 실험 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
+| <span id="ref-7">[7]</span> | Geiger & Nuttall | Geiger, H. & Nuttall, J. M. (1911). The ranges of the α particles from various radioactive substances and a relation between range and period of transformation. *Phil. Mag.* 22, 613–621. doi:10.1080/14786441008637156 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
+| <span id="ref-8">[8]</span> | Gamow | Gamow, G. (1928). Zur Quantentheorie des Atomkernes. *Z. Phys.* 51, 204–212. doi:10.1007/BF01343196 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
+| <span id="ref-9">[9]</span> | Gurney & Condon | Gurney, R. W. & Condon, E. U. (1928). Wave Mechanics and Radioactive Disintegration. *Nature* 122, 439. doi:10.1038/122439a0 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
+| <span id="ref-10">[10]</span> | Ellis & Wooster | Ellis, C. D. & Wooster, W. A. (1927). The average energy of disintegration of radium E. *Proc. R. Soc. Lond. A* 117, 109–123. doi:10.1098/rspa.1927.0168. 베타 붕괴 한 번에 나오는 평균 에너지가 스펙트럼의 최댓값보다 작다는 열량 측정 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
+| <span id="ref-11">[11]</span> | Fermi | Fermi, E. (1934). Versuch einer Theorie der β-Strahlen. I. *Z. Phys.* 88, 161–177. doi:10.1007/BF01351864 <span class="ref-unverified">(본문 미확인, 서지만 Crossref로 확인)</span> |
+| <span id="ref-12">[12]</span> | Cowan et al. | Cowan, C. L., Reines, F., Harrison, F. B., Kruse, H. W. & McGuire, A. D. (1956). Detection of the Free Neutrino: a Confirmation. *Science* 124, 103–104. doi:10.1126/science.124.3212.103 <span class="ref-unverified">(다섯째 저자 이름과 본문 미확인, 서지만 Crossref로 확인)</span> |
+| <span id="ref-13">[13]</span> | Bateman | Bateman, H. (1910). The solution of a system of differential equations occurring in the theory of radio-active transformations. *Proc. Cambridge Philos. Soc.* 15, 423–427 <span class="ref-unverified">(서지와 본문 미확인)</span> |
+| <span id="ref-14">[14]</span> | 그 밖의 역사 | Becquerel의 우라늄 방사선 발견(1896), Curie 부부의 폴로늄과 라듐 발견(1898), Villard의 감마선 발견(1900), Chadwick의 연속 베타 스펙트럼 관측(1914), Soddy와 Fajans의 변위 법칙(1913), Pauli의 중성미자 제안(1930) <span class="ref-unverified">(연도와 내용은 원문으로 확인하지 못함)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 47-10-01 | [Chadwick 중성자 실험]({{ '/notes/chadwick-neutron-experiment/' | relative_url }}). 중성자의 질량, 자유 중성자의 붕괴 |
+| NOTE 12-30-01 | [지수함수]({{ '/notes/exponential-function/' | relative_url }}). 같은 폭마다 같은 비율로 변하는 함수, 반감기 |
+| NOTE 12-30-02 | [로그함수]({{ '/notes/logarithmic-function/' | relative_url }}). 로그 눈금, $$\ln 2$$ |
+| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 알파 입자와 원자핵 사이의 Coulomb 퍼텐셜 |
+| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 정상 상태의 파동함수 |
+| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). 질량과 에너지의 관계 |
+| NOTE 41-40-01 | [Cherenkov 복사]({{ '/notes/cherenkov-radiation/' | relative_url }}). 물에서 전자의 문턱 운동 에너지 0.262 MeV. 이보다 빠른 베타 전자는 물속에서 빛을 낸다 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-decay.js' | relative_url }}"></script>

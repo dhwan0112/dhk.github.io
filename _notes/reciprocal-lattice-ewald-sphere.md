@@ -34,7 +34,7 @@ $$\mathbf k - \mathbf k_0 = \mathbf G_{hkl}, \qquad \lvert\mathbf k\rvert = \lve
 1. 역격자 벡터 $$\mathbf G_{hkl} = h\mathbf a^* + k\mathbf b^* + l\mathbf c^*$$는 $$(hkl)$$면에 수직이고 길이가 $$1/d_{hkl}$$이다(그림 1).
 2. $$\mathbf k - \mathbf k_0 = \mathbf G$$의 크기를 비교하면 $$2\sin\theta/\lambda = 1/d$$, 곧 Bragg 법칙이다.
 3. 2차원 모형에서 결정을 180° 돌리면 한계 구($$2/\lambda$$) 안의 점 120개가 모두 Ewald 구를 한 번씩 지나며 반사 120개가 기록된다(그림 2).
-4. 반사가 나오려면 $$\lvert\mathbf G\rvert \le 2/\lambda$$, 곧 $$d \ge \lambda/2$$여야 한다. Cu Kα1에서 0.770 Å이다.
+4. 반사가 나오려면 $$\lvert\mathbf G\rvert \le 2/\lambda$$, 곧 $$d \ge \lambda/2$$여야 한다. Cu Kα1 [[2]](#ref-2)에서 0.770 Å이다.
 
 ## 2. 준비 정보
 
@@ -43,24 +43,13 @@ $$\mathbf k - \mathbf k_0 = \mathbf G_{hkl}, \qquad \lvert\mathbf k\rvert = \lve
 1. Bragg 법칙과 Miller 지수(NOTE 44-10-01).
 2. 벡터의 내적, 외적, 평행육면체의 부피 $$V = \mathbf a\cdot(\mathbf b\times\mathbf c)$$.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 44-10-01 | [Bragg 법칙]({{ '/notes/bragg-law/' | relative_url }}). $$n\lambda = 2d\sin\theta$$, Miller 지수 |
-| 역격자 정의 | $$\mathbf a^* = (\mathbf b\times\mathbf c)/V$$, $$\mathbf b^* = (\mathbf c\times\mathbf a)/V$$, $$\mathbf c^* = (\mathbf a\times\mathbf b)/V$$ |
-| Cu Kα1 파장 | 1.540593 Å (International Tables Vol. C, Table 4.2.2.1) |
-| Ewald | Ewald, P. P. (1921). Das „reziproke Gitter“ in der Strukturtheorie. *Z. Kristallogr.* 56, 129–156. doi:10.1524/zkri.1921.56.1.129 |
-| Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 3장 Diffraction I: Geometry. |
-| Prince | Prince, E. (ed.) *International Tables for Crystallography*, Vol. C, Table 4.2.2.1 (Cu Kα1 파장). |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 역격자 벡터와 Ewald 구 교차를 페이지를 열 때 계산해 SVG로 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -70,7 +59,7 @@ $$\mathbf k - \mathbf k_0 = \mathbf G_{hkl}, \qquad \lvert\mathbf k\rvert = \lve
 
 ### A. 역격자
 
-1. 실격자 기본 벡터 $$\mathbf a, \mathbf b, \mathbf c$$에서 역격자 기본 벡터를 2.B의 식으로 만든다. 이 정의는 다음 관계와 같다.
+1. 실격자 기본 벡터 $$\mathbf a, \mathbf b, \mathbf c$$에서 역격자 기본 벡터를 6.A의 정의[[1]](#ref-1)로 만든다. 이 정의는 다음 관계와 같다.
 
 $$\mathbf a^*\cdot\mathbf a = 1, \qquad \mathbf a^*\cdot\mathbf b = \mathbf a^*\cdot\mathbf c = 0$$
 
@@ -101,7 +90,7 @@ $$\mathbf k - \mathbf k_0 = \mathbf G_{hkl}$$
 
 $$\frac{2\sin\theta}{\lambda} = \frac{1}{d_{hkl}} \quad\Longleftrightarrow\quad \lambda = 2d_{hkl}\sin\theta$$
 
-4. Ewald 작도: 역격자 원점 O에서 $$-\mathbf k_0$$만큼 떨어진 점 C를 중심으로 반지름 $$1/\lambda$$인 구를 그린다. O는 구 위에 있다.
+4. Ewald 작도 [[3]](#ref-3): 역격자 원점 O에서 $$-\mathbf k_0$$만큼 떨어진 점 C를 중심으로 반지름 $$1/\lambda$$인 구를 그린다. O는 구 위에 있다.
 5. 역격자점 $$\mathbf G$$가 이 구 위에 있으면 C에서 그 점으로 가는 벡터가 $$\mathbf k$$다. 반사는 C에서 그 점을 향하는 방향으로 나간다.
 6. 결정을 돌리면 역격자도 원점 O를 중심으로 같이 돈다. 점이 구 표면을 지나는 순간마다 반사가 하나씩 나온다.
 
@@ -152,6 +141,24 @@ $$\lvert\mathbf G\rvert \le \frac{2}{\lambda} \quad\Longleftrightarrow\quad d \g
 1. $$(hkl)$$면 가족은 역격자점 $$\mathbf G_{hkl}$$ 하나로 대표되며, $$\mathbf G$$는 면의 법선 방향이고 길이가 $$1/d$$다.
 2. Bragg 법칙은 $$\mathbf k - \mathbf k_0 = \mathbf G$$와 같고, Ewald 구 위의 역격자점이 반사를 낸다.
 3. 결정을 돌려야 여러 반사를 얻으며, 측정 가능한 범위는 $$d \ge \lambda/2$$다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | 역격자 정의 | $$\mathbf a^* = (\mathbf b\times\mathbf c)/V$$, $$\mathbf b^* = (\mathbf c\times\mathbf a)/V$$, $$\mathbf c^* = (\mathbf a\times\mathbf b)/V$$ |
+| <span id="ref-2">[2]</span> | Cu Kα1 파장 | 1.540593 Å (International Tables Vol. C, Table 4.2.2.1) |
+| <span id="ref-3">[3]</span> | Ewald | Ewald, P. P. (1921). Das „reziproke Gitter“ in der Strukturtheorie. *Z. Kristallogr.* 56, 129–156. doi:10.1524/zkri.1921.56.1.129 |
+| <span id="ref-4">[4]</span> | Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 3장 Diffraction I: Geometry. |
+| <span id="ref-5">[5]</span> | Prince | Prince, E. (ed.) *International Tables for Crystallography*, Vol. C, Table 4.2.2.1 (Cu Kα1 파장). |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 44-10-01 | [Bragg 법칙]({{ '/notes/bragg-law/' | relative_url }}). $$n\lambda = 2d\sin\theta$$, Miller 지수 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-xrd.js' | relative_url }}"></script>

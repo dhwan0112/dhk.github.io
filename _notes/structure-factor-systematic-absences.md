@@ -29,7 +29,7 @@ $$I_{hkl} \propto \lvert F_{hkl}\rvert^2$$
 ### B. 적용 범위
 
 1. 운동학적 근사(한 번만 산란)를 쓴다. 다중 산란과 소광(extinction)은 다루지 않는다.
-2. 원자 산란 인자는 Waasmaier–Kirfel(1995)의 자유 이온 근사식을 쓰고, 이상 분산 보정($$f', f''$$)은 넣지 않는다.
+2. 원자 산란 인자는 Waasmaier–Kirfel(1995) [[4]](#ref-4)의 자유 이온 근사식을 쓰고, 이상 분산 보정($$f', f''$$)은 넣지 않는다.
 3. 열진동은 두 이온에 같은 등방성 $$B$$ 하나로 넣는다. KCl은 문헌의 실측값 2.15 Å²(298 K)를 쓴다. NaCl은 문헌값을 확인하지 못해 실측 세기에 맞춘 값을 쓴다(4.B).
 
 ### C. 결과 요약
@@ -46,29 +46,14 @@ $$I_{hkl} \propto \lvert F_{hkl}\rvert^2$$
 1. Bragg 법칙(NOTE 44-10-01)과 역격자, Laue 조건(NOTE 44-10-02).
 2. 복소수 지수 $$e^{i\phi} = \cos\phi + i\sin\phi$$와 복소평면의 벡터 합(페이저).
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$\mathbf G_{hkl}$$, $$\lvert\mathbf G\rvert = 1/d = 2\sin\theta/\lambda$$ |
-| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 알파 입자는 핵에, X선은 전자에 산란된다 |
-| 원자 산란 인자 | $$f(s) = c + \sum_{i=1}^{5} a_i e^{-b_i s^2}$$, $$s = \sin\theta/\lambda$$. Na⁺, Cl⁻, K⁺ 계수는 Waasmaier & Kirfel (1995) |
-| NaCl, KCl 격자 상수 | 5.6402 Å (26 °C), 6.2931 Å (25 °C). NBS Circular 539 |
-| Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 4장 Diffraction II: Intensities. |
-| Waasmaier & Kirfel | Waasmaier, D. & Kirfel, A. (1995). New analytical scattering-factor functions for free atoms and ions. *Acta Cryst.* A51, 416–431. doi:10.1107/S0108767394013292 |
-| Swanson & Fuyat | Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43 (Sodium chloride). |
-| Swanson & Tatge | Swanson, H. E. & Tatge, E. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. I, p. 65 (Potassium chloride). |
-| Jayalakshmi & Viswamitra | Jayalakshmi, K. & Viswamitra, M. A. (1970). Debye-Waller factors of potassium chloride. *Phys. Lett. A* 32, 83–84. doi:10.1016/0375-9601(70)90100-3 (초록의 값 사용) |
-| Newville | Newville, M. *xraydb* 4.6.2 (Python 패키지). Waasmaier–Kirfel 계수를 읽는 데 사용. |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 구조 인자와 분말 패턴을 페이지를 열 때 계산해 SVG로 그린다 |
 | Python 3, xraydb 4.6.2 | Waasmaier–Kirfel 계수를 읽고, 그림과 별도로 같은 세기를 계산해 확인했다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -150,7 +135,7 @@ $$\mathrm{LP}(\theta) = \frac{1 + \cos^2 2\theta}{\sin^2\theta\cos\theta}, \qqua
 ### B. 실측 패턴과 비교 (그림 2)
 
 1. $$B = 0$$으로 계산하면 고각 반사가 실측보다 크게 나온다. 예: NaCl (420)은 계산 24.6, 실측 11.
-2. KCl에는 단결정 X선 측정으로 구한 $$B_{\mathrm K} = B_{\mathrm{Cl}} = 2.15 \pm 0.07$$ Å²(298 K, Jayalakshmi & Viswamitra 1970)를 넣는다.
+2. KCl에는 단결정 X선 측정으로 구한 $$B_{\mathrm K} = B_{\mathrm{Cl}} = 2.15 \pm 0.07$$ Å²(298 K, Jayalakshmi & Viswamitra 1970) [[7]](#ref-7)를 넣는다.
 3. NaCl에는 문헌값을 확인하지 못했다. 대신 두 이온에 같은 $$B$$ 하나를 넣고, 실측 세기와의 로그 차이 제곱합이 가장 작은 값을 0.1 Å² 간격으로 찾는다. 2.2 Å²다.
 
 | NaCl hkl | 111 | 200 | 220 | 311 | 222 | 400 | 331 | 420 | 422 |
@@ -170,7 +155,7 @@ $$\mathrm{LP}(\theta) = \frac{1 + \cos^2 2\theta}{\sin^2\theta\cos\theta}, \qqua
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
-NaCl의 $$B$$ 2.2 Å²는 이 비교를 위해 맞춘 값이며 문헌값이 아니다. NaCl 실온 열진동 매개변수를 측정한 논문(예: Merisalo & Paakkari 1967)은 원문을 열람하지 못해 값을 확인하지 못했다. KCl의 2.15 Å²는 Jayalakshmi & Viswamitra (1970)의 초록에 실린 값이며, 같은 저자들의 앞선 보고(*Phys. Lett. A* 31, 70–71)는 2.38 ± 0.07 Å²로 보정 방식에 따라 값이 다르다. 4.B.5의 차이 원인(우선 배향, 소광, 1953년 측정의 세기 정밀도 등)은 확인하지 않았다.
+NaCl의 $$B$$ 2.2 Å²는 이 비교를 위해 맞춘 값이며 문헌값이 아니다. NaCl 실온 열진동 매개변수를 측정한 논문(예: Merisalo & Paakkari 1967)은 원문을 열람하지 못해 값을 확인하지 못했다. KCl의 2.15 Å²는 Jayalakshmi & Viswamitra (1970) [[7]](#ref-7)의 초록에 실린 값이며, 같은 저자들의 앞선 보고(*Phys. Lett. A* 31, 70–71)는 2.38 ± 0.07 Å²로 보정 방식에 따라 값이 다르다. 4.B.5의 차이 원인(우선 배향, 소광, 1953년 측정의 세기 정밀도 등)은 확인하지 않았다.
 </div>
 
 ### C. 실제와 다른 점
@@ -185,6 +170,28 @@ NaCl의 $$B$$ 2.2 Å²는 이 비교를 위해 맞춘 값이며 문헌값이 아
 1. 반사 세기는 단위 세포 안 원자들의 산란파를 위상과 함께 더한 $$\lvert F\rvert^2$$에 비례한다.
 2. BCC는 $$h+k+l$$ 홀수, FCC는 홀짝이 섞인 반사가 계통적으로 사라진다.
 3. 암염 구조의 홀수 반사는 두 이온의 산란 인자 차이에 비례하므로, 전자 수가 같은 K⁺와 Cl⁻의 KCl에서는 거의 보이지 않는다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | 원자 산란 인자 | $$f(s) = c + \sum_{i=1}^{5} a_i e^{-b_i s^2}$$, $$s = \sin\theta/\lambda$$. Na⁺, Cl⁻, K⁺ 계수는 Waasmaier & Kirfel (1995) |
+| <span id="ref-2">[2]</span> | NaCl, KCl 격자 상수 | 5.6402 Å (26 °C), 6.2931 Å (25 °C). NBS Circular 539 |
+| <span id="ref-3">[3]</span> | Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 4장 Diffraction II: Intensities. |
+| <span id="ref-4">[4]</span> | Waasmaier & Kirfel | Waasmaier, D. & Kirfel, A. (1995). New analytical scattering-factor functions for free atoms and ions. *Acta Cryst.* A51, 416–431. doi:10.1107/S0108767394013292 |
+| <span id="ref-5">[5]</span> | Swanson & Fuyat | Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43 (Sodium chloride). |
+| <span id="ref-6">[6]</span> | Swanson & Tatge | Swanson, H. E. & Tatge, E. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. I, p. 65 (Potassium chloride). |
+| <span id="ref-7">[7]</span> | Jayalakshmi & Viswamitra | Jayalakshmi, K. & Viswamitra, M. A. (1970). Debye-Waller factors of potassium chloride. *Phys. Lett. A* 32, 83–84. doi:10.1016/0375-9601(70)90100-3 (초록의 값 사용) |
+| <span id="ref-8">[8]</span> | Newville | Newville, M. *xraydb* 4.6.2 (Python 패키지). Waasmaier–Kirfel 계수를 읽는 데 사용. |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$\mathbf G_{hkl}$$, $$\lvert\mathbf G\rvert = 1/d = 2\sin\theta/\lambda$$ |
+| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 알파 입자는 핵에, X선은 전자에 산란된다 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-xrd.js' | relative_url }}"></script>

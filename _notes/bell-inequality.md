@@ -16,7 +16,7 @@ NOTE 46-10-01 · Bell 부등식
 
 ### A. 목적
 
-1. 떨어진 두 곳의 측정 결과 $$A, B = \pm 1$$이 숨은 변수 $$\lambda$$와 그 자리의 측정 방향만으로 정해진다는 가정(국소 숨은 변수)에서 CHSH 부등식을 유도한다.
+1. 떨어진 두 곳의 측정 결과 $$A, B = \pm 1$$이 숨은 변수 $$\lambda$$와 그 자리의 측정 방향만으로 정해진다는 가정(국소 숨은 변수)에서 CHSH 부등식[[3]](#ref-3)을 유도한다.
 
 $$S = E(\mathbf a, \mathbf b) - E(\mathbf a, \mathbf b') + E(\mathbf a', \mathbf b) + E(\mathbf a', \mathbf b'), \qquad \lvert S\rvert \le 2$$
 
@@ -45,32 +45,14 @@ $$S = E(\mathbf a, \mathbf b) - E(\mathbf a, \mathbf b') + E(\mathbf a', \mathbf
 2. 연산자의 기댓값과 교환자. 교환하는 연산자의 동시 고유 상태는 NOTE 45-10-01에서도 쓴 도구다.
 3. 표본 평균의 표준 오차가 $$1/\sqrt N$$로 줄어든다는 것(NOTE 31-20-01의 입자 수에 따른 수렴과 같은 성질).
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 45-10-01 | [Bloch 정리]({{ '/notes/bloch-theorem/' | relative_url }}). 교환하는 연산자와 동시 고유 상태 |
-| NOTE 31-20-01 | [Maxwell-Boltzmann 분포]({{ '/notes/maxwell-boltzmann-distribution-from-collisions/' | relative_url }}). 표본 수에 따른 $$1/\sqrt N$$ 수렴 |
-| EPR | Einstein, A., Podolsky, B. & Rosen, N. (1935). Can Quantum-Mechanical Description of Physical Reality Be Considered Complete? *Phys. Rev.* 47, 777–780. doi:10.1103/PhysRev.47.777 |
-| Bell | Bell, J. S. (1964). On the Einstein Podolsky Rosen paradox. *Physics Physique Fizika* 1, 195–200. doi:10.1103/PhysicsPhysiqueFizika.1.195. 3.C.5의 원래 부등식 |
-| CHSH | Clauser, J. F., Horne, M. A., Shimony, A. & Holt, R. A. (1969). Proposed Experiment to Test Local Hidden-Variable Theories. *Phys. Rev. Lett.* 23, 880–884. doi:10.1103/PhysRevLett.23.880. 이 노트의 부등식 |
-| Cirel'son | Cirel'son, B. S. (1980). Quantum generalizations of Bell's inequality. *Lett. Math. Phys.* 4, 93–100. doi:10.1007/BF00417500. 양자역학의 한계 $$2\sqrt2$$. 저자 이름은 Tsirelson으로도 적는다 |
-| Freedman & Clauser | Freedman, S. J. & Clauser, J. F. (1972). Experimental Test of Local Hidden-Variable Theories. *Phys. Rev. Lett.* 28, 938–941. doi:10.1103/PhysRevLett.28.938 |
-| Aspect 1982a | Aspect, A., Grangier, P. & Roger, G. (1982). Experimental Realization of Einstein-Podolsky-Rosen-Bohm *Gedankenexperiment*: A New Violation of Bell's Inequalities. *Phys. Rev. Lett.* 49, 91–94. doi:10.1103/PhysRevLett.49.91. $$S = 2.697 \pm 0.015$$ <span class="ref-unverified">(측정값 미확인)</span> |
-| Aspect 1982b | Aspect, A., Dalibard, J. & Roger, G. (1982). Experimental Test of Bell's Inequalities Using Time-Varying Analyzers. *Phys. Rev. Lett.* 49, 1804–1807. doi:10.1103/PhysRevLett.49.1804 |
-| Garg & Mermin | Garg, A. & Mermin, N. D. (1987). Detector inefficiencies in the Einstein-Podolsky-Rosen experiment. *Phys. Rev. D* 35, 3831–3835. doi:10.1103/PhysRevD.35.3831. 검출 효율 문턱 $$2(\sqrt2 - 1) = 82.8\,\%$$ <span class="ref-unverified">(문턱값 미확인)</span> |
-| Hensen | Hensen, B. et al. (2015). Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres. *Nature* 526, 682–686. doi:10.1038/nature15759. $$S = 2.42 \pm 0.20$$ <span class="ref-unverified">(측정값 미확인)</span> |
-| Giustina | Giustina, M. et al. (2015). Significant-Loophole-Free Test of Bell's Theorem with Entangled Photons. *Phys. Rev. Lett.* 115, 250401. doi:10.1103/PhysRevLett.115.250401 |
-| Nobel 2022 | The Nobel Prize in Physics 2022. Alain Aspect, John F. Clauser, Anton Zeilinger, "for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science". nobelprize.org/prizes/physics/2022/summary |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 상관 곡선과 $$S$$를 계산하고, 고정한 씨앗의 난수로 2만 쌍을 뽑아 SVG로 그린다 |
 | Node.js | 4.A, 4.B의 표 값을 같은 코드로 한 번 계산 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -94,7 +76,7 @@ $$E(\mathbf a, \mathbf b) = \langle\psi\rvert\,(\boldsymbol\sigma_1\cdot\mathbf 
 
 ### B. 국소 숨은 변수
 
-1. EPR의 논증은 이렇다. 같은 방향으로 재면 왼쪽 결과에서 오른쪽 결과를 확실하게 예측할 수 있다. 왼쪽 측정이 멀리 있는 오른쪽 입자를 건드리지 않는다면, 오른쪽 결과는 재기 전에 이미 정해져 있어야 한다. 양자역학의 상태 $$\lvert\psi\rangle$$에는 그런 값이 없으므로 기술이 완전하지 않다는 것이다.
+1. EPR[[1]](#ref-1)의 논증은 이렇다. 같은 방향으로 재면 왼쪽 결과에서 오른쪽 결과를 확실하게 예측할 수 있다. 왼쪽 측정이 멀리 있는 오른쪽 입자를 건드리지 않는다면, 오른쪽 결과는 재기 전에 이미 정해져 있어야 한다. 양자역학의 상태 $$\lvert\psi\rangle$$에는 그런 값이 없으므로 기술이 완전하지 않다는 것이다.
 2. 이 생각을 식으로 쓴다. 쌍마다 숨은 변수 $$\lambda$$가 있고, 결과는 $$\lambda$$와 그 자리의 측정 방향으로 정해진다.
 
 $$A = A(\mathbf a, \lambda) = \pm 1, \qquad B = B(\mathbf b, \lambda) = \pm 1, \qquad E(\mathbf a, \mathbf b) = \int \rho(\lambda)\,A(\mathbf a, \lambda)\,B(\mathbf b, \lambda)\,d\lambda$$
@@ -129,7 +111,7 @@ $$A\,(B - B') + A'\,(B + B') = \pm 2$$
 $$\lvert S\rvert = \bigl\lvert E(\mathbf a, \mathbf b) - E(\mathbf a, \mathbf b') + E(\mathbf a', \mathbf b) + E(\mathbf a', \mathbf b')\bigr\rvert \le 2$$
 
    한 쌍에서 실제로 재는 것은 네 조합 가운데 하나뿐이다. 재지 않은 조합의 값도 정해져 있다는 가정과, $$\rho(\lambda)$$가 네 조합에서 같다는 가정이 이 단계에 들어 있다.
-5. Bell의 1964년 부등식은 방향 셋을 쓰고, 같은 방향에서의 완전한 반대 상관 $$B(\mathbf b, \lambda) = -A(\mathbf b, \lambda)$$를 가정한다.
+5. Bell[[2]](#ref-2)의 1964년 부등식은 방향 셋을 쓰고, 같은 방향에서의 완전한 반대 상관 $$B(\mathbf b, \lambda) = -A(\mathbf b, \lambda)$$를 가정한다.
 
 $$1 + E(\mathbf b, \mathbf c) \ge \lvert E(\mathbf a, \mathbf b) - E(\mathbf a, \mathbf c)\rvert$$
 
@@ -148,7 +130,7 @@ $$S_\text{QM}(\varphi) = -3\cos\varphi + \cos 3\varphi$$
 
 $$\mathcal S = A(B - B') + A'(B + B'), \qquad \mathcal S^2 = 4 + [A, A']\,[B, B']$$
 
-   이다. 고유값이 $$\pm 1$$인 두 연산자의 교환자는 크기가 2를 넘지 않으므로 $$\mathcal S^2 \le 8$$, 곧 $$\lvert\langle\mathcal S\rangle\rvert \le 2\sqrt2$$다(Tsirelson 한계).
+   이다. 고유값이 $$\pm 1$$인 두 연산자의 교환자는 크기가 2를 넘지 않으므로 $$\mathcal S^2 \le 8$$, 곧 $$\lvert\langle\mathcal S\rangle\rvert \le 2\sqrt2$$다(Tsirelson 한계 [[4]](#ref-4)).
 
 <figure>
 <div class="nv-player" data-nv="chsh-angles" aria-label="Animation: four analyser directions a, b, a prime, b prime fan out with equal spacing phi from 0 to 90 degrees; below, the CHSH value against phi for quantum mechanics, which rises above 2 and peaks at 2.828 at 45 degrees, and for the local model, which stays at 2 up to 60 degrees and then falls"></div>
@@ -207,12 +189,12 @@ $$\sigma_S = \sqrt{\frac{4}{N}\sum_{j=1}^{4}\bigl(1 - E_j^2\bigr)}$$
 
 ### C. 실험
 
-1. Freedman과 Clauser(1972)가 칼슘 원자의 연쇄 방출 광자쌍으로 처음 위반을 보였다. Aspect, Grangier, Roger(1982)는 같은 종류의 광원과 두 채널 편광기로 $$S = 2.697 \pm 0.015$$를 얻었다 <span class="ref-unverified">(측정값 미확인)</span>.
+1. Freedman[[5]](#ref-5)과 Clauser(1972)가 칼슘 원자의 연쇄 방출 광자쌍으로 처음 위반을 보였다. Aspect, Grangier, Roger(1982) [[6]](#ref-6)는 같은 종류의 광원과 두 채널 편광기로 $$S = 2.697 \pm 0.015$$를 얻었다 <span class="ref-unverified">(측정값 미확인)</span>.
 2. 위반이라고 결론짓기 전에 막아야 할 빈틈이 있다.
-   - 국소성: 한쪽의 방향 선택과 측정이 끝나기 전에 그 정보가 빛의 속도로 반대쪽에 닿을 수 있으면 3.B.3의 첫 가정을 시험하지 못한다. Aspect, Dalibard, Roger(1982)가 광자가 날아가는 동안 방향을 바꾸는 장치로 이 문제를 처음 다뤘다.
-   - 검출: 쌍의 일부만 검출되면 검출된 쌍이 전체를 대표하지 않을 수 있다. 최대로 얽힌 상태와 CHSH 부등식에서는 검출 효율이 $$2(\sqrt2 - 1) = 82.8\,\%$$를 넘어야 한다(Garg & Mermin) <span class="ref-unverified">(문턱값 미확인)</span>.
-3. 2015년에 두 빈틈을 한 실험에서 함께 막은 결과가 나왔다. Hensen 등은 1.3 km 떨어진 다이아몬드 속 전자 스핀으로 $$S = 2.42 \pm 0.20$$을 얻었고 <span class="ref-unverified">(측정값 미확인)</span>, Giustina 등은 얽힌 광자쌍으로 같은 결론을 냈다.
-4. Aspect, Clauser, Zeilinger가 이 실험들로 2022년 Nobel 물리학상을 받았다.
+   - 국소성: 한쪽의 방향 선택과 측정이 끝나기 전에 그 정보가 빛의 속도로 반대쪽에 닿을 수 있으면 3.B.3의 첫 가정을 시험하지 못한다. Aspect, Dalibard, Roger(1982) [[7]](#ref-7)가 광자가 날아가는 동안 방향을 바꾸는 장치로 이 문제를 처음 다뤘다.
+   - 검출: 쌍의 일부만 검출되면 검출된 쌍이 전체를 대표하지 않을 수 있다. 최대로 얽힌 상태와 CHSH 부등식에서는 검출 효율이 $$2(\sqrt2 - 1) = 82.8\,\%$$를 넘어야 한다(Garg & Mermin [[8]](#ref-8)) <span class="ref-unverified">(문턱값 미확인)</span>.
+3. 2015년에 두 빈틈을 한 실험에서 함께 막은 결과가 나왔다. Hensen 등 [[9]](#ref-9)은 1.3 km 떨어진 다이아몬드 속 전자 스핀으로 $$S = 2.42 \pm 0.20$$을 얻었고 <span class="ref-unverified">(측정값 미확인)</span>, Giustina 등 [[10]](#ref-10)은 얽힌 광자쌍으로 같은 결론을 냈다.
+4. Aspect, Clauser, Zeilinger가 이 실험들로 2022년 Nobel 물리학상을 받았다 [[11]](#ref-11).
 
 ### D. 부등식이 말하지 않는 것
 
@@ -227,6 +209,31 @@ $$\sigma_S = \sqrt{\frac{4}{N}\sum_{j=1}^{4}\bigl(1 - E_j^2\bigr)}$$
 1. 결과가 숨은 변수와 그 자리의 측정 방향으로 정해지면 $$\lvert S\rvert \le 2$$다.
 2. Singlet 상태의 상관 $$-\cos\theta$$는 방향을 45°씩 벌릴 때 $$\lvert S\rvert = 2\sqrt2$$를 주며, 이것이 양자역학의 최댓값이다.
 3. 유한한 표본에서는 $$S$$가 $$\sqrt{8/N}$$에서 $$\sqrt{12/N}$$ 크기로 흔들리므로, 위반은 표준 오차와 함께 말한다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | EPR | Einstein, A., Podolsky, B. & Rosen, N. (1935). Can Quantum-Mechanical Description of Physical Reality Be Considered Complete? *Phys. Rev.* 47, 777–780. doi:10.1103/PhysRev.47.777 |
+| <span id="ref-2">[2]</span> | Bell | Bell, J. S. (1964). On the Einstein Podolsky Rosen paradox. *Physics Physique Fizika* 1, 195–200. doi:10.1103/PhysicsPhysiqueFizika.1.195. 3.C.5의 원래 부등식 |
+| <span id="ref-3">[3]</span> | CHSH | Clauser, J. F., Horne, M. A., Shimony, A. & Holt, R. A. (1969). Proposed Experiment to Test Local Hidden-Variable Theories. *Phys. Rev. Lett.* 23, 880–884. doi:10.1103/PhysRevLett.23.880. 이 노트의 부등식 |
+| <span id="ref-4">[4]</span> | Cirel'son | Cirel'son, B. S. (1980). Quantum generalizations of Bell's inequality. *Lett. Math. Phys.* 4, 93–100. doi:10.1007/BF00417500. 양자역학의 한계 $$2\sqrt2$$. 저자 이름은 Tsirelson으로도 적는다 |
+| <span id="ref-5">[5]</span> | Freedman & Clauser | Freedman, S. J. & Clauser, J. F. (1972). Experimental Test of Local Hidden-Variable Theories. *Phys. Rev. Lett.* 28, 938–941. doi:10.1103/PhysRevLett.28.938 |
+| <span id="ref-6">[6]</span> | Aspect 1982a | Aspect, A., Grangier, P. & Roger, G. (1982). Experimental Realization of Einstein-Podolsky-Rosen-Bohm *Gedankenexperiment*: A New Violation of Bell's Inequalities. *Phys. Rev. Lett.* 49, 91–94. doi:10.1103/PhysRevLett.49.91. $$S = 2.697 \pm 0.015$$ <span class="ref-unverified">(측정값 미확인)</span> |
+| <span id="ref-7">[7]</span> | Aspect 1982b | Aspect, A., Dalibard, J. & Roger, G. (1982). Experimental Test of Bell's Inequalities Using Time-Varying Analyzers. *Phys. Rev. Lett.* 49, 1804–1807. doi:10.1103/PhysRevLett.49.1804 |
+| <span id="ref-8">[8]</span> | Garg & Mermin | Garg, A. & Mermin, N. D. (1987). Detector inefficiencies in the Einstein-Podolsky-Rosen experiment. *Phys. Rev. D* 35, 3831–3835. doi:10.1103/PhysRevD.35.3831. 검출 효율 문턱 $$2(\sqrt2 - 1) = 82.8\,\%$$ <span class="ref-unverified">(문턱값 미확인)</span> |
+| <span id="ref-9">[9]</span> | Hensen | Hensen, B. et al. (2015). Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres. *Nature* 526, 682–686. doi:10.1038/nature15759. $$S = 2.42 \pm 0.20$$ <span class="ref-unverified">(측정값 미확인)</span> |
+| <span id="ref-10">[10]</span> | Giustina | Giustina, M. et al. (2015). Significant-Loophole-Free Test of Bell's Theorem with Entangled Photons. *Phys. Rev. Lett.* 115, 250401. doi:10.1103/PhysRevLett.115.250401 |
+| <span id="ref-11">[11]</span> | Nobel 2022 | The Nobel Prize in Physics 2022. Alain Aspect, John F. Clauser, Anton Zeilinger, "for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science". nobelprize.org/prizes/physics/2022/summary |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 45-10-01 | [Bloch 정리]({{ '/notes/bloch-theorem/' | relative_url }}). 교환하는 연산자와 동시 고유 상태 |
+| NOTE 31-20-01 | [Maxwell-Boltzmann 분포]({{ '/notes/maxwell-boltzmann-distribution-from-collisions/' | relative_url }}). 표본 수에 따른 $$1/\sqrt N$$ 수렴 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-quantum.js' | relative_url }}"></script>

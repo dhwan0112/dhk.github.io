@@ -16,7 +16,7 @@ NOTE 45-20-01 · Fermi-Dirac 분포
 
 ### A. 목적
 
-1. 온도 $$T$$, 화학 퍼텐셜 $$\mu$$인 계에서 에너지 $$E$$인 한 상태에 들어 있는 페르미온의 평균 개수가 다음과 같음을 유도한다(Fermi-Dirac 분포).
+1. 온도 $$T$$, 화학 퍼텐셜 $$\mu$$인 계에서 에너지 $$E$$인 한 상태에 들어 있는 페르미온의 평균 개수가 다음과 같음을 유도한다(Fermi-Dirac 분포 [[1]](#ref-1)[[2]](#ref-2)).
 
 $$f(E) = \frac{1}{e^{(E-\mu)/k_BT} + 1}$$
 
@@ -45,30 +45,14 @@ $$f(E) = \frac{1}{e^{(E-\mu)/k_BT} + 1}$$
 2. Pauli 배타 원리: 같은 한 입자 상태에 페르미온은 둘 이상 들어가지 못한다.
 3. 상자 속 자유 입자의 에너지 $$E = \hbar^2k^2/2m$$와 주기 경계 조건(NOTE 45-10-01의 3.A.3).
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 31-20-01 | [Maxwell-Boltzmann 분포]({{ '/notes/maxwell-boltzmann-distribution-from-collisions/' | relative_url }}). 고전 기체의 속력 분포 |
-| NOTE 45-10-01 | [Bloch 정리]({{ '/notes/bloch-theorem/' | relative_url }}). 결정 속 전자의 상태 $$E_n(k)$$, 띠 하나의 상태 수 $$2N$$ |
-| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). $$\mu = 0$$인 Bose 입자(광자)의 점유수와 흑체 스펙트럼 |
-| Fermi | Fermi, E. (1926). Zur Quantelung des idealen einatomigen Gases. *Z. Physik* 36, 902–912. doi:10.1007/BF01400221 |
-| Dirac | Dirac, P. A. M. (1926). On the theory of quantum mechanics. *Proc. R. Soc. Lond. A* 112, 661–677. doi:10.1098/rspa.1926.0133 |
-| Sommerfeld | Sommerfeld, A. (1928). Zur Elektronentheorie der Metalle auf Grund der Fermischen Statistik. *Z. Physik* 47, 1–32. doi:10.1007/BF01391052. 금속 전자에 대한 적용과 저온 전개 |
-| Kittel | Kittel, C. *Introduction to Solid State Physics*, 8th ed. (Wiley, 2005), 6장 Free Electron Fermi Gas: Fermi 에너지, 상태 밀도, 전자 열용량 <span class="ref-unverified">(절·표 번호 미확인)</span> |
-| Ashcroft & Mermin | Ashcroft, N. W. & Mermin, N. D. *Solid State Physics* (Holt, Rinehart and Winston, 1976), 2장 The Sommerfeld Theory of Metals <span class="ref-unverified">(장 번호 미확인)</span> |
-| DLMF 25.12 | NIST Digital Library of Mathematical Functions, §25.12(iii) Fermi–Dirac and Bose–Einstein Integrals, 식 25.12.14(Fermi-Dirac 적분의 정의). dlmf.nist.gov/25.12 |
-| CODATA | 2022 권장값: $$\hbar = 1.054\,571\,817\times10^{-34}$$ J·s, $$m_e = 9.109\,383\,7139\times10^{-31}$$ kg, $$k_B = 1.380\,649\times10^{-23}$$ J/K, $$N_A = 6.022\,140\,76\times10^{23}$$ mol⁻¹. $$\hbar^2/2m_e = 3.810$$ eV·Å² |
-| 구리 | 밀도 8.96 g/cm³, 몰질량 63.546 g/mol, 원자당 전도 전자 1개 <span class="ref-unverified">(밀도 값의 출처·측정 온도 미확인)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 그림 3의 $$\mu(T)$$를 페이지를 열 때 Simpson 적분과 이분법으로 계산해 SVG로 그린다 |
 | SciPy `integrate.quad`, `optimize.brentq` | 4.A의 대조값(노트 작성 때 한 번 계산) |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -137,7 +121,7 @@ $$E_F = \frac{\hbar^2k_F^2}{2m_e} = \frac{\hbar^2}{2m_e}\,(3\pi^2 n)^{2/3}$$
 $$g(E) = \frac{dN}{dE} = \frac{V}{2\pi^2}\left(\frac{2m_e}{\hbar^2}\right)^{3/2}\sqrt{E} = \frac{3N}{2E_F}\sqrt{\frac{E}{E_F}}$$
 
 5. $$T = 0$$의 평균 에너지는 $$\int_0^{E_F} E\,g\,dE / N = \tfrac35 E_F$$다. 절대 영도에서도 전자의 운동 에너지가 0이 아니다.
-6. 구리에 적용한다. 밀도 8.96 g/cm³, 몰질량 63.546 g/mol, 원자당 전도 전자 1개에서 $$n = 8.49\times10^{28}$$ m⁻³이다.
+6. 구리에 적용한다. 밀도 8.96 g/cm³, 몰질량 63.546 g/mol, 원자당 전도 전자 1개 [[8]](#ref-8)에서 $$n = 8.49\times10^{28}$$ m⁻³이다.
 
 | 양 | 식 | 구리 |
 |---|---|---|
@@ -152,8 +136,8 @@ $$g(E) = \frac{dN}{dE} = \frac{V}{2\pi^2}\left(\frac{2m_e}{\hbar^2}\right)^{3/2}
 
 $$N = \int_0^\infty g(E)\,f(E)\,dE$$
 
-2. $$E_F$$와 $$T_F$$ 단위로 쓰면 $$\int_0^\infty \sqrt{\varepsilon}\,[e^{(\varepsilon-\mu)/t}+1]^{-1}d\varepsilon = 2/3$$이다. 이 적분은 닫힌 꼴이 없어(DLMF 식 25.12.14의 Fermi-Dirac 적분) 그림 3은 $$\mu$$를 수치로 푼다.
-3. $$T \ll T_F$$에서는 $$f$$가 $$\mu$$ 둘레에서만 계단과 다르다는 점을 써서 전개한다(Sommerfeld 전개). 매끄러운 함수 $$H(E)$$에 대해 다음과 같다.
+2. $$E_F$$와 $$T_F$$ 단위로 쓰면 $$\int_0^\infty \sqrt{\varepsilon}\,[e^{(\varepsilon-\mu)/t}+1]^{-1}d\varepsilon = 2/3$$이다. 이 적분은 닫힌 꼴이 없어(DLMF 식 25.12.14 [[6]](#ref-6)의 Fermi-Dirac 적분) 그림 3은 $$\mu$$를 수치로 푼다.
+3. $$T \ll T_F$$에서는 $$f$$가 $$\mu$$ 둘레에서만 계단과 다르다는 점을 써서 전개한다(Sommerfeld 전개 [[3]](#ref-3)). 매끄러운 함수 $$H(E)$$에 대해 다음과 같다.
 
 $$\int_0^\infty H(E)\,f(E)\,dE \approx \int_0^\mu H(E)\,dE + \frac{\pi^2}{6}(k_BT)^2H'(\mu)$$
 
@@ -222,6 +206,29 @@ $$C_V = \frac{\pi^2}{2}\,Nk_B\,\frac{T}{T_F}$$
 1. 페르미온의 평균 점유수는 $$f(E) = 1/(e^{(E-\mu)/k_BT}+1)$$이고, 한 상태에 하나까지만 들어간다는 조건 하나에서 나온다.
 2. $$f$$는 $$\mu$$ 둘레 몇 $$k_BT$$ 안에서만 계단과 다르고, $$\mu$$보다 한참 위에서는 Boltzmann 인자와 같다.
 3. 금속의 전도 전자는 $$T_F$$가 수만 K여서 실온에서도 거의 $$T = 0$$의 계단에 가깝고, 열용량은 $$T/T_F$$에 비례하는 작은 값이다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Fermi | Fermi, E. (1926). Zur Quantelung des idealen einatomigen Gases. *Z. Physik* 36, 902–912. doi:10.1007/BF01400221 |
+| <span id="ref-2">[2]</span> | Dirac | Dirac, P. A. M. (1926). On the theory of quantum mechanics. *Proc. R. Soc. Lond. A* 112, 661–677. doi:10.1098/rspa.1926.0133 |
+| <span id="ref-3">[3]</span> | Sommerfeld | Sommerfeld, A. (1928). Zur Elektronentheorie der Metalle auf Grund der Fermischen Statistik. *Z. Physik* 47, 1–32. doi:10.1007/BF01391052. 금속 전자에 대한 적용과 저온 전개 |
+| <span id="ref-4">[4]</span> | Kittel | Kittel, C. *Introduction to Solid State Physics*, 8th ed. (Wiley, 2005), 6장 Free Electron Fermi Gas: Fermi 에너지, 상태 밀도, 전자 열용량 <span class="ref-unverified">(절·표 번호 미확인)</span> |
+| <span id="ref-5">[5]</span> | Ashcroft & Mermin | Ashcroft, N. W. & Mermin, N. D. *Solid State Physics* (Holt, Rinehart and Winston, 1976), 2장 The Sommerfeld Theory of Metals <span class="ref-unverified">(장 번호 미확인)</span> |
+| <span id="ref-6">[6]</span> | DLMF 25.12 | NIST Digital Library of Mathematical Functions, §25.12(iii) Fermi–Dirac and Bose–Einstein Integrals, 식 25.12.14(Fermi-Dirac 적분의 정의). dlmf.nist.gov/25.12 |
+| <span id="ref-7">[7]</span> | CODATA | 2022 권장값: $$\hbar = 1.054\,571\,817\times10^{-34}$$ J·s, $$m_e = 9.109\,383\,7139\times10^{-31}$$ kg, $$k_B = 1.380\,649\times10^{-23}$$ J/K, $$N_A = 6.022\,140\,76\times10^{23}$$ mol⁻¹. $$\hbar^2/2m_e = 3.810$$ eV·Å² |
+| <span id="ref-8">[8]</span> | 구리 | 밀도 8.96 g/cm³, 몰질량 63.546 g/mol, 원자당 전도 전자 1개 <span class="ref-unverified">(밀도 값의 출처·측정 온도 미확인)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 31-20-01 | [Maxwell-Boltzmann 분포]({{ '/notes/maxwell-boltzmann-distribution-from-collisions/' | relative_url }}). 고전 기체의 속력 분포 |
+| NOTE 45-10-01 | [Bloch 정리]({{ '/notes/bloch-theorem/' | relative_url }}). 결정 속 전자의 상태 $$E_n(k)$$, 띠 하나의 상태 수 $$2N$$ |
+| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). $$\mu = 0$$인 Bose 입자(광자)의 점유수와 흑체 스펙트럼 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-solid.js' | relative_url }}"></script>

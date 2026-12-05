@@ -48,24 +48,13 @@ NOTE 12-05-01 · 좌표평면과 그래프 작도
 2. 함수의 정의를 알아야 한다. 입력 하나에 출력이 하나만 대응하는 규칙이다.
 3. 이차식의 인수분해와 완전제곱식을 쓴다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Descartes | Descartes, R. *La Géométrie* (1637). *Discours de la méthode* 의 부록. 곡선을 두 미지수의 방정식으로 나타내는 방법의 출발점이다. |
-| Abramson 2.1 | Abramson, J. 외. *College Algebra 2e*, OpenStax, 2.1절 "The Rectangular Coordinate Systems and Graphs". 좌표, 점 찍기, 절편, 거리와 중점 공식. [openstax.org](https://openstax.org/books/college-algebra-2e/pages/2-1-the-rectangular-coordinate-systems-and-graphs) |
-| Abramson 3.2 | 같은 책 3.2절 "Domain and Range". [openstax.org](https://openstax.org/books/college-algebra-2e/pages/3-2-domain-and-range) |
-| Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 1장 중 좌표평면과 방정식의 그래프, 대칭 검사를 다루는 절. <span class="ref-unverified">(절 번호 미확인)</span> |
-| NOTE 11-20-01 | [다항함수와 유리함수의 그래프 개형]({{ '/notes/polynomial-rational-function-graphing/' | relative_url }}). 양 끝에서의 극한, 영점의 중복도, 구멍과 점근선으로 개형을 정하는 절차 |
-| NOTE 12-10-01 | [함수의 변환과 역함수]({{ '/notes/function-transformations-and-inverses/' | relative_url }}). 좌표를 맞바꾼 점과 $$y = x$$ 대칭 |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -99,7 +88,7 @@ $$(3, 1)$$과 $$(1, 3)$$은 다른 점이다. 두 좌표를 맞바꾼 점은 원
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-이 대응으로 평면의 점 하나와 실수의 순서쌍 하나가 정확히 하나씩 짝을 이룬다. 도형에 관한 문제를 수와 식에 관한 문제로 바꿀 수 있는 근거가 이 대응이다. 곡선을 두 미지수의 방정식으로 나타내는 방법은 Descartes의 1637년 저작에서 시작되었고, 좌표의 이름도 여기서 왔다.
+이 대응으로 평면의 점 하나와 실수의 순서쌍 하나가 정확히 하나씩 짝을 이룬다. 도형에 관한 문제를 수와 식에 관한 문제로 바꿀 수 있는 근거가 이 대응이다. 곡선을 두 미지수의 방정식으로 나타내는 방법은 Descartes[[1]](#ref-1)의 1637년 저작에서 시작되었고, 좌표의 이름도 여기서 왔다.
 </div>
 
 ### B. 거리와 중점
@@ -360,6 +349,24 @@ $$
 
 1. 도형 전체를 옮기고 돌리는 방법은 NOTE 12-05-02 에서 다룬다.
 2. 함수 $$y = a f(b(x - c)) + d$$의 그래프 변환과 역함수는 NOTE 12-10-01 에서 다룬다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Descartes | Descartes, R. *La Géométrie* (1637). *Discours de la méthode* 의 부록. 곡선을 두 미지수의 방정식으로 나타내는 방법의 출발점이다. |
+| <span id="ref-2">[2]</span> | Abramson 2.1 | Abramson, J. 외. *College Algebra 2e*, OpenStax, 2.1절 "The Rectangular Coordinate Systems and Graphs". 좌표, 점 찍기, 절편, 거리와 중점 공식. [openstax.org](https://openstax.org/books/college-algebra-2e/pages/2-1-the-rectangular-coordinate-systems-and-graphs) |
+| <span id="ref-3">[3]</span> | Abramson 3.2 | 같은 책 3.2절 "Domain and Range". [openstax.org](https://openstax.org/books/college-algebra-2e/pages/3-2-domain-and-range) |
+| <span id="ref-4">[4]</span> | Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 1장 중 좌표평면과 방정식의 그래프, 대칭 검사를 다루는 절. <span class="ref-unverified">(절 번호 미확인)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 11-20-01 | [다항함수와 유리함수의 그래프 개형]({{ '/notes/polynomial-rational-function-graphing/' | relative_url }}). 양 끝에서의 극한, 영점의 중복도, 구멍과 점근선으로 개형을 정하는 절차 |
+| NOTE 12-10-01 | [함수의 변환과 역함수]({{ '/notes/function-transformations-and-inverses/' | relative_url }}). 좌표를 맞바꾼 점과 $$y = x$$ 대칭 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-graph.js' | relative_url }}"></script>

@@ -49,22 +49,13 @@ NOTE 12-50-02 · 원통좌표계와 구좌표계
 2. 단위원에 의한 sin, cos의 정의와 arccos의 값의 범위 $$[0, \pi]$$를 알아야 한다([삼각함수]({{ '/notes/trigonometric-functions/' | relative_url }})).
 3. 3.I 와 3.J 에서는 정적분을 쓴다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| DLMF §1.5(ii) | NIST Digital Library of Mathematical Functions, [§1.5(ii) Coordinate Systems](https://dlmf.nist.gov/1.5#ii). 원통좌표는 식 1.5.14, 구좌표는 식 1.5.16 이다. 반지름 기호로 원통좌표에 r, 구좌표에 ρ를 쓴다. |
-| DLMF §1.5(vi) | NIST Digital Library of Mathematical Functions, [§1.5(vi) Jacobians and Change of Variables](https://dlmf.nist.gov/1.5#vi). |
-| Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 12.1 Three-Dimensional Coordinate Systems, 15.7 Triple Integrals in Cylindrical Coordinates, 15.8 Triple Integrals in Spherical Coordinates, 15.9 Change of Variables in Multiple Integrals. |
-| ISO 80000-2 | ISO 80000-2:2019, *Quantities and units — Part 2: Mathematics*. 원통좌표를 $$(\rho, \varphi, z)$$, 구좌표를 $$(r, \vartheta, \varphi)$$로 적는다 <span class="ref-unverified">(표준 원문 미확인)</span>. |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -130,12 +121,12 @@ $$
 
 | 관례 | 거리 | 양의 z축에서 잰 각 | z축 둘레의 각 | 사용처 |
 |---|---|---|---|---|
-| 이 노트 | r | θ | φ | 물리, ISO 80000-2, DLMF(거리는 ρ) |
-| 다른 관례 | ρ | φ | θ | 다수의 미적분 교재(Stewart 등) |
+| 이 노트 | r | θ | φ | 물리, ISO 80000-2 [[4]](#ref-4), DLMF(거리는 ρ) |
+| 다른 관례 | ρ | φ | θ | 다수의 미적분 교재(Stewart 등 [[3]](#ref-3)) |
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
-두 관례에서 θ와 φ의 뜻이 서로 바뀐다. 식을 옮겨 적기 전에 그 문헌에서 어느 각이 z축에서 잰 각인지 먼저 확인한다. 판별 방법은 z의 식이다. $$z = r\cos\theta$$이면 이 노트의 관례이고, $$z = \rho\cos\varphi$$이면 다른 관례다. DLMF §1.5(ii)도 수학에서는 두 기호를 바꿔 쓰는 일이 많다고 적고 있다.
+두 관례에서 θ와 φ의 뜻이 서로 바뀐다. 식을 옮겨 적기 전에 그 문헌에서 어느 각이 z축에서 잰 각인지 먼저 확인한다. 판별 방법은 z의 식이다. $$z = r\cos\theta$$이면 이 노트의 관례이고, $$z = \rho\cos\varphi$$이면 다른 관례다. DLMF §1.5(ii) [[1]](#ref-1)도 수학에서는 두 기호를 바꿔 쓰는 일이 많다고 적고 있다.
 </div>
 
 ### D. 구좌표에서 Cartesian 좌표로
@@ -442,6 +433,17 @@ $$
 ### B. 후속 작업
 
 1. 좌표계마다 달라지는 단위벡터와, 벡터의 성분을 좌표계 사이에서 바꾸는 방법은 이후 노트에서 다룬다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | DLMF §1.5(ii) | NIST Digital Library of Mathematical Functions, [§1.5(ii) Coordinate Systems](https://dlmf.nist.gov/1.5#ii). 원통좌표는 식 1.5.14, 구좌표는 식 1.5.16 이다. 반지름 기호로 원통좌표에 r, 구좌표에 ρ를 쓴다. |
+| <span id="ref-2">[2]</span> | DLMF §1.5(vi) | NIST Digital Library of Mathematical Functions, [§1.5(vi) Jacobians and Change of Variables](https://dlmf.nist.gov/1.5#vi). |
+| <span id="ref-3">[3]</span> | Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 12.1 Three-Dimensional Coordinate Systems, 15.7 Triple Integrals in Cylindrical Coordinates, 15.8 Triple Integrals in Spherical Coordinates, 15.9 Change of Variables in Multiple Integrals. |
+| <span id="ref-4">[4]</span> | ISO 80000-2 | ISO 80000-2:2019, *Quantities and units — Part 2: Mathematics*. 원통좌표를 $$(\rho, \varphi, z)$$, 구좌표를 $$(r, \vartheta, \varphi)$$로 적는다 <span class="ref-unverified">(표준 원문 미확인)</span>. |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-coord.js' | relative_url }}"></script>

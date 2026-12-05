@@ -22,11 +22,11 @@ NOTE 46-05-03 · Planck 상수
 $$u_\nu(T) = \frac{8\pi h\nu^3}{c^3}\,\frac{1}{e^{h\nu/k_BT} - 1}$$
 
 2. 이 식이 NOTE 46-05-02의 Rayleigh-Jeans 법칙과 NOTE 46-05-01의 Wien 분포식을 양 끝의 극한으로 품고 있음을 보인다.
-3. 상수 $$h$$가 스펙트럼에서 맡는 역할을 밝히고, Planck가 1901년에 두 측정값에서 $$h$$와 $$k_B$$를 구한 계산을 다시 한다.
+3. 상수 $$h$$가 스펙트럼에서 맡는 역할을 밝히고, Planck[[1]](#ref-1)가 1901년에 두 측정값에서 $$h$$와 $$k_B$$를 구한 계산을 다시 한다.
 
 ### B. 적용 범위
 
-1. 3.A와 3.B는 지금 교과서가 쓰는 유도(에너지 준위와 Boltzmann 인자)다. Planck의 1901년 논문은 엔트로피에서 출발하는 다른 길을 썼고, 3.C에 따로 적는다.
+1. 3.A와 3.B는 지금 교과서가 쓰는 유도(에너지 준위와 Boltzmann 인자)다. Planck[[1]](#ref-1)의 1901년 논문은 엔트로피에서 출발하는 다른 길을 썼고, 3.C에 따로 적는다.
 2. 광전 효과, 원자 스펙트럼처럼 $$h$$가 나타나는 다른 현상은 3.F에서 언급만 한다.
 3. 진동자의 바닥 에너지 $$h\nu/2$$는 온도에 따라 변하지 않아 스펙트럼에 나타나지 않으므로 뺀다.
 
@@ -36,7 +36,7 @@ $$u_\nu(T) = \frac{8\pi h\nu^3}{c^3}\,\frac{1}{e^{h\nu/k_BT} - 1}$$
 2. 모드 수 $$8\pi\nu^2/c^3$$에 이 평균 에너지를 곱한 것이 Planck 법칙이다. $$x \ll 1$$에서 Rayleigh-Jeans 법칙이 되고 그때 $$h$$는 식에서 사라진다. $$x \gg 1$$에서는 Wien 분포식이 된다.
 3. 스펙트럼이 꺾이는 자리는 $$h\nu \approx 2.82\,k_BT$$다. $$h$$를 줄이면 꺾이는 자리가 높은 진동수로 밀려나고 전체 에너지는 $$1/h^3$$으로 커진다. $$h \to 0$$이 자외선 파탄이다(그림 2).
 4. Planck 법칙을 적분하면 $$\sigma = 2\pi^5k_B^4/15h^3c^2$$, $$b = hc/4.9651\,k_B$$다. 측정값 두 개가 미지수 $$h$$, $$k_B$$ 두 개를 정한다(그림 3).
-5. Planck가 1901년 논문에 적은 입력값으로 다시 계산하면 $$h = 6.55\times10^{-34}$$ J·s, $$k = 1.346\times10^{-23}$$ J/K로 논문의 값과 같다. 지금의 값보다 각각 1.2 %, 2.5 % 작다.
+5. Planck[[1]](#ref-1)가 1901년 논문에 적은 입력값으로 다시 계산하면 $$h = 6.55\times10^{-34}$$ J·s, $$k = 1.346\times10^{-23}$$ J/K로 논문의 값과 같다. 지금의 값보다 각각 1.2 %, 2.5 % 작다.
 6. 2019년부터 $$h = 6.626\,070\,15\times10^{-34}$$ J·s는 불확도가 없는 정의값이고, 킬로그램이 이 값으로 정의된다.
 
 ## 2. 준비 정보
@@ -47,34 +47,14 @@ $$u_\nu(T) = \frac{8\pi h\nu^3}{c^3}\,\frac{1}{e^{h\nu/k_BT} - 1}$$
 2. Boltzmann 인자 $$e^{-E/k_BT}$$와 분배 함수, 등비급수의 합.
 3. $$\sigma T^4$$과 $$\lambda_\text{max}T = b$$(NOTE 46-05-01의 3.D, 3.E).
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 46-05-01 | [흑체 복사]({{ '/notes/blackbody-radiation/' | relative_url }}). Kirchhoff 법칙, $$\sigma T^4$$, Wien 변위 법칙 |
-| NOTE 46-05-02 | [Rayleigh-Jeans 법칙]({{ '/notes/rayleigh-jeans-law/' | relative_url }}). 모드 세기와 고전 등분배의 결과 |
-| NOTE 21-20-01 | [우주배경복사]({{ '/notes/cosmic-microwave-background/' | relative_url }}). Planck 법칙이 봉우리 세기의 0.02 % 안에서 확인된 측정 |
-| NOTE 45-20-01 | [Fermi-Dirac 분포]({{ '/notes/fermi-dirac-distribution/' | relative_url }}). 분모의 부호가 반대인 Fermi 입자의 점유수 |
-| NOTE 46-10-01 | [Bell 부등식]({{ '/notes/bell-inequality/' | relative_url }}). 양자역학의 예측이 고전적 설명의 한계를 넘는 다른 예 |
-| NOTE 31-10-02 | [Millikan 기름방울 실험]({{ '/notes/millikan-oil-drop-experiment/' | relative_url }}). 기본 전하를 직접 잰 값과, 거기서 거꾸로 구한 $$k$$와 $$h$$ |
-| Planck 1901 | Planck, M. (1901). Ueber das Gesetz der Energieverteilung im Normalspectrum. *Ann. Phys.* 309, 553–563. doi:10.1002/andp.19013090310. 독일어 Wikisource의 전문으로 읽었다. 3절 $$\varepsilon$$의 도입, 식 (6), 10절 $$\varepsilon = h\nu$$, 식 (11)~(13), 11~12절의 수치와 식 (14)~(16) |
-| Planck 1900 | Planck, M. (1900). *Verh. Dtsch. Phys. Ges.* 2, 202(10월 19일)와 237(12월 14일). 서지는 Planck 1901의 머리말에서 확인 <span class="ref-unverified">(두 발표문의 제목과 본문은 원문 미확인)</span> |
-| Kurlbaum | Kurlbaum, F. (1898). *Wied. Ann.* 65, 759. 0 °C와 100 °C 흑체의 전체 복사량 차이. Planck 1901의 11절에서 인용한 값을 썼다 <span class="ref-unverified">(원문 미확인)</span> |
-| Lummer & Pringsheim | Lummer, O. & Pringsheim, E. (1900). *Verh. Dtsch. Phys. Ges.* 2, 163과 176. $$\lambda_m\vartheta = 2940$$ μm·K. Planck 1901의 12절에서 인용한 값을 썼다 <span class="ref-unverified">(원문 미확인)</span> |
-| Einstein | Einstein, A. (1905). Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt. *Ann. Phys.* 322, 132–148. doi:10.1002/andp.19053220607 <span class="ref-unverified">(3.F.1의 내용은 원문 미확인)</span> |
-| Millikan | Millikan, R. A. (1916). A Direct Photoelectric Determination of Planck's "h". *Phys. Rev.* 7, 355–388. doi:10.1103/PhysRev.7.355 <span class="ref-unverified">(3.F.2의 값 6.57×10⁻²⁷ erg·s는 원문 미확인)</span> |
-| Newell 외 | Newell, D. B. et al. (2018). The CODATA 2017 values of h, e, k, and N_A for the revision of the SI. *Metrologia* 55, L13–L16. doi:10.1088/1681-7575/aa950a. 정의값을 정한 특별 조정 <span class="ref-unverified">(조정값 6.626 070 150(69)×10⁻³⁴ J·s는 원문 미확인)</span> |
-| CODATA 2022 | Mohr, P. J., Newell, D. B., Taylor, B. N. & Tiesinga, E. (2025). CODATA recommended values of the fundamental physical constants: 2022. *Rev. Mod. Phys.* 97, 025002. doi:10.1103/RevModPhys.97.025002. $$h$$, $$k_B$$, $$\sigma$$, $$b$$, 복사 상수 $$c_1$$, $$c_2$$의 값은 NIST 상수 목록(physics.nist.gov/cuu/Constants)에서 읽었다 |
-| SI | BIPM (2019). *The International System of Units (SI)*, 9판. $$h$$, $$c$$, $$\Delta\nu_\mathrm{Cs}$$의 값을 고정해 킬로그램을 정의 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 준위의 확률, 스펙트럼, 1901년 입력값에서 $$h$$와 $$k$$를 구하는 계산을 페이지를 열 때 수행해 SVG로 그린다 |
 | Python, SciPy | 4.A의 대조 계산. 노트 작성 때 한 번 계산 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -135,7 +115,7 @@ $$x \gg 1: \quad u_\nu \to \frac{8\pi h\nu^3}{c^3}\,e^{-h\nu/k_BT}$$
 
 ### C. Planck의 1901년 유도
 
-Planck 자신은 3.A와 다른 순서로 같은 식에 이르렀다. 논문(Planck 1901)의 절 번호를 따라 적는다.
+Planck 자신은 3.A와 다른 순서로 같은 식에 이르렀다. 논문(Planck 1901 [[1]](#ref-1))의 절 번호를 따라 적는다.
 
 1. 진동수 $$\nu$$인 진동자(Planck의 용어로 공명자) $$N$$개가 전체 에너지 $$U_N = NU$$를 나눠 갖는다. 엔트로피를 $$S_N = k\log W$$로 둔다(1~2절, 식 3).
 2. $$W$$를 세려면 $$U_N$$을 한없이 나눌 수 있는 연속량이 아니라 크기 $$\varepsilon$$인 에너지 요소 $$P$$개로 이루어진 양으로 보아야 한다. $$U_N = P\varepsilon$$(3절, 식 4).
@@ -174,9 +154,9 @@ $$k_B = \frac{k_B^4}{h^3}\left(\frac{h}{k_B}\right)^3 \propto \frac{\sigma b^3}{
 
 ### E. 1901년의 수치
 
-Planck 1901의 11~12절에 적힌 값과 계산을 그대로 따른다. 단위는 원문의 cgs다.
+Planck 1901 [[1]](#ref-1)의 11~12절에 적힌 값과 계산을 그대로 따른다. 단위는 원문의 cgs다.
 
-1. Kurlbaum의 측정에서 100 °C와 0 °C의 흑체가 1 cm²에서 1초에 내는 에너지의 차이는 $$7.31\times10^5$$ erg다. $$c = 3\times10^{10}$$ cm/s로 에너지 밀도의 상수를 구한다.
+1. Kurlbaum[[3]](#ref-3)의 측정에서 100 °C와 0 °C의 흑체가 1 cm²에서 1초에 내는 에너지의 차이는 $$7.31\times10^5$$ erg다. $$c = 3\times10^{10}$$ cm/s로 에너지 밀도의 상수를 구한다.
 
 $$a = \frac{4\times7.31\times10^5}{3\times10^{10}\times(373^4 - 273^4)} = 7.061\times10^{-15}\ \mathrm{erg\,cm^{-3}\,K^{-4}}$$
 
@@ -184,7 +164,7 @@ $$a = \frac{4\times7.31\times10^5}{3\times10^{10}\times(373^4 - 273^4)} = 7.061\
 
 $$\frac{k^4}{h^3} = \frac{a\,c^3}{48\pi\times1.0823} = 1.1682\times10^{15}$$
 
-3. Lummer와 Pringsheim의 측정값 $$\lambda_m T = 0.294$$ cm·K를 3.D.3에 넣는다.
+3. Lummer[[4]](#ref-4)와 Pringsheim의 측정값 $$\lambda_m T = 0.294$$ cm·K를 3.D.3에 넣는다.
 
 $$\frac{h}{k} = \frac{4.9651\times0.294}{3\times10^{10}} = 4.866\times10^{-11}$$
 
@@ -202,7 +182,7 @@ $$h = 6.55\times10^{-27}\ \mathrm{erg\,s}, \qquad k = 1.346\times10^{-16}\ \math
 | $$k$$ | $$1.346\times10^{-23}$$ J/K | $$1.381\times10^{-23}$$ | −2.5 % |
 
 6. $$h \propto \sigma b^4$$이어서 $$\sigma$$의 −6.6 %와 $$b^4$$의 +6.0 %가 대부분 상쇄된다. 입력값보다 $$h$$가 더 정확하게 나온 까닭이다. $$k \propto \sigma b^3$$은 상쇄가 덜 되어 −2.5 %가 남는다.
-7. $$k$$를 알면 기체 상수에서 Avogadro 수가, Faraday 상수에서 기본 전하가 나온다. Planck는 1900년 12월 발표에서 이렇게 구한 기본 전하를 $$4.69\times10^{-10}$$ esu로 적었다 <span class="ref-unverified">(Planck 1900의 값, 원문 미확인)</span>. 지금의 값 $$4.803\times10^{-10}$$ esu보다 2.4 % 작다. 3.E.5에서 $$k$$가 2.5 % 작은 것과 맞는다. Millikan이 1913년에 기름방울로 직접 잰 값은 $$4.774\times10^{-10}$$ esu다(NOTE 31-10-02).
+7. $$k$$를 알면 기체 상수에서 Avogadro 수가, Faraday 상수에서 기본 전하가 나온다. Planck는 1900년 12월 발표에서 이렇게 구한 기본 전하를 $$4.69\times10^{-10}$$ esu로 적었다 <span class="ref-unverified">(Planck 1900 [[2]](#ref-2)의 값, 원문 미확인)</span>. 지금의 값 $$4.803\times10^{-10}$$ esu보다 2.4 % 작다. 3.E.5에서 $$k$$가 2.5 % 작은 것과 맞는다. Millikan이 1913년에 기름방울로 직접 잰 값은 $$4.774\times10^{-10}$$ esu다(NOTE 31-10-02).
 
 <figure>
 <div class="nv-player" data-nv="planck-hk" aria-label="Animation: in the plane of h and k, a straight line shows the pairs allowed by the measured peak wavelength and a second, flatter curve shows the pairs allowed by the measured total radiation; a marker slides up the straight line while the readout gives h, k and the Stefan-Boltzmann constant that the pair implies, and stops where the two curves cross at h equal to 6.55 and k equal to 1.346; an open circle marks the present SI values 6.626 and 1.381"></div>
@@ -212,9 +192,9 @@ $$h = 6.55\times10^{-27}\ \mathrm{erg\,s}, \qquad k = 1.346\times10^{-16}\ \math
 
 ### F. 그 뒤의 h
 
-1. Einstein은 1905년에 빛 자체가 에너지 $$h\nu$$의 덩어리로 흡수되고 방출된다고 보고 광전 효과를 설명했다(Einstein).
-2. Millikan은 1916년에 광전 효과의 저지 전압과 진동수의 관계에서 $$h = 6.57\times10^{-27}$$ erg·s를 얻었다(Millikan). 흑체 복사와 무관한 측정에서 같은 상수가 나왔다. Bohr는 1913년에 원자가 내는 빛의 진동수를 $$h\nu = E_i - E_f$$로 두어 수소의 선 스펙트럼을 유도했다(NOTE 31-10-03).
-3. 2019년 5월 20일부터 SI는 $$h$$의 값을 고정한다. 킬로그램은 $$h$$, $$c$$, 세슘 진동수 $$\Delta\nu_\mathrm{Cs}$$의 고정값으로 정의된다(SI). 고정값은 Kibble 저울과 규소 구의 원자 수 세기 측정을 모은 2017년 특별 조정에서 정했다(Newell 외).
+1. Einstein은 1905년에 빛 자체가 에너지 $$h\nu$$의 덩어리로 흡수되고 방출된다고 보고 광전 효과를 설명했다(Einstein [[5]](#ref-5)).
+2. Millikan은 1916년에 광전 효과의 저지 전압과 진동수의 관계에서 $$h = 6.57\times10^{-27}$$ erg·s를 얻었다(Millikan [[6]](#ref-6)). 흑체 복사와 무관한 측정에서 같은 상수가 나왔다. Bohr는 1913년에 원자가 내는 빛의 진동수를 $$h\nu = E_i - E_f$$로 두어 수소의 선 스펙트럼을 유도했다(NOTE 31-10-03).
+3. 2019년 5월 20일부터 SI는 $$h$$의 값을 고정한다. 킬로그램은 $$h$$, $$c$$, 세슘 진동수 $$\Delta\nu_\mathrm{Cs}$$의 고정값으로 정의된다(SI [[9]](#ref-9)). 고정값은 Kibble 저울과 규소 구의 원자 수 세기 측정을 모은 2017년 특별 조정에서 정했다(Newell 외 [[7]](#ref-7)).
 
 $$h = 6.626\,070\,15\times10^{-34}\ \mathrm{J\,s} = 4.135\,667\,696\ldots\times10^{-15}\ \mathrm{eV\,s}$$
 
@@ -227,14 +207,14 @@ $$h = 6.626\,070\,15\times10^{-34}\ \mathrm{J\,s} = 4.135\,667\,696\ldots\times1
 
 | 양 | 이 노트의 계산 | 기준값 |
 |---|---|---|
-| $$\sigma = 2\pi^5k_B^4/15h^3c^2$$ | $$5.670\,374\,419\times10^{-8}$$ W m⁻² K⁻⁴ | $$5.670\,374\,419\ldots\times10^{-8}$$ (CODATA 2022) |
-| $$b = hc/4.9651\,k_B$$ | $$2.897\,771\,955\times10^{-3}$$ m·K | $$2.897\,771\,955\ldots\times10^{-3}$$ (CODATA 2022) |
-| $$c_1 = 2\pi hc^2$$ | $$3.741\,771\,852\times10^{-16}$$ W m² | $$3.741\,771\,852\ldots\times10^{-16}$$ (CODATA 2022) |
-| $$c_2 = hc/k_B$$ | $$1.438\,776\,877\times10^{-2}$$ m·K | $$1.438\,776\,877\ldots\times10^{-2}$$ (CODATA 2022) |
-| 1901년 입력값에서 $$a$$ | $$7.0616\times10^{-15}$$ | $$7.061\times10^{-15}$$ (Planck 1901) |
-| 1901년 입력값에서 $$k^4/h^3$$ | $$1.1682\times10^{15}$$ | $$1.1682\times10^{15}$$ (Planck 1901, 식 14) |
-| 1901년 입력값에서 $$h$$ | $$6.549\times10^{-27}$$ erg·s | $$6.55\times10^{-27}$$ (Planck 1901, 식 15) |
-| 1901년 입력값에서 $$k$$ | $$1.3458\times10^{-16}$$ erg/K | $$1.346\times10^{-16}$$ (Planck 1901, 식 16) |
+| $$\sigma = 2\pi^5k_B^4/15h^3c^2$$ | $$5.670\,374\,419\times10^{-8}$$ W m⁻² K⁻⁴ | $$5.670\,374\,419\ldots\times10^{-8}$$ (CODATA 2022 [[8]](#ref-8)) |
+| $$b = hc/4.9651\,k_B$$ | $$2.897\,771\,955\times10^{-3}$$ m·K | $$2.897\,771\,955\ldots\times10^{-3}$$ (CODATA 2022 [[8]](#ref-8)) |
+| $$c_1 = 2\pi hc^2$$ | $$3.741\,771\,852\times10^{-16}$$ W m² | $$3.741\,771\,852\ldots\times10^{-16}$$ (CODATA 2022 [[8]](#ref-8)) |
+| $$c_2 = hc/k_B$$ | $$1.438\,776\,877\times10^{-2}$$ m·K | $$1.438\,776\,877\ldots\times10^{-2}$$ (CODATA 2022 [[8]](#ref-8)) |
+| 1901년 입력값에서 $$a$$ | $$7.0616\times10^{-15}$$ | $$7.061\times10^{-15}$$ (Planck 1901 [[1]](#ref-1)) |
+| 1901년 입력값에서 $$k^4/h^3$$ | $$1.1682\times10^{15}$$ | $$1.1682\times10^{15}$$ (Planck 1901 [[1]](#ref-1), 식 14) |
+| 1901년 입력값에서 $$h$$ | $$6.549\times10^{-27}$$ erg·s | $$6.55\times10^{-27}$$ (Planck 1901 [[1]](#ref-1), 식 15) |
+| 1901년 입력값에서 $$k$$ | $$1.3458\times10^{-16}$$ erg/K | $$1.346\times10^{-16}$$ (Planck 1901 [[1]](#ref-1), 식 16) |
 
 1. 위 네 줄은 2019년 SI 정의값에서 계산했다. 아래 네 줄은 3.E의 입력값(원문의 $$c = 3\times10^{10}$$ cm/s, 1.0823, 4.9651 포함)으로 다시 계산한 값이고, 논문에 인쇄된 자릿수까지 같다.
 2. 그림 3의 JavaScript는 같은 입력값에서 교점을 계산한다. Python 계산과 같은 값을 준다.
@@ -248,7 +228,7 @@ $$h = 6.626\,070\,15\times10^{-34}\ \mathrm{J\,s} = 4.135\,667\,696\ldots\times1
 ### C. 이 노트의 유도가 가정한 것
 
 1. 3.A는 에너지 준위 $$nh\nu$$와 Boltzmann 인자를 가정으로 받아들인다. 준위가 왜 그런지는 양자역학의 조화 진동자 풀이에서 나오고, 이 노트의 범위 밖이다. 그 풀이가 출발하는 방정식은 NOTE 46-07-01에 있다.
-2. Planck의 1901년 논문은 $$\varepsilon = h\nu$$를 진동자들이 나눠 갖는 에너지의 셈 단위로 도입했다. 빛 자체가 $$h\nu$$의 덩어리라는 해석은 3.F.1의 Einstein에서 나왔다.
+2. Planck[[1]](#ref-1)의 1901년 논문은 $$\varepsilon = h\nu$$를 진동자들이 나눠 갖는 에너지의 셈 단위로 도입했다. 빛 자체가 $$h\nu$$의 덩어리라는 해석은 3.F.1의 Einstein에서 나왔다.
 
 ## 5. 종료
 
@@ -258,6 +238,33 @@ $$h = 6.626\,070\,15\times10^{-34}\ \mathrm{J\,s} = 4.135\,667\,696\ldots\times1
 2. Planck 법칙은 $$h\nu \ll k_BT$$에서 Rayleigh-Jeans 법칙, $$h\nu \gg k_BT$$에서 Wien 분포식이고, 그 경계를 $$h$$가 정한다.
 3. $$\sigma$$와 $$b$$는 $$h$$, $$k_B$$, $$c$$로 쓰인다. Planck는 두 측정값에서 $$h = 6.55\times10^{-34}$$ J·s를 얻었고, 지금의 정의값 $$6.626\,070\,15\times10^{-34}$$ J·s와 1.2 % 다르다.
 4. 흑체 복사에서 시작한 세 노트의 흐름은 다음과 같다. 열역학이 스펙트럼의 꼴을 함수 하나로 줄였고(NOTE 46-05-01), 고전 통계로 계산한 그 함수는 발산했으며(NOTE 46-05-02), 발산을 없애는 데 필요한 상수가 $$h$$다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Planck 1901 | Planck, M. (1901). Ueber das Gesetz der Energieverteilung im Normalspectrum. *Ann. Phys.* 309, 553–563. doi:10.1002/andp.19013090310. 독일어 Wikisource의 전문으로 읽었다. 3절 $$\varepsilon$$의 도입, 식 (6), 10절 $$\varepsilon = h\nu$$, 식 (11)~(13), 11~12절의 수치와 식 (14)~(16) |
+| <span id="ref-2">[2]</span> | Planck 1900 | Planck, M. (1900). *Verh. Dtsch. Phys. Ges.* 2, 202(10월 19일)와 237(12월 14일). 서지는 Planck 1901의 머리말에서 확인 <span class="ref-unverified">(두 발표문의 제목과 본문은 원문 미확인)</span> |
+| <span id="ref-3">[3]</span> | Kurlbaum | Kurlbaum, F. (1898). *Wied. Ann.* 65, 759. 0 °C와 100 °C 흑체의 전체 복사량 차이. Planck 1901의 11절에서 인용한 값을 썼다 <span class="ref-unverified">(원문 미확인)</span> |
+| <span id="ref-4">[4]</span> | Lummer & Pringsheim | Lummer, O. & Pringsheim, E. (1900). *Verh. Dtsch. Phys. Ges.* 2, 163과 176. $$\lambda_m\vartheta = 2940$$ μm·K. Planck 1901의 12절에서 인용한 값을 썼다 <span class="ref-unverified">(원문 미확인)</span> |
+| <span id="ref-5">[5]</span> | Einstein | Einstein, A. (1905). Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt. *Ann. Phys.* 322, 132–148. doi:10.1002/andp.19053220607 <span class="ref-unverified">(3.F.1의 내용은 원문 미확인)</span> |
+| <span id="ref-6">[6]</span> | Millikan | Millikan, R. A. (1916). A Direct Photoelectric Determination of Planck's "h". *Phys. Rev.* 7, 355–388. doi:10.1103/PhysRev.7.355 <span class="ref-unverified">(3.F.2의 값 6.57×10⁻²⁷ erg·s는 원문 미확인)</span> |
+| <span id="ref-7">[7]</span> | Newell 외 | Newell, D. B. et al. (2018). The CODATA 2017 values of h, e, k, and N_A for the revision of the SI. *Metrologia* 55, L13–L16. doi:10.1088/1681-7575/aa950a. 정의값을 정한 특별 조정 <span class="ref-unverified">(조정값 6.626 070 150(69)×10⁻³⁴ J·s는 원문 미확인)</span> |
+| <span id="ref-8">[8]</span> | CODATA 2022 | Mohr, P. J., Newell, D. B., Taylor, B. N. & Tiesinga, E. (2025). CODATA recommended values of the fundamental physical constants: 2022. *Rev. Mod. Phys.* 97, 025002. doi:10.1103/RevModPhys.97.025002. $$h$$, $$k_B$$, $$\sigma$$, $$b$$, 복사 상수 $$c_1$$, $$c_2$$의 값은 NIST 상수 목록(physics.nist.gov/cuu/Constants)에서 읽었다 |
+| <span id="ref-9">[9]</span> | SI | BIPM (2019). *The International System of Units (SI)*, 9판. $$h$$, $$c$$, $$\Delta\nu_\mathrm{Cs}$$의 값을 고정해 킬로그램을 정의 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 46-05-01 | [흑체 복사]({{ '/notes/blackbody-radiation/' | relative_url }}). Kirchhoff 법칙, $$\sigma T^4$$, Wien 변위 법칙 |
+| NOTE 46-05-02 | [Rayleigh-Jeans 법칙]({{ '/notes/rayleigh-jeans-law/' | relative_url }}). 모드 세기와 고전 등분배의 결과 |
+| NOTE 21-20-01 | [우주배경복사]({{ '/notes/cosmic-microwave-background/' | relative_url }}). Planck 법칙이 봉우리 세기의 0.02 % 안에서 확인된 측정 |
+| NOTE 45-20-01 | [Fermi-Dirac 분포]({{ '/notes/fermi-dirac-distribution/' | relative_url }}). 분모의 부호가 반대인 Fermi 입자의 점유수 |
+| NOTE 46-10-01 | [Bell 부등식]({{ '/notes/bell-inequality/' | relative_url }}). 양자역학의 예측이 고전적 설명의 한계를 넘는 다른 예 |
+| NOTE 31-10-02 | [Millikan 기름방울 실험]({{ '/notes/millikan-oil-drop-experiment/' | relative_url }}). 기본 전하를 직접 잰 값과, 거기서 거꾸로 구한 $$k$$와 $$h$$ |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-blackbody.js' | relative_url }}"></script>

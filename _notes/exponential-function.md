@@ -26,7 +26,7 @@ NOTE 12-30-01 · 지수함수
 
 1. 밑이 $$a > 0$$, $$a \neq 1$$인 실함수 $$y = a^x$$과 그 변환 $$y = c\,a^{x-p} + q$$에 적용한다.
 2. 평행이동, 신축, 대칭이동의 일반 규칙은 NOTE 12-10-01을 따르고 여기서 다시 유도하지 않는다.
-3. 극한의 존재와 연속성은 2.B 의 해석학 교재에 맡기고, 이 노트는 결과와 수치 확인을 다룬다.
+3. 극한의 존재와 연속성은 해석학 교재 [[2]](#ref-2)에 맡기고, 이 노트는 결과와 수치 확인을 다룬다.
 4. 역함수인 로그함수는 NOTE 12-30-02에서 다룬다.
 
 ### C. 결과 요약
@@ -47,23 +47,14 @@ NOTE 12-30-01 · 지수함수
 2. 그래프의 평행이동, 신축, 대칭이동과 일대일 함수의 뜻을 알아야 한다(NOTE 12-10-01).
 3. 거듭제곱근 $$\sqrt[n]{a}$$의 뜻을 알아야 한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 4.1절 (Exponential Functions), 4.2절 (The Natural Exponential Function). |
-| Rudin | Rudin, W. *Principles of Mathematical Analysis*, 3판. 실수 지수의 정의(1장 연습문제), $$e$$의 정의와 $$\lim (1+1/n)^n = e$$(3장), 지수함수와 로그함수(8장). <span class="ref-unverified">(정리·문제 번호 미확인)</span> |
-| Euler | Euler, L. *Introductio in analysin infinitorum*, 1권, 1748. 지수함수와 로그를 함께 다루고 기호 $$e$$를 쓴 저작. <span class="ref-unverified">(장 번호 미확인)</span> |
-| MacTutor | O'Connor, J. J. & Robertson, E. F. "The number e", MacTutor History of Mathematics, University of St Andrews. <https://mathshistory.st-andrews.ac.uk/HistTopics/e/> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 | Node.js | 4절 표의 수치 계산. 배정밀도 부동소수점을 쓴다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -102,7 +93,7 @@ $$
 $$
 
 9. $$0 < a < 1$$일 때는 $$a^x = (1/a)^{-x}$$으로 정한다.
-10. 이렇게 정한 실수 지수에서도 지수법칙이 성립한다. 증명은 Rudin을 따른다.
+10. 이렇게 정한 실수 지수에서도 지수법칙이 성립한다. 증명은 Rudin[[2]](#ref-2)을 따른다.
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
@@ -244,7 +235,7 @@ $$
 $$
 
 3. n을 키우며 값을 계산한다(4.B). $$n = 1, 2, 12, 365$$에서 2, 2.25, 2.613035, 2.714567이다.
-4. 이 수열이 증가하면서 3을 넘지 않음을 받아들인다. 증명은 Rudin을 따른다.
+4. 이 수열이 증가하면서 3을 넘지 않음을 받아들인다. 증명은 Rudin[[2]](#ref-2)을 따른다.
 5. 증가하고 위로 유계인 수열은 수렴하므로 극한이 존재한다. 이 극한을 $$e$$라 한다.
 
 $$
@@ -260,7 +251,7 @@ $$
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-복리 계산에서 이 극한을 처음 다룬 사람은 Jacob Bernoulli(1683)다. 기호 $$e$$와 지수함수의 체계적인 서술은 Euler의 1748년 저작에서 자리 잡았다(MacTutor).
+복리 계산에서 이 극한을 처음 다룬 사람은 Jacob Bernoulli(1683)다. 기호 $$e$$와 지수함수의 체계적인 서술은 Euler[[3]](#ref-3)의 1748년 저작에서 자리 잡았다(MacTutor [[4]](#ref-4)).
 </div>
 
 <figure>
@@ -297,7 +288,7 @@ $$
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-7단계는 근사식을 쓴 설명이며 엄밀한 증명은 Rudin을 따른다. 일반 밑에서는 $$m(a) = \ln a$$이다. $$a^x = e^{x\ln a}$$가 $$e^x$$을 가로로 $$1/\ln a$$배 한 것이어서 기울기가 $$\ln a$$배가 되기 때문이다(3.E, NOTE 12-30-02).
+7단계는 근사식을 쓴 설명이며 엄밀한 증명은 Rudin[[2]](#ref-2)을 따른다. 일반 밑에서는 $$m(a) = \ln a$$이다. $$a^x = e^{x\ln a}$$가 $$e^x$$을 가로로 $$1/\ln a$$배 한 것이어서 기울기가 $$\ln a$$배가 되기 때문이다(3.E, NOTE 12-30-02).
 </div>
 
 <figure>
@@ -425,6 +416,17 @@ $$
 ### B. 후속 작업
 
 1. 지수함수는 일대일이므로 역함수를 가진다. 그 역함수인 로그함수를 NOTE 12-30-02에서 다룬다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 4.1절 (Exponential Functions), 4.2절 (The Natural Exponential Function). |
+| <span id="ref-2">[2]</span> | Rudin | Rudin, W. *Principles of Mathematical Analysis*, 3판. 실수 지수의 정의(1장 연습문제), $$e$$의 정의와 $$\lim (1+1/n)^n = e$$(3장), 지수함수와 로그함수(8장). <span class="ref-unverified">(정리·문제 번호 미확인)</span> |
+| <span id="ref-3">[3]</span> | Euler | Euler, L. *Introductio in analysin infinitorum*, 1권, 1748. 지수함수와 로그를 함께 다루고 기호 $$e$$를 쓴 저작. <span class="ref-unverified">(장 번호 미확인)</span> |
+| <span id="ref-4">[4]</span> | MacTutor | O'Connor, J. J. & Robertson, E. F. "The number e", MacTutor History of Mathematics, University of St Andrews. <https://mathshistory.st-andrews.ac.uk/HistTopics/e/> |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-explog.js' | relative_url }}"></script>

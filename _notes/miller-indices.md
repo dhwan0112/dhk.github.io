@@ -41,26 +41,13 @@ NOTE 44-05-01 · Miller 지수
 2. 평면의 방정식과 법선 벡터, 벡터의 내적과 외적.
 3. 분율 좌표. 점 $$x\mathbf a + y\mathbf b + z\mathbf c$$를 $$(x, y, z)$$로 적는다.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 44-10-01 | [Bragg 법칙]({{ '/notes/bragg-law/' | relative_url }}). 면간 거리 $$d_{hkl}$$가 반사각을 정한다. 한 면 가족 전체를 그린 그림이 3.C에 있다 |
-| NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$(hkl)$$면의 법선은 역격자 벡터 $$\mathbf G_{hkl}$$이고 $$d = 1/\lvert\mathbf G_{hkl}\rvert$$ |
-| NaCl 격자 상수 | $$a = 5.6402$$ Å, 26 °C (Swanson & Fuyat 1953, NBS Circular 539 Vol. II, p. 41) |
-| IUCr 사전, Miller indices | IUCr Online Dictionary of Crystallography, "Miller indices". 정의, 서로소 조건, Laue 지수와의 구분. <https://dictionary.iucr.org/Miller_indices> |
-| IUCr 사전, Bravais-Miller indices | 같은 사전, "Bravais-Miller indices". $$h + k + i = 0$$. <https://dictionary.iucr.org/Bravais-Miller_indices> |
-| IUCr 사전, Weiss zone law | 같은 사전, "Weiss zone law", "Zone axis". $$hu + kv + lw = 0$$과 정대축의 행렬식 표현. <https://dictionary.iucr.org/Weiss_zone_law> |
-| Miller | Miller, W. H. (1839). *A Treatise on Crystallography*. Cambridge. 이 표기를 체계적으로 쓴 책. <span class="ref-unverified">(원문 미확인, 출판사 표기 미확인)</span> |
-| Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 2장(결정의 기하). 면과 방향의 지수, 면간 거리와 면 사이 각의 식. <span class="ref-unverified">(식이 실린 부록 번호 미확인)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 그림. 면과 단위 세포가 만나는 다각형, 절편, 법선과 방향 사이 각을 페이지를 열 때 계산해 SVG로 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -79,7 +66,7 @@ NOTE 44-05-01 · Miller 지수
 1. 격자점을 지나는 평면을 하나 잡는다. 이 평면과 평행하고 간격이 같은 평면들이 모든 격자점을 나눠 갖는다. 이 묶음을 면 가족이라 부른다.
 2. 가족 가운데 원점을 지나는 면 바로 다음 면을 고른다. 이 면이 세 축을 자르는 점을 격자 상수 단위로 적는다. 예: $$\tfrac{1}{2}a,\ 1b,\ \infty$$.
 3. 세 수의 역수를 취한다. 예: $$2,\ 1,\ 0$$. 축과 평행하면 절편이 무한대이므로 역수는 0이다.
-4. 이 세 정수를 괄호에 쉼표 없이 적은 $$(210)$$이 Miller 지수다. 일반적으로 다음과 같다.
+4. 이 세 정수를 괄호에 쉼표 없이 적은 $$(210)$$이 Miller 지수[[5]](#ref-5)다. 일반적으로 다음과 같다.
 
 $$\text{절편} = \frac{a}{h},\ \frac{b}{k},\ \frac{c}{l} \quad\Longleftrightarrow\quad (hkl)$$
 
@@ -235,6 +222,26 @@ $$\frac{1}{d_{hkl}^2} = \frac{4}{3}\,\frac{h^2 + hk + k^2}{a^2} + \frac{l^2}{c^2
 1. Miller 지수 $$(hkl)$$은 원점에 가장 가까운 면의 축 절편 $$a/h, b/k, c/l$$의 분모다.
 2. 방향 $$[uvw]$$는 격자 벡터의 성분이다. 면 안에 놓일 조건 $$hu + kv + lw = 0$$은 모든 결정계에서 성립하지만, $$[hkl] \perp (hkl)$$은 입방정에서만 성립한다.
 3. 육방정의 네 번째 지수 $$i = -(h + k)$$는 대칭으로 같은 면을 같은 숫자 조합으로 적기 위한 것이다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | NaCl 격자 상수 | $$a = 5.6402$$ Å, 26 °C (Swanson & Fuyat 1953, NBS Circular 539 Vol. II, p. 41) |
+| <span id="ref-2">[2]</span> | IUCr 사전, Miller indices | IUCr Online Dictionary of Crystallography, "Miller indices". 정의, 서로소 조건, Laue 지수와의 구분. <https://dictionary.iucr.org/Miller_indices> |
+| <span id="ref-3">[3]</span> | IUCr 사전, Bravais-Miller indices | 같은 사전, "Bravais-Miller indices". $$h + k + i = 0$$. <https://dictionary.iucr.org/Bravais-Miller_indices> |
+| <span id="ref-4">[4]</span> | IUCr 사전, Weiss zone law | 같은 사전, "Weiss zone law", "Zone axis". $$hu + kv + lw = 0$$과 정대축의 행렬식 표현. <https://dictionary.iucr.org/Weiss_zone_law> |
+| <span id="ref-5">[5]</span> | Miller | Miller, W. H. (1839). *A Treatise on Crystallography*. Cambridge. 이 표기를 체계적으로 쓴 책. <span class="ref-unverified">(원문 미확인, 출판사 표기 미확인)</span> |
+| <span id="ref-6">[6]</span> | Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 2장(결정의 기하). 면과 방향의 지수, 면간 거리와 면 사이 각의 식. <span class="ref-unverified">(식이 실린 부록 번호 미확인)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 44-10-01 | [Bragg 법칙]({{ '/notes/bragg-law/' | relative_url }}). 면간 거리 $$d_{hkl}$$가 반사각을 정한다. 한 면 가족 전체를 그린 그림이 3.C에 있다 |
+| NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$(hkl)$$면의 법선은 역격자 벡터 $$\mathbf G_{hkl}$$이고 $$d = 1/\lvert\mathbf G_{hkl}\rvert$$ |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-crystal.js' | relative_url }}"></script>

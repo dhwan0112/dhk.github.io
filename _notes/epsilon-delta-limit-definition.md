@@ -44,19 +44,13 @@ NOTE 11-10-01 · 극한의 ε-δ 정의
 1. 절댓값 부등식과 삼각부등식을 다룰 수 있어야 한다.
 2. 전칭 기호($$\forall$$)와 존재 기호($$\exists$$)의 의미를 알아야 한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 2.4절 (The Precise Definition of a Limit). |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -297,6 +291,14 @@ $$
 3. 오차 식에 $$x$$ 에 따라 변하는 인수가 있으면 구간을 먼저 제한하고 min 으로 결합한다(3.D, 3.E).
 4. 제한 반지름은 함수가 정의되지 않는 점까지의 거리보다 작아야 한다(3.E).
 5. 극한의 비존재는 부정 명제 $$\exists \varepsilon,\ \forall \delta,\ \exists x$$ 로 증명한다(3.F).
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 2.4절 (The Precise Definition of a Limit). |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-math.js' | relative_url }}"></script>

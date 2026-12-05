@@ -47,23 +47,13 @@ NOTE 13-10-03 · 행렬 연산 중급
 1. 행렬의 곱, 단위행렬, 전치를 알아야 한다. [행렬 연산 기초]({{ '/notes/matrix-operations-basic/' | relative_url }})에 있다.
 2. 행렬의 열이 기저 벡터의 상이라는 해석을 알아야 한다. [행렬]({{ '/notes/matrix/' | relative_url }})에 있다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| OpenStax §7.6 | Abramson, J. *College Algebra 2e*, OpenStax, [7.6 Solving Systems with Gaussian Elimination](https://openstax.org/books/college-algebra-2e/pages/7-6-solving-systems-with-gaussian-elimination). |
-| OpenStax §7.7 | 같은 책, [7.7 Solving Systems with Inverses](https://openstax.org/books/college-algebra-2e/pages/7-7-solving-systems-with-inverses). |
-| OpenStax §7.8 | 같은 책, [7.8 Solving Systems with Cramer's Rule](https://openstax.org/books/college-algebra-2e/pages/7-8-solving-systems-with-cramers-rule). |
-| DLMF §1.3 | NIST Digital Library of Mathematical Functions, [§1.3 Determinants, Linear Operators, and Spectral Expansions](https://dlmf.nist.gov/1.3), (i) Determinants: Elementary Properties. |
-| Hefferon | Hefferon, J. [*Linear Algebra*](https://hefferon.net/linearalgebra/), 무료 공개 교재. Gauss 소거법과 행렬식을 다루는 장. <span class="ref-unverified">판과 장·절 번호는 원문 미확인</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 행 연산은 분수로 정확히 계산한다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -380,6 +370,18 @@ $$
 3. 기본 행 연산으로 첨가행렬을 계단 꼴로 만들면 연립방정식의 해, 행렬식, 계수, 역행렬을 모두 얻는다.
 4. 곱의 역행렬과 곱의 전치는 순서가 뒤집히고, 곱의 행렬식은 행렬식의 곱이다.
 5. 대각합, 직교 행렬, 닮음, LU 분해, 행렬 지수함수는 [행렬 연산 고급]({{ '/notes/matrix-operations-advanced/' | relative_url }})에서 이어진다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | OpenStax §7.6 | Abramson, J. *College Algebra 2e*, OpenStax, [7.6 Solving Systems with Gaussian Elimination](https://openstax.org/books/college-algebra-2e/pages/7-6-solving-systems-with-gaussian-elimination). |
+| <span id="ref-2">[2]</span> | OpenStax §7.7 | 같은 책, [7.7 Solving Systems with Inverses](https://openstax.org/books/college-algebra-2e/pages/7-7-solving-systems-with-inverses). |
+| <span id="ref-3">[3]</span> | OpenStax §7.8 | 같은 책, [7.8 Solving Systems with Cramer's Rule](https://openstax.org/books/college-algebra-2e/pages/7-8-solving-systems-with-cramers-rule). |
+| <span id="ref-4">[4]</span> | DLMF §1.3 | NIST Digital Library of Mathematical Functions, [§1.3 Determinants, Linear Operators, and Spectral Expansions](https://dlmf.nist.gov/1.3), (i) Determinants: Elementary Properties. |
+| <span id="ref-5">[5]</span> | Hefferon | Hefferon, J. [*Linear Algebra*](https://hefferon.net/linearalgebra/), 무료 공개 교재. Gauss 소거법과 행렬식을 다루는 장. <span class="ref-unverified">판과 장·절 번호는 원문 미확인</span> |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-linalg.js' | relative_url }}"></script>

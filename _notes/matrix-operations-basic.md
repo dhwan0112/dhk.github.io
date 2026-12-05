@@ -44,22 +44,13 @@ NOTE 13-10-02 · 행렬 연산 기초
 1. 행렬의 크기, 성분의 첨자, 행렬과 벡터의 곱 $$A\mathbf{x}$$를 알아야 한다. [행렬]({{ '/notes/matrix/' | relative_url }})에 있다.
 2. 합의 기호 $$\sum$$를 읽을 수 있어야 한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| OpenStax §7.5 | Abramson, J. *College Algebra 2e*, OpenStax, [7.5 Matrices and Matrix Operations](https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations). |
-| Hefferon | Hefferon, J. [*Linear Algebra*](https://hefferon.net/linearalgebra/), 무료 공개 교재. 행렬 연산을 다루는 절. <span class="ref-unverified">판과 장·절 번호는 원문 미확인</span> |
-| MIT 18.06 | Strang, G. [*18.06 Linear Algebra*](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/), MIT OpenCourseWare, Spring 2010. |
-| Axler | Axler, S. [*Linear Algebra Done Right*](https://linear.axler.net/), 4판, 2024, 공개 접근(CC BY-NC). 3장의 행렬 곱 정의. <span class="ref-unverified">장·절 번호는 원문 미확인</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 행렬을 그 자리에서 곱해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -310,6 +301,17 @@ $$
 3. 결합법칙과 분배법칙은 성립하고, 교환법칙과 소거법칙은 성립하지 않는다.
 4. 곱의 전치는 순서가 뒤집힌다.
 5. 곱을 되돌리는 역행렬과 넓이 배율인 행렬식은 [행렬 연산 중급]({{ '/notes/matrix-operations-intermediate/' | relative_url }})에서 이어진다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | OpenStax §7.5 | Abramson, J. *College Algebra 2e*, OpenStax, [7.5 Matrices and Matrix Operations](https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations). |
+| <span id="ref-2">[2]</span> | Hefferon | Hefferon, J. [*Linear Algebra*](https://hefferon.net/linearalgebra/), 무료 공개 교재. 행렬 연산을 다루는 절. <span class="ref-unverified">판과 장·절 번호는 원문 미확인</span> |
+| <span id="ref-3">[3]</span> | MIT 18.06 | Strang, G. [*18.06 Linear Algebra*](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/), MIT OpenCourseWare, Spring 2010. |
+| <span id="ref-4">[4]</span> | Axler | Axler, S. [*Linear Algebra Done Right*](https://linear.axler.net/), 4판, 2024, 공개 접근(CC BY-NC). 3장의 행렬 곱 정의. <span class="ref-unverified">장·절 번호는 원문 미확인</span> |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-linalg.js' | relative_url }}"></script>

@@ -17,7 +17,7 @@ NOTE 47-10-01 · Chadwick 중성자 실험
 
 ### A. 목적
 
-1. 폴로늄의 알파 입자를 맞은 베릴륨이 내는 투과성 방사선이 파라핀에서 양성자를 쳐 내는 실험(Chadwick, 1932)의 장치와 측정값을 정리한다.
+1. 폴로늄의 알파 입자를 맞은 베릴륨이 내는 투과성 방사선이 파라핀에서 양성자를 쳐 내는 실험(Chadwick, 1932 [[1]](#ref-1)[[2]](#ref-2))의 장치와 측정값을 정리한다.
 2. 이 방사선을 감마선(양자)으로 보면 에너지와 운동량 보존에 어긋나는 까닭을 Compton 되튐 식으로 계산한다.
 
 $$T_{\max} = \frac{2(h\nu)^2}{mc^2 + 2h\nu}$$
@@ -30,7 +30,7 @@ $$\frac{u_p}{u_N} = \frac{M + 14}{M + 1}$$
 
 ### B. 적용 범위
 
-1. 측정값은 Chadwick의 1932년 논문 두 편과 1935년 Nobel 강연에 실린 값을 그대로 쓴다. 이 노트에서 새로 측정하거나 시뮬레이션한 값은 없다.
+1. 측정값은 Chadwick의 1932년 논문 두 편과 1935년 Nobel 강연 [[5]](#ref-5)에 실린 값을 그대로 쓴다. 이 노트에서 새로 측정하거나 시뮬레이션한 값은 없다.
 2. 충돌은 정지한 원자핵과의 정면 탄성 충돌만 다룬다. 최대 되튐 속력은 정면 충돌에서 나오므로, 측정한 최대 속력과 비교하는 데는 이것으로 충분하다.
 3. 속력이 $$0.11c$$ 이하이므로 입자의 운동은 비상대론 식으로 계산한다. 양자의 되튐(3.B)만 상대론 식을 쓴다.
 4. 중성자의 내부 구조, 핵력, 중성자 포획과 핵변환은 다루지 않는다.
@@ -53,32 +53,14 @@ $$\frac{u_p}{u_N} = \frac{M + 14}{M + 1}$$
 3. 광자의 에너지 $$h\nu$$와 운동량 $$h\nu/c$$, 상대론의 $$E^2 = (pc)^2 + (mc^2)^2$$.
 4. 질량 결손과 $$E = mc^2$$. 원자 질량 단위 1 u는 931.494 MeV에 해당한다.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 알파 입자와 원자핵의 충돌, 핵 모형 |
-| NOTE 31-20-01 | [Maxwell-Boltzmann 분포]({{ '/notes/maxwell-boltzmann-distribution-from-collisions/' | relative_url }}). 같은 질량의 입자가 탄성 충돌로 에너지를 주고받는 과정 |
-| Chadwick (Nature) | Chadwick, J. (1932). Possible Existence of a Neutron. *Nature* 129, 312. doi:10.1038/129312a0. 2월 17일 자 편지. 납 흡수 계수 0.3 cm⁻¹, 양성자 속력 3.2 × 10⁹ cm/s, 양자 가설의 한계 14 MeV <span class="ref-unverified">(본문은 학술지 원본이 아니라 전사본으로 확인)</span> |
-| Chadwick (Proc.) | Chadwick, J. (1932). The Existence of a Neutron. *Proc. R. Soc. Lond. A* 136, 692–708. doi:10.1098/rspa.1932.0112. 이 노트의 장치 치수, 비정, 속력, 질량 계산의 출처 <span class="ref-unverified">(본문은 학술지 원본이 아니라 chemteam.info의 전사본으로 확인)</span> |
-| Feather | Feather, N. (1932). The Collisions of Neutrons with Nitrogen Nuclei. *Proc. R. Soc. Lond. A* 136, 709–727. doi:10.1098/rspa.1932.0113. 질소 되튐 원자의 최대 비정 3.5 mm <span class="ref-unverified">(값은 Chadwick의 인용으로만 확인)</span> |
-| Dee | Dee, P. I. (1932). Attempts to Detect the Interaction of Neutrons with Electrons. *Proc. R. Soc. Lond. A* 136, 727–734. doi:10.1098/rspa.1932.0114 <span class="ref-unverified">(값은 Chadwick의 인용으로만 확인)</span> |
-| Nobel 강연 | Chadwick, J. (1935). The Neutron and Its Properties. Nobel Lecture, December 12, 1935. nobelprize.org에 실린 강연문 PDF. $$u_p \approx 3.7 \times 10^9$$ cm/s, $$M = 0.9$$, 중성자 질량 1.0085 |
-| Nobel | The Nobel Prize in Physics 1935. James Chadwick, "for the discovery of the neutron". nobelprize.org/prizes/physics/1935/summary |
-| Bothe & Becker | Bothe, W. & Becker, H. (1930). Künstliche Erregung von Kern-γ-Strahlen. *Z. Phys.* 66, 289–306. doi:10.1007/BF01390908 |
-| Curie & Joliot | Curie, I. & Joliot, F. (1932). *C. R. Acad. Sci. Paris* 194, 273. 파라핀에서 나오는 양성자의 발견 <span class="ref-unverified">(제목과 내용 미확인, 서지는 Chadwick의 각주에서 확인)</span> |
-| Webster | Webster, H. C. (1932). *Proc. R. Soc. Lond. A* 136, 428 <span class="ref-unverified">(제목 미확인, 서지는 Chadwick의 각주에서 확인)</span> |
-| Rutherford | Rutherford, E. (1920). Bakerian Lecture. *Proc. R. Soc. Lond. A* 97, 374. 양성자와 전자가 결합한 중성 입자의 제안 <span class="ref-unverified">(서지는 Chadwick의 각주에서 확인)</span> |
-| AME2020 | Wang, M. et al. The AME 2020 atomic mass evaluation (II). 질량표 mass_1.mas20 (IAEA AMDC). $$n$$ 1.008 664 916, $$\mathrm{^1H}$$ 1.007 825 032, $$\mathrm{^4He}$$ 4.002 603 254, $$\mathrm{^9Be}$$ 9.012 183 06, $$\mathrm{^{11}B}$$ 11.009 305 17, $$\mathrm{^{12}C}$$ 12, $$\mathrm{^{13}C}$$ 13.003 354 835, $$\mathrm{^{14}N}$$ 14.003 074 004, $$\mathrm{^{16}O}$$ 15.994 914 619 u <span class="ref-unverified">(게재지 권·쪽 미확인, 값은 질량표 파일에서 확인)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 충돌 속력, 질량 곡선, Compton 되튐 곡선을 페이지를 열 때 계산해 SVG로 그린다 |
 | Python | 4절의 대조값(노트 작성 때 한 번 계산) |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -88,8 +70,8 @@ $$\frac{u_p}{u_N} = \frac{M + 14}{M + 1}$$
 
 ### A. 장치와 관측
 
-1. 1930년 Bothe와 Becker는 폴로늄의 알파 입자를 맞은 가벼운 원소, 특히 베릴륨에서 투과력이 큰 방사선이 나온다는 것을 보였다. 당시에는 감마선으로 여겼다.
-2. 1932년 초 Curie와 Joliot은 이 방사선이 파라핀처럼 수소가 든 물질에서 양성자를 쳐 낸다는 것을 발견했다. 양성자의 속력은 약 $$3 \times 10^9$$ cm/s였고, 두 사람은 이를 양자의 Compton 되튐으로 해석해 양자 에너지를 약 50 MeV로 추정했다.
+1. 1930년 Bothe[[7]](#ref-7)와 Becker는 폴로늄의 알파 입자를 맞은 가벼운 원소, 특히 베릴륨에서 투과력이 큰 방사선이 나온다는 것을 보였다. 당시에는 감마선으로 여겼다.
+2. 1932년 초 Curie[[8]](#ref-8)와 Joliot은 이 방사선이 파라핀처럼 수소가 든 물질에서 양성자를 쳐 낸다는 것을 발견했다. 양성자의 속력은 약 $$3 \times 10^9$$ cm/s였고, 두 사람은 이를 양자의 Compton 되튐으로 해석해 양자 에너지를 약 50 MeV로 추정했다.
 3. Chadwick의 선원은 은 원판(지름 1 cm)에 입힌 폴로늄이다. 지름 2 cm의 베릴륨 원판 바로 앞에 두고, 둘을 진공으로 뺄 수 있는 작은 용기에 넣었다.
 4. 검출기는 작은 이온화 상자를 증폭기에 이은 계수기다. 이온을 많이 만드는 입자가 상자에 들어오면 오실로그래프가 한 번 편향하고, 편향의 크기는 상자 안에서 생긴 이온 수에 비례한다.
 5. 선원 용기를 상자에서 3 cm 거리에 두면 편향이 1분에 약 4번 생긴다. 그 사이에 2 cm 두께의 납을 넣어도 편향 수는 거의 같다. 이 편향은 상자 안 공기의 질소 원자가 방사선에 맞아 되튄 것이다.
@@ -100,7 +82,7 @@ $$\frac{u_p}{u_N} = \frac{M + 14}{M + 1}$$
 $$u_p = 3.3 \times 10^9\ \mathrm{cm/s}, \qquad T_p = 5.7\ \mathrm{MeV}$$
 
 9. 파라핀 대신 리튬, 베릴륨, 붕소, 탄소, 질소를 두거나 상자를 수소, 헬륨, 질소, 산소, 아르곤으로 채워도 편향이 생긴다. 이때 나오는 입자는 비정이 몇 mm로 짧고 이온을 많이 만든다. 방사선에 맞은 원소의 되튐 원자다.
-10. 팽창 상자(안개상자)에서 찍은 질소 되튐 원자의 비정은 최대 3.5 mm이고(Feather), 이는 속력 $$4.7 \times 10^8$$ cm/s에 해당한다.
+10. 팽창 상자(안개상자)에서 찍은 질소 되튐 원자의 비정은 최대 3.5 mm이고(Feather [[3]](#ref-3)), 이는 속력 $$4.7 \times 10^8$$ cm/s에 해당한다.
 
 <figure>
 <div class="nv-player" data-nv="chadwick-apparatus" aria-label="Animation: alpha particles from a polonium disc strike a beryllium disc inside an evacuated vessel; a neutral radiation leaves the beryllium and crosses an ionisation chamber connected to an amplifier; with no screen and with 2 cm of lead in the path the record shows the same few tall deflections from nitrogen recoil atoms; when a 2 mm sheet of paraffin wax is placed in front of the chamber, protons leave the wax and the record shows many more deflections"></div>
@@ -149,7 +131,7 @@ $$V = 3.3 \times 10^9\ \mathrm{cm/s}$$
 $$\frac{T_A}{T} = \frac{4MA}{(M + A)^2}$$
 
 5. $$M = 1$$일 때 이 비율은 수소 1, 탄소 0.28, 질소 0.25, 납 0.019다. 질량이 같은 수소가 에너지를 가장 많이 받는다. 수소가 많이 든 파라핀에서 빠른 양성자가 나오고, 납에서는 입자가 에너지를 거의 잃지 않는 까닭이다.
-6. 전하를 띤 입자는 물질 속 전자와의 충돌로 에너지를 잃는다. 같은 속력의 양성자는 mm 단위 두께의 납에서 멈춘다(Nobel 강연). 베릴륨 방사선은 2 cm의 납을 지나므로 전하가 양성자에 비해 아주 작아야 하고, 0이라고 두는 것이 가장 단순하다.
+6. 전하를 띤 입자는 물질 속 전자와의 충돌로 에너지를 잃는다. 같은 속력의 양성자는 mm 단위 두께의 납에서 멈춘다(Nobel 강연 [[5]](#ref-5)). 베릴륨 방사선은 2 cm의 납을 지나므로 전하가 양성자에 비해 아주 작아야 하고, 0이라고 두는 것이 가장 단순하다.
 7. Chadwick은 이 입자를 질량 1, 전하 0인 입자, 중성자(neutron)라고 했다.
 
 <figure>
@@ -203,7 +185,7 @@ $$m_n = 11.00825 + 4.00106 + 0.00565 - 14.0042 - 0.0035 - 0.00061 = 1.0067$$
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-1935년 Nobel 강연에서 Chadwick은 중수소의 광분해에서 구한 값 1.0085(각주에서는 1.0090)를 제시하고, 수소 원자의 질량 1.0081보다 크므로 자유 중성자가 양성자, 전자, 중성미자로 붕괴할 수 있다고 했다. 같은 강연에서, 양성자와 전자의 결합체라는 처음의 해석은 양자역학과 맞지 않고 가벼운 원자핵의 스핀과 통계도 설명하지 못한다고 했다.
+1935년 Nobel 강연 [[5]](#ref-5)에서 Chadwick은 중수소의 광분해에서 구한 값 1.0085(각주에서는 1.0090)를 제시하고, 수소 원자의 질량 1.0081보다 크므로 자유 중성자가 양성자, 전자, 중성미자로 붕괴할 수 있다고 했다. 같은 강연에서, 양성자와 전자의 결합체라는 처음의 해석은 양자역학과 맞지 않고 가벼운 원자핵의 스핀과 통계도 설명하지 못한다고 했다.
 </div>
 
 ## 4. 시험 및 검사
@@ -225,7 +207,7 @@ Chadwick이 논문에 적은 값을 3절의 식으로 다시 계산했다. 상�
 | 붕소 반응으로 구한 중성자 질량 | 1.0067 | 1.00665 |
 
 1. Nature 편지의 값도 같은 식으로 나온다. 52 MeV 양자가 질소에 줄 수 있는 최대 에너지는 0.41 MeV이고, 편지에는 약 0.4 MeV로 적혀 있다.
-2. Nobel 강연에는 $$u_p \approx 3.7 \times 10^9$$ cm/s, $$M = 0.9$$로 적혀 있다. 3.D.3의 식에 $$3.7 \times 10^9$$과 $$4.7 \times 10^8$$을 넣으면 0.89다. 1932년 논문의 1.15와 강연의 0.9는 양성자 속력의 차이에서 온다.
+2. Nobel 강연 [[5]](#ref-5)에는 $$u_p \approx 3.7 \times 10^9$$ cm/s, $$M = 0.9$$로 적혀 있다. 3.D.3의 식에 $$3.7 \times 10^9$$과 $$4.7 \times 10^8$$을 넣으면 0.89다. 1932년 논문의 1.15와 강연의 0.9는 양성자 속력의 차이에서 온다.
 
 ### B. 방출 방향에 따른 속력
 
@@ -248,7 +230,7 @@ Chadwick이 논문에 적은 값을 3절의 식으로 다시 계산했다. 상�
 
 ### E. 실제와 다른 점
 
-1. 현재의 질량값(AME2020)으로 중성자는 1.008 665 u, 수소 원자는 1.007 825 u다. 중성자가 0.782 MeV만큼 무겁다. 중성자는 양성자와 전자의 결합체가 아니며, 자유 중성자는 양성자, 전자, 반중성미자로 붕괴한다(NOTE 47-20-01의 3.F).
+1. 현재의 질량값(AME2020 [[11]](#ref-11))으로 중성자는 1.008 665 u, 수소 원자는 1.007 825 u다. 중성자가 0.782 MeV만큼 무겁다. 중성자는 양성자와 전자의 결합체가 아니며, 자유 중성자는 양성자, 전자, 반중성미자로 붕괴한다(NOTE 47-20-01의 3.F).
 2. $$\mathrm{^{16}O} = 16$$인 당시의 단위로 옮기면 현재의 중성자 질량은 1.0090, 수소 원자는 1.0081이다. Chadwick의 1.0067은 0.0023 작고, 그가 제시한 범위 1.005–1.008 밖이다.
 3. 붕소 반응 식에 들어간 값들도 현재 값과 다르다. 현재 질량으로 $$\mathrm{^{11}B}(\alpha, n)\mathrm{^{14}N}$$의 방출 에너지는 0.158 MeV이고, 5.25 MeV 알파 입자에서 0° 방향 중성자의 에너지는 5.0 MeV다. Chadwick이 쓴 값은 0.0035 질량 단위, 곧 3.3 MeV였다.
 4. 현재 질량으로 $$\mathrm{^9Be}(\alpha, n)\mathrm{^{12}C}$$의 방출 에너지는 5.70 MeV다. 5.25 MeV 알파 입자에서 0° 방향 중성자의 에너지는 $$\mathrm{^{12}C}$$가 바닥 상태로 남으면 10.8 MeV, 4.44 MeV의 들뜬 상태<span class="ref-unverified">(준위 에너지 출처 미확인)</span>로 남으면 6.1 MeV다. Chadwick이 읽은 최대 에너지 5.7 MeV는 뒤의 값에 가깝고, 4.B.3에서 맞춘 0.84 MeV는 실제 방출 에너지와 다르다.
@@ -263,6 +245,31 @@ Chadwick이 논문에 적은 값을 3절의 식으로 다시 계산했다. 상�
 2. 양자의 Compton 되튐으로는 두 되튐에 55 MeV와 90 MeV라는 서로 다른 에너지가 필요하고, 어느 쪽도 반응이 낼 수 있는 14 MeV를 넘는다.
 3. 질량이 양성자와 거의 같고 전하가 없는 입자의 탄성 충돌로 보면 수소와 질소의 되튐 속력, 방출 방향에 따른 속력 차이, 큰 투과력이 한 가지 가정에서 나온다.
 4. 두 되튐 속력의 비에서 구한 질량은 1.16이고, 측정 오차 안에서 양성자의 질량과 같다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Chadwick (Nature) | Chadwick, J. (1932). Possible Existence of a Neutron. *Nature* 129, 312. doi:10.1038/129312a0. 2월 17일 자 편지. 납 흡수 계수 0.3 cm⁻¹, 양성자 속력 3.2 × 10⁹ cm/s, 양자 가설의 한계 14 MeV <span class="ref-unverified">(본문은 학술지 원본이 아니라 전사본으로 확인)</span> |
+| <span id="ref-2">[2]</span> | Chadwick (Proc.) | Chadwick, J. (1932). The Existence of a Neutron. *Proc. R. Soc. Lond. A* 136, 692–708. doi:10.1098/rspa.1932.0112. 이 노트의 장치 치수, 비정, 속력, 질량 계산의 출처 <span class="ref-unverified">(본문은 학술지 원본이 아니라 chemteam.info의 전사본으로 확인)</span> |
+| <span id="ref-3">[3]</span> | Feather | Feather, N. (1932). The Collisions of Neutrons with Nitrogen Nuclei. *Proc. R. Soc. Lond. A* 136, 709–727. doi:10.1098/rspa.1932.0113. 질소 되튐 원자의 최대 비정 3.5 mm <span class="ref-unverified">(값은 Chadwick의 인용으로만 확인)</span> |
+| <span id="ref-4">[4]</span> | Dee | Dee, P. I. (1932). Attempts to Detect the Interaction of Neutrons with Electrons. *Proc. R. Soc. Lond. A* 136, 727–734. doi:10.1098/rspa.1932.0114 <span class="ref-unverified">(값은 Chadwick의 인용으로만 확인)</span> |
+| <span id="ref-5">[5]</span> | Nobel 강연 | Chadwick, J. (1935). The Neutron and Its Properties. Nobel Lecture, December 12, 1935. nobelprize.org에 실린 강연문 PDF. $$u_p \approx 3.7 \times 10^9$$ cm/s, $$M = 0.9$$, 중성자 질량 1.0085 |
+| <span id="ref-6">[6]</span> | Nobel | The Nobel Prize in Physics 1935. James Chadwick, "for the discovery of the neutron". nobelprize.org/prizes/physics/1935/summary |
+| <span id="ref-7">[7]</span> | Bothe & Becker | Bothe, W. & Becker, H. (1930). Künstliche Erregung von Kern-γ-Strahlen. *Z. Phys.* 66, 289–306. doi:10.1007/BF01390908 |
+| <span id="ref-8">[8]</span> | Curie & Joliot | Curie, I. & Joliot, F. (1932). *C. R. Acad. Sci. Paris* 194, 273. 파라핀에서 나오는 양성자의 발견 <span class="ref-unverified">(제목과 내용 미확인, 서지는 Chadwick의 각주에서 확인)</span> |
+| <span id="ref-9">[9]</span> | Webster | Webster, H. C. (1932). *Proc. R. Soc. Lond. A* 136, 428 <span class="ref-unverified">(제목 미확인, 서지는 Chadwick의 각주에서 확인)</span> |
+| <span id="ref-10">[10]</span> | Rutherford | Rutherford, E. (1920). Bakerian Lecture. *Proc. R. Soc. Lond. A* 97, 374. 양성자와 전자가 결합한 중성 입자의 제안 <span class="ref-unverified">(서지는 Chadwick의 각주에서 확인)</span> |
+| <span id="ref-11">[11]</span> | AME2020 | Wang, M. et al. The AME 2020 atomic mass evaluation (II). 질량표 mass_1.mas20 (IAEA AMDC). $$n$$ 1.008 664 916, $$\mathrm{^1H}$$ 1.007 825 032, $$\mathrm{^4He}$$ 4.002 603 254, $$\mathrm{^9Be}$$ 9.012 183 06, $$\mathrm{^{11}B}$$ 11.009 305 17, $$\mathrm{^{12}C}$$ 12, $$\mathrm{^{13}C}$$ 13.003 354 835, $$\mathrm{^{14}N}$$ 14.003 074 004, $$\mathrm{^{16}O}$$ 15.994 914 619 u <span class="ref-unverified">(게재지 권·쪽 미확인, 값은 질량표 파일에서 확인)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 알파 입자와 원자핵의 충돌, 핵 모형 |
+| NOTE 31-20-01 | [Maxwell-Boltzmann 분포]({{ '/notes/maxwell-boltzmann-distribution-from-collisions/' | relative_url }}). 같은 질량의 입자가 탄성 충돌로 에너지를 주고받는 과정 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-nuclear.js' | relative_url }}"></script>

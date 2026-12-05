@@ -43,30 +43,21 @@ NOTE 22-10-01 · 지구 자기장과 자극
 
 $$\text{편각 } D = \arctan\frac{Y}{X}, \qquad \text{복각 } I = \arctan\frac{Z}{H}$$
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| IAGA | IAGA Working Group V-MOD, IGRF-14 계수 파일. [doi:10.5281/zenodo.14012302](https://doi.org/10.5281/zenodo.14012302) |
-| Butler | Butler, R. F. (1992). *Paleomagnetism: Magnetic Domains to Geologic Terranes*, 1장 (쌍극자 복각 식). |
-| Ogg | Ogg, J. G. (2012). Geomagnetic Polarity Time Scale. In Gradstein et al. (eds.), *The Geologic Time Scale 2012*, 5장. Elsevier. |
-| Vine | Vine, F. J. & Matthews, D. H. (1963). Magnetic anomalies over oceanic ridges. *Nature* 199, 947–949. |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | Python, numpy | IGRF-14 계수로 극 위치·쌍극자 모멘트·서울 값을 계산해 JSON으로 저장 |
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 저장한 JSON과 해석식으로 SVG를 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
 | [`igrf_export.py`]({{ '/files/blog/earth-magnetic-field-and-poles/igrf_export.py' | relative_url }}) | IGRF-14 구면 조화 함수 합성. 5년 간격 복각극·지자기극 위치, 쌍극자 모멘트, 서울의 편각·복각을 계산한다. |
 | [`geomag.json`]({{ '/files/blog/earth-magnetic-field-and-poles/data/geomag.json' | relative_url }}) | 위 스크립트의 출력(약 2 KB). 그림 1, 2가 읽는다. |
 | [`notesviz.js`]({{ '/assets/js/notesviz.js' | relative_url }}) | 애니메이션 코드. 그림 3의 극성 연대표 값도 이 파일 안에 있다. |
-| [IGRF-14 계수 파일](https://doi.org/10.5281/zenodo.14012302) | IAGA가 공개한 `IGRF14.shc`. 스크립트의 입력이다. |
+| [IGRF-14 계수 파일](https://doi.org/10.5281/zenodo.14012302) | IAGA[[1]](#ref-1)가 공개한 `IGRF14.shc`. 스크립트의 입력이다. |
 
 ## 3. 절차
 
@@ -124,7 +115,7 @@ $$\cos\theta_0 = -\frac{g_1^0}{B_0}, \qquad \tan\phi_0 = \frac{-h_1^1}{-g_1^1}$$
 
 1. 해령에서 올라온 마그마가 식으면서, 그때의 자기장 방향을 띤 채 굳는다.
 2. 굳은 지각은 해령 양쪽으로 같은 속도로 밀려난다. 그 사이 자기장이 뒤집히면 다음 지각은 반대 방향으로 굳는다.
-3. 그 결과 해령을 중심으로 좌우 대칭인 정자극·역자극 줄무늬가 생긴다. 이것이 Vine과 Matthews(1963)가 제안한 해석이다.
+3. 그 결과 해령을 중심으로 좌우 대칭인 정자극·역자극 줄무늬가 생긴다. 이것이 Vine[[4]](#ref-4)과 Matthews(1963)가 제안한 해석이다.
 4. 극성의 순서와 시기는 지자기 극성 연대표(GTS2012)를 쓴다. 지난 523.5만 년에서 정자극 구간은 다음과 같다(단위 Ma).
 
 | 구간 | 정자극 시기 (Ma) |
@@ -163,7 +154,7 @@ $$\cos\theta_0 = -\frac{g_1^0}{B_0}, \qquad \tan\phi_0 = \frac{-h_1^1}{-g_1^1}$$
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
-3.B 의 극 위치는 이 노트의 합성 코드로 계산한 값이다. NOAA NCEI가 공개한 극 위치표와 숫자 단위로 대조하지 않았다. 3.C 의 극성 연대표 경계값도 GTS2012 원문 표(Ogg 2012, 5장)와 한 줄씩 대조하지 않았다. 해저 확장 속도 2 cm/yr와 그림 3의 이상 곡선 모양은 설명용 값이다.
+3.B 의 극 위치는 이 노트의 합성 코드로 계산한 값이다. NOAA NCEI가 공개한 극 위치표와 숫자 단위로 대조하지 않았다. 3.C 의 극성 연대표 경계값도 GTS2012 원문 표(Ogg 2012 [[3]](#ref-3), 5장)와 한 줄씩 대조하지 않았다. 해저 확장 속도 2 cm/yr와 그림 3의 이상 곡선 모양은 설명용 값이다.
 </div>
 
 ## 5. 종료
@@ -173,5 +164,16 @@ $$\cos\theta_0 = -\frac{g_1^0}{B_0}, \qquad \tan\phi_0 = \frac{-h_1^1}{-g_1^1}$$
 1. 쌍극자 근사에서 복각은 $$\tan I = 2\tan\lambda$$, 세기는 적도에서 극으로 두 배가 된다.
 2. 나침반이 가리키는 복각극과 쌍극자 축의 끝인 지자기극은 다른 점이다. 복각극은 20세기 말부터 빠르게 시베리아 쪽으로 움직였다.
 3. 자기장의 역전은 해령 양쪽의 대칭 줄무늬로 기록된다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | IAGA | IAGA Working Group V-MOD, IGRF-14 계수 파일. [doi:10.5281/zenodo.14012302](https://doi.org/10.5281/zenodo.14012302) |
+| <span id="ref-2">[2]</span> | Butler | Butler, R. F. (1992). *Paleomagnetism: Magnetic Domains to Geologic Terranes*, 1장 (쌍극자 복각 식). |
+| <span id="ref-3">[3]</span> | Ogg | Ogg, J. G. (2012). Geomagnetic Polarity Time Scale. In Gradstein et al. (eds.), *The Geologic Time Scale 2012*, 5장. Elsevier. |
+| <span id="ref-4">[4]</span> | Vine | Vine, F. J. & Matthews, D. H. (1963). Magnetic anomalies over oceanic ridges. *Nature* 199, 947–949. |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

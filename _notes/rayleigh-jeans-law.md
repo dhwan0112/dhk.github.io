@@ -45,31 +45,14 @@ $$u_\nu(T) = \frac{8\pi\nu^2}{c^3}\,k_BT, \qquad B_\lambda(T) = \frac{2ck_BT}{\l
 2. Boltzmann 인자와 등분배 정리. 에너지에 제곱 꼴로 들어가는 변수 하나마다 평균 에너지 $$k_BT/2$$가 돌아간다(NOTE 31-20-01).
 3. 분광 에너지 밀도 $$u_\nu$$와 복사 휘도 $$B_\nu = c\,u_\nu/4\pi$$(NOTE 46-05-01의 3.C).
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 46-05-01 | [흑체 복사]({{ '/notes/blackbody-radiation/' | relative_url }}). Kirchhoff 법칙, $$\sigma T^4$$, Wien 변위 법칙 |
-| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). 모드의 평균 에너지를 고친 식 |
-| NOTE 31-20-01 | [Maxwell-Boltzmann 분포]({{ '/notes/maxwell-boltzmann-distribution-from-collisions/' | relative_url }}). Boltzmann 인자와 등분배 |
-| NOTE 21-20-01 | [우주배경복사]({{ '/notes/cosmic-microwave-background/' | relative_url }}). 4080 MHz 측정이 Rayleigh-Jeans 영역에 있는 예 |
-| Rayleigh 1900 | Rayleigh, Lord (1900). Remarks upon the law of complete radiation. *Phil. Mag.* 49, 539–540. doi:10.1080/14786440009463878 <span class="ref-unverified">(3.E.1의 내용은 원문 미확인)</span> |
-| Rayleigh 1905 | Rayleigh, Lord (1905). The Dynamical Theory of Gases and of Radiation. *Nature* 72, 54–55. doi:10.1038/072054c0 <span class="ref-unverified">(3.E.3의 내용은 원문 미확인)</span> |
-| Jeans 1905 | Jeans, J. H. (1905). On the partition of energy between matter and Æther. *Phil. Mag.* 10, 91–98. doi:10.1080/14786440509463348. 같은 해 Jeans, J. H. A Comparison between Two Theories of Radiation. *Nature* 72, 293–294. doi:10.1038/072293d0 <span class="ref-unverified">(3.E.3의 내용은 원문 미확인)</span> |
-| Einstein | Einstein, A. (1905). Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt. *Ann. Phys.* 322, 132–148. doi:10.1002/andp.19053220607 <span class="ref-unverified">(3.E.3의 내용은 원문 미확인)</span> |
-| Rubens & Kurlbaum | Rubens, H. & Kurlbaum, F. (1901). Anwendung der Methode der Reststrahlen zur Prüfung des Strahlungsgesetzes. *Ann. Phys.* 309, 649–666. doi:10.1002/andp.19013090402. 먼저 *Sitzungsber. Akad. Wiss. Berlin*, 1900년 10월 25일, 929쪽에 발표(Planck 1901의 각주) <span class="ref-unverified">(파장 51.2 μm, 최고 온도 약 1500 °C는 원문 미확인)</span> |
-| Ehrenfest | Ehrenfest, P. (1911). Welche Züge der Lichtquantenhypothese spielen in der Theorie der Wärmestrahlung eine wesentliche Rolle? *Ann. Phys.* 341, 91–118. doi:10.1002/andp.19113411106 <span class="ref-unverified">("자외선 파탄"이라는 이름의 출처라는 점은 원문 미확인)</span> |
-| Planck 1901 | Planck, M. (1901). Ueber das Gesetz der Energieverteilung im Normalspectrum. *Ann. Phys.* 309, 553–563. doi:10.1002/andp.19013090310. 서론: Lummer와 Pringsheim, Rubens와 Kurlbaum의 측정이 Wien 분포식이 일반적으로 성립하지 않음을 보였다는 서술 |
-| SI 상수 | $$h$$, $$c$$, $$k_B$$는 2019년 SI 정의값이다 |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 정상파, 누적 에너지(Simpson 적분), 두 근사식의 비를 페이지를 열 때 계산해 SVG로 그린다 |
 | Python, SciPy | 1.C와 3.D, 4.A의 수치. 노트 작성 때 한 번 계산 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -143,10 +126,10 @@ $$\frac{1}{aT^4}\int_0^{\nu_c} u_\nu\,d\nu = \frac{5}{\pi^4}\,x_c^3$$
 
 ### E. 측정과 역사의 순서
 
-1. Rayleigh는 1900년 6월에 등분배를 낮은 진동수 모드에 적용해 긴 파장에서 세기가 $$T\lambda^{-4}$$에 비례한다고 제안했다. 높은 진동수에는 등분배가 성립하지 않는다고 보고 지수 감쇠 인자를 곱했다(Rayleigh 1900).
-2. 같은 해 Lummer와 Pringsheim, Rubens와 Kurlbaum의 측정이 Wien 분포식이 긴 파장에서 어긋남을 보였다(Planck 1901의 서론). Rubens와 Kurlbaum은 결정의 잔류선으로 고른 수십 μm의 적외선에서 세기가 온도에 거의 비례함을 쟀다.
-3. 계수까지 갖춘 3.C의 식은 1905년에 나왔다. Rayleigh가 계수를 계산했고 Jeans가 그 값에서 8배의 오류를 바로잡았다. Einstein도 같은 해 광양자 논문에서 같은 식과 그 발산을 적었다(Rayleigh 1905, Jeans 1905, Einstein).
-4. Planck의 식은 1900년 10월과 12월에 발표되었다(Planck 1901의 머리말). 3.C의 식보다 5년 앞선다. Planck가 고치려 한 것은 Wien 분포식과 긴 파장 측정 사이의 차이였다. 자외선 파탄이라는 이름은 Ehrenfest가 1911년에 붙였다(Ehrenfest).
+1. Rayleigh는 1900년 6월에 등분배를 낮은 진동수 모드에 적용해 긴 파장에서 세기가 $$T\lambda^{-4}$$에 비례한다고 제안했다. 높은 진동수에는 등분배가 성립하지 않는다고 보고 지수 감쇠 인자를 곱했다(Rayleigh 1900 [[1]](#ref-1)).
+2. 같은 해 Lummer와 Pringsheim, Rubens[[5]](#ref-5)와 Kurlbaum의 측정이 Wien 분포식이 긴 파장에서 어긋남을 보였다(Planck 1901 [[7]](#ref-7)의 서론). Rubens와 Kurlbaum은 결정의 잔류선으로 고른 수십 μm의 적외선에서 세기가 온도에 거의 비례함을 쟀다.
+3. 계수까지 갖춘 3.C의 식은 1905년에 나왔다. Rayleigh가 계수를 계산했고 Jeans가 그 값에서 8배의 오류를 바로잡았다. Einstein도 같은 해 광양자 논문에서 같은 식과 그 발산을 적었다(Rayleigh 1905 [[2]](#ref-2), Jeans 1905 [[3]](#ref-3), Einstein [[4]](#ref-4)).
+4. Planck의 식은 1900년 10월과 12월에 발표되었다(Planck 1901 [[7]](#ref-7)의 머리말). 3.C의 식보다 5년 앞선다. Planck가 고치려 한 것은 Wien 분포식과 긴 파장 측정 사이의 차이였다. 자외선 파탄이라는 이름은 Ehrenfest가 1911년에 붙였다(Ehrenfest [[6]](#ref-6)).
 
 ## 4. 시험 및 검사
 
@@ -193,6 +176,30 @@ $$\frac{u_\nu^\text{RJ}}{u_\nu^\text{Planck}} = \frac{e^x - 1}{x} = 1 + \frac{x}
 1. 공동의 전자기파 모드는 단위 부피, 단위 진동수당 $$8\pi\nu^2/c^3$$개다. 고전 등분배로 모드마다 $$k_BT$$를 주면 $$u_\nu = 8\pi\nu^2k_BT/c^3$$이다.
 2. 이 식은 $$h\nu \ll k_BT$$에서 측정과 맞고, 그 밖에서는 실제보다 크며, 전체 에너지가 발산한다.
 3. 식에는 진동수의 크기를 정하는 상수가 없다. 스펙트럼이 꺾이는 자리를 정하려면 에너지와 진동수를 잇는 상수가 필요하고, 그것이 NOTE 46-05-03의 $$h$$다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Rayleigh 1900 | Rayleigh, Lord (1900). Remarks upon the law of complete radiation. *Phil. Mag.* 49, 539–540. doi:10.1080/14786440009463878 <span class="ref-unverified">(3.E.1의 내용은 원문 미확인)</span> |
+| <span id="ref-2">[2]</span> | Rayleigh 1905 | Rayleigh, Lord (1905). The Dynamical Theory of Gases and of Radiation. *Nature* 72, 54–55. doi:10.1038/072054c0 <span class="ref-unverified">(3.E.3의 내용은 원문 미확인)</span> |
+| <span id="ref-3">[3]</span> | Jeans 1905 | Jeans, J. H. (1905). On the partition of energy between matter and Æther. *Phil. Mag.* 10, 91–98. doi:10.1080/14786440509463348. 같은 해 Jeans, J. H. A Comparison between Two Theories of Radiation. *Nature* 72, 293–294. doi:10.1038/072293d0 <span class="ref-unverified">(3.E.3의 내용은 원문 미확인)</span> |
+| <span id="ref-4">[4]</span> | Einstein | Einstein, A. (1905). Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt. *Ann. Phys.* 322, 132–148. doi:10.1002/andp.19053220607 <span class="ref-unverified">(3.E.3의 내용은 원문 미확인)</span> |
+| <span id="ref-5">[5]</span> | Rubens & Kurlbaum | Rubens, H. & Kurlbaum, F. (1901). Anwendung der Methode der Reststrahlen zur Prüfung des Strahlungsgesetzes. *Ann. Phys.* 309, 649–666. doi:10.1002/andp.19013090402. 먼저 *Sitzungsber. Akad. Wiss. Berlin*, 1900년 10월 25일, 929쪽에 발표(Planck 1901의 각주) <span class="ref-unverified">(파장 51.2 μm, 최고 온도 약 1500 °C는 원문 미확인)</span> |
+| <span id="ref-6">[6]</span> | Ehrenfest | Ehrenfest, P. (1911). Welche Züge der Lichtquantenhypothese spielen in der Theorie der Wärmestrahlung eine wesentliche Rolle? *Ann. Phys.* 341, 91–118. doi:10.1002/andp.19113411106 <span class="ref-unverified">("자외선 파탄"이라는 이름의 출처라는 점은 원문 미확인)</span> |
+| <span id="ref-7">[7]</span> | Planck 1901 | Planck, M. (1901). Ueber das Gesetz der Energieverteilung im Normalspectrum. *Ann. Phys.* 309, 553–563. doi:10.1002/andp.19013090310. 서론: Lummer와 Pringsheim, Rubens와 Kurlbaum의 측정이 Wien 분포식이 일반적으로 성립하지 않음을 보였다는 서술 |
+| <span id="ref-8">[8]</span> | SI 상수 | $$h$$, $$c$$, $$k_B$$는 2019년 SI 정의값이다 |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 46-05-01 | [흑체 복사]({{ '/notes/blackbody-radiation/' | relative_url }}). Kirchhoff 법칙, $$\sigma T^4$$, Wien 변위 법칙 |
+| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). 모드의 평균 에너지를 고친 식 |
+| NOTE 31-20-01 | [Maxwell-Boltzmann 분포]({{ '/notes/maxwell-boltzmann-distribution-from-collisions/' | relative_url }}). Boltzmann 인자와 등분배 |
+| NOTE 21-20-01 | [우주배경복사]({{ '/notes/cosmic-microwave-background/' | relative_url }}). 4080 MHz 측정이 Rayleigh-Jeans 영역에 있는 예 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-blackbody.js' | relative_url }}"></script>

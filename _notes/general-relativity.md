@@ -50,36 +50,14 @@ $$\frac{\Delta f}{f} = -\frac{gh}{c^2}$$
 3. Newton의 중력 퍼텐셜 $$\Phi = -GM/r$$, 원 궤도의 속력 $$v^2 = GM/r$$.
 4. 구좌표 $$(r, \theta, \varphi)$$(NOTE 12-50-02), Laplacian(NOTE 11-60-02).
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}) |
-| NOTE 48-10-03 | [길이 수축과 시간 팽창]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}). 속력에 의한 시간 팽창, Hafele & Keating 실험 |
-| NOTE 11-60-02 | [나블라 연산자]({{ '/notes/nabla-operator/' | relative_url }}). Laplacian |
-| NOTE 12-50-02 | [원통좌표계와 구좌표계]({{ '/notes/cylindrical-and-spherical-coordinates/' | relative_url }}) |
-| NOTE 21-20-01 | [우주배경복사]({{ '/notes/cosmic-microwave-background/' | relative_url }}). 팽창하는 우주에서 복사의 온도 |
-| Einstein 1915 | Einstein, A. (1915). Die Feldgleichungen der Gravitation. *Sitzungsber. K. Preuss. Akad. Wiss.*, 844–847 <span class="ref-unverified">(쪽 미확인)</span> |
-| Einstein 1916 | Einstein, A. (1916). Die Grundlage der allgemeinen Relativitätstheorie. *Ann. Phys.* 354(7), 769–822. doi:10.1002/andp.19163540702 |
-| Schwarzschild | Schwarzschild, K. (1916). Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie. *Sitzungsber. K. Preuss. Akad. Wiss.*, 189–196 <span class="ref-unverified">(쪽 미확인)</span> |
-| Dyson 외 | Dyson, F. W., Eddington, A. S. & Davidson, C. (1920). A determination of the deflection of light by the sun's gravitational field, from observations made at the total eclipse of May 29, 1919. *Phil. Trans. R. Soc. Lond. A* 220, 291–333. doi:10.1098/rsta.1920.0009 <span class="ref-unverified">(측정값은 원문에서 대조하지 못함)</span> |
-| Pound & Rebka | Pound, R. V. & Rebka, G. A. (1960). Apparent Weight of Photons. *Phys. Rev. Lett.* 4(7), 337–341. doi:10.1103/PhysRevLett.4.337 <span class="ref-unverified">(높이 22.5 m와 측정값은 원문에서 대조하지 못함)</span> |
-| Shapiro | Shapiro, I. I. (1964). Fourth Test of General Relativity. *Phys. Rev. Lett.* 13(26), 789–791. doi:10.1103/PhysRevLett.13.789 |
-| Vessot 외 | Vessot, R. F. C. et al. (1980). Test of Relativistic Gravitation with a Space-Borne Hydrogen Maser. *Phys. Rev. Lett.* 45(26), 2081–2084. doi:10.1103/PhysRevLett.45.2081 <span class="ref-unverified">(정밀도 값은 원문에서 대조하지 못함)</span> |
-| Chou 외 | Chou, C. W., Hume, D. B., Rosenband, T. & Wineland, D. J. (2010). Optical Clocks and Relativity. *Science* 329, 1630–1633. doi:10.1126/science.1192720 |
-| Ashby | Ashby, N. (2003). Relativity in the Global Positioning System. *Living Rev. Relativ.* 6, 1. doi:10.12942/lrr-2003-1. 식 (35)–(36): 위성 시계의 비율 차 $$4.4647 \times 10^{-10}$$과 주파수 보정(원문에서 확인) |
-| Will | Will, C. M. (2014). The Confrontation between General Relativity and Experiment. *Living Rev. Relativ.* 17, 4. doi:10.12942/lrr-2014-4 |
-| LIGO | Abbott, B. P. et al. (LIGO Scientific Collaboration and Virgo Collaboration) (2016). Observation of Gravitational Waves from a Binary Black Hole Merger. *Phys. Rev. Lett.* 116, 061102. doi:10.1103/PhysRevLett.116.061102 |
-| 상수 | $$c = 299\,792\,458$$ m/s(SI 정의값), $$GM_\oplus = 3.986\,004\,418 \times 10^{14}\ \mathrm{m^3 s^{-2}}$$, $$GM_\odot = 1.327\,124\,4 \times 10^{20}\ \mathrm{m^3 s^{-2}}$$, $$R_\oplus = 6371$$ km, $$R_\odot = 6.957 \times 10^8$$ m, 수성 $$a = 5.7909 \times 10^{10}$$ m, $$e = 0.20563$$, 공전 주기 87.969 일 <span class="ref-unverified">(천문 상수와 수성 궤도 요소는 출처 표에서 다시 대조하지 못함)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 그림 1–4. 그림 2와 그림 3은 3.D.6의 궤도 방정식을 4차 Runge–Kutta 방법으로 적분한다 |
 | Python | 4절의 대조값(노트 작성 때 한 번 계산) |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -131,7 +109,7 @@ $$\frac{d\tau}{dt} = 1 + \frac{\Phi}{c^2} = 1 - \frac{GM}{rc^2}$$
 
 | 높이 차 | $$gh/c^2$$ | 비고 |
 |---|---|---|
-| 1 m | $$1.09 \times 10^{-16}$$ | 광학 원자시계로 1 m 이하의 높이 차에서 측정(Chou 외) |
+| 1 m | $$1.09 \times 10^{-16}$$ | 광학 원자시계로 1 m 이하의 높이 차에서 측정(Chou 외 [[8]](#ref-8)) |
 | 22.5 m | $$2.46 \times 10^{-15}$$ | Pound & Rebka의 탑 |
 | 8848 m | $$9.65 \times 10^{-13}$$ | 1년에 30 μs |
 
@@ -155,7 +133,7 @@ $$\nabla^2\Phi = 4\pi G\rho$$
 
 ### D. Schwarzschild 해
 
-1. 질량 $$M$$인 구대칭 물체 바깥의 진공에서 Einstein 방정식($$\Lambda = 0$$)의 해는 다음과 같다(Schwarzschild). 좌표는 구좌표 $$(r, \theta, \varphi)$$와 먼 곳의 시계가 재는 시간 $$t$$다.
+1. 질량 $$M$$인 구대칭 물체 바깥의 진공에서 Einstein 방정식($$\Lambda = 0$$)의 해는 다음과 같다(Schwarzschild [[3]](#ref-3)). 좌표는 구좌표 $$(r, \theta, \varphi)$$와 먼 곳의 시계가 재는 시간 $$t$$다.
 
 $$ds^2 = -\left(1 - \frac{r_s}{r}\right)c^2dt^2 + \frac{dr^2}{1 - r_s/r} + r^2\left(d\theta^2 + \sin^2\theta\,d\varphi^2\right), \qquad r_s = \frac{2GM}{c^2}$$
 
@@ -225,7 +203,7 @@ $$\frac{GM}{c^2}\left(\frac{1}{R} - \frac{3}{2r}\right)$$
 
 4. $$r = 1.5R$$(고도 3186 km)에서 두 효과가 상쇄된다. 그보다 낮으면 속력 때문에 위성 시계가 늦고, 높으면 높이 때문에 앞선다.
 5. GPS 위성은 $$r = 26\,562$$ km, $$v = 3.87$$ km/s다. 속력으로 하루 7.2 μs 늦어지고 높이로 하루 45.7 μs 앞서서, 합하면 하루 38.5 μs 앞선다.
-6. 이 차이를 보정하지 않으면 거리 오차가 하루에 $$38.5\ \mathrm{\mu s} \times c = 11.5$$ km씩 쌓인다. GPS 위성의 시계는 발사 전에 진동수를 $$4.4647 \times 10^{-10}$$만큼 낮춰 둔다(Ashby, 식 (36)).
+6. 이 차이를 보정하지 않으면 거리 오차가 하루에 $$38.5\ \mathrm{\mu s} \times c = 11.5$$ km씩 쌓인다. GPS 위성의 시계는 발사 전에 진동수를 $$4.4647 \times 10^{-10}$$만큼 낮춰 둔다(Ashby [[9]](#ref-9), 식 (36)).
 
 <figure>
 <div class="nv-player" data-nv="gr-clock-rate" aria-label="Animation: microseconds gained per day by a clock in a circular Earth orbit against a ground clock, plotted against orbit radius from 1 to 7 Earth radii; the speed term is negative and shrinks with radius, the height term is positive and grows, and their sum crosses zero at 1.5 radii; markers show the space station at minus 24.5, GPS at plus 38.5 and geostationary orbit at plus 46.5 microseconds per day"></div>
@@ -286,13 +264,13 @@ $$\frac{GM}{c^2}\left(\frac{1}{R} - \frac{3}{2r}\right)$$
 
 | 실험 | 확인한 것 |
 |---|---|
-| Dyson, Eddington, Davidson (1920) | 1919년 일식에서 태양 곁 별빛의 휨 |
-| Pound & Rebka (1960) | 탑의 위아래 사이에서 감마선의 중력 적색편이 |
-| Shapiro (1964) | 태양 곁을 지나는 레이더 신호의 시간 지연(제안) |
+| Dyson, Eddington, Davidson (1920) [[4]](#ref-4) | 1919년 일식에서 태양 곁 별빛의 휨 |
+| Pound & Rebka (1960) [[5]](#ref-5) | 탑의 위아래 사이에서 감마선의 중력 적색편이 |
+| Shapiro (1964) [[6]](#ref-6) | 태양 곁을 지나는 레이더 신호의 시간 지연(제안) |
 | Hafele & Keating (1972) | 여객기에 실은 원자시계. 속력과 높이의 효과를 합한 예측과 일치(NOTE 48-10-03, 4.C) |
-| Vessot 외 (1980) | 로켓에 실은 수소 메이저 시계로 중력 적색편이 측정 |
-| Chou 외 (2010) | 광학 원자시계로 1 m 이하의 높이 차에서 시계의 차이 측정 |
-| LIGO (2016) | 2015년 9월 14일, 두 블랙홀의 병합에서 나온 중력파 검출. 변형률의 최댓값 $$1.0 \times 10^{-21}$$ |
+| Vessot 외 (1980) [[7]](#ref-7) | 로켓에 실은 수소 메이저 시계로 중력 적색편이 측정 |
+| Chou 외 (2010) [[8]](#ref-8) | 광학 원자시계로 1 m 이하의 높이 차에서 시계의 차이 측정 |
+| LIGO (2016) [[11]](#ref-11) | 2015년 9월 14일, 두 블랙홀의 병합에서 나온 중력파 검출. 변형률의 최댓값 $$1.0 \times 10^{-21}$$ |
 
 ### E. 그림 확인
 
@@ -316,6 +294,35 @@ $$\frac{GM}{c^2}\left(\frac{1}{R} - \frac{3}{2r}\right)$$
 2. 일반상대성이론은 중력을 시공간의 곡률로 적는다. 물질이 계량을 정하고(Einstein 방정식), 물체와 빛은 그 계량의 측지선을 따른다.
 3. 구대칭 질량 바깥의 Schwarzschild 해는 빛의 휨 $$4GM/c^2b$$, 근일점 이동 $$6\pi GM/c^2a(1 - e^2)$$, 시계의 비율 $$\sqrt{1 - r_s/r}$$을 준다.
 4. 위성의 시계에는 속력과 높이의 효과가 반대 부호로 함께 들어가고, 궤도 반지름 $$1.5R$$에서 상쇄된다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Einstein 1915 | Einstein, A. (1915). Die Feldgleichungen der Gravitation. *Sitzungsber. K. Preuss. Akad. Wiss.*, 844–847 <span class="ref-unverified">(쪽 미확인)</span> |
+| <span id="ref-2">[2]</span> | Einstein 1916 | Einstein, A. (1916). Die Grundlage der allgemeinen Relativitätstheorie. *Ann. Phys.* 354(7), 769–822. doi:10.1002/andp.19163540702 |
+| <span id="ref-3">[3]</span> | Schwarzschild | Schwarzschild, K. (1916). Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie. *Sitzungsber. K. Preuss. Akad. Wiss.*, 189–196 <span class="ref-unverified">(쪽 미확인)</span> |
+| <span id="ref-4">[4]</span> | Dyson 외 | Dyson, F. W., Eddington, A. S. & Davidson, C. (1920). A determination of the deflection of light by the sun's gravitational field, from observations made at the total eclipse of May 29, 1919. *Phil. Trans. R. Soc. Lond. A* 220, 291–333. doi:10.1098/rsta.1920.0009 <span class="ref-unverified">(측정값은 원문에서 대조하지 못함)</span> |
+| <span id="ref-5">[5]</span> | Pound & Rebka | Pound, R. V. & Rebka, G. A. (1960). Apparent Weight of Photons. *Phys. Rev. Lett.* 4(7), 337–341. doi:10.1103/PhysRevLett.4.337 <span class="ref-unverified">(높이 22.5 m와 측정값은 원문에서 대조하지 못함)</span> |
+| <span id="ref-6">[6]</span> | Shapiro | Shapiro, I. I. (1964). Fourth Test of General Relativity. *Phys. Rev. Lett.* 13(26), 789–791. doi:10.1103/PhysRevLett.13.789 |
+| <span id="ref-7">[7]</span> | Vessot 외 | Vessot, R. F. C. et al. (1980). Test of Relativistic Gravitation with a Space-Borne Hydrogen Maser. *Phys. Rev. Lett.* 45(26), 2081–2084. doi:10.1103/PhysRevLett.45.2081 <span class="ref-unverified">(정밀도 값은 원문에서 대조하지 못함)</span> |
+| <span id="ref-8">[8]</span> | Chou 외 | Chou, C. W., Hume, D. B., Rosenband, T. & Wineland, D. J. (2010). Optical Clocks and Relativity. *Science* 329, 1630–1633. doi:10.1126/science.1192720 |
+| <span id="ref-9">[9]</span> | Ashby | Ashby, N. (2003). Relativity in the Global Positioning System. *Living Rev. Relativ.* 6, 1. doi:10.12942/lrr-2003-1. 식 (35)–(36): 위성 시계의 비율 차 $$4.4647 \times 10^{-10}$$과 주파수 보정(원문에서 확인) |
+| <span id="ref-10">[10]</span> | Will | Will, C. M. (2014). The Confrontation between General Relativity and Experiment. *Living Rev. Relativ.* 17, 4. doi:10.12942/lrr-2014-4 |
+| <span id="ref-11">[11]</span> | LIGO | Abbott, B. P. et al. (LIGO Scientific Collaboration and Virgo Collaboration) (2016). Observation of Gravitational Waves from a Binary Black Hole Merger. *Phys. Rev. Lett.* 116, 061102. doi:10.1103/PhysRevLett.116.061102 |
+| <span id="ref-12">[12]</span> | 상수 | $$c = 299\,792\,458$$ m/s(SI 정의값), $$GM_\oplus = 3.986\,004\,418 \times 10^{14}\ \mathrm{m^3 s^{-2}}$$, $$GM_\odot = 1.327\,124\,4 \times 10^{20}\ \mathrm{m^3 s^{-2}}$$, $$R_\oplus = 6371$$ km, $$R_\odot = 6.957 \times 10^8$$ m, 수성 $$a = 5.7909 \times 10^{10}$$ m, $$e = 0.20563$$, 공전 주기 87.969 일 <span class="ref-unverified">(천문 상수와 수성 궤도 요소는 출처 표에서 다시 대조하지 못함)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}) |
+| NOTE 48-10-03 | [길이 수축과 시간 팽창]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}). 속력에 의한 시간 팽창, Hafele & Keating 실험 |
+| NOTE 11-60-02 | [나블라 연산자]({{ '/notes/nabla-operator/' | relative_url }}). Laplacian |
+| NOTE 12-50-02 | [원통좌표계와 구좌표계]({{ '/notes/cylindrical-and-spherical-coordinates/' | relative_url }}) |
+| NOTE 21-20-01 | [우주배경복사]({{ '/notes/cosmic-microwave-background/' | relative_url }}). 팽창하는 우주에서 복사의 온도 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-relativity.js' | relative_url }}"></script>

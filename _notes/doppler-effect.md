@@ -49,30 +49,14 @@ $$f' = \frac{f}{\gamma\,(1 - \beta\cos\theta)}, \qquad \beta = \frac{v}{c}, \qua
 2. 삼각함수(NOTE 12-40-01). 속도의 시선 방향 성분은 $$v\cos\theta$$다.
 3. 빛에 대해서는 시간 팽창(NOTE 48-10-03)과 Lorentz 변환(NOTE 48-10-02).
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 12-40-01 | [삼각함수]({{ '/notes/trigonometric-functions/' | relative_url }}). 단위원에서 정의한 cos과 sin |
-| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). 두 가정과 실험 근거 |
-| NOTE 48-10-02 | [Lorentz 변환]({{ '/notes/lorentz-transformation/' | relative_url }}). 3.F에서 빛의 파형 폭이 $$\sqrt{(1+\beta)/(1-\beta)}$$배가 됨을 보인다 |
-| NOTE 48-10-03 | [길이 수축과 시간 팽창]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}). 움직이는 시계의 주기 $$\gamma T_0$$ |
-| NOTE 41-40-01 | [Cherenkov 복사]({{ '/notes/cherenkov-radiation/' | relative_url }}). 빛에서 나타나는 같은 구조의 원뿔 |
-| NOTE 21-20-02 | [적색편이와 청색편이]({{ '/notes/redshift-and-blueshift/' | relative_url }}). 천체 스펙트럼에 적용한 결과 |
-| OpenStax UP 1권 | Moebs, W., Ling, S. J. & Sanny, J. (2016). *University Physics Volume 1*. OpenStax. 17.2 Speed of Sound(20 °C에서 343 m/s, $$v = 331\ \mathrm{m/s}\sqrt{T/273\ \mathrm{K}}$$), 17.7 The Doppler Effect(일반식과 부호 규약), 17.8 Shock Waves |
-| OpenStax UP 3권 | Ling, S. J., Sanny, J. & Moebs, W. (2016). *University Physics Volume 3*. OpenStax. 5.7 Doppler Effect for Light. 시선 방향의 식만 다룬다 <span class="ref-unverified">(저자 순서와 연도 미확인)</span> |
-| Doppler | Doppler, C. (1842). Über das farbige Licht der Doppelsterne und einiger anderer Gestirne des Himmels. *Abh. Königl. Böhm. Ges. Wiss.* <span class="ref-unverified">(권, 쪽과 본문 미확인)</span> |
-| Buys Ballot | Buys Ballot, C. H. D. (1845). Akustische Versuche auf der Niederländischen Eisenbahn, nebst gelegentlichen Bemerkungen zur Theorie des Hrn. Prof. Doppler. *Ann. Phys.* 142(11), 321–351. doi:10.1002/andp.18451421102 <span class="ref-unverified">(본문 미확인)</span> |
-| Ives & Stilwell | Ives, H. E. & Stilwell, G. R. (1938). An Experimental Study of the Rate of a Moving Atomic Clock. *J. Opt. Soc. Am.* 28(7), 215. doi:10.1364/JOSA.28.000215 <span class="ref-unverified">(본문 미확인)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 그림 1~5의 파면과 곡선을 페이지를 열 때 계산해 SVG로 그린다 |
 | Node.js 22 | 4절의 표. 그림과 같은 함수를 불러 값을 계산했다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -111,7 +95,7 @@ $$f' = \frac{v + v_o}{\lambda} = f\left(1 + \frac{v_o}{v}\right)$$
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
-Doppler는 1842년에 쌍성의 색을 다룬 논문에서 이 효과를 제안했다. Buys Ballot는 1845년에 네덜란드 철도에서 한 음향 실험으로 음파에서 이를 확인했다(2.B).
+Doppler[[3]](#ref-3)는 1842년에 쌍성의 색을 다룬 논문에서 이 효과를 제안했다. Buys Ballot[[4]](#ref-4)는 1845년에 네덜란드 철도에서 한 음향 실험으로 음파에서 이를 확인했다.
 </div>
 
 ### C. 일반식과 두 경우의 차이
@@ -254,7 +238,7 @@ $$\cos\theta_0 = \frac{1 - \sqrt{1 - \beta^2}}{\beta}$$
 
 1. 정면의 값과 뒤의 값의 곱은 모든 행에서 1이다.
 2. $$\beta \to 0$$에서 $$\theta_0 \to 90°$$다. 느린 광원에서는 음파와 마찬가지로 수직 방향이 경계다.
-3. Ives와 Stilwell은 1938년에 빠르게 움직이는 수소 원자가 앞과 뒤로 낸 빛의 파장을 함께 재어, 두 이동의 평균이 정지 파장에서 $$\beta^2$$에 비례해 벗어남을 보였다. 3.F.4의 $$\gamma$$에 해당하는 이동이다(NOTE 48-10-01의 실험 근거 표).
+3. Ives[[5]](#ref-5)와 Stilwell은 1938년에 빠르게 움직이는 수소 원자가 앞과 뒤로 낸 빛의 파장을 함께 재어, 두 이동의 평균이 정지 파장에서 $$\beta^2$$에 비례해 벗어남을 보였다. 3.F.4의 $$\gamma$$에 해당하는 이동이다(NOTE 48-10-01의 실험 근거 표).
 
 ### D. 주요 오개념
 
@@ -271,6 +255,29 @@ $$\cos\theta_0 = \frac{1 - \sqrt{1 - \beta^2}}{\beta}$$
 2. 두 효과는 속력비의 1차까지 같고 2차부터 다르다. 속도는 매질에 대한 값이다.
 3. 비스듬한 운동에서는 방출 순간의 시선 방향 성분만 진동수에 들어간다. 파원이 파동보다 빠르면 $$\sin\mu = 1/M$$의 Mach 원뿔이 생긴다.
 4. 빛에서는 $$f' = f/[\gamma(1 - \beta\cos\theta)]$$다. 시선 방향의 값 $$\sqrt{(1 + \beta)/(1 - \beta)}$$는 두 고전 식의 기하 평균이고, 수직 방향에서도 $$1/\gamma$$의 이동이 남는다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | OpenStax UP 1권 | Moebs, W., Ling, S. J. & Sanny, J. (2016). *University Physics Volume 1*. OpenStax. 17.2 Speed of Sound(20 °C에서 343 m/s, $$v = 331\ \mathrm{m/s}\sqrt{T/273\ \mathrm{K}}$$), 17.7 The Doppler Effect(일반식과 부호 규약), 17.8 Shock Waves |
+| <span id="ref-2">[2]</span> | OpenStax UP 3권 | Ling, S. J., Sanny, J. & Moebs, W. (2016). *University Physics Volume 3*. OpenStax. 5.7 Doppler Effect for Light. 시선 방향의 식만 다룬다 <span class="ref-unverified">(저자 순서와 연도 미확인)</span> |
+| <span id="ref-3">[3]</span> | Doppler | Doppler, C. (1842). Über das farbige Licht der Doppelsterne und einiger anderer Gestirne des Himmels. *Abh. Königl. Böhm. Ges. Wiss.* <span class="ref-unverified">(권, 쪽과 본문 미확인)</span> |
+| <span id="ref-4">[4]</span> | Buys Ballot | Buys Ballot, C. H. D. (1845). Akustische Versuche auf der Niederländischen Eisenbahn, nebst gelegentlichen Bemerkungen zur Theorie des Hrn. Prof. Doppler. *Ann. Phys.* 142(11), 321–351. doi:10.1002/andp.18451421102 <span class="ref-unverified">(본문 미확인)</span> |
+| <span id="ref-5">[5]</span> | Ives & Stilwell | Ives, H. E. & Stilwell, G. R. (1938). An Experimental Study of the Rate of a Moving Atomic Clock. *J. Opt. Soc. Am.* 28(7), 215. doi:10.1364/JOSA.28.000215 <span class="ref-unverified">(본문 미확인)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 12-40-01 | [삼각함수]({{ '/notes/trigonometric-functions/' | relative_url }}). 단위원에서 정의한 cos과 sin |
+| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). 두 가정과 실험 근거 |
+| NOTE 48-10-02 | [Lorentz 변환]({{ '/notes/lorentz-transformation/' | relative_url }}). 3.F에서 빛의 파형 폭이 $$\sqrt{(1+\beta)/(1-\beta)}$$배가 됨을 보인다 |
+| NOTE 48-10-03 | [길이 수축과 시간 팽창]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}). 움직이는 시계의 주기 $$\gamma T_0$$ |
+| NOTE 41-40-01 | [Cherenkov 복사]({{ '/notes/cherenkov-radiation/' | relative_url }}). 빛에서 나타나는 같은 구조의 원뿔 |
+| NOTE 21-20-02 | [적색편이와 청색편이]({{ '/notes/redshift-and-blueshift/' | relative_url }}). 천체 스펙트럼에 적용한 결과 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-doppler.js' | relative_url }}"></script>

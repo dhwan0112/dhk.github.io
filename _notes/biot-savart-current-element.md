@@ -35,19 +35,13 @@ NOTE 41-10-01 · Biot-Savart 법칙
 
 1. 벡터의 외적과, 적분을 작은 조각의 합으로 근사하는 방법(중점 규칙)을 쓴다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 5장 (Biot-Savart 법칙, 곧은 도선 예제). |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 조각별 기여를 그 자리에서 계산한다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -74,7 +68,7 @@ $$\frac{dB}{ds} = \frac{\mu_0 I}{4\pi}\,\frac{d}{\left[(s - 0.7d)^2 + d^2\right]
 
 $$B = \frac{\mu_0 I}{4\pi d}\left(\sin\theta_2 - \sin\theta_1\right), \qquad \sin\theta = \frac{s - 0.7d}{\sqrt{(s - 0.7d)^2 + d^2}}$$
 
-4. 도선을 40조각($$\Delta s = 0.1d$$)으로 나누고, 각 조각 가운데에서 2.B.2 를 계산해 더한다.
+4. 도선을 40조각($$\Delta s = 0.1d$$)으로 나누고, 각 조각 가운데에서 3.B.2 를 계산해 더한다.
 5. 도선을 양쪽으로 늘려 $$\theta_1 \to -90°$$, $$\theta_2 \to 90°$$가 되면 무한 도선의 결과가 된다.
 
 $$B_\infty = \frac{\mu_0 I}{2\pi d}$$
@@ -104,5 +98,13 @@ $$B_\infty = \frac{\mu_0 I}{2\pi d}$$
 1. Biot-Savart 법칙은 전류 조각마다 $$d\boldsymbol\ell \times \hat{\mathbf r}/r^2$$을 더하는 절차다.
 2. 곧은 도선에서 수치 합은 해석해와 맞고, 길어질수록 $$\mu_0 I/2\pi d$$로 간다.
 3. 같은 절차를 원형 고리에 쓰면 자기 쌍극자가 나온다(NOTE 41-10-02).
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 5장 (Biot-Savart 법칙, 곧은 도선 예제). |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

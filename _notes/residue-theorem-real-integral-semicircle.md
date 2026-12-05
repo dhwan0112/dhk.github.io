@@ -15,7 +15,7 @@ NOTE 11-30-01 · 유수 정리를 이용한 실적분 계산
 
 ### A. 목적
 
-1. 이 노트는 유수 정리(residue theorem)로 다음 실적분을 계산한다.
+1. 이 노트는 유수 정리(residue theorem) [[1]](#ref-1)로 다음 실적분을 계산한다.
 
 $$
 \int_{-\infty}^{\infty} \frac{dx}{x^2+1} = 2\pi i \cdot \frac{1}{2i} = \pi
@@ -48,23 +48,14 @@ $$
 1. 복소수의 극형식 $$z = Re^{i\theta}$$ 를 다룰 수 있어야 한다.
 2. 단순극(simple pole)의 정의를 알아야 한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| 유수 정리 | 닫힌 경로 적분 = $$2\pi i \times$$ (경로 안쪽 유수의 합) |
-| ML 부등식 | $$\lvert \int_\gamma f\,dz \rvert \le M L$$, $$M = \max_\gamma \lvert f \rvert$$, $$L$$ = 경로 길이 |
-| Jordan 보조정리 | $$\int_0^{\pi} e^{-aR\sin\theta}\,R\,d\theta < \pi/a$$ ($$a > 0$$) |
-| Brown & Churchill | Brown, J. W. & Churchill, R. V. *Complex Variables and Applications*, 9판, 7장 (Applications of Residues: 이상적분, Jordan 보조정리). |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | Python, mpmath | 경로 적분 수치 확인, 진동 적분(`quadosc`) |
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -163,7 +154,7 @@ $$
 
 2. 호 위의 최댓값을 정한다. $$\lvert f(z) \rvert \le M = 1/(R^2-1)$$ 이다.
 3. 호의 길이를 정한다. $$L = \pi R$$ 이다.
-4. ML 부등식을 적용한다.
+4. ML 부등식[[2]](#ref-2)을 적용한다.
 
 $$
 \left\lvert \int_{\Gamma_R} \frac{dz}{z^2+1} \right\rvert \le \frac{\pi R}{R^2-1} \xrightarrow{R \to \infty} 0
@@ -272,7 +263,7 @@ $$
 1. 차수 차이가 1인 $$x e^{ix}/(x^2+1)$$ 에 ML 부등식을 적용한다.
    1. 호 위에서 $$\lvert f \rvert \le R/(R^2-1)$$, 호 길이는 $$\pi R$$ 이다.
    2. 상한은 $$\pi R^2/(R^2-1) \to \pi$$ 로 0이 되지 않는다. ML 부등식으로는 증명할 수 없다.
-2. Jordan 보조정리(Jordan's lemma)를 적용한다. 위 반원 위에서 다음이 성립한다.
+2. Jordan 보조정리(Jordan's lemma) [[3]](#ref-3)를 적용한다. 위 반원 위에서 다음이 성립한다.
 
 $$
 \int_0^{\pi} e^{-aR\sin\theta}\,R\,d\theta < \frac{\pi}{a}
@@ -310,6 +301,17 @@ $$
 ### B. 후속 작업
 
 1. 실수축 위에 극이 있는 경우: 주치 적분과 작은 반원 우회 경로를 다룬다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | 유수 정리 | 닫힌 경로 적분 = $$2\pi i \times$$ (경로 안쪽 유수의 합) |
+| <span id="ref-2">[2]</span> | ML 부등식 | $$\lvert \int_\gamma f\,dz \rvert \le M L$$, $$M = \max_\gamma \lvert f \rvert$$, $$L$$ = 경로 길이 |
+| <span id="ref-3">[3]</span> | Jordan 보조정리 | $$\int_0^{\pi} e^{-aR\sin\theta}\,R\,d\theta < \pi/a$$ ($$a > 0$$) |
+| <span id="ref-4">[4]</span> | Brown & Churchill | Brown, J. W. & Churchill, R. V. *Complex Variables and Applications*, 9판, 7장 (Applications of Residues: 이상적분, Jordan 보조정리). |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-math.js' | relative_url }}"></script>

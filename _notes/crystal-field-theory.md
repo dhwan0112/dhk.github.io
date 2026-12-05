@@ -58,27 +58,7 @@ $$\Delta_o = 10\,Dq = \frac{5}{3}\,\frac{Ze^2}{4\pi\varepsilon_0}\,\frac{\langle
 6. 광자의 에너지. $$E = hc/\lambda$$이고 $$hc = 1239.84$$ eV·nm다(NOTE 46-05-03). 분광학에서는 파수 $$\tilde\nu = 1/\lambda$$를 에너지 단위로 쓴다. 1 eV = 8065.54 cm⁻¹, 1 cm⁻¹ = 11.963 J/mol이다.
 7. 원자 단위. 길이 $$a_0 = 0.529\,177$$ Å, 에너지 $$E_h = e^2/4\pi\varepsilon_0 a_0 = 27.2114$$ eV = 219 474.6 cm⁻¹.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 36-10-02 | [리간드장 이론]({{ '/notes/ligand-field-theory/' | relative_url }}). 같은 갈라짐을 금속과 리간드의 궤도 겹침으로 설명한다. 3.I의 한계가 풀리는 곳 |
-| NOTE 36-10-03 | [Jahn-Teller 효과]({{ '/notes/jahn-teller-effect/' | relative_url }}). $$e_g$$나 $$t_{2g}$$가 고르지 않게 찼을 때 정팔면체가 일그러지는 이유 |
-| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 정상 상태와 에너지 고윳값 |
-| NOTE 12-50-02 | [원통좌표계와 구좌표계]({{ '/notes/cylindrical-and-spherical-coordinates/' | relative_url }}). $$\theta$$, $$\phi$$의 정의 |
-| NOTE 31-15-01 | [상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 5d 궤도가 팽창하는 이유. 3.G.5의 주기 경향과 이어진다 |
-| NOTE 31-10-03 | [Bohr 모형]({{ '/notes/bohr-model/' | relative_url }}). 준위의 차이가 빛의 진동수를 정한다는 조건 $$h\nu = E_i - E_f$$ |
-| Bethe | Bethe, H. (1929). Termaufspaltung in Kristallen. *Ann. Phys.* 395(2), 133–208. doi:10.1002/andp.19293950202. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Van Vleck | Van Vleck, J. H. (1932). Theory of the Variations in Paramagnetic Anisotropy Among Different Salts of the Iron Group. *Phys. Rev.* 41(2), 208–215. doi:10.1103/PhysRev.41.208. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Tsuchida | Tsuchida, R. (1938). Absorption Spectra of Co-ordination Compounds. I. *Bull. Chem. Soc. Jpn.* 13(5), 388–400. doi:10.1246/bcsj.13.388. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Orgel | Orgel, L. E. (1952). The effects of crystal fields on the properties of transition-metal ions. *J. Chem. Soc.* 4756. doi:10.1039/jr9520004756. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Krishnamurthy & Schaap | Krishnamurthy, R. & Schaap, W. B. (1969). Computing ligand field potentials and relative energies of d orbitals: A simple general approach. *J. Chem. Educ.* 46(12), 799. doi:10.1021/ed046p799. 서지는 Crossref에서 확인. 3.E.5의 네 수치의 출처로 널리 인용된다 <span class="ref-unverified">(본문은 원문 미확인. 수치는 기억에 따른 것이고, 3.E에서 다시 계산해 가정을 역산했다)</span> |
-| Shannon | Shannon, R. D. (1976). Revised effective ionic radii and systematic studies of interatomic distances in halides and chalcogenides. *Acta Cryst.* A32(5), 751–767. doi:10.1107/S0567739476001551. 서지는 Crossref에서 확인. 반지름은 영어 Wikipedia "Ionic radius"에 옮겨 실린 표에서 읽었다 <span class="ref-unverified">(원문의 표와는 대조하지 않음)</span> |
-| LibreTexts | "Introduction to Crystal Field Theory", *Chemistry LibreTexts*, Supplemental Modules (Inorganic Chemistry). 표 1의 $$\Delta_o$$, $$\Delta_t$$ 값을 2026-12-03에 읽었다. 표는 출처를 Shriver, D. F., Atkins, P. W. & Langford, C. H. *Inorganic Chemistry*, 2nd ed. (W. H. Freeman, 1994)로 적었다 <span class="ref-unverified">(교과서 원문과 각 값의 1차 문헌은 미확인)</span> |
-| Nocera | Nocera, D. G. *5.03 Inorganic Chemistry*, Lecture 27 "Spectrochemical Series" (MIT 강의 자료, web.mit.edu/5.03/www/notes/spec_series.pdf). 3.G.6의 계열 순서와 3.G.4, 3.G.5의 경향을 2026-12-03에 읽었다 |
-| CODATA 2022 | $$a_0 = 0.529\,177\,210\,544$$ Å, $$E_h = 27.211\,386\,246$$ eV $$= 219\,474.631\,36$$ cm⁻¹, 1 eV $$= 8065.543\,937$$ cm⁻¹. NIST 상수 목록(physics.nist.gov/cuu/Constants) |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
@@ -86,7 +66,7 @@ $$\Delta_o = 10\,Dq = \frac{5}{3}\,\frac{Ze^2}{4\pi\varepsilon_0}\,\frac{\langle
 | PySCF 2.15.1 | Ti³⁺(3d¹)와 Cu²⁺(3d⁹) 자유 이온의 UHF 계산. 기저는 ANO-RCC를 축약을 풀어 썼다. 3d 궤도의 $$\langle r^2\rangle$$, $$\langle r^4\rangle$$를 적분 `int1e_r2`, `int1e_r4`로 구했다 |
 | 브라우저 JavaScript | 3.B의 각도 인자와 반지름 평균에서 준위를 페이지를 열 때 계산해 SVG로 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -99,7 +79,7 @@ $$\Delta_o = 10\,Dq = \frac{5}{3}\,\frac{Ze^2}{4\pi\varepsilon_0}\,\frac{\langle
 ### A. 모형의 가정
 
 1. 전이 금속 착물에서 금속 이온은 리간드 몇 개에 둘러싸여 있다. [Ti(H₂O)₆]³⁺에서는 물 분자 여섯 개의 산소가 정팔면체의 꼭짓점에서 Ti³⁺를 향한다.
-2. 결정장 이론은 리간드를 구조가 없는 음전하로 본다. 음이온 리간드는 점전하 $$-Ze$$로, 중성 리간드는 금속을 향한 쌍극자의 음의 끝으로 놓는다. Bethe가 1929년에 결정 속 이온의 준위를 이 방법으로 다뤘고, Van Vleck이 전이 금속 염의 자성에 적용했다(Bethe, Van Vleck) <span class="ref-unverified">(원문 미확인)</span>.
+2. 결정장 이론은 리간드를 구조가 없는 음전하로 본다. 음이온 리간드는 점전하 $$-Ze$$로, 중성 리간드는 금속을 향한 쌍극자의 음의 끝으로 놓는다. Bethe가 1929년에 결정 속 이온의 준위를 이 방법으로 다뤘고, Van Vleck이 전이 금속 염의 자성에 적용했다(Bethe [[1]](#ref-1), Van Vleck [[2]](#ref-2)) <span class="ref-unverified">(원문 미확인)</span>.
 3. 금속의 d 전자는 자유 이온에서 다섯 궤도의 에너지가 같다. 리간드의 음전하는 d 전자를 민다. 미는 정도가 궤도의 방향에 따라 다르면 다섯 준위가 갈라진다.
 4. 금속과 리간드 사이의 결합 자체는 양이온과 음전하 사이의 정전기 인력으로 본다. 금속과 리간드가 전자를 나눠 갖는 일은 모형에 없다.
 5. 계산할 것은 d 전자 하나가 받는 리간드 퍼텐셜의 행렬 원소다. 리간드 $$L$$이 금속에서 $$\mathbf a_L$$에 있으면 전자의 에너지는 다음과 같다.
@@ -197,7 +177,7 @@ $$\Delta_o = \frac53\,G_4, \qquad Dq = \frac{G_4}{6} = \frac{1}{6}\,\frac{Ze^2}{
 
 3. $$x^2 - y^2$$와 $$xy$$의 간격에는 $$G_2$$가 들어가지 않는다. $$\tfrac{19}{21} + \tfrac{16}{21} = \tfrac53$$이므로 간격은 $$\tfrac53G_4 = 10\,Dq$$, 정팔면체의 $$\Delta_o$$와 같다. 두 궤도 모두 평면 안에 있고 $$z$$축의 리간드에서 보면 같은 $$\delta$$이기 때문이다.
 4. 나머지 준위의 위치는 $$G_2/G_4 = \langle r^2\rangle a^2/\langle r^4\rangle$$에 달려 있다. 이 비는 금속과 거리마다 다르다.
-5. 교과서에 실리는 정사각 평면의 수치는 $$x^2 - y^2$$ 12.28, $$xy$$ 2.28, $$z^2$$ −4.28, $$xz$$·$$yz$$ −5.14 Dq다(Krishnamurthy & Schaap) <span class="ref-unverified">(수치는 원문 미확인)</span>. 위의 표에서 $$z^2$$와 $$xz$$의 차가 0.86 Dq가 되는 비를 풀면 $$G_2/G_4 = 1.998$$이다. 비를 2로 두면 네 값이 12.29, 2.29, −4.29, −5.14로 나온다. 교과서의 표는 $$\langle r^2\rangle a^2/\langle r^4\rangle = 2$$를 가정한 계산이다.
+5. 교과서에 실리는 정사각 평면의 수치는 $$x^2 - y^2$$ 12.28, $$xy$$ 2.28, $$z^2$$ −4.28, $$xz$$·$$yz$$ −5.14 Dq다(Krishnamurthy & Schaap [[5]](#ref-5)) <span class="ref-unverified">(수치는 원문 미확인)</span>. 위의 표에서 $$z^2$$와 $$xz$$의 차가 0.86 Dq가 되는 비를 풀면 $$G_2/G_4 = 1.998$$이다. 비를 2로 두면 네 값이 12.29, 2.29, −4.29, −5.14로 나온다. 교과서의 표는 $$\langle r^2\rangle a^2/\langle r^4\rangle = 2$$를 가정한 계산이다.
 6. Ti³⁺의 Hartree-Fock 반지름 평균과 $$a = 2.03$$ Å을 넣으면 비는 3.85다(3.I.1). 이때 준위는 $$x^2 - y^2$$ 18.62, $$xy$$ 8.62, $$xz$$·$$yz$$ −8.31, $$z^2$$ −10.62 Dq다. $$z^2$$가 $$xz$$, $$yz$$ 아래로 내려가 순서가 바뀐다.
 7. 가장 높은 $$x^2 - y^2$$와 그 아래 $$xy$$의 간격은 비와 무관하다. $$d^8$$ 이온(Ni²⁺, Pd²⁺, Pt²⁺)이 정사각 평면에서 아래 네 궤도를 채우고 $$x^2 - y^2$$를 비우면 낮은 스핀이 된다. 이 결론은 비에 기대지 않는다.
 8. 아래 세 준위의 순서는 점전하 모형으로 정해지지 않는다. 모형 안에서도 반지름 평균의 비에 따라 바뀌기 때문이다.
@@ -230,7 +210,7 @@ $$\Delta_o = \frac53\,G_4, \qquad Dq = \frac{G_4}{6} = \frac{1}{6}\,\frac{Ze^2}{
 | $$d^{10}$$ | $$t_{2g}^6e_g^4$$ | $$0$$ | 0 | | | |
 
 6. 두 배치의 에너지 차는 $$d^4$$와 $$d^7$$에서 $$-\Delta_o + P$$, $$d^5$$와 $$d^6$$에서 $$-2\Delta_o + 2P$$다. 네 경우 모두 $$\Delta_o = P$$에서 부호가 바뀐다.
-7. 홀전자 수는 자기 모멘트로 잰다. 궤도 기여를 빼면 $$\mu = \sqrt{n(n+2)}\,\mu_B$$다($$n$$은 홀전자 수). Fe²⁺($$d^6$$)의 [Fe(H₂O)₆]²⁺는 홀전자가 넷이고 [Fe(CN)₆]⁴⁻는 0이다. 두 착물의 $$\Delta_o$$는 10 400 cm⁻¹과 32 800 cm⁻¹이다(LibreTexts).
+7. 홀전자 수는 자기 모멘트로 잰다. 궤도 기여를 빼면 $$\mu = \sqrt{n(n+2)}\,\mu_B$$다($$n$$은 홀전자 수). Fe²⁺($$d^6$$)의 [Fe(H₂O)₆]²⁺는 홀전자가 넷이고 [Fe(CN)₆]⁴⁻는 0이다. 두 착물의 $$\Delta_o$$는 10 400 cm⁻¹과 32 800 cm⁻¹이다(LibreTexts [[7]](#ref-7)).
 8. $$d^3$$과 $$d^8$$은 $$-1.2\Delta_o$$로 높은 스핀 가운데 가장 크게 안정해진다. $$d^0$$, 높은 스핀 $$d^5$$, $$d^{10}$$은 0이다. 3.H의 굴곡이 여기서 나온다.
 
 <figure>
@@ -242,9 +222,9 @@ $$\Delta_o = \frac53\,G_4, \qquad Dq = \frac{G_4}{6} = \frac{1}{6}\,\frac{Ze^2}{
 ### G. 측정된 갈라짐
 
 1. $$d^1$$ 착물에서는 전자 하나가 $$t_{2g}$$에서 $$e_g$$로 올라가는 전이가 하나뿐이다. 흡수 띠의 위치가 곧 $$\Delta_o$$다.
-2. [Ti(H₂O)₆]³⁺의 값은 20 300 cm⁻¹다(LibreTexts). 파장으로 492.6 nm, 에너지로 2.517 eV, 몰당 242.8 kJ이다. 청록색 빛을 흡수하므로 용액은 남은 빛의 색인 붉은 보라로 보인다.
+2. [Ti(H₂O)₆]³⁺의 값은 20 300 cm⁻¹다(LibreTexts [[7]](#ref-7)). 파장으로 492.6 nm, 에너지로 2.517 eV, 몰당 242.8 kJ이다. 청록색 빛을 흡수하므로 용액은 남은 빛의 색인 붉은 보라로 보인다.
 3. 전자가 둘 이상이면 전자 사이의 반발이 섞여 띠가 여럿 생기고, $$\Delta_o$$는 띠의 위치에서 풀어낸다. 이 노트는 그 과정을 다루지 않고 풀어낸 값만 쓴다.
-4. 표는 LibreTexts의 표 1에서 골랐다.
+4. 표는 LibreTexts[[7]](#ref-7)의 표 1에서 골랐다.
 
 | 착물 | $$d^n$$ | $$\Delta$$ (cm⁻¹) | 비교 |
 |---|---|---|---|
@@ -265,7 +245,7 @@ $$\Delta_o = \frac53\,G_4, \qquad Dq = \frac{G_4}{6} = \frac{1}{6}\,\frac{Ze^2}{
    2. 금속의 전하. Fe²⁺에서 Fe³⁺로 가면 38 % 커진다. 전하가 크면 리간드가 가까이 온다(3.C.8).
    3. 금속의 주기. 같은 족의 Co, Rh, Ir에서 48 %, 21 %씩 커진다. 4d, 5d 궤도가 3d보다 멀리 뻗어 있어 $$\langle r^4\rangle$$가 크다. 5d 궤도의 팽창에는 상대론적 효과도 들어 있다(NOTE 31-15-01의 3.D).
    4. 구조. 정사면체 [CoCl₄]²⁻의 값은 정팔면체 착물들의 절반에 못 미친다. 리간드가 달라 3.D.5의 $$\tfrac49$$를 직접 확인하는 비교는 아니다.
-6. 리간드를 $$\Delta$$가 커지는 순서로 늘어놓은 것이 분광화학 계열(spectrochemical series)이다. Tsuchida가 코발트 착물의 흡수 띠가 리간드에 따라 옮겨 가는 순서로 처음 정리했다(Tsuchida) <span class="ref-unverified">(원문 미확인)</span>. 아래는 Nocera의 강의 자료에 실린 순서다.
+6. 리간드를 $$\Delta$$가 커지는 순서로 늘어놓은 것이 분광화학 계열(spectrochemical series)이다. Tsuchida가 코발트 착물의 흡수 띠가 리간드에 따라 옮겨 가는 순서로 처음 정리했다(Tsuchida [[3]](#ref-3)) <span class="ref-unverified">(원문 미확인)</span>. 아래는 Nocera[[8]](#ref-8)의 강의 자료에 실린 순서다.
 
 $$\mathrm{I^- < Br^- < SCN^- < Cl^- < S^{2-} < F^- < O^{2-} < OH^- < H_2O < NH_3 < CN^- < CO < NO^+}$$
 
@@ -280,7 +260,7 @@ $$\mathrm{I^- < Br^- < SCN^- < Cl^- < S^{2-} < F^- < O^{2-} < OH^- < H_2O < NH_3
 ### H. 이온 반지름
 
 1. 3d 금속의 M²⁺ 이온은 Ca²⁺($$d^0$$)에서 Zn²⁺($$d^{10}$$)까지 핵전하가 늘어난다. 전자 구름이 구대칭이면 반지름은 고르게 줄어야 한다.
-2. Shannon의 유효 이온 반지름(배위수 6)은 다음과 같다. 단위는 pm이다.
+2. Shannon[[6]](#ref-6)의 유효 이온 반지름(배위수 6)은 다음과 같다. 단위는 pm이다.
 
 | 이온 | Ca | Ti | V | Cr | Mn | Fe | Co | Ni | Cu | Zn |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -292,7 +272,7 @@ $$\mathrm{I^- < Br^- < SCN^- < Cl^- < S^{2-} < F^- < O^{2-} < OH^- < H_2O < NH_3
 4. 커지는 자리는 전자가 $$e_g$$에 들어가는 자리다(3.F.5의 표). $$e_g$$의 전자는 리간드를 정면으로 밀어 금속-리간드 거리를 늘린다. $$t_{2g}$$의 전자는 리간드 사이에 있어 핵전하를 덜 가리고, 거리는 줄어든다.
 5. $$d^0$$, $$d^5$$, $$d^{10}$$은 다섯 궤도가 고르게 찬 구대칭 배치다. 세 점(100, 83, 74 pm)을 이으면 굴곡이 없는 기준선이 되고 나머지 이온은 그 아래에 있다.
 6. 낮은 스핀 이온은 같은 전자 수의 높은 스핀 이온보다 7~17 pm 작다. $$e_g$$의 전자가 $$t_{2g}$$로 내려갔기 때문이다. 낮은 스핀의 최솟값은 $$t_{2g}^6$$인 Fe²⁺(61 pm)에 있다.
-7. 수화 엔탈피와 격자 에너지에도 같은 꼴의 굴곡이 있고, CFSE를 빼면 고른 곡선이 된다는 것이 결정장 이론의 초기 근거였다(Orgel) <span class="ref-unverified">(원문 미확인. 수치는 이 노트에서 다루지 않는다)</span>.
+7. 수화 엔탈피와 격자 에너지에도 같은 꼴의 굴곡이 있고, CFSE를 빼면 고른 곡선이 된다는 것이 결정장 이론의 초기 근거였다(Orgel [[4]](#ref-4)) <span class="ref-unverified">(원문 미확인. 수치는 이 노트에서 다루지 않는다)</span>.
 8. Cu²⁺($$d^9$$)와 높은 스핀 Cr²⁺($$d^4$$)의 정팔면체는 여섯 거리가 같지 않다. 표의 값은 평균이다(NOTE 36-10-03).
 
 <figure>
@@ -379,6 +359,33 @@ $$\mathrm{I^- < Br^- < SCN^- < Cl^- < S^{2-} < F^- < O^{2-} < OH^- < H_2O < NH_3
 1. 금속과 리간드의 궤도 겹침으로 같은 갈라짐을 얻는 리간드장 이론(NOTE 36-10-02).
 2. $$e_g$$가 고르지 않게 찬 $$d^9$$, 높은 스핀 $$d^4$$에서 정팔면체가 늘어나는 Jahn-Teller 효과(NOTE 36-10-03).
 3. 전자가 둘 이상일 때 항의 갈라짐과 Tanabe-Sugano 도표. 3.G.3에서 건너뛴 과정이다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Bethe | Bethe, H. (1929). Termaufspaltung in Kristallen. *Ann. Phys.* 395(2), 133–208. doi:10.1002/andp.19293950202. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-2">[2]</span> | Van Vleck | Van Vleck, J. H. (1932). Theory of the Variations in Paramagnetic Anisotropy Among Different Salts of the Iron Group. *Phys. Rev.* 41(2), 208–215. doi:10.1103/PhysRev.41.208. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-3">[3]</span> | Tsuchida | Tsuchida, R. (1938). Absorption Spectra of Co-ordination Compounds. I. *Bull. Chem. Soc. Jpn.* 13(5), 388–400. doi:10.1246/bcsj.13.388. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-4">[4]</span> | Orgel | Orgel, L. E. (1952). The effects of crystal fields on the properties of transition-metal ions. *J. Chem. Soc.* 4756. doi:10.1039/jr9520004756. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-5">[5]</span> | Krishnamurthy & Schaap | Krishnamurthy, R. & Schaap, W. B. (1969). Computing ligand field potentials and relative energies of d orbitals: A simple general approach. *J. Chem. Educ.* 46(12), 799. doi:10.1021/ed046p799. 서지는 Crossref에서 확인. 3.E.5의 네 수치의 출처로 널리 인용된다 <span class="ref-unverified">(본문은 원문 미확인. 수치는 기억에 따른 것이고, 3.E에서 다시 계산해 가정을 역산했다)</span> |
+| <span id="ref-6">[6]</span> | Shannon | Shannon, R. D. (1976). Revised effective ionic radii and systematic studies of interatomic distances in halides and chalcogenides. *Acta Cryst.* A32(5), 751–767. doi:10.1107/S0567739476001551. 서지는 Crossref에서 확인. 반지름은 영어 Wikipedia "Ionic radius"에 옮겨 실린 표에서 읽었다 <span class="ref-unverified">(원문의 표와는 대조하지 않음)</span> |
+| <span id="ref-7">[7]</span> | LibreTexts | "Introduction to Crystal Field Theory", *Chemistry LibreTexts*, Supplemental Modules (Inorganic Chemistry). 표 1의 $$\Delta_o$$, $$\Delta_t$$ 값을 2026-12-03에 읽었다. 표는 출처를 Shriver, D. F., Atkins, P. W. & Langford, C. H. *Inorganic Chemistry*, 2nd ed. (W. H. Freeman, 1994)로 적었다 <span class="ref-unverified">(교과서 원문과 각 값의 1차 문헌은 미확인)</span> |
+| <span id="ref-8">[8]</span> | Nocera | Nocera, D. G. *5.03 Inorganic Chemistry*, Lecture 27 "Spectrochemical Series" (MIT 강의 자료, web.mit.edu/5.03/www/notes/spec_series.pdf). 3.G.6의 계열 순서와 3.G.4, 3.G.5의 경향을 2026-12-03에 읽었다 |
+| <span id="ref-9">[9]</span> | CODATA 2022 | $$a_0 = 0.529\,177\,210\,544$$ Å, $$E_h = 27.211\,386\,246$$ eV $$= 219\,474.631\,36$$ cm⁻¹, 1 eV $$= 8065.543\,937$$ cm⁻¹. NIST 상수 목록(physics.nist.gov/cuu/Constants) |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 36-10-02 | [리간드장 이론]({{ '/notes/ligand-field-theory/' | relative_url }}). 같은 갈라짐을 금속과 리간드의 궤도 겹침으로 설명한다. 3.I의 한계가 풀리는 곳 |
+| NOTE 36-10-03 | [Jahn-Teller 효과]({{ '/notes/jahn-teller-effect/' | relative_url }}). $$e_g$$나 $$t_{2g}$$가 고르지 않게 찼을 때 정팔면체가 일그러지는 이유 |
+| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 정상 상태와 에너지 고윳값 |
+| NOTE 12-50-02 | [원통좌표계와 구좌표계]({{ '/notes/cylindrical-and-spherical-coordinates/' | relative_url }}). $$\theta$$, $$\phi$$의 정의 |
+| NOTE 31-15-01 | [상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 5d 궤도가 팽창하는 이유. 3.G.5의 주기 경향과 이어진다 |
+| NOTE 31-10-03 | [Bohr 모형]({{ '/notes/bohr-model/' | relative_url }}). 준위의 차이가 빛의 진동수를 정한다는 조건 $$h\nu = E_i - E_f$$ |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-cft.js' | relative_url }}"></script>

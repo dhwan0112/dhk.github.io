@@ -52,31 +52,14 @@ $$L = \frac{L_0}{\gamma}$$
 3. Pythagoras 정리.
 4. 지수 감쇠 $$N(t) = N_0e^{-t/\tau}$$(NOTE 12-30-01, 3.D).
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). 두 가정, 동시성의 상대성, Lorentz 인자 |
-| NOTE 48-10-02 | [Lorentz 변환]({{ '/notes/lorentz-transformation/' | relative_url }}). 변환식과 시공간 도표 |
-| NOTE 12-30-01 | [지수함수]({{ '/notes/exponential-function/' | relative_url }}). 같은 시간마다 같은 비율로 줄어드는 양 |
-| NOTE 48-20-01 | [일반상대성이론]({{ '/notes/general-relativity/' | relative_url }}). 높이에 따른 시계의 차이 |
-| Einstein | Einstein, A. (1905). Zur Elektrodynamik bewegter Körper. *Ann. Phys.* 322(10), 891–921. doi:10.1002/andp.19053221004 |
-| Rossi & Hall | Rossi, B. & Hall, D. B. (1941). Variation of the Rate of Decay of Mesotrons with Momentum. *Phys. Rev.* 59(3), 223–228. doi:10.1103/PhysRev.59.223 |
-| Frisch & Smith | Frisch, D. H. & Smith, J. H. (1963). Measurement of the Relativistic Time Dilation Using μ-Mesons. *Am. J. Phys.* 31(5), 342–355. doi:10.1119/1.1969508. 속력 0.9950–0.9954 $$c$$, 측정한 팽창 배율 8.8 ± 0.8(초록에서 확인) <span class="ref-unverified">(높이 1907 m는 원문에서 대조하지 못함)</span> |
-| Bailey 외 | Bailey, J. et al. (1977). Measurements of relativistic time dilatation for positive and negative muons in a circular orbit. *Nature* 268, 301–305. doi:10.1038/268301a0 <span class="ref-unverified">(γ = 29.33과 측정 수명 값은 원문에서 대조하지 못함)</span> |
-| Hafele & Keating | Hafele, J. C. & Keating, R. E. (1972). Around-the-World Atomic Clocks: Predicted Relativistic Time Gains; Observed Relativistic Time Gains. *Science* 177, 166–168; 168–170. doi:10.1126/science.177.4044.166, doi:10.1126/science.177.4044.168. 예측과 관측 값(초록에서 확인) |
-| Terrell | Terrell, J. (1959). Invisibility of the Lorentz Contraction. *Phys. Rev.* 116, 1041–1045. doi:10.1103/PhysRev.116.1041 |
-| OpenStax | Ling, S. J., Sanny, J. & Moebs, W. *University Physics Volume 3* (OpenStax, 2016), 5.3 Time Dilation, 5.4 Length Contraction. openstax.org <span class="ref-unverified">(저자와 발행 연도 미확인, 절 제목은 목차에서 확인)</span> |
-| PDG | 뮤온의 평균 수명 $$\tau_\mu = 2.196\,981\,1\ \mathrm{\mu s}$$. Navas, S. et al. (Particle Data Group) (2024). Review of Particle Physics. *Phys. Rev. D* 110, 030001 <span class="ref-unverified">(수명 값은 입자 목록에서 다시 대조하지 못함)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 그림 1–4를 페이지를 열 때 계산해 SVG로 그린다 |
 | Python | 4절의 대조값(노트 작성 때 한 번 계산) |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -214,10 +197,10 @@ $$\Delta\tau = \int\sqrt{1 - \frac{v(t)^2}{c^2}}\;dt$$
 
 | 실험 | 조건 | 결과 |
 |---|---|---|
-| Rossi & Hall (1941) | 대기 중 뮤온, 운동량이 다른 두 무리 | 운동량이 큰 뮤온이 더 느리게 붕괴 |
-| Frisch & Smith (1963) | Mt. Washington 꼭대기와 해수면, 0.9950–0.9954 $$c$$ | 측정한 팽창 배율 8.8 ± 0.8. 검출 조건을 반영해 계산한 값은 8.4 ± 2 |
-| Bailey 외 (1977) | CERN 저장 고리의 뮤온, $$\gamma = 29.33$$ | 계산값 $$\gamma\tau = 64.4\ \mathrm{\mu s}$$와 측정 수명이 0.2 % 안에서 일치 <span class="ref-unverified">(측정값 미대조)</span> |
-| Hafele & Keating (1972) | 여객기에 실은 세슘 시계, 지구 일주 | 동쪽 일주 −59 ± 10 ns(예측 −40 ± 23), 서쪽 일주 +273 ± 7 ns(예측 +275 ± 21) |
+| Rossi & Hall (1941) [[2]](#ref-2) | 대기 중 뮤온, 운동량이 다른 두 무리 | 운동량이 큰 뮤온이 더 느리게 붕괴 |
+| Frisch & Smith (1963) [[3]](#ref-3) | Mt. Washington 꼭대기와 해수면, 0.9950–0.9954 $$c$$ | 측정한 팽창 배율 8.8 ± 0.8. 검출 조건을 반영해 계산한 값은 8.4 ± 2 |
+| Bailey 외 (1977) [[4]](#ref-4) | CERN 저장 고리의 뮤온, $$\gamma = 29.33$$ | 계산값 $$\gamma\tau = 64.4\ \mathrm{\mu s}$$와 측정 수명이 0.2 % 안에서 일치 <span class="ref-unverified">(측정값 미대조)</span> |
+| Hafele & Keating (1972) [[5]](#ref-5) | 여객기에 실은 세슘 시계, 지구 일주 | 동쪽 일주 −59 ± 10 ns(예측 −40 ± 23), 서쪽 일주 +273 ± 7 ns(예측 +275 ± 21) |
 
 1. Frisch & Smith의 계산값 8.4가 3.D의 10.2보다 작은 것은 뮤온이 공기 속에서 느려지고, 검출기가 받아들이는 속력 범위가 있기 때문이다.
 2. Hafele & Keating의 예측에는 속력에 의한 효과와 높이에 의한 효과(NOTE 48-20-01, 3.B)가 함께 들어 있다. 동쪽과 서쪽의 부호가 다른 것은 지구 자전 때문에 지구 중심의 관성계에서 본 속력이 다르기 때문이다.
@@ -231,7 +214,7 @@ $$\Delta\tau = \int\sqrt{1 - \frac{v(t)^2}{c^2}}\;dt$$
 
 ### E. 주요 오개념
 
-1. 길이 수축은 눈에 보이는 모양이 아니다. 눈이나 사진기에는 물체의 각 부분에서 서로 다른 시각에 떠난 빛이 함께 도착한다. 이 효과를 넣으면 빠르게 지나가는 물체는 납작하게 보이지 않고 돌아간 것처럼 보인다(Terrell).
+1. 길이 수축은 눈에 보이는 모양이 아니다. 눈이나 사진기에는 물체의 각 부분에서 서로 다른 시각에 떠난 빛이 함께 도착한다. 이 효과를 넣으면 빠르게 지나가는 물체는 납작하게 보이지 않고 돌아간 것처럼 보인다(Terrell [[6]](#ref-6)).
 2. 움직이는 시계가 고장 나거나 부품이 느려지는 것이 아니다. 시계와 함께 움직이는 관성계에서는 아무 변화가 없다. 달라지는 것은 두 관성계가 동시라고 묶는 사건이다.
 3. 막대가 눌려서 줄어드는 것이 아니다. 막대에는 수축에 해당하는 응력이 없다.
 4. 시간 팽창과 길이 수축을 한 관성계에서 함께 적용하면 안 된다. 뮤온 계산에서 지상의 관성계는 시간 팽창만, 뮤온의 관성계는 길이 수축만 쓴다(4.B).
@@ -250,6 +233,30 @@ $$\Delta\tau = \int\sqrt{1 - \frac{v(t)^2}{c^2}}\;dt$$
 ### B. 후속 작업
 
 1. 높이에 따라 시계가 달라지는 효과와 위성 시계의 보정: [NOTE 48-20-01 일반상대성이론]({{ '/notes/general-relativity/' | relative_url }}).
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Einstein | Einstein, A. (1905). Zur Elektrodynamik bewegter Körper. *Ann. Phys.* 322(10), 891–921. doi:10.1002/andp.19053221004 |
+| <span id="ref-2">[2]</span> | Rossi & Hall | Rossi, B. & Hall, D. B. (1941). Variation of the Rate of Decay of Mesotrons with Momentum. *Phys. Rev.* 59(3), 223–228. doi:10.1103/PhysRev.59.223 |
+| <span id="ref-3">[3]</span> | Frisch & Smith | Frisch, D. H. & Smith, J. H. (1963). Measurement of the Relativistic Time Dilation Using μ-Mesons. *Am. J. Phys.* 31(5), 342–355. doi:10.1119/1.1969508. 속력 0.9950–0.9954 $$c$$, 측정한 팽창 배율 8.8 ± 0.8(초록에서 확인) <span class="ref-unverified">(높이 1907 m는 원문에서 대조하지 못함)</span> |
+| <span id="ref-4">[4]</span> | Bailey 외 | Bailey, J. et al. (1977). Measurements of relativistic time dilatation for positive and negative muons in a circular orbit. *Nature* 268, 301–305. doi:10.1038/268301a0 <span class="ref-unverified">(γ = 29.33과 측정 수명 값은 원문에서 대조하지 못함)</span> |
+| <span id="ref-5">[5]</span> | Hafele & Keating | Hafele, J. C. & Keating, R. E. (1972). Around-the-World Atomic Clocks: Predicted Relativistic Time Gains; Observed Relativistic Time Gains. *Science* 177, 166–168; 168–170. doi:10.1126/science.177.4044.166, doi:10.1126/science.177.4044.168. 예측과 관측 값(초록에서 확인) |
+| <span id="ref-6">[6]</span> | Terrell | Terrell, J. (1959). Invisibility of the Lorentz Contraction. *Phys. Rev.* 116, 1041–1045. doi:10.1103/PhysRev.116.1041 |
+| <span id="ref-7">[7]</span> | OpenStax | Ling, S. J., Sanny, J. & Moebs, W. *University Physics Volume 3* (OpenStax, 2016), 5.3 Time Dilation, 5.4 Length Contraction. openstax.org <span class="ref-unverified">(저자와 발행 연도 미확인, 절 제목은 목차에서 확인)</span> |
+| <span id="ref-8">[8]</span> | PDG | 뮤온의 평균 수명 $$\tau_\mu = 2.196\,981\,1\ \mathrm{\mu s}$$. Navas, S. et al. (Particle Data Group) (2024). Review of Particle Physics. *Phys. Rev. D* 110, 030001 <span class="ref-unverified">(수명 값은 입자 목록에서 다시 대조하지 못함)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). 두 가정, 동시성의 상대성, Lorentz 인자 |
+| NOTE 48-10-02 | [Lorentz 변환]({{ '/notes/lorentz-transformation/' | relative_url }}). 변환식과 시공간 도표 |
+| NOTE 12-30-01 | [지수함수]({{ '/notes/exponential-function/' | relative_url }}). 같은 시간마다 같은 비율로 줄어드는 양 |
+| NOTE 48-20-01 | [일반상대성이론]({{ '/notes/general-relativity/' | relative_url }}). 높이에 따른 시계의 차이 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-relativity.js' | relative_url }}"></script>

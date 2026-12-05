@@ -38,21 +38,13 @@ NOTE 41-30-01 · Maxwell 방정식
 1. Ampère 법칙(NOTE 41-20-01)과 Faraday 유도 법칙.
 2. 편미분을 격자 위 차분으로 근사하는 방법.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 7.3절 (Maxwell의 변위 전류), 9.3절 (수직 입사의 반사와 투과). |
-| Yee | Yee, K. S. (1966). Numerical solution of initial boundary value problems involving Maxwell's equations in isotropic media. *IEEE Trans. Antennas Propag.* 14(3), 302–307. |
-| Mur | Mur, G. (1981). Absorbing boundary conditions for the finite-difference approximation of the time-domain electromagnetic-field equations. *IEEE Trans. Electromagn. Compat.* 23(4), 377–382. |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 페이지를 열 때 1,500단계 FDTD를 계산하고 결과를 재생 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -80,7 +72,7 @@ $$B_z^{\,i+1/2} \leftarrow B_z^{\,i+1/2} - S\left(E_y^{\,i+1} - E_y^{\,i}\right)
 $$E_y^{\,i} \leftarrow E_y^{\,i} - \frac{S}{\varepsilon_r^{\,i}}\left(B_z^{\,i+1/2} - B_z^{\,i-1/2}\right)$$
 
 2. Courant 수 $$S = c\,\Delta t/\Delta x = 1$$로 둔다. 진공에서는 이 값에서 수치 분산이 없다.
-3. 양 끝에는 1차 Mur 흡수 경계를 둔다. $$S = 1$$인 진공에서는 바깥으로 나가는 파를 그대로 내보낸다.
+3. 양 끝에는 1차 Mur 흡수 경계[[3]](#ref-3)를 둔다. $$S = 1$$인 진공에서는 바깥으로 나가는 파를 그대로 내보낸다.
 4. 520–760번 칸에 $$\varepsilon_r = 4$$(굴절률 $$n = 2$$)인 판을 둔다.
 5. 160번 칸을 중심으로 폭 28칸인 Gauss 펄스를 놓고, 오른쪽으로만 가도록 $$B_z = E_y$$로 시작한다.
 6. 380번 칸(판 왼쪽)에서 $$E_y$$를 매 단계 기록한다.
@@ -125,5 +117,15 @@ $$r = \frac{1-n}{1+n} = -\frac13, \qquad t = \frac{2}{1+n} = \frac23$$
 1. Faraday 법칙과 Ampère-Maxwell 법칙을 번갈아 풀기만 해도 전자기파가 생기고 나아간다.
 2. 변위 전류 항이 $$E$$의 변화를 $$B$$에, $$B$$의 변화를 $$E$$에 잇는다.
 3. 유전체 경계의 반사·투과와 굴절률만큼 느려지는 속도가 같은 계산에서 그대로 나온다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 7.3절 (Maxwell의 변위 전류), 9.3절 (수직 입사의 반사와 투과). |
+| <span id="ref-2">[2]</span> | Yee | Yee, K. S. (1966). Numerical solution of initial boundary value problems involving Maxwell's equations in isotropic media. *IEEE Trans. Antennas Propag.* 14(3), 302–307. |
+| <span id="ref-3">[3]</span> | Mur | Mur, G. (1981). Absorbing boundary conditions for the finite-difference approximation of the time-domain electromagnetic-field equations. *IEEE Trans. Electromagn. Compat.* 23(4), 377–382. |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

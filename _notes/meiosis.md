@@ -38,21 +38,13 @@ NOTE 51-10-02 · 감수분열
 1. 염색체·염색 분체·DNA 양을 세는 규칙 (NOTE 51-10-01).
 2. 상동 염색체와 핵상.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| NOTE 51-10-01 | [체세포분열]({{ '/notes/mitosis/' | relative_url }}) |
-| OpenStax 11.1 | OpenStax. (2018). *Biology 2e*, 11.1 The Process of Meiosis. <https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis> |
-| OpenStax 10.1 | OpenStax. (2018). *Biology 2e*, 10.1 Cell Division (사람 염색체 수). <https://openstax.org/books/biology-2e/pages/10-1-cell-division> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 염색체 모형과 단계별 개수를 그 자리에서 그림 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -129,6 +121,21 @@ NOTE 51-10-02 · 감수분열
 1. 감수 1분열은 상동 염색체를 나눠 핵상을 2n에서 n으로 줄인다. DNA는 4c에서 2c가 된다.
 2. 감수 2분열은 자매 염색 분체를 나눠 DNA를 2c에서 1c로 줄인다. 핵상은 n 그대로다.
 3. 교차와 독립 분리 때문에 감수분열의 결과 세포 4개는 서로 다르다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | OpenStax 11.1 | OpenStax. (2018). *Biology 2e*, 11.1 The Process of Meiosis. <https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis> |
+| <span id="ref-2">[2]</span> | OpenStax 10.1 | OpenStax. (2018). *Biology 2e*, 10.1 Cell Division (사람 염색체 수). <https://openstax.org/books/biology-2e/pages/10-1-cell-division> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 51-10-01 | [체세포분열]({{ '/notes/mitosis/' | relative_url }}) |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-bio.js' | relative_url }}"></script>

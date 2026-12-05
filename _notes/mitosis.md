@@ -38,23 +38,13 @@ NOTE 51-10-01 · 체세포분열
 1. 상동 염색체: 크기와 유전자 자리가 같은 모계·부계 염색체 한 쌍.
 2. 핵상: 세포 하나에 든 염색체 세트 수. 세트가 둘이면 2n, 하나면 n.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| NOTE 51-10-02 | [감수분열]({{ '/notes/meiosis/' | relative_url }}) |
-| 1c | 복제되지 않은 염색체 한 세트(n)의 DNA 양. C값(C-value)의 정의를 따른다 |
-| OpenStax 10.1 | OpenStax. (2018). *Biology 2e*, 10.1 Cell Division. <https://openstax.org/books/biology-2e/pages/10-1-cell-division> |
-| OpenStax 10.2 | OpenStax. (2018). *Biology 2e*, 10.2 The Cell Cycle. <https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle> |
-| Swift | Swift, H. (1950). The constancy of desoxyribose nucleic acid in plant nuclei. *PNAS* 36, 643–654. C값 표기의 출처. <span class="ref-unverified">(원문 미확인)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 염색체 모형과 단계별 개수를 그 자리에서 그림 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -66,7 +56,7 @@ NOTE 51-10-01 · 체세포분열
 
 1. 염색체 수는 동원체 수로 센다. 복제된 염색체도 동원체가 하나이므로 1개다.
 2. 염색 분체 수는 DNA 이중 나선 분자 수로 센다. 복제되지 않은 염색체는 염색 분체 1개, 복제된 염색체는 2개다.
-3. DNA 양은 염색 분체 수에 비례한다. 2n = 4 모형에서는 염색 분체 2개가 1c다.
+3. DNA 양은 염색 분체 수에 비례한다. 2n = 4 모형에서는 염색 분체 2개가 1c[[1]](#ref-1)다.
 
 $$\text{DNA 양 (c)} = \frac{\text{염색 분체 수}}{n}$$
 
@@ -111,7 +101,7 @@ $$\text{DNA 양 (c)} = \frac{\text{염색 분체 수}}{n}$$
 | 후기 (세포질 분열 전) | 92 | 92 | 4c | 2n + 2n |
 | 말기 뒤 딸세포 | 46 | 46 | 2c | 2n |
 
-1. 사람 체세포는 염색체 46개(상동 염색체 23쌍), 생식세포는 23개다(OpenStax 10.1).
+1. 사람 체세포는 염색체 46개(상동 염색체 23쌍), 생식세포는 23개다(OpenStax 10.1 [[2]](#ref-2)).
 2. 모형 값에 23/2를 곱하면 위 표가 된다. 그림 2의 아래 줄이 이 값이다.
 
 <div class="amm-caution" markdown="1">
@@ -127,6 +117,23 @@ $$\text{DNA 양 (c)} = \frac{\text{염색 분체 수}}{n}$$
 2. DNA 양은 S기에만 늘고 세포질 분열에서만 준다.
 3. 염색체 수는 후기에만 늘며, 체세포분열 전후의 딸세포는 어미 세포와 같은 2n이다.
 4. 감수분열은 같은 규칙으로 세되, 복제 한 번 뒤 분열이 두 번 일어난다(NOTE 51-10-02).
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | 1c | 복제되지 않은 염색체 한 세트(n)의 DNA 양. C값(C-value)의 정의를 따른다 |
+| <span id="ref-2">[2]</span> | OpenStax 10.1 | OpenStax. (2018). *Biology 2e*, 10.1 Cell Division. <https://openstax.org/books/biology-2e/pages/10-1-cell-division> |
+| <span id="ref-3">[3]</span> | OpenStax 10.2 | OpenStax. (2018). *Biology 2e*, 10.2 The Cell Cycle. <https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle> |
+| <span id="ref-4">[4]</span> | Swift | Swift, H. (1950). The constancy of desoxyribose nucleic acid in plant nuclei. *PNAS* 36, 643–654. C값 표기의 출처. <span class="ref-unverified">(원문 미확인)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 51-10-02 | [감수분열]({{ '/notes/meiosis/' | relative_url }}) |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-bio.js' | relative_url }}"></script>

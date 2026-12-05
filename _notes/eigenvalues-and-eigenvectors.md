@@ -52,22 +52,13 @@ eigen은 "고유의, 자신의"를 뜻하는 독일어다. eigenvalue는 고유�
 2. 행렬식, 역행렬, "$$A\mathbf{x} = \mathbf{0}$$이 0이 아닌 해를 가질 조건은 $$\det A = 0$$"이라는 사실을 알아야 한다. [행렬 연산 중급]({{ '/notes/matrix-operations-intermediate/' | relative_url }})에 있다.
 3. 3.E 의 대각화는 닮음 변환의 특수한 경우다. 닮음은 [행렬 연산 고급]({{ '/notes/matrix-operations-advanced/' | relative_url }})에 있다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Axler | Axler, S. [*Linear Algebra Done Right*](https://linear.axler.net/), 4판, 2024, 공개 접근(CC BY-NC). 고유값과 스펙트럼 정리를 다루는 장. <span class="ref-unverified">장·절 번호는 원문 미확인</span> |
-| Hefferon | Hefferon, J. [*Linear Algebra*](https://hefferon.net/linearalgebra/), 무료 공개 교재. 닮음과 고유값을 다루는 장. <span class="ref-unverified">판과 장·절 번호는 원문 미확인</span> |
-| MIT 18.06 | Strang, G. [*18.06 Linear Algebra*](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/), MIT OpenCourseWare, Spring 2010. 고유값, 대각화, 대칭행렬 강의. <span class="ref-unverified">강의 번호는 미확인</span> |
-| DLMF §1.3 | NIST Digital Library of Mathematical Functions, [§1.3 Determinants, Linear Operators, and Spectral Expansions](https://dlmf.nist.gov/1.3), (iv) Matrices as Linear Operators. |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 특성 다항식의 근과 거듭제곱법의 반복을 그 자리에서 계산한다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -405,6 +396,17 @@ $$
 3. 일차독립인 고유벡터가 n개 있으면 그 기저에서 A는 대각행렬이 되고, 거듭제곱과 지수함수가 대각 성분의 계산으로 바뀐다.
 4. 실수 행렬이라도 고유값이 복소수일 수 있고, 중근에서는 고유벡터가 모자랄 수 있다.
 5. 대칭행렬과 Hermitian 행렬은 고유값이 실수이고 서로 수직인 고유벡터로 대각화된다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Axler | Axler, S. [*Linear Algebra Done Right*](https://linear.axler.net/), 4판, 2024, 공개 접근(CC BY-NC). 고유값과 스펙트럼 정리를 다루는 장. <span class="ref-unverified">장·절 번호는 원문 미확인</span> |
+| <span id="ref-2">[2]</span> | Hefferon | Hefferon, J. [*Linear Algebra*](https://hefferon.net/linearalgebra/), 무료 공개 교재. 닮음과 고유값을 다루는 장. <span class="ref-unverified">판과 장·절 번호는 원문 미확인</span> |
+| <span id="ref-3">[3]</span> | MIT 18.06 | Strang, G. [*18.06 Linear Algebra*](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/), MIT OpenCourseWare, Spring 2010. 고유값, 대각화, 대칭행렬 강의. <span class="ref-unverified">강의 번호는 미확인</span> |
+| <span id="ref-4">[4]</span> | DLMF §1.3 | NIST Digital Library of Mathematical Functions, [§1.3 Determinants, Linear Operators, and Spectral Expansions](https://dlmf.nist.gov/1.3), (iv) Matrices as Linear Operators. |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-linalg.js' | relative_url }}"></script>

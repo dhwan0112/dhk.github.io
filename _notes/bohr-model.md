@@ -31,7 +31,7 @@ $$r_n = \frac{n^2a_0}{Z}, \qquad v_n = \frac{Z\alpha c}{n}, \qquad E_n = -\frac{
 1. 전자가 하나인 원자와 이온(H, D, He⁺)만 다룬다. 전자가 둘 이상인 원자의 준위는 다루지 않는다.
 2. 궤도는 원으로 둔다. 타원 궤도를 넣은 Sommerfeld의 확장, 미세 구조, 자기장 속의 갈라짐은 4.C에서 언급만 한다.
 3. 선의 세기와 선폭은 다루지 않는다. 모형은 선의 위치만 준다.
-4. 식은 SI 단위로 쓴다. Bohr의 1913년 논문은 cgs 정전 단위를 썼고, 그 수치를 인용할 때는 원문의 단위를 그대로 적는다.
+4. 식은 SI 단위로 쓴다. Bohr[[3]](#ref-3)의 1913년 논문은 cgs 정전 단위를 썼고, 그 수치를 인용할 때는 원문의 단위를 그대로 적는다.
 5. X선 스펙트럼의 Moseley 법칙은 다루지 않는다.
 
 ### C. 결과 요약
@@ -55,50 +55,26 @@ $$r_n = \frac{n^2a_0}{Z}, \qquad v_n = \frac{Z\alpha c}{n}, \qquad E_n = -\frac{
 3. 광자의 에너지. 진동수 $$\nu$$인 빛은 $$h\nu$$의 덩어리로 방출되고 흡수된다(NOTE 46-05-03의 3.F.1). 파장으로 쓰면 $$E = hc/\lambda$$이고, $$hc = 1239.84$$ eV·nm다.
 4. 가속하는 전하의 복사. 가속도 $$a$$인 전하 $$e$$는 일률 $$P = e^2a^2/6\pi\varepsilon_0c^3$$로 전자기파를 낸다(Larmor 식). 이 노트에서는 유도하지 않고 받아 쓴다.
 5. 미세 구조 상수 $$\alpha = e^2/4\pi\varepsilon_0\hbar c = 1/137.036$$. 차원이 없는 수다.
-6. 공기 중 파장. 분광기는 대개 공기 중에서 재므로 가시광선의 파장은 진공 값보다 굴절률만큼 짧게 적힌다. 656 nm에서 비는 1.000 276이다(NIST ASD의 두 값의 비).
+6. 공기 중 파장. 분광기는 대개 공기 중에서 재므로 가시광선의 파장은 진공 값보다 굴절률만큼 짧게 적힌다. 656 nm에서 비는 1.000 276이다(NIST ASD[[13]](#ref-13)의 두 값의 비).
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). Bohr가 출발점으로 삼은 핵 모형 |
-| NOTE 31-10-02 | [Millikan 기름방울 실험]({{ '/notes/millikan-oil-drop-experiment/' | relative_url }}). $$e$$의 측정. 1913년 무렵의 값 |
-| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). $$h$$의 도입과 $$E = h\nu$$ |
-| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). de Broglie 관계와, 이 모형을 대신한 파동 방정식 |
-| NOTE 31-15-01 | [상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 3.A가 이 노트의 두 조건에 상대론적 운동량을 넣은 계산이다 |
-| LaTeX 노트 | 필자의 강의 노트 `chem/basic/emwave-chem`(원자 스펙트럼, Bohr의 원자 모델)과 `chem/basic/atomic-structure`(Bohr의 원자 모델, de Broglie의 물질파). 3.D와 3.E의 유도 순서 |
-| Balmer | Balmer, J. J. (1885). Notiz über die Spectrallinien des Wasserstoffs. *Ann. Phys.* 261(5), 80–87. doi:10.1002/andp.18852610506. archive.org의 스캔본(Wied. Ann. 25권 5호)으로 80~82쪽을 읽었다. 3.A의 식과 수치 |
-| Bohr 1913 | Bohr, N. (1913). On the constitution of atoms and molecules. *Phil. Mag.* (6) 26(151), 1–25. doi:10.1080/14786441308634955. 서지는 Crossref에서 확인. 본문은 chemteam.info의 전사본(Chem-History/Bohr/Bohr-1913a.html)으로 읽었다. 전사본에는 수식이 빠져 있어, 식 (3)과 식 (4)는 본문에 적힌 수치를 다시 계산해 맞는 것을 확인했다(4.A) |
-| Bohr 1913b | Bohr, N. (1913). The Spectra of Helium and Hydrogen. *Nature* 92(2295), 231–232. doi:10.1038/092231d0. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.G.5의 내용은 원문 미확인)</span> |
-| Rydberg | Rydberg, J. R. (1890). On the structure of the line-spectra of the chemical elements. *Phil. Mag.* (5) 29(179), 331–337. doi:10.1080/14786449008619945. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Lyman | Lyman, T. (1906). The Spectrum of Hydrogen in the Region of Extremely Short Wave-Lengths. *Astrophys. J.* 23, 181. doi:10.1086/141330. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Paschen | Paschen, F. (1908). Zur Kenntnis ultraroter Linienspektra. I. *Ann. Phys.* 332(13), 537–570. doi:10.1002/andp.19083321303. 서지는 Crossref에서 확인. Bohr 1913이 이 논문의 적외선 계열을 $$n_1 = 3$$으로 인용한 것을 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Brackett | Brackett, F. S. (1922). Visible and Infra-Red Radiation of Hydrogen. *Astrophys. J.* 56, 154. doi:10.1086/142697. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Pfund | Pfund, A. H. (1924). The Emission of Nitrogen and Hydrogen in the Infrared. *J. Opt. Soc. Am.* 9(3), 193. doi:10.1364/JOSA.9.000193. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Humphreys | Humphreys, C. J. (1953). The sixth series in the spectrum of atomic hydrogen. *J. Res. Natl. Bur. Stand.* 50(1), 1. doi:10.6028/jres.050.001. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Urey 외 | Urey, H. C., Brickwedde, F. G. & Murphy, G. M. (1932). A Hydrogen Isotope of Mass 2. *Phys. Rev.* 39(1), 164–165. doi:10.1103/PhysRev.39.164. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.G.4의 내용은 원문 미확인)</span> |
-| de Broglie | de Broglie, L. (1925). Recherches sur la théorie des Quanta. *Ann. Phys. (Paris)* 10(3), 22–128. doi:10.1051/anphys/192510030022. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| NIST ASD | Kramida, A., Ralchenko, Yu., Reader, J. & NIST ASD Team. *NIST Atomic Spectra Database*, physics.nist.gov/asd. H I과 D I의 선 파장(Ritz 값), H의 이온화 에너지를 2026-12-03에 조회했다 <span class="ref-unverified">(저자 표기와 판 번호 미확인)</span> |
-| CODATA 2022 | $$h = 6.626\,070\,15\times10^{-34}$$ J·s, $$c = 299\,792\,458$$ m/s, $$e = 1.602\,176\,634\times10^{-19}$$ C(셋은 정의값), $$m_e = 9.109\,383\,7139\times10^{-31}$$ kg, $$\varepsilon_0 = 8.854\,187\,8188\times10^{-12}$$ F/m, $$a_0 = 5.291\,772\,105\,44\times10^{-11}$$ m, $$R_\infty = 10\,973\,731.568\,157$$ m⁻¹, $$hcR_\infty = 13.605\,693\,122\,990$$ eV, $$\alpha = 7.297\,352\,5643\times10^{-3}$$, $$m_p/m_e = 1836.152\,673\,426$$, $$m_d/m_e = 3670.482\,967\,655$$, $$m_\alpha/m_e = 7294.299\,541\,71$$. NIST 상수 목록(physics.nist.gov/cuu/Constants)에서 읽었다 |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 상수에서 궤도, 준위, 파장을 페이지를 열 때 계산해 SVG로 그린다 |
 | Python | 4.A의 대조 계산과 NIST 표와의 비교. 노트 작성 때 한 번 계산 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
-| [`notesviz-bohr.js`]({{ '/assets/js/notesviz-bohr.js' | relative_url }}) | `bohr-balmer`, `bohr-collapse`, `bohr-orbits`, `bohr-transitions`, `bohr-series`, `bohr-isotope`, `bohr-correspondence`, `bohr-standing` 장면. Balmer 1885의 표와 CODATA 2022 상수가 들어 있다 |
+| [`notesviz-bohr.js`]({{ '/assets/js/notesviz-bohr.js' | relative_url }}) | `bohr-balmer`, `bohr-collapse`, `bohr-orbits`, `bohr-transitions`, `bohr-series`, `bohr-isotope`, `bohr-correspondence`, `bohr-standing` 장면. Balmer 1885 [[2]](#ref-2)의 표와 CODATA 2022 [[14]](#ref-14) 상수가 들어 있다 |
 
 ## 3. 절차
 
 ### A. Balmer 식
 
-Balmer 1885의 80~82쪽이다. 파장의 단위는 원문의 $$10^{-7}$$ mm(지금의 Å)다.
+Balmer 1885 [[2]](#ref-2)의 80~82쪽이다. 파장의 단위는 원문의 $$10^{-7}$$ mm(지금의 Å)다.
 
 1. 수소 기체에 방전을 일으키면 연속 스펙트럼이 아니라 몇 개의 선만 나온다. 1885년에 가시광선 영역에서 정밀하게 잰 선은 Ångström의 네 개였다.
 2. Balmer는 네 파장이 한 수 $$h$$에 간단한 분수를 곱한 값임을 찾았다. 원문은 이 $$h$$를 수소의 기본수(Grundzahl)라 불렀다. Planck 상수와는 관계없는 기호다.
@@ -121,7 +97,7 @@ $$\lambda = h\,\frac{m^2}{m^2 - 4}, \qquad m = 3, 4, 5, 6$$
 5. 식은 다섯째 선을 예측한다. $$m = 7$$에서 $$\tfrac{49}{45}\times3645.6 = 3969.65$$다. Balmer는 이 선을 몰랐고, Hagenbach에게 물어 Vogel과 Huggins가 자외선에서 잰 수소선들이 식에 맞는다는 답을 받았다고 적었다.
 6. $$m$$이 커지면 분수가 1로 가므로 선은 $$h$$를 향해 점점 촘촘해지고 $$h$$보다 짧은 파장에는 선이 없다. $$h$$가 계열 한계다.
 7. Balmer는 분모의 4를 $$n^2$$으로 바꾼 식 $$m^2/(m^2 - n^2)$$도 적었다. $$n = 2$$가 위의 계열이고, $$n = 1$$의 계수 $$4/3, 9/8, 16/15, \ldots$$도 적혀 있다. $$n = 1$$의 선은 진공 자외선에 있어 그때 관측된 적이 없었다.
-8. 파장의 역수로 쓰면 두 항의 차가 된다. Rydberg는 이 꼴이 다른 원소의 계열에도 나타남을 보였다(Rydberg) <span class="ref-unverified">(원문 미확인)</span>.
+8. 파장의 역수로 쓰면 두 항의 차가 된다. Rydberg는 이 꼴이 다른 원소의 계열에도 나타남을 보였다(Rydberg [[5]](#ref-5)) <span class="ref-unverified">(원문 미확인)</span>.
 
 $$\frac{1}{\lambda} = \frac{4}{h}\left(\frac{1}{2^2} - \frac{1}{m^2}\right), \qquad \frac{4}{h} = 1.0972\times10^7\ \mathrm{m^{-1}}$$
 
@@ -157,7 +133,7 @@ $$\frac{dr}{dt} = -\frac{4}{3}\frac{r_e^2c}{r^2}$$
 $$r(t) = a_0\left(1 - \frac{t}{\tau}\right)^{1/3}, \qquad \tau = \frac{a_0^3}{4r_e^2c} = 1.56\times10^{-11}\ \mathrm{s}$$
 
 7. 회전 진동수는 $$r^{-3/2}$$에 비례해 계속 커진다. 고전 전자기학에서 복사의 진동수는 회전 진동수이므로 스펙트럼은 연속이어야 한다. 떨어지는 동안의 회전 수는 $$2\tau/T_1 = 2.0\times10^5$$번이다($$T_1$$은 3.D.6의 주기).
-8. 실제 수소 원자는 크기가 일정하고 선 스펙트럼을 낸다. Bohr 1913은 이 모순을 첫머리에 적었다. 궤도가 점점 작아지며 진동수가 커지는 계는 "자연에 있는 원자계와 매우 다르게 행동한다"는 것이다. $$\tau$$의 값은 이 노트의 계산이고 원문에는 수치가 없다.
+8. 실제 수소 원자는 크기가 일정하고 선 스펙트럼을 낸다. Bohr 1913 [[3]](#ref-3)은 이 모순을 첫머리에 적었다. 궤도가 점점 작아지며 진동수가 커지는 계는 "자연에 있는 원자계와 매우 다르게 행동한다"는 것이다. $$\tau$$의 값은 이 노트의 계산이고 원문에는 수치가 없다.
 
 <figure>
 <div class="nv-player" data-nv="bohr-collapse" aria-label="Animation: an electron starts on a dashed circle of radius a zero around a nucleus and spirals inward, slowly at first and then faster; the graph on the right traces the radius against time as one minus t over tau to the one-third power, falling steeply to zero at 15.6 picoseconds; the readout gives the time, the radius and the orbital frequency, which rises from 6.6 times ten to the fifteenth hertz"></div>
@@ -167,7 +143,7 @@ $$r(t) = a_0\left(1 - \frac{t}{\tau}\right)^{1/3}, \qquad \tau = \frac{a_0^3}{4r
 
 ### C. Bohr의 가정
 
-Bohr 1913의 7쪽에 적힌 두 가정과 15쪽의 각운동량 조건이다.
+Bohr 1913 [[3]](#ref-3)의 7쪽에 적힌 두 가정과 15쪽의 각운동량 조건이다.
 
 1. 정상 상태. 원자에는 복사하지 않는 상태들이 있다. 이 상태 안에서 전자의 운동은 보통의 역학으로 계산할 수 있다. 상태 사이를 옮기는 과정은 역학으로 다룰 수 없다.
 2. 진동수 조건. 에너지 $$E_i$$인 상태에서 $$E_f$$인 상태로 옮길 때 진동수가 하나인 빛이 나오고, 그 진동수는 Planck의 관계를 따른다.
@@ -259,15 +235,15 @@ $$R_\infty = 10\,973\,731.568\ \mathrm{m^{-1}}, \qquad cR_\infty = 3.289\,842\ti
 
 | 계열 | $$n_1$$ | 첫 선 (nm) | 둘째 선 (nm) | 셋째 선 (nm) | 한계 (nm) | 영역 | 논문 |
 |---|---|---|---|---|---|---|---|
-| Lyman | 1 | 121.568 | 102.573 | 97.255 | 91.176 | 자외선 | 1906 |
-| Balmer | 2 | 656.470 | 486.274 | 434.173 | 364.705 | 가시광선, 근자외선 | 1885 |
-| Paschen | 3 | 1875.63 | 1282.17 | 1094.12 | 820.59 | 적외선 | 1908 |
-| Brackett | 4 | 4052.28 | 2625.88 | 2166.13 | 1458.82 | 적외선 | 1922 |
-| Pfund | 5 | 7459.88 | 4653.79 | 3740.57 | 2279.41 | 적외선 | 1924 |
-| Humphreys | 6 | 12371.9 | 7502.51 | 5908.23 | 3282.35 | 적외선 | 1953 |
+| Lyman [[6]](#ref-6) | 1 | 121.568 | 102.573 | 97.255 | 91.176 | 자외선 | 1906 |
+| Balmer [[2]](#ref-2) | 2 | 656.470 | 486.274 | 434.173 | 364.705 | 가시광선, 근자외선 | 1885 |
+| Paschen [[7]](#ref-7) | 3 | 1875.63 | 1282.17 | 1094.12 | 820.59 | 적외선 | 1908 |
+| Brackett [[8]](#ref-8) | 4 | 4052.28 | 2625.88 | 2166.13 | 1458.82 | 적외선 | 1922 |
+| Pfund [[9]](#ref-9) | 5 | 7459.88 | 4653.79 | 3740.57 | 2279.41 | 적외선 | 1924 |
+| Humphreys [[10]](#ref-10) | 6 | 12371.9 | 7502.51 | 5908.23 | 3282.35 | 적외선 | 1953 |
 
-3. 표의 연도는 2.B에 적은 논문의 발행 연도다. 각 논문이 어느 선을 처음 쟀는지는 원문으로 확인하지 못했다 <span class="ref-unverified">(원문 미확인)</span>.
-4. Bohr 1913은 $$n_1 = 2$$가 Balmer 계열, $$n_1 = 3$$이 Paschen이 관측한 적외선 계열이라고 적고, $$n_1 = 1$$과 $$n_1 = 4, 5, \ldots$$의 계열은 "관측되지 않았지만 있으리라 기대할 수 있다"고 적었다. 뒤의 세 계열은 그 뒤에 발표되었다.
+3. 표의 연도는 6.A에 적은 논문의 발행 연도다. 각 논문이 어느 선을 처음 쟀는지는 원문으로 확인하지 못했다 <span class="ref-unverified">(원문 미확인)</span>.
+4. Bohr 1913 [[3]](#ref-3)은 $$n_1 = 2$$가 Balmer 계열, $$n_1 = 3$$이 Paschen[[7]](#ref-7)이 관측한 적외선 계열이라고 적고, $$n_1 = 1$$과 $$n_1 = 4, 5, \ldots$$의 계열은 "관측되지 않았지만 있으리라 기대할 수 있다"고 적었다. 뒤의 세 계열은 그 뒤에 발표되었다.
 5. 한 계열 안에서 선의 간격은 한계 쪽으로 갈수록 좁아진다. 계열 한계보다 짧은 파장의 빛은 전자를 떼어 내고 남는 에너지가 전자의 운동 에너지가 되므로, 흡수에서는 한계 너머로 연속 스펙트럼이 이어진다.
 6. 가시광선(380~750 nm)에 드는 수소선은 Balmer 계열의 Hα, Hβ, Hγ, Hδ 네 개다. Hε(397.12 nm)부터는 근자외선이다.
 7. 광자 에너지로는 Lyman 계열이 10.20~13.60 eV, Balmer 계열이 1.89~3.40 eV, Paschen 계열이 0.66~1.51 eV다.
@@ -296,8 +272,8 @@ $$R_M = \frac{R_\infty}{1 + m_e/M}$$
 | ²H (D) | 3670.483 | 10 970 742.66 | 1.000 272 |
 | ⁴He | 7294.300 | 10 972 227.35 | 1.000 407 |
 
-4. 중수소의 선은 수소보다 $$2.72\times10^{-4}$$만큼 짧은 파장에 있다. Hα에서 0.1786 nm, Hβ에서 0.1323 nm, Hγ에서 0.1181 nm, Hδ에서 0.1116 nm다. Urey 등은 1932년에 수소의 Balmer 선 옆 이 위치에서 약한 선을 찾아 질량수 2인 수소를 발견했다(Urey 외) <span class="ref-unverified">(관측한 선과 수치는 원문 미확인)</span>.
-5. He⁺는 $$Z = 2$$이므로 $$1/\lambda = 4R_{He}(1/n_1^2 - 1/n_2^2)$$다. $$n_1 = 4$$로 두면 $$R_{He}(1/2^2 - 1/(n_2/2)^2)$$이어서, $$n_2$$가 짝수인 선은 수소의 Balmer 선과 거의 같은 자리에 온다. 별 ζ Puppis에서 Pickering이 찾은 계열이 이것이다. 그때까지 수소의 선으로 여겨졌고, Bohr 1913은 헬륨의 선이라고 고쳐 적었다. 수소의 선과 정확히 겹치지 않는다는 지적에는 핵의 질량을 넣은 비 $$4R_{He}/R_H = 4.0016$$으로 답했다고 알려져 있다(Bohr 1913b) <span class="ref-unverified">(원문 미확인)</span>.
+4. 중수소의 선은 수소보다 $$2.72\times10^{-4}$$만큼 짧은 파장에 있다. Hα에서 0.1786 nm, Hβ에서 0.1323 nm, Hγ에서 0.1181 nm, Hδ에서 0.1116 nm다. Urey 등은 1932년에 수소의 Balmer 선 옆 이 위치에서 약한 선을 찾아 질량수 2인 수소를 발견했다(Urey 외 [[11]](#ref-11)) <span class="ref-unverified">(관측한 선과 수치는 원문 미확인)</span>.
+5. He⁺는 $$Z = 2$$이므로 $$1/\lambda = 4R_{He}(1/n_1^2 - 1/n_2^2)$$다. $$n_1 = 4$$로 두면 $$R_{He}(1/2^2 - 1/(n_2/2)^2)$$이어서, $$n_2$$가 짝수인 선은 수소의 Balmer 선과 거의 같은 자리에 온다. 별 ζ Puppis에서 Pickering이 찾은 계열이 이것이다. 그때까지 수소의 선으로 여겨졌고, Bohr 1913 [[3]](#ref-3)은 헬륨의 선이라고 고쳐 적었다. 수소의 선과 정확히 겹치지 않는다는 지적에는 핵의 질량을 넣은 비 $$4R_{He}/R_H = 4.0016$$으로 답했다고 알려져 있다(Bohr 1913b [[4]](#ref-4)) <span class="ref-unverified">(원문 미확인)</span>.
 
 | He⁺ 전이 | 파장 (nm) | 가까운 수소선 (nm) | 차이 (nm) |
 |---|---|---|---|
@@ -317,7 +293,7 @@ $$R_M = \frac{R_\infty}{1 + m_e/M}$$
 
 ### H. 큰 n의 극한
 
-Bohr 1913의 12~14쪽 논증이다.
+Bohr 1913 [[3]](#ref-3)의 12~14쪽 논증이다.
 
 1. 3.D.6에서 궤도 $$n$$의 회전 진동수는 다음과 같다.
 
@@ -350,7 +326,7 @@ $$\frac{\nu}{f_n} = \frac{n(2n-1)}{2(n-1)^2}, \qquad \frac{\nu}{f_{n-1}} = \frac
 
 ### I. de Broglie의 정상파
 
-1. Bohr 모형이 나오고 11년 뒤, de Broglie는 운동량 $$p$$인 입자에 파장 $$\lambda = h/p$$의 파동이 따른다고 제안했다(NOTE 46-07-01의 3.A.2).
+1. Bohr 모형이 나오고 11년 뒤, de Broglie[[12]](#ref-12)는 운동량 $$p$$인 입자에 파장 $$\lambda = h/p$$의 파동이 따른다고 제안했다(NOTE 46-07-01의 3.A.2).
 2. 각운동량 조건(3.C.3)에 $$mv = h/\lambda$$를 넣는다.
 
 $$mvr = \frac{h}{\lambda}\,r = \frac{nh}{2\pi} \quad\Longrightarrow\quad 2\pi r = n\lambda$$
@@ -371,24 +347,24 @@ $$mvr = \frac{h}{\lambda}\,r = \frac{nh}{2\pi} \quad\Longrightarrow\quad 2\pi r 
 
 | 양 | 이 노트의 계산 | 기준값 |
 |---|---|---|
-| $$a_0$$ | $$5.291\,772\,105\times10^{-11}$$ m | $$5.291\,772\,105\,44\times10^{-11}$$ (CODATA 2022) |
-| $$R_\infty$$ | 10 973 731.568 m⁻¹ | 10 973 731.568 157 (CODATA 2022) |
-| $$hcR_\infty$$ | 13.605 693 123 eV | 13.605 693 122 990 (CODATA 2022) |
-| $$1/\alpha$$ | 137.035 999 18 | 137.035 999 177 (CODATA 2022의 $$\alpha$$에서) |
-| 수소의 이온화 에너지 $$hcR_H$$ | 13.598 287 eV | 13.598 434 6 (NIST ASD) |
-| Hα, 진공 | 656.4696 nm | 656.4632 (NIST ASD, $$n = 3 \to 2$$ 평균 Ritz 값) |
+| $$a_0$$ | $$5.291\,772\,105\times10^{-11}$$ m | $$5.291\,772\,105\,44\times10^{-11}$$ (CODATA 2022 [[14]](#ref-14)) |
+| $$R_\infty$$ | 10 973 731.568 m⁻¹ | 10 973 731.568 157 (CODATA 2022 [[14]](#ref-14)) |
+| $$hcR_\infty$$ | 13.605 693 123 eV | 13.605 693 122 990 (CODATA 2022 [[14]](#ref-14)) |
+| $$1/\alpha$$ | 137.035 999 18 | 137.035 999 177 (CODATA 2022 [[14]](#ref-14)의 $$\alpha$$에서) |
+| 수소의 이온화 에너지 $$hcR_H$$ | 13.598 287 eV | 13.598 434 6 (NIST ASD [[13]](#ref-13)) |
+| Hα, 진공 | 656.4696 nm | 656.4632 (NIST ASD [[13]](#ref-13), $$n = 3 \to 2$$ 평균 Ritz 값) |
 | Hβ, 진공 | 486.2738 nm | 486.2691 (같음) |
 | Hγ, 진공 | 434.1730 nm | 434.1691 (같음) |
 | Paschen α, 진공 | 1875.627 nm | 1875.6096 (같음) |
 | Brackett α, 진공 | 4052.282 nm | 4052.269 (같음) |
-| Hα의 H − D 간격 | 0.1786 nm | 0.178 569 (NIST ASD, 2p₁/₂–3d₃/₂ 성분끼리) |
-| Bohr의 상수로 계산한 $$2a$$ | $$1.09\times10^{-8}$$ cm | $$1.1\times10^{-8}$$ (Bohr 1913) |
-| 같은 상수의 회전 진동수 | $$6.21\times10^{15}$$ s⁻¹ | $$6.2\times10^{15}$$ (Bohr 1913) |
-| 같은 상수의 $$W/e$$ | 12.9 V | 13 (Bohr 1913) |
+| Hα의 H − D 간격 | 0.1786 nm | 0.178 569 (NIST ASD [[13]](#ref-13), 2p₁/₂–3d₃/₂ 성분끼리) |
+| Bohr의 상수로 계산한 $$2a$$ | $$1.09\times10^{-8}$$ cm | $$1.1\times10^{-8}$$ (Bohr 1913 [[3]](#ref-3)) |
+| 같은 상수의 회전 진동수 | $$6.21\times10^{15}$$ s⁻¹ | $$6.2\times10^{15}$$ (Bohr 1913 [[3]](#ref-3)) |
+| 같은 상수의 $$W/e$$ | 12.9 V | 13 (Bohr 1913 [[3]](#ref-3)) |
 
 1. 처음 네 줄은 $$h$$, $$c$$, $$e$$, $$m_e$$, $$\varepsilon_0$$에서 3.D와 3.E의 식으로 계산했다. 기준값과 끝자리까지 같다. CODATA의 $$R_\infty$$와 $$a_0$$가 같은 식으로 묶여 있으므로 당연한 일치이고, 식을 옳게 옮겼다는 확인이다.
 2. 파장과 이온화 에너지는 NIST 값과 $$3\times10^{-6}$$에서 $$1.1\times10^{-5}$$까지 다르다. 계산값이 항상 길다. 모형에 없는 미세 구조(상대론과 스핀)가 준위를 $$\alpha^2 = 5\times10^{-5}$$의 몇 분의 1만큼 낮추고, 낮은 준위일수록 더 낮추기 때문이다. $$n = 1$$의 이온화 에너지에서 차이는 $$1.08\times10^{-5}$$, 0.147 meV다.
-3. NIST ASD는 미세 구조로 갈라진 성분을 따로 싣고, 주양자수만으로 묶은 평균값도 싣는다. 표의 기준값은 평균값이다. 같은 미세 구조 성분끼리 비교한 H − D 간격은 미세 구조가 상쇄되어 넷째 자리까지 맞는다.
+3. NIST ASD[[13]](#ref-13)는 미세 구조로 갈라진 성분을 따로 싣고, 주양자수만으로 묶은 평균값도 싣는다. 표의 기준값은 평균값이다. 같은 미세 구조 성분끼리 비교한 H − D 간격은 미세 구조가 상쇄되어 넷째 자리까지 맞는다.
 4. 마지막 세 줄은 전사본에서 빠진 Bohr의 식 (3)을 $$W = 2\pi^2me^4/h^2$$, $$\omega = 4\pi^2me^4/h^3$$, $$2a = h^2/2\pi^2me^2$$으로 두고 원문의 상수를 넣은 값이다. 원문의 세 수치와 맞으므로 식을 옳게 복원한 것으로 본다.
 5. 그림의 JavaScript는 같은 상수에서 같은 값을 계산한다. Node.js에서 `NotesViz.bohr`의 함수를 불러 표의 계산값과 대조했다.
 
@@ -403,10 +379,10 @@ $$mvr = \frac{h}{\lambda}\,r = \frac{nh}{2\pi} \quad\Longrightarrow\quad 2\pi r 
 1. 바닥 상태의 각운동량. 모형은 $$n = 1$$에 궤도 각운동량 $$\hbar$$를 준다. 양자역학에서 수소의 바닥 상태(1s)는 궤도 각운동량이 0이다. 에너지 식은 같고 각운동량의 배정이 다르다.
 2. 궤도. 양자역학에는 전자의 경로가 없고 확률 밀도가 있다. 1s 상태에서 전자를 발견할 확률이 가장 큰 거리는 $$a_0$$이고 거리의 평균은 $$1.5a_0$$다. $$a_0$$는 원자 크기의 눈금으로 남았다.
 3. 준위의 수. 모형은 $$n$$마다 궤도 하나를 준다. 실제로는 에너지가 같은 상태가 $$n^2$$개(스핀까지 $$2n^2$$개) 있고, 이것이 주기율표의 주기 길이를 정한다.
-4. 미세 구조. Hα는 0.02 nm 안에 여러 성분이 모인 선이다(NIST ASD에는 일곱 성분이 실려 있다). 상대론과 스핀에서 오는 갈라짐이고 Dirac 방정식이 준다(NOTE 31-15-01의 3.C).
+4. 미세 구조. Hα는 0.02 nm 안에 여러 성분이 모인 선이다(NIST ASD[[13]](#ref-13)에는 일곱 성분이 실려 있다). 상대론과 스핀에서 오는 갈라짐이고 Dirac 방정식이 준다(NOTE 31-15-01의 3.C).
 5. 선의 세기. 어느 전이가 강하고 어느 전이가 금지되는지 모형은 말하지 않는다.
 6. 전자가 둘 이상인 원자. 헬륨의 준위부터 맞지 않는다. 전자 사이의 반발과 스핀을 다룰 방법이 모형에 없다.
-7. 가정의 근거. 정상 상태에서 왜 복사하지 않는지, 전이가 언제 어떻게 일어나는지는 가정으로만 주어진다. Bohr 1913도 계산에 "역학적 기초가 있다고 할 수 없다"고 적었다.
+7. 가정의 근거. 정상 상태에서 왜 복사하지 않는지, 전이가 언제 어떻게 일어나는지는 가정으로만 주어진다. Bohr 1913 [[3]](#ref-3)도 계산에 "역학적 기초가 있다고 할 수 없다"고 적었다.
 8. 그래도 남은 것이 있다. 에너지 준위가 불연속이라는 것, 빛의 진동수가 준위의 차이로 정해진다는 것($$h\nu = E_i - E_f$$), 수소꼴 원자의 준위 식 $$E_n = -hcRZ^2/n^2$$, 큰 양자수에서 고전 결과로 이어져야 한다는 요구는 양자역학에서도 그대로 성립한다. Schrödinger는 1926년의 첫 논문에서 파동 방정식으로 같은 준위 식을 얻었다(NOTE 46-07-01의 3.I.2).
 
 ## 5. 종료
@@ -425,6 +401,37 @@ $$mvr = \frac{h}{\lambda}\,r = \frac{nh}{2\pi} \quad\Longrightarrow\quad 2\pi r 
 1. 구좌표에서 Schrödinger 방정식을 풀어 얻는 수소 원자의 궤도. 4.C.1~4.C.3의 내용이 나온다.
 2. 전자 충돌로 준위의 불연속을 직접 보인 Franck-Hertz 실험.
 3. 특성 X선의 진동수가 $$(Z - 1)^2$$에 비례한다는 Moseley 법칙. 3.E의 식을 무거운 원자의 안쪽 전자에 쓴 것이다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | LaTeX 노트 | 필자의 강의 노트 `chem/basic/emwave-chem`(원자 스펙트럼, Bohr의 원자 모델)과 `chem/basic/atomic-structure`(Bohr의 원자 모델, de Broglie의 물질파). 3.D와 3.E의 유도 순서 |
+| <span id="ref-2">[2]</span> | Balmer | Balmer, J. J. (1885). Notiz über die Spectrallinien des Wasserstoffs. *Ann. Phys.* 261(5), 80–87. doi:10.1002/andp.18852610506. archive.org의 스캔본(Wied. Ann. 25권 5호)으로 80~82쪽을 읽었다. 3.A의 식과 수치 |
+| <span id="ref-3">[3]</span> | Bohr 1913 | Bohr, N. (1913). On the constitution of atoms and molecules. *Phil. Mag.* (6) 26(151), 1–25. doi:10.1080/14786441308634955. 서지는 Crossref에서 확인. 본문은 chemteam.info의 전사본(Chem-History/Bohr/Bohr-1913a.html)으로 읽었다. 전사본에는 수식이 빠져 있어, 식 (3)과 식 (4)는 본문에 적힌 수치를 다시 계산해 맞는 것을 확인했다(4.A) |
+| <span id="ref-4">[4]</span> | Bohr 1913b | Bohr, N. (1913). The Spectra of Helium and Hydrogen. *Nature* 92(2295), 231–232. doi:10.1038/092231d0. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.G.5의 내용은 원문 미확인)</span> |
+| <span id="ref-5">[5]</span> | Rydberg | Rydberg, J. R. (1890). On the structure of the line-spectra of the chemical elements. *Phil. Mag.* (5) 29(179), 331–337. doi:10.1080/14786449008619945. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-6">[6]</span> | Lyman | Lyman, T. (1906). The Spectrum of Hydrogen in the Region of Extremely Short Wave-Lengths. *Astrophys. J.* 23, 181. doi:10.1086/141330. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-7">[7]</span> | Paschen | Paschen, F. (1908). Zur Kenntnis ultraroter Linienspektra. I. *Ann. Phys.* 332(13), 537–570. doi:10.1002/andp.19083321303. 서지는 Crossref에서 확인. Bohr 1913이 이 논문의 적외선 계열을 $$n_1 = 3$$으로 인용한 것을 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-8">[8]</span> | Brackett | Brackett, F. S. (1922). Visible and Infra-Red Radiation of Hydrogen. *Astrophys. J.* 56, 154. doi:10.1086/142697. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-9">[9]</span> | Pfund | Pfund, A. H. (1924). The Emission of Nitrogen and Hydrogen in the Infrared. *J. Opt. Soc. Am.* 9(3), 193. doi:10.1364/JOSA.9.000193. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-10">[10]</span> | Humphreys | Humphreys, C. J. (1953). The sixth series in the spectrum of atomic hydrogen. *J. Res. Natl. Bur. Stand.* 50(1), 1. doi:10.6028/jres.050.001. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-11">[11]</span> | Urey 외 | Urey, H. C., Brickwedde, F. G. & Murphy, G. M. (1932). A Hydrogen Isotope of Mass 2. *Phys. Rev.* 39(1), 164–165. doi:10.1103/PhysRev.39.164. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.G.4의 내용은 원문 미확인)</span> |
+| <span id="ref-12">[12]</span> | de Broglie | de Broglie, L. (1925). Recherches sur la théorie des Quanta. *Ann. Phys. (Paris)* 10(3), 22–128. doi:10.1051/anphys/192510030022. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-13">[13]</span> | NIST ASD | Kramida, A., Ralchenko, Yu., Reader, J. & NIST ASD Team. *NIST Atomic Spectra Database*, physics.nist.gov/asd. H I과 D I의 선 파장(Ritz 값), H의 이온화 에너지를 2026-12-03에 조회했다 <span class="ref-unverified">(저자 표기와 판 번호 미확인)</span> |
+| <span id="ref-14">[14]</span> | CODATA 2022 | $$h = 6.626\,070\,15\times10^{-34}$$ J·s, $$c = 299\,792\,458$$ m/s, $$e = 1.602\,176\,634\times10^{-19}$$ C(셋은 정의값), $$m_e = 9.109\,383\,7139\times10^{-31}$$ kg, $$\varepsilon_0 = 8.854\,187\,8188\times10^{-12}$$ F/m, $$a_0 = 5.291\,772\,105\,44\times10^{-11}$$ m, $$R_\infty = 10\,973\,731.568\,157$$ m⁻¹, $$hcR_\infty = 13.605\,693\,122\,990$$ eV, $$\alpha = 7.297\,352\,5643\times10^{-3}$$, $$m_p/m_e = 1836.152\,673\,426$$, $$m_d/m_e = 3670.482\,967\,655$$, $$m_\alpha/m_e = 7294.299\,541\,71$$. NIST 상수 목록(physics.nist.gov/cuu/Constants)에서 읽었다 |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). Bohr가 출발점으로 삼은 핵 모형 |
+| NOTE 31-10-02 | [Millikan 기름방울 실험]({{ '/notes/millikan-oil-drop-experiment/' | relative_url }}). $$e$$의 측정. 1913년 무렵의 값 |
+| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). $$h$$의 도입과 $$E = h\nu$$ |
+| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). de Broglie 관계와, 이 모형을 대신한 파동 방정식 |
+| NOTE 31-15-01 | [상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 3.A가 이 노트의 두 조건에 상대론적 운동량을 넣은 계산이다 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-bohr.js' | relative_url }}"></script>

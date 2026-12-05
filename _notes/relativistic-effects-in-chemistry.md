@@ -62,45 +62,15 @@ Rydberg 에너지는 $$\alpha^2mc^2/2 = 13.6057$$ eV, Hartree 에너지는 그 �
 
 6. Hartree-Fock 방법과 Koopmans 정리. 전자 하나가 나머지 전자의 평균 장 안에서 움직인다고 보고 궤도를 구한다. 채워진 궤도의 에너지 $$\varepsilon$$에 대해 $$-\varepsilon$$이 그 전자를 떼어 내는 이온화 에너지의 근사값이다.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). Lorentz 인자, 상대론적 운동량과 에너지 |
-| NOTE 48-10-02 | [Lorentz 변환]({{ '/notes/lorentz-transformation/' | relative_url }}). 좌표 변환식과 저속 극한 |
-| NOTE 48-10-03 | [길이 수축과 시간 팽창]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}). 4.C.1에서 궤도 수축과 구분하는 길이 수축 |
-| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 비상대론적 파동 방정식과 그 한계 |
-| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). $$E = h\nu$$, 광자 에너지와 파장의 환산 |
-| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 전하 $$Ze$$가 한 점에 모인 핵 |
-| NOTE 31-10-03 | [Bohr 모형]({{ '/notes/bohr-model/' | relative_url }}). 3.A가 받아 쓰는 두 조건(Coulomb 힘과 각운동량 $$n\hbar$$)과 비상대론 결과 $$r_n = n^2a_0/Z$$, $$v_n = Z\alpha c/n$$ |
-| NOTE 45-10-01 | [Bloch 정리]({{ '/notes/bloch-theorem/' | relative_url }}). 3.F에서 쓰는 고체의 에너지 띠 |
-| Dirac 1928 | Dirac, P. A. M. (1928). The quantum theory of the electron. *Proc. R. Soc. Lond. A* 117(778), 610–624. doi:10.1098/rspa.1928.0023. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Dirac 1929 | Dirac, P. A. M. (1929). Quantum mechanics of many-electron systems. *Proc. R. Soc. Lond. A* 123(792), 714–733. doi:10.1098/rspa.1929.0094. 3.D.1의 인용은 Crossref에 실린 초록에서 확인 |
-| Pyykkö & Desclaux | Pyykkö, P. & Desclaux, J. P. (1979). Relativity and the periodic system of elements. *Acc. Chem. Res.* 12(8), 276–281. doi:10.1021/ar50140a002. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Pyykkö 1988 | Pyykkö, P. (1988). Relativistic effects in structural chemistry. *Chem. Rev.* 88(3), 563–594. doi:10.1021/cr00085a006. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.D.2의 세 효과 분류는 이 총설을 옮긴 2차 자료로만 확인)</span> |
-| Pyykkö 2012 | Pyykkö, P. (2012). Relativistic Effects in Chemistry: More Common Than You Thought. *Annu. Rev. Phys. Chem.* 63, 45–64. doi:10.1146/annurev-physchem-032511-143755. 초록을 Crossref에서 확인 |
-| Desclaux | Desclaux, J. P. (1973). Relativistic Dirac-Fock expectation values for atoms with Z = 1 to Z = 120. *At. Data Nucl. Data Tables* 12(4), 311–406. doi:10.1016/0092-640X(73)90020-X. 서지는 Crossref에서 확인 <span class="ref-unverified">(4.A의 대조 값은 원문 미확인)</span> |
-| Norrby | Norrby, L. J. (1991). Why is mercury liquid? Or, why do relativistic effects not get into chemistry textbooks? *J. Chem. Educ.* 68(2), 110. doi:10.1021/ed068p110. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Calvo 외 | Calvo, F., Pahl, E., Wormit, M. & Schwerdtfeger, P. (2013). Evidence for Low-Temperature Melting of Mercury owing to Relativity. *Angew. Chem. Int. Ed.* 52(29), 7583–7585. doi:10.1002/anie.201302742. 서지는 Crossref에서 확인. 105 K는 초록을 옮긴 자료에서 확인 <span class="ref-unverified">(355 K와 250 K는 2차 자료로만 확인)</span> |
-| Mewes 외 | Mewes, J.-M., Smits, O. R., Kresse, G. & Schwerdtfeger, P. (2019). Copernicium: A Relativistic Noble Liquid. *Angew. Chem. Int. Ed.* 58(50), 17964–17968. doi:10.1002/anie.201906966. 3.G.6의 값은 Crossref에 실린 초록에서 확인 |
-| Ahuja 외 | Ahuja, R., Blomqvist, A., Larsson, P., Pyykkö, P. & Zaleski-Ejgierd, P. (2011). Relativity and the Lead-Acid Battery. *Phys. Rev. Lett.* 106, 018301. doi:10.1103/PhysRevLett.106.018301. 3.H.5의 값은 arXiv:1008.4872의 초록에서 확인 |
-| Glantschnig & Ambrosch-Draxl | Glantschnig, K. & Ambrosch-Draxl, C. (2010). Relativistic effects on the linear optical properties of Au, Pt, Pb and W. *New J. Phys.* 12, 103048. doi:10.1088/1367-2630/12/10/103048. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.F.6의 내용은 원문 미확인)</span> |
-| Bayler 외 | Bayler, A., Schier, A., Bowmaker, G. A. & Schmidbaur, H. (1996). Gold Is Smaller than Silver. Crystal Structures of [Bis(trimesitylphosphine)gold(I)] and [Bis(trimesitylphosphine)silver(I)] Tetrafluoroborate. *J. Am. Chem. Soc.* 118(29), 7006–7007. doi:10.1021/ja961363v. 서지는 Crossref에서 확인 <span class="ref-unverified">(0.09(1) Å은 초록을 옮긴 자료로만 확인)</span> |
-| Johnson & Christy | Johnson, P. B. & Christy, R. W. (1972). Optical Constants of the Noble Metals. *Phys. Rev. B* 6(12), 4370–4379. doi:10.1103/PhysRevB.6.4370. 표의 $$n$$, $$k$$ 값은 refractiveindex.info 데이터베이스(CC0)에 옮겨진 것을 썼다 |
-| NIST ASD | Kramida, A., Ralchenko, Yu., Reader, J. & NIST ASD Team. *NIST Atomic Spectra Database*, physics.nist.gov/asd. 이온화 에너지와 원자 준위를 2026-12-03에 조회했다 <span class="ref-unverified">(저자 표기와 판 번호 미확인)</span> |
-| CODATA 2022 | $$\alpha = 7.297\,352\,5643\times10^{-3}$$, $$m_ec^2 = 0.510\,998\,950\,69$$ MeV, Rydberg 에너지 13.605 693 122 990 eV, Hartree 에너지 27.211 386 245 981 eV, $$a_0 = 5.291\,772\,105\,44\times10^{-11}$$ m. NIST 상수 목록(physics.nist.gov/cuu/Constants)에서 읽었다 |
-| ITS-90 | 1990년 국제 온도 눈금의 정의 고정점. 수은의 삼중점 234.3156 K, 아연의 응고점 692.677 K. NIST의 ITS-90 자료에서 확인 |
-| PySCF | Sun, Q. 외 (2020). Recent developments in the PySCF program package. *J. Chem. Phys.* 153(2), 024109. doi:10.1063/5.0006074. 서지는 Crossref에서 확인 |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 수소꼴 식(그림 1~3)을 페이지를 열 때 계산하고, 원자 계산 결과와 측정값(그림 4~7)을 SVG로 그린다 |
-| Python, PySCF 2.15.1 | 3.D와 3.K의 원자 Hartree-Fock 계산. 노트 작성 때 한 번 계산 |
+| Python, PySCF [[17]](#ref-17) 2.15.1 | 3.D와 3.K의 원자 Hartree-Fock 계산. 노트 작성 때 한 번 계산 |
 | Python, NumPy, SciPy | 4.A의 대조 계산(Dirac 1s 해의 대입, 수치 적분) |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -157,7 +127,7 @@ $$E = \gamma mc^2 - \gamma mv^2 = \gamma mc^2(1 - \beta^2) = \frac{mc^2}{\gamma}
 
 ### B. Dirac 방정식의 1s 해
 
-1. Bohr 모형은 궤도를 가정한 모형이다. 전자의 상대론적 파동 방정식은 Dirac 방정식이다(Dirac 1928). 이 노트에서는 유도하지 않고, 점 핵의 Coulomb 퍼텐셜에서 알려진 해를 받아 쓴 뒤 4.A에서 방정식에 넣어 확인한다.
+1. Bohr 모형은 궤도를 가정한 모형이다. 전자의 상대론적 파동 방정식은 Dirac 방정식이다(Dirac 1928 [[1]](#ref-1)). 이 노트에서는 유도하지 않고, 점 핵의 Coulomb 퍼텐셜에서 알려진 해를 받아 쓴 뒤 4.A에서 방정식에 넣어 확인한다.
 2. 아래에서 $$s = \sqrt{1 - (Z\alpha)^2}$$로 쓴다. 3.A의 $$1/\gamma$$와 같은 양이다.
 3. 1s 상태(1s₁/₂)의 에너지는 정지 에너지를 포함해 다음과 같다. 3.A.6의 Bohr 값과 정확히 같다.
 
@@ -234,8 +204,8 @@ $$E(2p_{3/2}) - E(2p_{1/2}) = \frac{(Z\alpha)^4}{32}\,mc^2 + \cdots$$
 
 ### D. 다전자 원자의 세 가지 효과
 
-1. Dirac은 1929년에 상대론이 높은 속력의 입자에서만 문제가 되므로 원자와 분자의 구조, 보통의 화학 반응을 다루는 데는 중요하지 않다고 썼다(Dirac 1929). 화학 결합에 참여하는 원자가 전자는 느리다는 판단이었다. 무거운 원소에서 이 판단은 맞지 않는다.
-2. 다전자 원자에서 상대론이 궤도에 주는 영향은 세 가지로 나눈다(Pyykkö 1988).
+1. Dirac은 1929년에 상대론이 높은 속력의 입자에서만 문제가 되므로 원자와 분자의 구조, 보통의 화학 반응을 다루는 데는 중요하지 않다고 썼다(Dirac 1929 [[2]](#ref-2)). 화학 결합에 참여하는 원자가 전자는 느리다는 판단이었다. 무거운 원소에서 이 판단은 맞지 않는다.
+2. 다전자 원자에서 상대론이 궤도에 주는 영향은 세 가지로 나눈다(Pyykkö 1988 [[4]](#ref-4)).
 
 | 효과 | 받는 궤도 | 결과 |
 |---|---|---|
@@ -269,7 +239,7 @@ $$E(2p_{3/2}) - E(2p_{1/2}) = \frac{(Z\alpha)^4}{32}\,mc^2 + \cdots$$
 | Hg | 5d | −19.45 | −16.45 | 1.433 | 1.471 | 1.026 |
 
 8. s 궤도는 수축하며 내려가고 d 궤도는 팽창하며 올라간다. 크기는 4주기에서 2 % 안팎, 5주기에서 5 %, 6주기에서 15 % 안팎이다. 주기가 내려갈 때마다 두세 배씩 커진다.
-9. 금의 6s 수축(17 %)은 수은(14 %)보다 크다. 6주기에서 6s 궤도의 수축은 금 부근에서 가장 크다고 알려져 있다(Pyykkö & Desclaux) <span class="ref-unverified">(원문 미확인)</span>.
+9. 금의 6s 수축(17 %)은 수은(14 %)보다 크다. 6주기에서 6s 궤도의 수축은 금 부근에서 가장 크다고 알려져 있다(Pyykkö & Desclaux [[3]](#ref-3)) <span class="ref-unverified">(원문 미확인)</span>.
 10. 금에서 $$\lambda$$를 0에서 1까지 0.1 간격으로 바꾼 결과다.
 
 | $$\lambda = (c_0/c)^2$$ | $$c/c_0$$ | $$\varepsilon(6s)$$ (eV) | $$\varepsilon(5d)$$ (eV) | $$\langle r\rangle_{6s}$$ ($$a_0$$) | $$\langle r\rangle_{5d}$$ ($$a_0$$) |
@@ -291,7 +261,7 @@ $$E(2p_{3/2}) - E(2p_{1/2}) = \frac{(Z\alpha)^4}{32}\,mc^2 + \cdots$$
 
 ### E. 11족과 12족의 이온화 에너지
 
-1. 같은 족에서 아래로 갈수록 원자가 전자가 핵에서 멀어지므로 이온화 에너지가 작아지는 것이 보통이다. 1족의 측정값은 K 4.341 eV, Rb 4.177 eV, Cs 3.894 eV다(NIST ASD).
+1. 같은 족에서 아래로 갈수록 원자가 전자가 핵에서 멀어지므로 이온화 에너지가 작아지는 것이 보통이다. 1족의 측정값은 K 4.341 eV, Rb 4.177 eV, Cs 3.894 eV다(NIST ASD [[14]](#ref-14)).
 2. 11족과 12족에서는 6주기에서 이 순서가 뒤집힌다.
 
 | 족 | 4주기 | 5주기 | 6주기 |
@@ -301,7 +271,7 @@ $$E(2p_{3/2}) - E(2p_{1/2}) = \frac{(Z\alpha)^4}{32}\,mc^2 + \cdots$$
 
 3. 3.D.6의 계산에서 비상대론 값($$c \to \infty$$)은 11족이 6.52, 6.01, 6.04 eV, 12족이 7.96, 7.21, 7.11 eV다. 6주기에서 커지지 않는다. 상대론을 넣으면 6.69, 6.48, 7.95 eV와 8.12, 7.66, 8.90 eV가 되어 측정값과 같은 꺾임이 나온다.
 4. 계산값이 측정값보다 1.0~1.5 eV 낮은 것은 Hartree-Fock 계산에 전자 상관이 빠져 있기 때문이다. 이 차이는 여섯 원자에서 비슷하므로 주기에 따른 경향을 비교하는 데는 지장이 없다(4.A).
-5. 1족에서도 7주기에서 순서가 뒤집힌다. Fr의 이온화 에너지 4.073 eV는 Cs의 3.894 eV보다 크다(NIST ASD).
+5. 1족에서도 7주기에서 순서가 뒤집힌다. Fr의 이온화 에너지 4.073 eV는 Cs의 3.894 eV보다 크다(NIST ASD [[14]](#ref-14)).
 6. 금의 전자 친화도 2.309 eV는 은 1.304 eV, 구리 1.236 eV의 거의 두 배다 <span class="ref-unverified">(세 값은 2차 자료의 표로 확인, 1차 문헌 미확인)</span>. 안정해진 6s 궤도가 전자를 하나 더 받기 쉽기 때문이다.
 
 <figure>
@@ -314,7 +284,7 @@ $$E(2p_{3/2}) - E(2p_{1/2}) = \frac{(Z\alpha)^4}{32}\,mc^2 + \cdots$$
 
 1. 금속은 자유 전자 때문에 가시광선을 거의 다 반사한다. 은이 흰빛인 것은 가시광선 전 범위에서 반사율이 고르게 높기 때문이다.
 2. 채워진 d 띠의 전자가 Fermi 준위 위의 빈 상태로 올라갈 수 있는 광자 에너지부터는 빛이 흡수되고 반사율이 떨어진다. 이 문턱이 가시광선 안에 있으면 금속에 색이 생긴다.
-3. Johnson과 Christy가 잰 광학 상수 $$n$$, $$k$$에서 수직 입사 반사율을 계산한다.
+3. Johnson[[13]](#ref-13)과 Christy가 잰 광학 상수 $$n$$, $$k$$에서 수직 입사 반사율을 계산한다.
 
 $$R = \frac{(n - 1)^2 + k^2}{(n + 1)^2 + k^2}$$
 
@@ -325,9 +295,9 @@ $$R = \frac{(n - 1)^2 + k^2}{(n + 1)^2 + k^2}$$
 | 450 (파랑) | 2.76 | 0.54 | 0.98 | 0.41 |
 
 4. 반사율이 0.5 아래로 떨어지는 에너지는 금 2.47 eV(502 nm), 은 3.78 eV(328 nm)다. 금은 파랑과 보라를 흡수하고 빨강과 노랑을 반사한다. 은의 문턱은 자외선에 있다.
-5. 원자에서 같은 차이를 볼 수 있다. d 전자 하나를 s 궤도로 올리는 들뜸 $$d^{10}s^1 \to d^9s^2$$(²S₁/₂ → ²D₅/₂)의 에너지는 Ag 3.750 eV, Au 1.136 eV다(NIST ASD). 금에서 6s가 내려가고 5d가 올라가 간격이 좁아진 것이다(3.D.10).
-6. 3.D의 계산에서 궤도 에너지 간격 $$\varepsilon(ns) - \varepsilon((n-1)d)$$는 비상대론일 때 Ag 8.63 eV, Au 8.13 eV로 비슷하다. 상대론을 넣으면 Ag 7.45 eV, Au 4.38 eV가 된다. 상대론이 없다면 금의 흡수 문턱은 은처럼 자외선에 있었을 것이다. 금속 금의 띠 계산에서도 같은 결론이 보고되어 있다(Glantschnig & Ambrosch-Draxl) <span class="ref-unverified">(원문 미확인)</span>.
-7. 구리의 색은 원인이 다르다. 구리의 같은 들뜸은 1.389 eV이고(NIST ASD), 계산의 간격은 비상대론에서도 6.85 eV로 은보다 좁다. 3d 궤도가 원래 높은 데 있기 때문이며 상대론의 기여는 작다.
+5. 원자에서 같은 차이를 볼 수 있다. d 전자 하나를 s 궤도로 올리는 들뜸 $$d^{10}s^1 \to d^9s^2$$(²S₁/₂ → ²D₅/₂)의 에너지는 Ag 3.750 eV, Au 1.136 eV다(NIST ASD [[14]](#ref-14)). 금에서 6s가 내려가고 5d가 올라가 간격이 좁아진 것이다(3.D.10).
+6. 3.D의 계산에서 궤도 에너지 간격 $$\varepsilon(ns) - \varepsilon((n-1)d)$$는 비상대론일 때 Ag 8.63 eV, Au 8.13 eV로 비슷하다. 상대론을 넣으면 Ag 7.45 eV, Au 4.38 eV가 된다. 상대론이 없다면 금의 흡수 문턱은 은처럼 자외선에 있었을 것이다. 금속 금의 띠 계산에서도 같은 결론이 보고되어 있다(Glantschnig & Ambrosch-Draxl [[11]](#ref-11)) <span class="ref-unverified">(원문 미확인)</span>.
+7. 구리의 색은 원인이 다르다. 구리의 같은 들뜸은 1.389 eV이고(NIST ASD [[14]](#ref-14)), 계산의 간격은 비상대론에서도 6.85 eV로 은보다 좁다. 3d 궤도가 원래 높은 데 있기 때문이며 상대론의 기여는 작다.
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
@@ -342,17 +312,17 @@ $$R = \frac{(n - 1)^2 + k^2}{(n + 1)^2 + k^2}$$
 
 ### G. 수은의 녹는점
 
-1. 12족의 녹는점은 아연 692.68 K(ITS-90), 카드뮴 594.22 K <span class="ref-unverified">(출처 미확인)</span>, 수은 234.32 K(ITS-90)다. 수은만 실온에서 액체다.
+1. 12족의 녹는점은 아연 692.68 K(ITS-90 [[16]](#ref-16)), 카드뮴 594.22 K <span class="ref-unverified">(출처 미확인)</span>, 수은 234.32 K(ITS-90 [[16]](#ref-16))다. 수은만 실온에서 액체다.
 2. 12족 원자는 원자가 s 껍질이 차 있다(d¹⁰s²). 금속 결합을 하려면 s 전자가 p 궤도와 섞여야 한다. s 궤도가 깊고 작을수록 섞이기 어렵고 결합이 약하다.
 3. 수은의 6s 궤도는 상대론으로 14 % 수축하고 1.8 eV 내려간다(3.D.6). 이온화 에너지 10.44 eV는 금속 원소 가운데 가장 큰 축에 든다.
-4. s 전자 하나를 p로 올리는 들뜸 $$ns^2 \to ns\,np$$(¹S₀ → ³P₁)의 에너지는 Zn 4.030 eV, Cd 3.801 eV, Hg 4.887 eV다(NIST ASD). 수은에서 s와 p가 가장 멀다.
-5. 수은의 낮은 녹는점을 6s² 전자쌍의 안정화로 설명하는 논의는 Norrby의 글에 정리되어 있다(Norrby). 수은 결정을 직접 모의한 계산에서는 상대론을 넣었을 때 녹는점이 105 K 낮아졌다(Calvo 외). 그 계산의 녹는점은 상대론을 뺐을 때 355 K, 넣었을 때 250 K로 보고되었다 <span class="ref-unverified">(두 값은 2차 자료로만 확인)</span>. 상대론이 없다면 수은은 실온에서 고체다.
-6. 같은 족의 7주기 원소 코페르니슘(Cn)에서는 이 경향이 더 나아간다. 계산으로 예측한 녹는점은 283 ± 11 K, 끓는점은 340 ± 10 K이고, 응집 상태에서 6.4 eV의 띠 간격을 가져 금속보다 비활성 기체에 가깝다. 비상대론 극한에서는 보통의 12족 금속이 된다(Mewes 외).
+4. s 전자 하나를 p로 올리는 들뜸 $$ns^2 \to ns\,np$$(¹S₀ → ³P₁)의 에너지는 Zn 4.030 eV, Cd 3.801 eV, Hg 4.887 eV다(NIST ASD [[14]](#ref-14)). 수은에서 s와 p가 가장 멀다.
+5. 수은의 낮은 녹는점을 6s² 전자쌍의 안정화로 설명하는 논의는 Norrby의 글에 정리되어 있다(Norrby [[7]](#ref-7)). 수은 결정을 직접 모의한 계산에서는 상대론을 넣었을 때 녹는점이 105 K 낮아졌다(Calvo 외 [[8]](#ref-8)). 그 계산의 녹는점은 상대론을 뺐을 때 355 K, 넣었을 때 250 K로 보고되었다 <span class="ref-unverified">(두 값은 2차 자료로만 확인)</span>. 상대론이 없다면 수은은 실온에서 고체다.
+6. 같은 족의 7주기 원소 코페르니슘(Cn)에서는 이 경향이 더 나아간다. 계산으로 예측한 녹는점은 283 ± 11 K, 끓는점은 340 ± 10 K이고, 응집 상태에서 6.4 eV의 띠 간격을 가져 금속보다 비활성 기체에 가깝다. 비상대론 극한에서는 보통의 12족 금속이 된다(Mewes 외 [[9]](#ref-9)).
 
 ### H. 비활성 전자쌍 효과
 
 1. 13족과 14족의 무거운 원소는 족 번호에서 예상되는 산화수보다 2 작은 산화수를 잘 가진다. 탈륨은 +3보다 +1이, 납은 +4보다 +2가 흔하다. 원자가 s² 전자쌍이 결합에 잘 참여하지 않는다는 뜻에서 비활성 전자쌍 효과라 한다.
-2. s 전자 둘을 떼는 데 드는 에너지를 본다. 13족에서는 둘째와 셋째 이온화 에너지의 합, 14족에서는 셋째와 넷째의 합이다(NIST ASD).
+2. s 전자 둘을 떼는 데 드는 에너지를 본다. 13족에서는 둘째와 셋째 이온화 에너지의 합, 14족에서는 셋째와 넷째의 합이다(NIST ASD [[14]](#ref-14)).
 
 | 13족 | $$IE_2 + IE_3$$ (eV) | 14족 | $$IE_3 + IE_4$$ (eV) |
 |---|---|---|---|
@@ -364,11 +334,11 @@ $$R = \frac{(n - 1)^2 + k^2}{(n + 1)^2 + k^2}$$
 
 3. 6주기에서 값이 다시 커진다. 탈륨은 인듐보다 3.4 eV, 납은 주석보다 3.0 eV 더 든다. 6s 전자가 상대론으로 깊어진 것과 방향이 같다(3.D.6의 Hg는 Tl⁺와 전자 배치가 같다).
 4. 4주기의 갈륨도 알루미늄보다 값이 크다. 이것은 상대론이 아니라 3d 껍질이 처음 채워지며 핵전하를 덜 가리는 데서 온다. 이온화 에너지의 꺾임만으로 상대론의 기여를 가려낼 수는 없고, 3.D처럼 빛의 속력을 바꾼 계산이 있어야 나눌 수 있다.
-5. 납 축전지가 그 예다. 고체 반응물의 에너지를 비상대론, 스칼라 상대론, 완전 상대론 수준에서 계산한 결과, 표준 전압의 계산값 2.13 V(측정 2.11 V) 가운데 1.7~1.8 V가 상대론에서 온다. 주된 기여는 PbO₂다(Ahuja 외). 납(IV)이 6s 전자를 되찾으려는 경향이 큰 것이다.
+5. 납 축전지가 그 예다. 고체 반응물의 에너지를 비상대론, 스칼라 상대론, 완전 상대론 수준에서 계산한 결과, 표준 전압의 계산값 2.13 V(측정 2.11 V) 가운데 1.7~1.8 V가 상대론에서 온다. 주된 기여는 PbO₂다(Ahuja 외 [[10]](#ref-10)). 납(IV)이 6s 전자를 되찾으려는 경향이 큰 것이다.
 
 ### I. 무거운 원소의 스핀-궤도 갈라짐
 
-1. 13족 원자의 바닥 상태는 원자가 p 전자가 하나다($$ns^2np^1$$). 바닥 항 ²P는 ²P₁/₂과 ²P₃/₂으로 갈라지고, 그 간격이 원자가 p 궤도의 스핀-궤도 갈라짐이다(NIST ASD).
+1. 13족 원자의 바닥 상태는 원자가 p 전자가 하나다($$ns^2np^1$$). 바닥 항 ²P는 ²P₁/₂과 ²P₃/₂으로 갈라지고, 그 간격이 원자가 p 궤도의 스핀-궤도 갈라짐이다(NIST ASD [[14]](#ref-14)).
 
 | 원자 | $$Z$$ | 갈라짐 (cm⁻¹) | 갈라짐 (eV) | 298 K의 $$kT$$에 대한 비 |
 |---|---|---|---|---|
@@ -399,8 +369,8 @@ $$R = \frac{(n - 1)^2 + k^2}{(n + 1)^2 + k^2}$$
 | 란타넘족 수축 | 4f 뒤의 모든 바깥 궤도 | 나타난다 | 금을 은과 같은 크기로 만든다 |
 | 상대론적 수축 | s, p₁/₂ (d, f는 팽창) | 나타나지 않는다 | 금을 은보다 작게 만든다 |
 
-4. 실험에서도 금이 은보다 작다. 같은 리간드를 가진 2배위 착물 [M(PMes₃)₂]⁺에서 M–P 거리는 금이 은보다 0.09(1) Å 짧다(Bayler 외) <span class="ref-unverified">(초록을 옮긴 자료로만 확인)</span>.
-5. 두 수축은 독립이 아니다. 란타넘족 수축의 크기 자체에도 상대론의 기여가 있다는 보고가 있다(Pyykkö 1988) <span class="ref-unverified">(원문 미확인)</span>. 이 노트의 계산은 4f 껍질을 뺀 가상의 원자를 다루지 않았으므로 그 몫을 따로 나누지 못한다.
+4. 실험에서도 금이 은보다 작다. 같은 리간드를 가진 2배위 착물 [M(PMes₃)₂]⁺에서 M–P 거리는 금이 은보다 0.09(1) Å 짧다(Bayler 외 [[12]](#ref-12)) <span class="ref-unverified">(초록을 옮긴 자료로만 확인)</span>.
+5. 두 수축은 독립이 아니다. 란타넘족 수축의 크기 자체에도 상대론의 기여가 있다는 보고가 있다(Pyykkö 1988 [[4]](#ref-4)) <span class="ref-unverified">(원문 미확인)</span>. 이 노트의 계산은 4f 껍질을 뺀 가상의 원자를 다루지 않았으므로 그 몫을 따로 나누지 못한다.
 
 ### K. 가벼운 원소에서 무거운 원소까지
 
@@ -441,7 +411,7 @@ $$R = \frac{(n - 1)^2 + k^2}{(n + 1)^2 + k^2}$$
 6. 그림 8의 파선은 같은 $$Z$$의 수소꼴 이온에서 1s 궤도가 수축하는 비율이다(3.B.5). 3주기부터 1족과 2족의 s 궤도는 이 선의 0.5~0.7배, 18족은 0.7~1.0배를 따라가고, 11족과 12족은 선 위로 올라간다. 금의 6s 수축(16.9 %)은 수소꼴 금 이온의 1s 수축(12.2 %)보다 크다.
 7. 1s 궤도 에너지는 다전자 원자에서도 수소꼴 식을 따른다. 궤도 에너지가 깊어지는 비율은 Ne 0.12 %, Ar 0.40 %, Kr 1.77 %, Xe 4.24 %, Rn 12.7 %이고, 3.B.3의 식에서 나오는 값은 0.13, 0.44, 1.79, 4.22, 12.5 %다. $$Z \ge 29$$에서 둘의 차이는 0.3 %포인트 안이다.
 8. 원자의 전체 에너지는 H에서 0.001 %, Ne에서 0.11 %, Kr에서 1.3 %, Ra에서 8.2 % 낮아진다. 절댓값으로는 Ne 0.14 $$E_h$$(3.7 eV), Kr 36 $$E_h$$(0.99 keV), Au 1147 $$E_h$$(31.2 keV), Ra 1890 $$E_h$$(51.4 keV)이고 대략 $$Z^{4.4}$$로 커진다. 이 에너지의 대부분은 안쪽 껍질의 것이어서 화학 결합에서는 거의 상쇄된다. 화학에 남는 것은 3과 5의 원자가 궤도 변화다.
-9. 1족의 $$-\varepsilon(ns)$$는 3.E.5의 측정값과 같은 순서를 낸다. $$c \to \infty$$에서는 Cs 3.371 eV, Fr 3.215 eV로 Fr이 더 작고, $$c = c_0$$에서는 Cs 3.495 eV, Fr 3.609 eV로 Fr이 더 크다. 측정값은 Cs 3.894 eV, Fr 4.073 eV다(NIST ASD).
+9. 1족의 $$-\varepsilon(ns)$$는 3.E.5의 측정값과 같은 순서를 낸다. $$c \to \infty$$에서는 Cs 3.371 eV, Fr 3.215 eV로 Fr이 더 작고, $$c = c_0$$에서는 Cs 3.495 eV, Fr 3.609 eV로 Fr이 더 크다. 측정값은 Cs 3.894 eV, Fr 4.073 eV다(NIST ASD [[14]](#ref-14)).
 10. 화학에서 상대론을 무시해도 되는 범위를 이 표로 가늠할 수 있다. 원자가 s 궤도의 변화가 1 %를 넘는 것은 4주기의 Cu부터이고, 10 %를 넘는 것은 6주기의 Au부터다.
 
 <figure>
@@ -467,9 +437,9 @@ $$R = \frac{(n - 1)^2 + k^2}{(n + 1)^2 + k^2}$$
 | 수치 적분한 $$Z\langle r\rangle/a_0$$, $$Z = 79$$ | 1.317 103 | $$(1 + 2s)/2 = 1.317\,104$$ |
 | 수치 적분한 $$Z\langle r\rangle/a_0$$, $$Z = 118$$ | 1.008 457 | 1.008 457 |
 | 수소의 2p 갈라짐 | $$4.53\times10^{-5}$$ eV | $$\alpha^4mc^2/32 = 4.53\times10^{-5}$$ eV |
-| Au 6s 궤도 에너지, $$c \to \infty$$ / $$c = c_0$$ | −0.2220 / −0.2923 $$E_h$$ | −0.2208 / −0.2917 $$E_h$$ (Desclaux) <span class="ref-unverified">(원문 미확인)</span> |
-| Au 5d 궤도 에너지, $$c \to \infty$$ / $$c = c_0$$ | −0.5209 / −0.4534 $$E_h$$ | −0.5210 / −0.4546 $$E_h$$ (Desclaux, 5d₃/₂과 5d₅/₂의 가중 평균) <span class="ref-unverified">(원문 미확인)</span> |
-| Hg 6s 궤도 에너지, $$c \to \infty$$ / $$c = c_0$$ | −0.2613 / −0.3271 $$E_h$$ | −0.2610 / −0.3280 $$E_h$$ (Desclaux) <span class="ref-unverified">(원문 미확인)</span> |
+| Au 6s 궤도 에너지, $$c \to \infty$$ / $$c = c_0$$ | −0.2220 / −0.2923 $$E_h$$ | −0.2208 / −0.2917 $$E_h$$ (Desclaux [[6]](#ref-6)) <span class="ref-unverified">(원문 미확인)</span> |
+| Au 5d 궤도 에너지, $$c \to \infty$$ / $$c = c_0$$ | −0.5209 / −0.4534 $$E_h$$ | −0.5210 / −0.4546 $$E_h$$ (Desclaux [[6]](#ref-6), 5d₃/₂과 5d₅/₂의 가중 평균) <span class="ref-unverified">(원문 미확인)</span> |
+| Hg 6s 궤도 에너지, $$c \to \infty$$ / $$c = c_0$$ | −0.2613 / −0.3271 $$E_h$$ | −0.2610 / −0.3280 $$E_h$$ (Desclaux [[6]](#ref-6)) <span class="ref-unverified">(원문 미확인)</span> |
 | $$-\varepsilon(ns)$$와 측정 이온화 에너지의 차, 여섯 원자 | −1.03 ~ −1.54 eV | 0 |
 
 1. 잔차는 $$G = r^se^{-Zr}$$, $$F = -\sqrt{(1 - s)/(1 + s)}\,G$$를 반지름 방향 Dirac 방정식(원자 단위, $$\kappa = -1$$, $$E = c^2s$$)의 두 식에 넣고, $$0.02 \le Zr \le 8$$에서 중앙 차분으로 구한 값을 $$\lvert G'\rvert$$의 최댓값으로 나눈 것이다. 남은 크기는 차분 오차 수준이다.
@@ -484,7 +454,7 @@ $$\frac{dG}{dr} + \frac{\kappa}{r}G = \frac{E + c^2 - V}{c}\,F, \qquad \frac{dF}
 ### B. 계산의 한계
 
 1. 3.A~3.C는 점 핵을 가정한다. 실제 핵은 크기가 있어 $$Z$$가 큰 원자의 1s 에너지가 표의 값에서 조금 벗어나고, $$Z\alpha \ge 1$$에서 식이 끝나는 문제도 생기지 않는다.
-2. 3.D의 계산은 스핀-궤도 결합을 뺀 것이다. 5d₃/₂과 5d₅/₂의 갈라짐, 6p₁/₂의 수축은 이 계산에 없다. 금의 5d 갈라짐은 원자의 ²D₅/₂과 ²D₃/₂ 준위 차이 1.52 eV에서 볼 수 있다(NIST ASD).
+2. 3.D의 계산은 스핀-궤도 결합을 뺀 것이다. 5d₃/₂과 5d₅/₂의 갈라짐, 6p₁/₂의 수축은 이 계산에 없다. 금의 5d 갈라짐은 원자의 ²D₅/₂과 ²D₃/₂ 준위 차이 1.52 eV에서 볼 수 있다(NIST ASD [[14]](#ref-14)).
 3. Hartree-Fock 계산에는 전자 상관이 없고, Koopmans 정리는 전자를 떼어 낸 뒤 남은 궤도가 다시 자리 잡는 것을 무시한다. 궤도 에너지의 차이는 들뜸 에너지가 아니다.
 4. $$\langle r\rangle$$는 X2C 변환 뒤의 궤도에서 연산자 $$r$$을 변환하지 않고 구했다. 이 차이는 핵 근처의 궤도에서 크고 원자가 궤도에서는 작다.
 5. 전자 사이의 상호작용은 Coulomb 항만 넣었다. 전자 사이의 상대론 보정(Breit 항)과 양자전기역학 보정은 넣지 않았다.
@@ -514,6 +484,43 @@ $$\frac{dG}{dr} + \frac{\kappa}{r}G = \frac{E + c^2 - V}{c}\,F, \qquad \frac{dF}
 
 1. 구좌표에서 Schrödinger 방정식을 풀어 얻는 수소 원자의 궤도. 2.A.4의 양자수와 3.B.4의 비상대론 밀도가 나온다.
 2. Dirac 방정식의 구조와 스핀. 3.B와 3.C가 결과만 받아 쓴 해의 유도다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Dirac 1928 | Dirac, P. A. M. (1928). The quantum theory of the electron. *Proc. R. Soc. Lond. A* 117(778), 610–624. doi:10.1098/rspa.1928.0023. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-2">[2]</span> | Dirac 1929 | Dirac, P. A. M. (1929). Quantum mechanics of many-electron systems. *Proc. R. Soc. Lond. A* 123(792), 714–733. doi:10.1098/rspa.1929.0094. 3.D.1의 인용은 Crossref에 실린 초록에서 확인 |
+| <span id="ref-3">[3]</span> | Pyykkö & Desclaux | Pyykkö, P. & Desclaux, J. P. (1979). Relativity and the periodic system of elements. *Acc. Chem. Res.* 12(8), 276–281. doi:10.1021/ar50140a002. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-4">[4]</span> | Pyykkö 1988 | Pyykkö, P. (1988). Relativistic effects in structural chemistry. *Chem. Rev.* 88(3), 563–594. doi:10.1021/cr00085a006. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.D.2의 세 효과 분류는 이 총설을 옮긴 2차 자료로만 확인)</span> |
+| <span id="ref-5">[5]</span> | Pyykkö 2012 | Pyykkö, P. (2012). Relativistic Effects in Chemistry: More Common Than You Thought. *Annu. Rev. Phys. Chem.* 63, 45–64. doi:10.1146/annurev-physchem-032511-143755. 초록을 Crossref에서 확인 |
+| <span id="ref-6">[6]</span> | Desclaux | Desclaux, J. P. (1973). Relativistic Dirac-Fock expectation values for atoms with Z = 1 to Z = 120. *At. Data Nucl. Data Tables* 12(4), 311–406. doi:10.1016/0092-640X(73)90020-X. 서지는 Crossref에서 확인 <span class="ref-unverified">(4.A의 대조 값은 원문 미확인)</span> |
+| <span id="ref-7">[7]</span> | Norrby | Norrby, L. J. (1991). Why is mercury liquid? Or, why do relativistic effects not get into chemistry textbooks? *J. Chem. Educ.* 68(2), 110. doi:10.1021/ed068p110. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-8">[8]</span> | Calvo 외 | Calvo, F., Pahl, E., Wormit, M. & Schwerdtfeger, P. (2013). Evidence for Low-Temperature Melting of Mercury owing to Relativity. *Angew. Chem. Int. Ed.* 52(29), 7583–7585. doi:10.1002/anie.201302742. 서지는 Crossref에서 확인. 105 K는 초록을 옮긴 자료에서 확인 <span class="ref-unverified">(355 K와 250 K는 2차 자료로만 확인)</span> |
+| <span id="ref-9">[9]</span> | Mewes 외 | Mewes, J.-M., Smits, O. R., Kresse, G. & Schwerdtfeger, P. (2019). Copernicium: A Relativistic Noble Liquid. *Angew. Chem. Int. Ed.* 58(50), 17964–17968. doi:10.1002/anie.201906966. 3.G.6의 값은 Crossref에 실린 초록에서 확인 |
+| <span id="ref-10">[10]</span> | Ahuja 외 | Ahuja, R., Blomqvist, A., Larsson, P., Pyykkö, P. & Zaleski-Ejgierd, P. (2011). Relativity and the Lead-Acid Battery. *Phys. Rev. Lett.* 106, 018301. doi:10.1103/PhysRevLett.106.018301. 3.H.5의 값은 arXiv:1008.4872의 초록에서 확인 |
+| <span id="ref-11">[11]</span> | Glantschnig & Ambrosch-Draxl | Glantschnig, K. & Ambrosch-Draxl, C. (2010). Relativistic effects on the linear optical properties of Au, Pt, Pb and W. *New J. Phys.* 12, 103048. doi:10.1088/1367-2630/12/10/103048. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.F.6의 내용은 원문 미확인)</span> |
+| <span id="ref-12">[12]</span> | Bayler 외 | Bayler, A., Schier, A., Bowmaker, G. A. & Schmidbaur, H. (1996). Gold Is Smaller than Silver. Crystal Structures of [Bis(trimesitylphosphine)gold(I)] and [Bis(trimesitylphosphine)silver(I)] Tetrafluoroborate. *J. Am. Chem. Soc.* 118(29), 7006–7007. doi:10.1021/ja961363v. 서지는 Crossref에서 확인 <span class="ref-unverified">(0.09(1) Å은 초록을 옮긴 자료로만 확인)</span> |
+| <span id="ref-13">[13]</span> | Johnson & Christy | Johnson, P. B. & Christy, R. W. (1972). Optical Constants of the Noble Metals. *Phys. Rev. B* 6(12), 4370–4379. doi:10.1103/PhysRevB.6.4370. 표의 $$n$$, $$k$$ 값은 refractiveindex.info 데이터베이스(CC0)에 옮겨진 것을 썼다 |
+| <span id="ref-14">[14]</span> | NIST ASD | Kramida, A., Ralchenko, Yu., Reader, J. & NIST ASD Team. *NIST Atomic Spectra Database*, physics.nist.gov/asd. 이온화 에너지와 원자 준위를 2026-12-03에 조회했다 <span class="ref-unverified">(저자 표기와 판 번호 미확인)</span> |
+| <span id="ref-15">[15]</span> | CODATA 2022 | $$\alpha = 7.297\,352\,5643\times10^{-3}$$, $$m_ec^2 = 0.510\,998\,950\,69$$ MeV, Rydberg 에너지 13.605 693 122 990 eV, Hartree 에너지 27.211 386 245 981 eV, $$a_0 = 5.291\,772\,105\,44\times10^{-11}$$ m. NIST 상수 목록(physics.nist.gov/cuu/Constants)에서 읽었다 |
+| <span id="ref-16">[16]</span> | ITS-90 | 1990년 국제 온도 눈금의 정의 고정점. 수은의 삼중점 234.3156 K, 아연의 응고점 692.677 K. NIST의 ITS-90 자료에서 확인 |
+| <span id="ref-17">[17]</span> | PySCF | Sun, Q. 외 (2020). Recent developments in the PySCF program package. *J. Chem. Phys.* 153(2), 024109. doi:10.1063/5.0006074. 서지는 Crossref에서 확인 |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). Lorentz 인자, 상대론적 운동량과 에너지 |
+| NOTE 48-10-02 | [Lorentz 변환]({{ '/notes/lorentz-transformation/' | relative_url }}). 좌표 변환식과 저속 극한 |
+| NOTE 48-10-03 | [길이 수축과 시간 팽창]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}). 4.C.1에서 궤도 수축과 구분하는 길이 수축 |
+| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 비상대론적 파동 방정식과 그 한계 |
+| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). $$E = h\nu$$, 광자 에너지와 파장의 환산 |
+| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 전하 $$Ze$$가 한 점에 모인 핵 |
+| NOTE 31-10-03 | [Bohr 모형]({{ '/notes/bohr-model/' | relative_url }}). 3.A가 받아 쓰는 두 조건(Coulomb 힘과 각운동량 $$n\hbar$$)과 비상대론 결과 $$r_n = n^2a_0/Z$$, $$v_n = Z\alpha c/n$$ |
+| NOTE 45-10-01 | [Bloch 정리]({{ '/notes/bloch-theorem/' | relative_url }}). 3.F에서 쓰는 고체의 에너지 띠 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-relchem.js' | relative_url }}"></script>

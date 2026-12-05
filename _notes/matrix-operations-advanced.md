@@ -44,22 +44,13 @@ NOTE 13-10-04 · 행렬 연산 고급
 1. 행렬의 곱, 전치, 역행렬, 행렬식, Gauss 소거법을 알아야 한다. [행렬 연산 기초]({{ '/notes/matrix-operations-basic/' | relative_url }})와 [행렬 연산 중급]({{ '/notes/matrix-operations-intermediate/' | relative_url }})에 있다.
 2. 3.B 는 복소수와 켤레 복소수를, 3.F 는 지수함수의 급수 $$e^x = \sum x^k/k!$$와 삼각함수를 쓴다. 삼각함수는 [삼각함수]({{ '/notes/trigonometric-functions/' | relative_url }})에 있다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| DLMF §1.3 | NIST Digital Library of Mathematical Functions, [§1.3 Determinants, Linear Operators, and Spectral Expansions](https://dlmf.nist.gov/1.3), (iv) Matrices as Linear Operators. |
-| Axler | Axler, S. [*Linear Algebra Done Right*](https://linear.axler.net/), 4판, 2024, 공개 접근(CC BY-NC). 내적 공간과 unitary 연산자를 다루는 장. <span class="ref-unverified">장·절 번호는 원문 미확인</span> |
-| MIT 18.06 | Strang, G. [*18.06 Linear Algebra*](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/), MIT OpenCourseWare, Spring 2010. LU 분해, 직교 행렬, 행렬 지수함수 강의. <span class="ref-unverified">강의 번호는 미확인</span> |
-| Hefferon | Hefferon, J. [*Linear Algebra*](https://hefferon.net/linearalgebra/), 무료 공개 교재. 기저 변환과 닮음을 다루는 장. <span class="ref-unverified">판과 장·절 번호는 원문 미확인</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 급수의 부분합과 닮음 변환을 그 자리에서 계산한다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -394,6 +385,17 @@ $$
 4. LU 분해는 소거법을 한 번 해 두고 여러 우변에 다시 쓰는 방법이다.
 5. 행렬 지수함수는 급수로 정의하며 $$\mathbf{x}' = A\mathbf{x}$$의 해를 준다. 지수의 합을 곱으로 나누려면 두 행렬이 교환해야 한다.
 6. 닮음 변환으로 행렬을 대각행렬로 만드는 문제는 [고유값과 고유벡터]({{ '/notes/eigenvalues-and-eigenvectors/' | relative_url }})에서 이어진다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | DLMF §1.3 | NIST Digital Library of Mathematical Functions, [§1.3 Determinants, Linear Operators, and Spectral Expansions](https://dlmf.nist.gov/1.3), (iv) Matrices as Linear Operators. |
+| <span id="ref-2">[2]</span> | Axler | Axler, S. [*Linear Algebra Done Right*](https://linear.axler.net/), 4판, 2024, 공개 접근(CC BY-NC). 내적 공간과 unitary 연산자를 다루는 장. <span class="ref-unverified">장·절 번호는 원문 미확인</span> |
+| <span id="ref-3">[3]</span> | MIT 18.06 | Strang, G. [*18.06 Linear Algebra*](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/), MIT OpenCourseWare, Spring 2010. LU 분해, 직교 행렬, 행렬 지수함수 강의. <span class="ref-unverified">강의 번호는 미확인</span> |
+| <span id="ref-4">[4]</span> | Hefferon | Hefferon, J. [*Linear Algebra*](https://hefferon.net/linearalgebra/), 무료 공개 교재. 기저 변환과 닮음을 다루는 장. <span class="ref-unverified">판과 장·절 번호는 원문 미확인</span> |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-linalg.js' | relative_url }}"></script>

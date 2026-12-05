@@ -18,7 +18,7 @@ NOTE 48-10-01 · 특수상대성이론
 ### A. 목적
 
 1. Galilei 변환의 속도 덧셈이 Maxwell 방정식의 빛의 속력과 맞지 않는 지점을 확인한다.
-2. Einstein의 두 가정(상대성 원리, 광속 불변)을 적는다.
+2. Einstein[[1]](#ref-1)의 두 가정(상대성 원리, 광속 불변)을 적는다.
 3. 두 가정에서 동시성이 관성계마다 달라짐을 유도한다(동시성의 상대성).
 4. Lorentz 인자를 정의하고, 이 인자로 적히는 결과들이 어느 노트에서 유도되는지 정리한다.
 
@@ -47,29 +47,14 @@ $$\gamma = \frac{1}{\sqrt{1 - \beta^2}}, \qquad \beta = \frac{v}{c}$$
 2. 진공에서 전자기파의 속력이 $$c = 1/\sqrt{\varepsilon_0\mu_0}$$로 정해진다는 사실(NOTE 41-30-01).
 3. 제곱근과 이항 근사 $$(1 - s)^{-1/2} \approx 1 + s/2$$.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 41-30-01 | [Maxwell 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 두 회전 방정식에서 속력 $$c$$인 파동 방정식이 나온다 |
-| NOTE 48-10-02 | [Lorentz 변환]({{ '/notes/lorentz-transformation/' | relative_url }}). 두 가정에서 좌표 변환식을 유도한다 |
-| NOTE 48-10-03 | [길이 수축과 시간 팽창]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}) |
-| NOTE 48-20-01 | [일반상대성이론]({{ '/notes/general-relativity/' | relative_url }}) |
-| Einstein | Einstein, A. (1905). Zur Elektrodynamik bewegter Körper. *Ann. Phys.* 322(10), 891–921. doi:10.1002/andp.19053221004. 두 가정과 동시성의 정의 |
-| Michelson & Morley | Michelson, A. A. & Morley, E. W. (1887). On the relative motion of the Earth and the luminiferous ether. *Am. J. Sci.* s3-34(203), 333–345. doi:10.2475/ajs.s3-34.203.333 <span class="ref-unverified">(팔 길이 11 m와 예상 이동 0.4 무늬는 원문에서 대조하지 못함)</span> |
-| Ives & Stilwell | Ives, H. E. & Stilwell, G. R. (1938). An Experimental Study of the Rate of a Moving Atomic Clock. *J. Opt. Soc. Am.* 28(7), 215. doi:10.1364/JOSA.28.000215 |
-| OpenStax | Ling, S. J., Sanny, J. & Moebs, W. *University Physics Volume 3* (OpenStax, 2016), 5장 Relativity: 5.1 Invariance of Physical Laws, 5.2 Relativity of Simultaneity, 5.8 Relativistic Momentum, 5.9 Relativistic Energy. openstax.org <span class="ref-unverified">(저자와 발행 연도 미확인, 절 제목은 목차에서 확인)</span> |
-| Taylor & Wheeler | Taylor, E. F. & Wheeler, J. A. *Spacetime Physics*, 2nd ed. (W. H. Freeman, 1992) <span class="ref-unverified">(장 번호 미확인)</span> |
-| SI | 진공 속 빛의 속력 $$c = 299\,792\,458$$ m/s (SI 정의값) |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 그림 1, 그림 2를 페이지를 열 때 계산해 SVG로 그린다 |
 | Python | 4절의 대조값(노트 작성 때 한 번 계산) |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -162,7 +147,7 @@ $$\gamma = \frac{1}{\sqrt{1 - \beta^2}}$$
 | 속도 덧셈 | $$u = \dfrac{u' + v}{1 + u'v/c^2}$$ | NOTE 48-10-02, 3.E |
 | 시간 팽창 | $$\Delta t = \gamma\,\Delta\tau$$ | NOTE 48-10-03, 3.A |
 | 길이 수축 | $$L = L_0/\gamma$$ | NOTE 48-10-03, 3.C |
-| 운동량과 에너지 | $$\mathbf p = \gamma m\mathbf v,\quad E = \gamma mc^2,\quad E^2 = (pc)^2 + (mc^2)^2$$ | 이 노트 묶음에서 유도하지 않는다(OpenStax 5.8, 5.9) |
+| 운동량과 에너지 | $$\mathbf p = \gamma m\mathbf v,\quad E = \gamma mc^2,\quad E^2 = (pc)^2 + (mc^2)^2$$ | 이 노트 묶음에서 유도하지 않는다(OpenStax [[4]](#ref-4) 5.8, 5.9) |
 
 1. 정지한 물체의 에너지는 $$E_0 = mc^2$$이고, 운동 에너지는 $$T = (\gamma - 1)mc^2$$이다. $$\beta \ll 1$$에서 $$T \approx mv^2/2$$로 돌아간다.
 2. 질량이 있는 물체를 $$\beta = 1$$로 만들려면 에너지가 끝없이 필요하다. 진공 속 빛의 속력은 물체와 신호가 넘지 못하는 한계다.
@@ -205,8 +190,8 @@ $$\Delta N = \frac{2L\beta^2}{\lambda}$$
 
 | 실험 | 확인한 것 |
 |---|---|
-| Michelson & Morley (1887) | 장치의 방향에 따른 빛의 왕복 시간 차가 예상보다 훨씬 작다 |
-| Ives & Stilwell (1938) | 움직이는 원자가 내는 빛의 진동수에서 $$\gamma$$에 해당하는 이동(가로 Doppler 효과) |
+| Michelson & Morley (1887) [[2]](#ref-2) | 장치의 방향에 따른 빛의 왕복 시간 차가 예상보다 훨씬 작다 |
+| Ives & Stilwell (1938) [[3]](#ref-3) | 움직이는 원자가 내는 빛의 진동수에서 $$\gamma$$에 해당하는 이동(가로 Doppler 효과) |
 | 뮤온의 수명 | 빠른 뮤온이 $$\gamma$$배 오래 산다(NOTE 48-10-03, 3.D와 4.C) |
 | 항공기와 위성의 원자시계 | 속력과 높이에 따른 시계의 차이(NOTE 48-10-03 4.C, NOTE 48-20-01 3.F) |
 
@@ -230,6 +215,28 @@ $$\Delta N = \frac{2L\beta^2}{\lambda}$$
 2. 시간 팽창과 길이 수축: [NOTE 48-10-03]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}).
 3. 중력을 포함한 이론: [NOTE 48-20-01 일반상대성이론]({{ '/notes/general-relativity/' | relative_url }}).
 4. 무거운 원자의 전자에 $$\mathbf p = \gamma m\mathbf v$$를 적용한 결과: [NOTE 31-15-01 상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}).
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Einstein | Einstein, A. (1905). Zur Elektrodynamik bewegter Körper. *Ann. Phys.* 322(10), 891–921. doi:10.1002/andp.19053221004. 두 가정과 동시성의 정의 |
+| <span id="ref-2">[2]</span> | Michelson & Morley | Michelson, A. A. & Morley, E. W. (1887). On the relative motion of the Earth and the luminiferous ether. *Am. J. Sci.* s3-34(203), 333–345. doi:10.2475/ajs.s3-34.203.333 <span class="ref-unverified">(팔 길이 11 m와 예상 이동 0.4 무늬는 원문에서 대조하지 못함)</span> |
+| <span id="ref-3">[3]</span> | Ives & Stilwell | Ives, H. E. & Stilwell, G. R. (1938). An Experimental Study of the Rate of a Moving Atomic Clock. *J. Opt. Soc. Am.* 28(7), 215. doi:10.1364/JOSA.28.000215 |
+| <span id="ref-4">[4]</span> | OpenStax | Ling, S. J., Sanny, J. & Moebs, W. *University Physics Volume 3* (OpenStax, 2016), 5장 Relativity: 5.1 Invariance of Physical Laws, 5.2 Relativity of Simultaneity, 5.8 Relativistic Momentum, 5.9 Relativistic Energy. openstax.org <span class="ref-unverified">(저자와 발행 연도 미확인, 절 제목은 목차에서 확인)</span> |
+| <span id="ref-5">[5]</span> | Taylor & Wheeler | Taylor, E. F. & Wheeler, J. A. *Spacetime Physics*, 2nd ed. (W. H. Freeman, 1992) <span class="ref-unverified">(장 번호 미확인)</span> |
+| <span id="ref-6">[6]</span> | SI | 진공 속 빛의 속력 $$c = 299\,792\,458$$ m/s (SI 정의값) |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 41-30-01 | [Maxwell 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 두 회전 방정식에서 속력 $$c$$인 파동 방정식이 나온다 |
+| NOTE 48-10-02 | [Lorentz 변환]({{ '/notes/lorentz-transformation/' | relative_url }}). 두 가정에서 좌표 변환식을 유도한다 |
+| NOTE 48-10-03 | [길이 수축과 시간 팽창]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}) |
+| NOTE 48-20-01 | [일반상대성이론]({{ '/notes/general-relativity/' | relative_url }}) |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-relativity.js' | relative_url }}"></script>

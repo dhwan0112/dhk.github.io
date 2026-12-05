@@ -48,37 +48,14 @@ $$1 + z = \frac{\lambda_\text{관측}}{\lambda_\text{방출}} = \frac{f_\text{�
 3. 중력 시간 팽창과 Schwarzschild 반지름 $$r_s = 2GM/c^2$$(NOTE 48-20-01).
 4. 척도 인자 $$a(t)$$. 팽창하는 우주에서 멀리 떨어진 두 은하 사이의 거리는 $$a(t)$$에 비례해 늘어난다(NOTE 21-20-01).
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 40-10-01 | [Doppler 효과]({{ '/notes/doppler-effect/' | relative_url }}). $$f' = f/[\gamma(1 - \beta\cos\theta)]$$의 유도 |
-| NOTE 31-10-03 | [Bohr 모형]({{ '/notes/bohr-model/' | relative_url }}). 수소 선 스펙트럼의 파장 |
-| NOTE 48-20-01 | [일반상대성이론]({{ '/notes/general-relativity/' | relative_url }}). 중력 시간 팽창, Schwarzschild 해, Pound–Rebka 실험 |
-| NOTE 21-20-01 | [우주배경복사]({{ '/notes/cosmic-microwave-background/' | relative_url }}). $$T = T_0(1 + z)$$, 쌍극자 |
-| NOTE 21-20-03 | [Hubble-Lemaître 법칙]({{ '/notes/hubble-lemaitre-law/' | relative_url }}). 적색편이와 거리의 관계 |
-| OpenStax Astronomy | Fraknoi, A., Morrison, D. & Wolff, S. C. *Astronomy 2e*. OpenStax. 5.6 The Doppler Effect, 26.5 The Expanding Universe <span class="ref-unverified">(저자와 연도 미확인)</span> |
-| NED | NASA/IPAC Extragalactic Database, ned.ipac.caltech.edu(2026-12-05 조회). 태양 중심 적색편이: M31 −0.000991, M33 −0.000598, M87 0.004283, 3C 273 0.158339 |
-| Slipher | Slipher, V. M. (1913). The radial velocity of the Andromeda Nebula. *Lowell Obs. Bull.* 2, 56–57 <span class="ref-unverified">(서지와 본문 미확인)</span> |
-| van der Marel 외 | van der Marel, R. P. et al. (2012). The M31 Velocity Vector. II. Radial Orbit Toward the Milky Way and Implied Local Group Mass. *Astrophys. J.* 753, 8. doi:10.1088/0004-637X/753/1/8. 우리은하에 대한 M31의 시선 속도 −109.3 ± 4.4 km/s <span class="ref-unverified">(권과 쪽 미확인, 값은 초록에서 확인)</span> |
-| Mayor & Queloz | Mayor, M. & Queloz, D. (1995). A Jupiter-mass companion to a solar-type star. *Nature* 378, 355–359. doi:10.1038/378355a0 |
-| Exoplanet Archive | NASA Exoplanet Archive, exoplanetarchive.ipac.caltech.edu(2026-12-05 조회). 51 Peg b: Mayor & Queloz의 $$K = 59 \pm 3$$ m/s, $$P = 4.2293$$ d |
-| Schmidt | Schmidt, M. (1963). 3C 273: A Star-Like Object with Large Red-Shift. *Nature* 197, 1040. doi:10.1038/1971040a0 |
-| Carniani 외 | Carniani, S. et al. (2024). Spectroscopic confirmation of two luminous galaxies at a redshift of 14. *Nature* 633, 318–322. doi:10.1038/s41586-024-07860-9. $$z = 14.32^{+0.08}_{-0.20}$$ |
-| Naidu 외 | Naidu, R. P. et al. (2025). A Cosmic Miracle: A Remarkably Luminous Galaxy at z_spec = 14.44 Confirmed with JWST. arXiv:2505.11263. $$z = 14.44 \pm 0.02$$ <span class="ref-unverified">(출판 여부 미확인)</span> |
-| Barstow 외 | Barstow, M. A. et al. (2005). Hubble Space Telescope spectroscopy of the Balmer lines in Sirius B. *Mon. Not. R. Astron. Soc.* 362, 1134–1142. doi:10.1111/j.1365-2966.2005.09359.x. 중력 적색편이 80.42 ± 4.83 km/s |
-| Pound & Rebka | Pound, R. V. & Rebka, G. A. (1960). Apparent Weight of Photons. *Phys. Rev. Lett.* 4, 337–341. doi:10.1103/PhysRevLett.4.337 |
-| Prša 외 | Prša, A. et al. (2016). Nominal Values for Selected Solar and Planetary Quantities: IAU 2015 Resolution B3. *Astron. J.* 152, 41. doi:10.3847/0004-6256/152/2/41. 태양과 지구의 $$GM$$, 반지름 <span class="ref-unverified">(본문의 수치는 원문과 대조하지 못함)</span> |
-| PDG | Navas, S. et al. (Particle Data Group) (2024). Review of Particle Physics. *Phys. Rev. D* 110, 030001. doi:10.1103/PhysRevD.110.030001. 우주배경복사 쌍극자와 태양의 속도 369.82 km/s, $$z_* = 1089.92$$ |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 그림 1~5를 페이지를 열 때 계산해 SVG로 그린다 |
 | Node.js 22 | 4절의 표. 그림과 같은 함수를 불러 값을 계산했다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -96,7 +73,7 @@ $$z = \frac{\lambda_\text{관측} - \lambda_\text{방출}}{\lambda_\text{방출}
 3. 아래 세 원인은 모두 진동수에 일정한 수를 곱한다. 그래서 한 천체의 모든 선이 같은 $$1 + z$$배로 옮겨 가고, 두 선의 파장비는 변하지 않는다. Hα와 Hβ의 비 $$656.46/486.27 = 1.350$$은 어떤 $$z$$에서도 같다.
 4. 관측한 스펙트럼에서 이 비를 가진 선의 무늬를 찾아 원소를 알아보고, 한 선의 이동에서 $$z$$를 구한다.
 5. 파장은 음수가 될 수 없으므로 $$z > -1$$이다. 위쪽으로는 한계가 없다.
-6. 퀘이사 3C 273은 $$z = 0.158$$이다(Schmidt, NED). Hα가 $$656.46 \times 1.158339 = 760.40$$ nm로 옮겨 간다. M31은 $$z = -0.000991$$이어서 같은 선이 655.81 nm에 있다.
+6. 퀘이사 3C 273은 $$z = 0.158$$이다(Schmidt [[7]](#ref-7), NED [[2]](#ref-2)). Hα가 $$656.46 \times 1.158339 = 760.40$$ nm로 옮겨 간다. M31은 $$z = -0.000991$$이어서 같은 선이 655.81 nm에 있다.
 
 <figure>
 <div class="nv-player" data-nv="redshift-spectrum" aria-label="Animation: two strips of the visible spectrum from 380 to 780 nanometres; the upper strip shows the four Balmer absorption lines of hydrogen at rest, the lower strip the same lines as observed; the redshift goes from 0 to minus 0.05, where every line has moved toward the violet end, back to 0 and then to plus 0.15, where every line has moved toward the red end and H alpha is at 754.93 nanometres; the spacing of the lines scales with the same factor"></div>
@@ -120,8 +97,8 @@ $$1 + z = \sqrt{\frac{1 + \beta_r}{1 - \beta_r}}, \qquad \beta_r = \frac{(1 + z)
 
 4. $$\beta_r \to 1$$이면 $$z \to \infty$$, $$\beta_r \to -1$$이면 $$z \to -1$$이다. $$z = 1$$은 $$\beta_r = 0.6$$에 해당한다. 운동에 의한 적색편이가 1을 넘는다고 해서 속력이 $$c$$를 넘는 것은 아니다.
 5. 시선에 수직인 운동도 $$1 + z = \gamma$$의 적색편이를 준다(가로 Doppler 효과). 크기가 $$\beta^2/2$$여서 $$\beta \ll 1$$에서는 시선 방향 항보다 훨씬 작다.
-6. 관측자도 움직인다. 지구의 공전 속력은 약 29.8 km/s여서, 같은 별의 $$z$$가 1년 동안 최대 $$\pm9.9\times10^{-5}$$만큼 변한다. 천체의 값을 비교할 때는 이 운동을 빼고 태양 중심 값으로 고친다. NED의 값이 태양 중심 값이다.
-7. 별 둘레를 도는 행성이 있으면 별도 공통 질량 중심을 돈다. 별의 시선 속도는 궤도 주기로 부호가 바뀌고, 스펙트럼선은 적색편이와 청색편이를 번갈아 보인다. Mayor와 Queloz는 1995년에 51 Pegasi의 시선 속도가 4.23일 주기, 반진폭 $$K = 59$$ m/s로 변함을 측정해 행성을 찾았다.
+6. 관측자도 움직인다. 지구의 공전 속력은 약 29.8 km/s여서, 같은 별의 $$z$$가 1년 동안 최대 $$\pm9.9\times10^{-5}$$만큼 변한다. 천체의 값을 비교할 때는 이 운동을 빼고 태양 중심 값으로 고친다. NED[[2]](#ref-2)의 값이 태양 중심 값이다.
+7. 별 둘레를 도는 행성이 있으면 별도 공통 질량 중심을 돈다. 별의 시선 속도는 궤도 주기로 부호가 바뀌고, 스펙트럼선은 적색편이와 청색편이를 번갈아 보인다. Mayor[[5]](#ref-5)와 Queloz는 1995년에 51 Pegasi의 시선 속도가 4.23일 주기, 반진폭 $$K = 59$$ m/s로 변함을 측정해 행성을 찾았다.
 
 $$z_\text{최대} = \frac{K}{c} = \frac{59}{299\,792\,458} = 1.97\times10^{-7}, \qquad \Delta\lambda(\mathrm{H}\alpha) = 656.46\ \mathrm{nm}\times z = 0.13\ \mathrm{pm}$$
 
@@ -133,7 +110,7 @@ $$z_\text{최대} = \frac{K}{c} = \frac{59}{299\,792\,458} = 1.97\times10^{-7}, 
 
 ### C. 청색편이가 관측되는 경우
 
-1. 가까운 은하. M31은 $$z = -0.000991$$($$cz = -297$$ km/s), M33은 $$z = -0.000598$$($$-179$$ km/s)이다(NED). 이 값에는 태양이 우리은하 중심 둘레를 도는 운동이 들어 있다. 그것을 빼면 M31은 우리은하에 $$109.3 \pm 4.4$$ km/s로 다가온다(van der Marel 외). 두 은하는 서로의 중력에 묶여 있다.
+1. 가까운 은하. M31은 $$z = -0.000991$$($$cz = -297$$ km/s), M33은 $$z = -0.000598$$($$-179$$ km/s)이다(NED [[2]](#ref-2)). 이 값에는 태양이 우리은하 중심 둘레를 도는 운동이 들어 있다. 그것을 빼면 M31은 우리은하에 $$109.3 \pm 4.4$$ km/s로 다가온다(van der Marel 외 [[4]](#ref-4)). 두 은하는 서로의 중력에 묶여 있다.
 2. 우리은하의 별. 별들은 은하 안에서 저마다의 궤도를 돌므로 태양에 대해 다가오는 별과 멀어지는 별이 섞여 있다.
 3. 궤도 운동. 쌍성과 행성을 거느린 별은 궤도의 절반 동안 청색편이를 보인다(3.B.7).
 4. 회전. 옆에서 본 원반 은하나 자전하는 별은 다가오는 쪽 가장자리가 중심보다 청색 쪽으로, 반대쪽 가장자리가 적색 쪽으로 치우친다. 은하 전체가 멀어지고 있으면 두 가장자리 모두 적색편이이고 크기만 다르다(그림 3).
@@ -164,7 +141,7 @@ $$\frac{\delta t_e}{a(t_e)} = \frac{\delta t_o}{a(t_o)} \;\;\Rightarrow\;\; 1 + 
 
 5. 파장은 빛이 오는 동안 척도 인자와 같은 비율로 늘어난다. $$z = 1$$은 빛이 나온 뒤로 은하 사이의 거리가 2배가 되었다는 뜻이다.
 6. 이 적색편이는 방출 순간의 속도 하나로 정해지지 않고 경로 전체에서 쌓인다. 값은 $$a$$의 비에만 의존하므로, $$a$$가 커지는 우주에서는 모든 방향에서 양수다. 수축하는 우주라면 같은 식이 청색편이를 준다.
-7. 분광으로 확인된 은하 가운데 $$z$$가 가장 큰 축에 드는 값은 $$z = 14.32$$(Carniani 외, 2024)와 $$z = 14.44$$(Naidu 외, 2025)다. 자외선인 Lyman α(121.57 nm)가 각각 1.86 μm와 1.88 μm의 적외선으로 관측된다. 우주배경복사는 $$z_* = 1090$$에서 왔다(NOTE 21-20-01).
+7. 분광으로 확인된 은하 가운데 $$z$$가 가장 큰 축에 드는 값은 $$z = 14.32$$(Carniani 외 [[8]](#ref-8), 2024)와 $$z = 14.44$$(Naidu 외 [[9]](#ref-9), 2025)다. 자외선인 Lyman α(121.57 nm)가 각각 1.86 μm와 1.88 μm의 적외선으로 관측된다. 우주배경복사는 $$z_* = 1090$$에서 왔다(NOTE 21-20-01).
 
 <figure>
 <div class="nv-player" data-nv="redshift-stretch" aria-label="Animation: a source galaxy on the left and an observer galaxy on the right sit on tick marks of a ruler that stretches as the scale factor grows from 0.60 to 1.00; a wave packet travels from the source to the observer and its wavelength grows in proportion to the scale factor, from 420 nanometres, drawn blue, to 700 nanometres, drawn red; the readout shows the scale factor and the ratio of the wavelength to the emitted one, 1.667 on arrival"></div>
@@ -184,8 +161,8 @@ $$1 + z = \sqrt{\frac{1 - r_s/R_o}{1 - r_s/R_e}}$$
 $$1 + z = \frac{1}{\sqrt{1 - r_s/R}}, \qquad z \approx \frac{r_s}{2R} = \frac{GM}{Rc^2}\quad(R \gg r_s)$$
 
 4. 태양은 $$r_s = 2.953$$ km, $$R = 6.957\times10^5$$ km다. $$z = 2.12\times10^{-6}$$이고 속도로 환산하면 $$cz = 636$$ m/s다.
-5. 백색왜성은 질량이 태양과 비슷하고 반지름이 지구 정도여서 $$z$$가 100배쯤 크다. Sirius B의 측정값은 $$cz = 80.42 \pm 4.83$$ km/s, $$z = 2.68\times10^{-4}$$이다(Barstow 외).
-6. $$R_o < R_e$$이면 2의 식에서 $$z < 0$$이다. 내려오는 빛은 청색편이를 보인다. Pound와 Rebka는 1960년에 탑의 위아래 사이에서 감마선의 진동수 차이를 측정했다(NOTE 48-20-01의 4.D).
+5. 백색왜성은 질량이 태양과 비슷하고 반지름이 지구 정도여서 $$z$$가 100배쯤 크다. Sirius B의 측정값은 $$cz = 80.42 \pm 4.83$$ km/s, $$z = 2.68\times10^{-4}$$이다(Barstow 외 [[10]](#ref-10)).
+6. $$R_o < R_e$$이면 2의 식에서 $$z < 0$$이다. 내려오는 빛은 청색편이를 보인다. Pound[[11]](#ref-11)와 Rebka는 1960년에 탑의 위아래 사이에서 감마선의 진동수 차이를 측정했다(NOTE 48-20-01의 4.D).
 7. $$R \to r_s$$이면 $$z \to \infty$$다. 반지름 12 km, 질량 $$1.4\,M_\odot$$인 중성자별을 가정하면 $$R/r_s = 2.90$$, $$z = 0.235$$다.
 
 <figure>
@@ -229,7 +206,7 @@ $$1 + z_\text{관측} = (1 + z_\text{팽창})(1 + z_\text{운동})(1 + z_\text{�
 
 ### B. 중력 적색편이의 값
 
-$$GM$$과 반지름은 IAU 2015 결의 B3의 공칭값이다(Prša 외). 태양 $$GM = 1.3271244\times10^{20}$$ m³/s², $$R = 6.957\times10^8$$ m, 지구 $$GM = 3.986004\times10^{14}$$ m³/s², $$R = 6.3781\times10^6$$ m.
+$$GM$$과 반지름은 IAU 2015 결의 B3의 공칭값이다(Prša 외 [[12]](#ref-12)). 태양 $$GM = 1.3271244\times10^{20}$$ m³/s², $$R = 6.957\times10^8$$ m, 지구 $$GM = 3.986004\times10^{14}$$ m³/s², $$R = 6.3781\times10^6$$ m.
 
 | 천체 | $$R/r_s$$ | $$z$$ (정확한 식) | $$r_s/2R$$ | $$cz$$ |
 |---|---|---|---|---|
@@ -264,6 +241,36 @@ $$GM$$과 반지름은 IAU 2015 결의 B3의 공칭값이다(Prša 외). 태양 
 3. 팽창에 의한 적색편이는 $$1 + z = a_\text{관측}/a_\text{방출}$$로, 빛이 오는 동안 쌓인다. 먼 은하의 $$z$$가 모두 양수인 이유다.
 4. 중력 적색편이는 $$z \approx GM/Rc^2$$로, 태양에서 $$2.12\times10^{-6}$$, Sirius B에서 $$2.68\times10^{-4}$$다. 내려가는 빛은 청색편이를 보인다.
 5. 원인이 여럿이면 $$1 + z$$가 곱해진다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | OpenStax Astronomy | Fraknoi, A., Morrison, D. & Wolff, S. C. *Astronomy 2e*. OpenStax. 5.6 The Doppler Effect, 26.5 The Expanding Universe <span class="ref-unverified">(저자와 연도 미확인)</span> |
+| <span id="ref-2">[2]</span> | NED | NASA/IPAC Extragalactic Database, ned.ipac.caltech.edu(2026-12-05 조회). 태양 중심 적색편이: M31 −0.000991, M33 −0.000598, M87 0.004283, 3C 273 0.158339 |
+| <span id="ref-3">[3]</span> | Slipher | Slipher, V. M. (1913). The radial velocity of the Andromeda Nebula. *Lowell Obs. Bull.* 2, 56–57 <span class="ref-unverified">(서지와 본문 미확인)</span> |
+| <span id="ref-4">[4]</span> | van der Marel 외 | van der Marel, R. P. et al. (2012). The M31 Velocity Vector. II. Radial Orbit Toward the Milky Way and Implied Local Group Mass. *Astrophys. J.* 753, 8. doi:10.1088/0004-637X/753/1/8. 우리은하에 대한 M31의 시선 속도 −109.3 ± 4.4 km/s <span class="ref-unverified">(권과 쪽 미확인, 값은 초록에서 확인)</span> |
+| <span id="ref-5">[5]</span> | Mayor & Queloz | Mayor, M. & Queloz, D. (1995). A Jupiter-mass companion to a solar-type star. *Nature* 378, 355–359. doi:10.1038/378355a0 |
+| <span id="ref-6">[6]</span> | Exoplanet Archive | NASA Exoplanet Archive, exoplanetarchive.ipac.caltech.edu(2026-12-05 조회). 51 Peg b: Mayor & Queloz의 $$K = 59 \pm 3$$ m/s, $$P = 4.2293$$ d |
+| <span id="ref-7">[7]</span> | Schmidt | Schmidt, M. (1963). 3C 273: A Star-Like Object with Large Red-Shift. *Nature* 197, 1040. doi:10.1038/1971040a0 |
+| <span id="ref-8">[8]</span> | Carniani 외 | Carniani, S. et al. (2024). Spectroscopic confirmation of two luminous galaxies at a redshift of 14. *Nature* 633, 318–322. doi:10.1038/s41586-024-07860-9. $$z = 14.32^{+0.08}_{-0.20}$$ |
+| <span id="ref-9">[9]</span> | Naidu 외 | Naidu, R. P. et al. (2025). A Cosmic Miracle: A Remarkably Luminous Galaxy at z_spec = 14.44 Confirmed with JWST. arXiv:2505.11263. $$z = 14.44 \pm 0.02$$ <span class="ref-unverified">(출판 여부 미확인)</span> |
+| <span id="ref-10">[10]</span> | Barstow 외 | Barstow, M. A. et al. (2005). Hubble Space Telescope spectroscopy of the Balmer lines in Sirius B. *Mon. Not. R. Astron. Soc.* 362, 1134–1142. doi:10.1111/j.1365-2966.2005.09359.x. 중력 적색편이 80.42 ± 4.83 km/s |
+| <span id="ref-11">[11]</span> | Pound & Rebka | Pound, R. V. & Rebka, G. A. (1960). Apparent Weight of Photons. *Phys. Rev. Lett.* 4, 337–341. doi:10.1103/PhysRevLett.4.337 |
+| <span id="ref-12">[12]</span> | Prša 외 | Prša, A. et al. (2016). Nominal Values for Selected Solar and Planetary Quantities: IAU 2015 Resolution B3. *Astron. J.* 152, 41. doi:10.3847/0004-6256/152/2/41. 태양과 지구의 $$GM$$, 반지름 <span class="ref-unverified">(본문의 수치는 원문과 대조하지 못함)</span> |
+| <span id="ref-13">[13]</span> | PDG | Navas, S. et al. (Particle Data Group) (2024). Review of Particle Physics. *Phys. Rev. D* 110, 030001. doi:10.1103/PhysRevD.110.030001. 우주배경복사 쌍극자와 태양의 속도 369.82 km/s, $$z_* = 1089.92$$ |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 40-10-01 | [Doppler 효과]({{ '/notes/doppler-effect/' | relative_url }}). $$f' = f/[\gamma(1 - \beta\cos\theta)]$$의 유도 |
+| NOTE 31-10-03 | [Bohr 모형]({{ '/notes/bohr-model/' | relative_url }}). 수소 선 스펙트럼의 파장 |
+| NOTE 48-20-01 | [일반상대성이론]({{ '/notes/general-relativity/' | relative_url }}). 중력 시간 팽창, Schwarzschild 해, Pound–Rebka 실험 |
+| NOTE 21-20-01 | [우주배경복사]({{ '/notes/cosmic-microwave-background/' | relative_url }}). $$T = T_0(1 + z)$$, 쌍극자 |
+| NOTE 21-20-03 | [Hubble-Lemaître 법칙]({{ '/notes/hubble-lemaitre-law/' | relative_url }}). 적색편이와 거리의 관계 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-redshift.js' | relative_url }}"></script>

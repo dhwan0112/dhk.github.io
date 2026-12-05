@@ -47,21 +47,13 @@ NOTE 11-20-01 · 다항함수와 유리함수의 그래프 개형
 
 1. 다항식의 인수분해와 다항식 나눗셈을 할 수 있어야 한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| NOTE 12-20-01 | [조립제법과 Horner 방법]({{ '/notes/synthetic-division-and-horner-method/' | relative_url }}) |
-| 나머지정리 | 다항식 $$p(x)$$ 를 $$x - a$$ 로 나눈 나머지는 $$p(a)$$ 다 |
-| Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 3장 (Polynomial and Rational Functions). |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -265,7 +257,7 @@ $$
 </figure>
 
 4. 함수족 $$f_k(x) = \frac{x^2 + k}{x - 1}$$ 에 같은 판정을 적용한다.
-   1. 나누면 $$x + 1 + \frac{k+1}{x-1}$$ 이다. 나머지 $$k + 1$$ 은 나머지정리대로 분자에 $$x = 1$$ 을 넣은 값이다.
+   1. 나누면 $$x + 1 + \frac{k+1}{x-1}$$ 이다. 나머지 $$k + 1$$ 은 나머지정리[[1]](#ref-1)대로 분자에 $$x = 1$$ 을 넣은 값이다.
    2. $$k \neq -1$$ 이면 모두 같은 사선 점근선 $$y = x + 1$$ 과 수직 점근선 $$x = 1$$ 을 갖는다.
    3. $$k = -1$$ 일 때만 점근선 대신 직선 위의 구멍 $$(1, 2)$$ 가 된다.
 5. $$\frac{x^2-4}{x-2}$$ 와 $$\frac{x^2+4}{x-2}$$ 를 비교한다.
@@ -342,6 +334,21 @@ $$
    5. 부호 변화(3.F, 3.G).
 2. 다섯 가지 특성 중 하나라도 빠진 개형은 근거가 불완전하다.
 3. 개형을 그리는 방향이든 함수식을 재구성하는 방향이든 특성을 구하는 순서는 같다(3.K).
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | 나머지정리 | 다항식 $$p(x)$$ 를 $$x - a$$ 로 나눈 나머지는 $$p(a)$$ 다 |
+| <span id="ref-2">[2]</span> | Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 3장 (Polynomial and Rational Functions). |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 12-20-01 | [조립제법과 Horner 방법]({{ '/notes/synthetic-division-and-horner-method/' | relative_url }}) |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-math.js' | relative_url }}"></script>

@@ -57,25 +57,7 @@ $$E_\pm(\rho) = \tfrac12K\rho^2 \pm A\rho, \qquad \rho_0 = \frac{A}{K}, \qquad E
 5. 대칭곱. 표현 $$\Gamma$$의 대칭곱 $$[\Gamma\times\Gamma]$$의 지표는 $$\tfrac12[\chi(R)^2 + \chi(R^2)]$$이다.
 6. 단위. 1 $$E_h$$ = 219 474.6 cm⁻¹, 1 kJ/mol = 83.59 cm⁻¹.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 36-10-01 | [결정장 이론]({{ '/notes/crystal-field-theory/' | relative_url }}). d 준위의 갈라짐과 전자 채우기. 3.B의 점전하 인자를 이 노트의 3.C에서 쓴다 |
-| NOTE 36-10-02 | [리간드장 이론]({{ '/notes/ligand-field-theory/' | relative_url }}). $$e_g$$가 σ 반결합 궤도라는 결과. 효과의 세기를 가르는 근거 |
-| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 고윳값 문제 |
-| Jahn & Teller | Jahn, H. A. & Teller, E. (1937). Stability of polyatomic molecules in degenerate electronic states. I. Orbital degeneracy. *Proc. R. Soc. Lond. A* 161(905), 220–235. doi:10.1098/rspa.1937.0142. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인. 3.A의 진술은 초록을 옮긴 2차 자료에 따른 것이다)</span> |
-| Jahn | Jahn, H. A. (1938). Stability of polyatomic molecules in degenerate electronic states. II. Spin degeneracy. *Proc. R. Soc. Lond. A* 164(916), 117–131. doi:10.1098/rspa.1938.0008. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Van Vleck | Van Vleck, J. H. (1939). The Jahn-Teller Effect and Crystalline Stark Splitting for Clusters of the Form XY₆. *J. Chem. Phys.* 7(1), 72–84. doi:10.1063/1.1750327. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Öpik & Pryce | Öpik, U. & Pryce, M. H. L. (1957). Studies of the Jahn-Teller effect. I. A survey of the static problem. *Proc. R. Soc. Lond. A* 238(1215), 425–447. doi:10.1098/rspa.1957.0010. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Longuet-Higgins 외 | Longuet-Higgins, H. C., Öpik, U., Pryce, M. H. L. & Sack, R. A. (1958). Studies of the Jahn-Teller effect. II. The dynamical problem. *Proc. R. Soc. Lond. A* 244(1236), 1–16. doi:10.1098/rspa.1958.0022. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| O'Brien | O'Brien, M. C. M. (1964). The dynamic Jahn-Teller effect in octahedrally co-ordinated d⁹ ions. *Proc. R. Soc. Lond. A* 281(1386), 323–339. doi:10.1098/rspa.1964.0185. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Bersuker | Bersuker, I. B. (2001). Modern Aspects of the Jahn-Teller Effect Theory and Applications To Molecular Problems. *Chem. Rev.* 101(4), 1067–1114. doi:10.1021/cr0004411. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Halcrow | Halcrow, M. A. (2013). Jahn-Teller distortions in transition metal compounds, and their importance in functional molecular and inorganic materials. *Chem. Soc. Rev.* 42(4), 1784–1795. doi:10.1039/C2CS35253B. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Chatterji & Hansen | Chatterji, T. & Hansen, T. C. (2011). Magnetoelastic effects in Jahn-Teller distorted CrF₂ and CuF₂ studied by neutron powder diffraction. *J. Phys.: Condens. Matter* 23(27), 276007. doi:10.1088/0953-8984/23/27/276007. arXiv:1106.1349의 본문에서 3.G.1의 결합 길이를 읽었다 |
-| Pasquarello 외 | Pasquarello, A. 외 (2001). First Solvation Shell of the Cu(II) Aqua Ion: Evidence for Fivefold Coordination. *Science* 291(5505), 856–859. doi:10.1126/science.291.5505.856. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인. 제목만 인용한다)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
@@ -83,7 +65,7 @@ $$E_\pm(\rho) = \tfrac12K\rho^2 \pm A\rho, \qquad \rho_0 = \frac{A}{K}, \qquad E
 | Python 3, NumPy 2.5.3 | 구조 생성, 스핀 밀도 분석, 극소의 포물선 맞춤. 점전하 모형(NOTE 36-10-01의 `point_charge.py`) |
 | 브라우저 JavaScript | 준위 도표와 에너지 면을 그리고, 계산 결과 JSON을 읽어 그림 4를 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -96,7 +78,7 @@ $$E_\pm(\rho) = \tfrac12K\rho^2 \pm A\rho, \qquad \rho_0 = \frac{A}{K}, \qquad E
 
 ### A. 정리
 
-1. Jahn과 Teller의 1937년 정리는 다음과 같다. 선형이 아닌 분자의 핵 배치가 궤도 축퇴된 전자 상태를 주면, 그 배치는 안정한 평형이 아니다(Jahn & Teller) <span class="ref-unverified">(원문 미확인)</span>.
+1. Jahn과 Teller의 1937년 정리는 다음과 같다. 선형이 아닌 분자의 핵 배치가 궤도 축퇴된 전자 상태를 주면, 그 배치는 안정한 평형이 아니다(Jahn & Teller [[1]](#ref-1)) <span class="ref-unverified">(원문 미확인)</span>.
 2. 근거는 에너지를 변형 좌표 $$Q$$로 전개한 식에 있다. 대칭 구조에서 축퇴된 상태 $$\psi_i$$들로 만든 행렬의 일차항은 다음과 같다.
 
 $$W_{ij}(Q) = \sum_k Q_k\left\langle\psi_i\left\vert \frac{\partial H}{\partial Q_k}\right\vert \psi_j\right\rangle$$
@@ -105,7 +87,7 @@ $$W_{ij}(Q) = \sum_k Q_k\left\langle\psi_i\left\vert \frac{\partial H}{\partial 
 4. 축퇴된 상태에서는 0이 아닐 수 있다. 전자 상태의 표현을 $$\Gamma$$라 하면, 좌표 $$Q_k$$의 표현이 대칭곱 $$[\Gamma\times\Gamma]$$에 들어 있을 때 행렬 원소가 남는다.
 5. 일차항이 남으면 행렬 $$W$$의 고윳값은 $$Q$$에 비례하고 부호가 다른 것들이 있다. 어느 방향으로 변형하든 내려가는 상태가 하나는 있다. 대칭 구조는 극소가 아니라 뾰족한 교차점이다.
 6. Jahn과 Teller는 모든 점군에서 축퇴된 표현마다 이런 좌표가 분자의 진동 가운데 있는지 하나씩 확인했다. 선형 분자만 예외였다 <span class="ref-unverified">(원문 미확인)</span>.
-7. 전자 수가 홀수일 때의 스핀 축퇴(Kramers 축퇴)는 변형으로 풀리지 않는다. 이 경우는 불안정의 원인이 되지 않는다(Jahn) <span class="ref-unverified">(원문 미확인)</span>.
+7. 전자 수가 홀수일 때의 스핀 축퇴(Kramers 축퇴)는 변형으로 풀리지 않는다. 이 경우는 불안정의 원인이 되지 않는다(Jahn [[2]](#ref-2)) <span class="ref-unverified">(원문 미확인)</span>.
 8. 정리는 변형이 있다는 것만 말한다. 어느 좌표로, 얼마나, 어느 방향으로 변형하는지는 3.D의 상수 $$A$$, $$K$$와 고차항이 정한다.
 9. 정팔면체에 적용한다. $$E_g$$ 상태의 대칭곱과 $$T_{2g}$$ 상태의 대칭곱은 다음과 같다(4.A).
 
@@ -200,7 +182,7 @@ $$\rho_0 = \frac{A}{K}, \qquad E_\text{JT} = -E_-(\rho_0) = \frac{A^2}{2K}$$
 $$\Delta z \propto \cos\varphi, \qquad \Delta x \propto \cos(\varphi - 120°), \qquad \Delta y \propto \cos(\varphi + 120°)$$
 
 9. $$\varphi = 0°, 120°, 240°$$는 $$z$$, $$x$$, $$y$$축으로 늘어난 팔면체이고, $$\varphi = 180°, 300°, 60°$$는 같은 축으로 눌린 팔면체다. 그 사이는 세 축의 길이가 모두 다른 구조다.
-10. 일차 결합까지만 넣으면 골의 바닥은 평평하다. 탄성 에너지의 비조화 항과 이차 결합 항을 넣으면 바닥에 $$\cos3\varphi$$ 꼴의 굴곡이 생긴다(Öpik & Pryce) <span class="ref-unverified">(원문 미확인)</span>.
+10. 일차 결합까지만 넣으면 골의 바닥은 평평하다. 탄성 에너지의 비조화 항과 이차 결합 항을 넣으면 바닥에 $$\cos3\varphi$$ 꼴의 굴곡이 생긴다(Öpik & Pryce [[4]](#ref-4)) <span class="ref-unverified">(원문 미확인)</span>.
 
 $$E(\varphi) = -E_\text{JT} - \beta\cos3\varphi$$
 
@@ -216,7 +198,7 @@ $$E(\varphi) = -E_\text{JT} - \beta\cos3\varphi$$
 ### E. 변형의 방향
 
 1. 3.D.5의 식은 늘어난 구조와 눌린 구조를 구분하지 않는다. 구분은 $$\beta$$의 부호에서 나온다.
-2. 여섯 배위 Cu²⁺ 화합물에서는 긴 결합 둘과 짧은 결합 넷의 늘어난 팔면체가 압도적으로 많다고 알려져 있다(Halcrow) <span class="ref-unverified">(원문 미확인)</span>.
+2. 여섯 배위 Cu²⁺ 화합물에서는 긴 결합 둘과 짧은 결합 넷의 늘어난 팔면체가 압도적으로 많다고 알려져 있다(Halcrow [[8]](#ref-8)) <span class="ref-unverified">(원문 미확인)</span>.
 3. 늘어난 구조에서 $$d^9$$의 홀전자는 $$x^2 - y^2$$에 있고, 눌린 구조에서는 $$z^2$$에 있다. 홀전자의 궤도는 전자 스핀 공명의 $$g$$ 값으로 구분된다. 이 노트에서는 다루지 않는다.
 4. 늘어난 쪽이 유리한 이유로는 결합을 줄이는 쪽의 탄성 에너지가 늘이는 쪽보다 가파르다는 비조화성과, $$z^2$$ 궤도가 금속의 4s와 섞여 더 내려간다는 점이 꼽힌다 <span class="ref-unverified">(출처 미확인. 3.F의 계산으로는 확인하지 못했다)</span>.
 5. 3.F의 계산에서 두 방향의 포물선은 곡률이 다르다. 눌린 쪽이 늘어난 쪽의 1.7배다(4.C.3). 비조화성이 있다는 점은 계산에서 보인다.
@@ -260,7 +242,7 @@ $$E(\varphi) = -E_\text{JT} - \beta\cos3\varphi$$
 이 계산의 변형 방향(늘어난 쪽이 26 cm⁻¹ 낮음)을 결론으로 쓰면 안 된다. 차이가 계산 자체의 불일치 104 cm⁻¹보다 작고, 평균 거리를 고정한 한 좌표의 스캔이며, 용매와 짝이온이 없다. 안정화 에너지의 크기(800 cm⁻¹ 안팎)와 변형의 크기(0.2 Å 안팎)만 읽는다.
 </div>
 
-12. 용액 속 Cu²⁺ 수화 이온은 배위수부터 논쟁이 있다. 다섯 배위를 주장한 중성자 회절과 분자동역학 연구가 있다(Pasquarello 외) <span class="ref-unverified">(제목만 확인)</span>. 여섯 배위의 늘어난 팔면체는 결정 속의 [Cu(H₂O)₆]²⁺에 대한 그림이다.
+12. 용액 속 Cu²⁺ 수화 이온은 배위수부터 논쟁이 있다. 다섯 배위를 주장한 중성자 회절과 분자동역학 연구가 있다(Pasquarello 외 [[10]](#ref-10)) <span class="ref-unverified">(제목만 확인)</span>. 여섯 배위의 늘어난 팔면체는 결정 속의 [Cu(H₂O)₆]²⁺에 대한 그림이다.
 
 <figure>
 <div class="nv-player" data-nv="jt-scan" data-src="{{ '/files/blog/jahn-teller-effect/cu_aqua_scan.json' | relative_url }}" aria-label="Animation: a graph of the computed energy of the hexaaquacopper two plus ion in wavenumbers against the tetragonal distortion d from minus 0.14 to plus 0.20 angstrom; one curve, for the state with the single electron in x squared minus y squared, has its minimum of minus 818 at d equals plus 0.066 and rises steeply on the compressed side; the other curve, for the state with the single electron in z squared, has its minimum of minus 792 at d equals minus 0.051 and rises steeply on the elongated side; the curves cross near d equals zero; a marker moves along the lower of the two and the readout gives the axial and equatorial copper oxygen distances"></div>
@@ -270,7 +252,7 @@ $$E(\varphi) = -E_\text{JT} - \beta\cos3\varphi$$
 
 ### G. 결정 구조의 증거
 
-1. 금속 이플루오린화물 가운데 CrF₂와 CuF₂는 금속 둘레의 플루오린 여섯 개가 정팔면체에서 크게 벗어나 있다. 중성자 분말 회절로 잰 거리는 다음과 같다(Chatterji & Hansen).
+1. 금속 이플루오린화물 가운데 CrF₂와 CuF₂는 금속 둘레의 플루오린 여섯 개가 정팔면체에서 크게 벗어나 있다. 중성자 분말 회절로 잰 거리는 다음과 같다(Chatterji & Hansen [[9]](#ref-9)).
 
 | 화합물 | 배치 | 짧은 결합 (Å) | 긴 결합 (Å) | 긴 것/짧은 것 |
 |---|---|---|---|---|
@@ -336,6 +318,31 @@ $$E(\varphi) = -E_\text{JT} - \beta\cos3\varphi$$
 2. 골을 도는 운동의 양자화와 전자 스핀 공명 스펙트럼의 온도 변화(동적 효과).
 3. 페로브스카이트 망가니즈 산화물과 KCuF₃의 협동 효과와 궤도 정렬.
 4. 유사 Jahn-Teller 효과. 축퇴가 없는 분자의 대칭 깨짐을 같은 틀로 다룬다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Jahn & Teller | Jahn, H. A. & Teller, E. (1937). Stability of polyatomic molecules in degenerate electronic states. I. Orbital degeneracy. *Proc. R. Soc. Lond. A* 161(905), 220–235. doi:10.1098/rspa.1937.0142. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인. 3.A의 진술은 초록을 옮긴 2차 자료에 따른 것이다)</span> |
+| <span id="ref-2">[2]</span> | Jahn | Jahn, H. A. (1938). Stability of polyatomic molecules in degenerate electronic states. II. Spin degeneracy. *Proc. R. Soc. Lond. A* 164(916), 117–131. doi:10.1098/rspa.1938.0008. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-3">[3]</span> | Van Vleck | Van Vleck, J. H. (1939). The Jahn-Teller Effect and Crystalline Stark Splitting for Clusters of the Form XY₆. *J. Chem. Phys.* 7(1), 72–84. doi:10.1063/1.1750327. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-4">[4]</span> | Öpik & Pryce | Öpik, U. & Pryce, M. H. L. (1957). Studies of the Jahn-Teller effect. I. A survey of the static problem. *Proc. R. Soc. Lond. A* 238(1215), 425–447. doi:10.1098/rspa.1957.0010. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-5">[5]</span> | Longuet-Higgins 외 | Longuet-Higgins, H. C., Öpik, U., Pryce, M. H. L. & Sack, R. A. (1958). Studies of the Jahn-Teller effect. II. The dynamical problem. *Proc. R. Soc. Lond. A* 244(1236), 1–16. doi:10.1098/rspa.1958.0022. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-6">[6]</span> | O'Brien | O'Brien, M. C. M. (1964). The dynamic Jahn-Teller effect in octahedrally co-ordinated d⁹ ions. *Proc. R. Soc. Lond. A* 281(1386), 323–339. doi:10.1098/rspa.1964.0185. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-7">[7]</span> | Bersuker | Bersuker, I. B. (2001). Modern Aspects of the Jahn-Teller Effect Theory and Applications To Molecular Problems. *Chem. Rev.* 101(4), 1067–1114. doi:10.1021/cr0004411. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-8">[8]</span> | Halcrow | Halcrow, M. A. (2013). Jahn-Teller distortions in transition metal compounds, and their importance in functional molecular and inorganic materials. *Chem. Soc. Rev.* 42(4), 1784–1795. doi:10.1039/C2CS35253B. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-9">[9]</span> | Chatterji & Hansen | Chatterji, T. & Hansen, T. C. (2011). Magnetoelastic effects in Jahn-Teller distorted CrF₂ and CuF₂ studied by neutron powder diffraction. *J. Phys.: Condens. Matter* 23(27), 276007. doi:10.1088/0953-8984/23/27/276007. arXiv:1106.1349의 본문에서 3.G.1의 결합 길이를 읽었다 |
+| <span id="ref-10">[10]</span> | Pasquarello 외 | Pasquarello, A. 외 (2001). First Solvation Shell of the Cu(II) Aqua Ion: Evidence for Fivefold Coordination. *Science* 291(5505), 856–859. doi:10.1126/science.291.5505.856. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인. 제목만 인용한다)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 36-10-01 | [결정장 이론]({{ '/notes/crystal-field-theory/' | relative_url }}). d 준위의 갈라짐과 전자 채우기. 3.B의 점전하 인자를 이 노트의 3.C에서 쓴다 |
+| NOTE 36-10-02 | [리간드장 이론]({{ '/notes/ligand-field-theory/' | relative_url }}). $$e_g$$가 σ 반결합 궤도라는 결과. 효과의 세기를 가르는 근거 |
+| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 고윳값 문제 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-cft.js' | relative_url }}"></script>

@@ -48,22 +48,13 @@ NOTE 13-10-01 · 행렬
 2. 평면에서 점을 원점 둘레로 회전시키는 식을 알면 3.E 의 예를 읽기 쉽다. [도형의 이동과 회전]({{ '/notes/plane-transformations-and-rotation/' | relative_url }})에 있다.
 3. 미지수가 둘인 연립일차방정식을 풀 수 있어야 한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| OpenStax §7.5 | Abramson, J. *College Algebra 2e*, OpenStax, [7.5 Matrices and Matrix Operations](https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations). |
-| Hefferon | Hefferon, J. [*Linear Algebra*](https://hefferon.net/linearalgebra/), 무료 공개 교재. 일차 사상과 행렬을 다루는 장. <span class="ref-unverified">판과 장·절 번호는 원문 미확인</span> |
-| DLMF §1.3 | NIST Digital Library of Mathematical Functions, [§1.3 Determinants, Linear Operators, and Spectral Expansions](https://dlmf.nist.gov/1.3), (iv) Matrices as Linear Operators. |
-| MIT 18.06 | Strang, G. [*18.06 Linear Algebra*](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/), MIT OpenCourseWare, Spring 2010. |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 행렬을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -263,6 +254,17 @@ $$
 2. $$A\mathbf{x}$$는 A의 열을 $$\mathbf{x}$$의 성분으로 일차결합한 벡터다. 이 곱으로 연립일차방정식은 $$A\mathbf{x} = \mathbf{b}$$가 된다.
 3. 행렬은 일차변환이고, 그 열은 기저 벡터의 상이다.
 4. 행렬끼리의 덧셈과 곱셈은 [행렬 연산 기초]({{ '/notes/matrix-operations-basic/' | relative_url }})에서 이어진다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | OpenStax §7.5 | Abramson, J. *College Algebra 2e*, OpenStax, [7.5 Matrices and Matrix Operations](https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations). |
+| <span id="ref-2">[2]</span> | Hefferon | Hefferon, J. [*Linear Algebra*](https://hefferon.net/linearalgebra/), 무료 공개 교재. 일차 사상과 행렬을 다루는 장. <span class="ref-unverified">판과 장·절 번호는 원문 미확인</span> |
+| <span id="ref-3">[3]</span> | DLMF §1.3 | NIST Digital Library of Mathematical Functions, [§1.3 Determinants, Linear Operators, and Spectral Expansions](https://dlmf.nist.gov/1.3), (iv) Matrices as Linear Operators. |
+| <span id="ref-4">[4]</span> | MIT 18.06 | Strang, G. [*18.06 Linear Algebra*](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/), MIT OpenCourseWare, Spring 2010. |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-linalg.js' | relative_url }}"></script>

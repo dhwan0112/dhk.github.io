@@ -57,24 +57,7 @@ $$\Delta_o = 3e_\sigma - 4e_\pi, \qquad \Delta_t = \tfrac43e_\sigma - \tfrac{16}
 5. 점군 $$O_h$$의 기약 표현. $$A_{1g}$$(1차원), $$E_g$$(2차원), $$T_{1u}$$, $$T_{2g}$$(3차원) 등 열 개가 있다. 대칭이 다른 궤도 사이의 겹침은 0이다.
 6. 표현의 분해. 가약 표현의 지표 $$\chi(R)$$에서 기약 표현 $$i$$가 들어 있는 횟수는 $$n_i = \tfrac1h\sum_R\chi(R)\chi_i(R)$$다. $$O_h$$에서 $$h = 48$$이다.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 36-10-01 | [결정장 이론]({{ '/notes/crystal-field-theory/' | relative_url }}). 갈라짐의 꼴, 전자 채우기, 측정된 $$\Delta_o$$, 점전하 모형의 한계(3.I) |
-| NOTE 36-10-03 | [Jahn-Teller 효과]({{ '/notes/jahn-teller-effect/' | relative_url }}). $$e_g^*$$가 고르지 않게 찼을 때의 일그러짐. $$e_g^*$$가 σ 반결합 궤도라는 이 노트의 결과를 쓴다 |
-| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 고윳값 문제와 상태의 중첩 |
-| NOTE 31-15-01 | [상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 5d 궤도의 팽창. 겹침이 커져 $$\Delta_o$$가 커지는 방향이다 |
-| Van Vleck | Van Vleck, J. H. (1935). Valence Strength and the Magnetism of Complex Salts. *J. Chem. Phys.* 3(12), 807–813. doi:10.1063/1.1749596. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Owen & Stevens | Owen, J. & Stevens, K. W. H. (1953). Paramagnetic Resonance and Covalent Bonding. *Nature* 171(4358), 836. doi:10.1038/171836a0. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.H.2의 내용은 원문 미확인)</span> |
-| Griffith & Orgel | Griffith, J. S. & Orgel, L. E. (1957). Ligand-field theory. *Q. Rev. Chem. Soc.* 11(4), 381. doi:10.1039/qr9571100381. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
-| Schäffer & Jørgensen | Schäffer, C. E. & Jørgensen, C. K. (1965). The angular overlap model, an attempt to revive the ligand field approaches. *Mol. Phys.* 9(5), 401–412. doi:10.1080/00268976500100551. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인. 3.F의 각도 인자와 합은 이 노트에서 직접 계산했다)</span> |
-| Figgis & Hitchman | Figgis, B. N. & Hitchman, M. A. (2000). *Ligand Field Theory and Its Applications*. Wiley-VCH. 서평(Angew. Chem. 113, 649)의 Crossref 기록으로 서명과 저자를 확인 <span class="ref-unverified">(본문과 출판 연도는 미확인)</span> |
-| Nocera | Nocera, D. G. *5.03 Inorganic Chemistry*, Lecture 27 "Spectrochemical Series" (MIT 강의 자료, web.mit.edu/5.03/www/notes/spec_series.pdf). π 주개 < σ만 < π 받개의 순서와 $$\Delta_t = -\tfrac49\Delta_o$$를 2026-12-03에 읽었다 |
-| LibreTexts | "Introduction to Crystal Field Theory", *Chemistry LibreTexts*. 표 1의 [Co(NH₃)₆]³⁺ 22 900 cm⁻¹, Cr(CO)₆ 34 150 cm⁻¹. 표는 출처를 Shriver, Atkins & Langford, *Inorganic Chemistry*, 2nd ed. (1994)로 적었다 <span class="ref-unverified">(1차 문헌 미확인)</span> |
-| Jost 외 | Jost, A., Rees, B. & Yelon, W. B. (1975). Electronic structure of chromium hexacarbonyl at 78 K. I. Neutron diffraction study. *Acta Cryst.* B31(11), 2649–2658. doi:10.1107/S0567740875008394. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.G.1의 Cr–C 1.915 Å, C–O 1.140 Å은 기억에 따른 값이고 원문과 대조하지 않았다)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
@@ -82,7 +65,7 @@ $$\Delta_o = 3e_\sigma - 4e_\pi, \qquad \Delta_t = \tfrac43e_\sigma - \tfrac{16}
 | Python 3, NumPy 2.5.3 | 구조 생성과 궤도 분류 |
 | 브라우저 JavaScript | 각겹침 인자와 준위 도표를 SVG로 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -97,7 +80,7 @@ $$\Delta_o = 3e_\sigma - 4e_\pi, \qquad \Delta_t = \tfrac43e_\sigma - \tfrac{16}
 
 1. 결정장 이론은 갈라짐의 꼴을 맞추지만 크기를 6분의 1로 계산하고, 리간드의 순서를 설명하지 못한다(NOTE 36-10-01의 3.I).
 2. 원인은 리간드를 점전하로 둔 가정이다. 실제 리간드는 금속을 향한 전자쌍 궤도를 갖고, 이 궤도가 금속의 궤도와 겹친다.
-3. Van Vleck은 1935년에 결정장의 갈라짐과 분자 궤도 이론의 갈라짐이 같은 대칭 구조를 가짐을 보였다(Van Vleck) <span class="ref-unverified">(원문 미확인)</span>. 결정장 이론의 틀에 궤도 겹침을 넣은 것을 리간드장 이론(ligand field theory)이라 부른다.
+3. Van Vleck은 1935년에 결정장의 갈라짐과 분자 궤도 이론의 갈라짐이 같은 대칭 구조를 가짐을 보였다(Van Vleck [[1]](#ref-1)) <span class="ref-unverified">(원문 미확인)</span>. 결정장 이론의 틀에 궤도 겹침을 넣은 것을 리간드장 이론(ligand field theory)이라 부른다.
 4. 여기서는 금속의 원자가 궤도 아홉 개(3d 다섯, 4s, 4p 셋)와 리간드의 σ 궤도 여섯 개로 분자 궤도를 만든다. 리간드의 σ 궤도는 금속을 향한 고립 전자쌍 궤도이고 전자가 둘씩 들어 있다.
 
 ### B. 두 궤도의 섞임
@@ -190,7 +173,7 @@ $$\Gamma_\pi = T_{1g} + T_{2g} + T_{1u} + T_{2u}$$
    2. π 받개. CO, CN⁻는 금속의 d보다 높은 에너지에 빈 π* 궤도를 갖는다. 금속의 $$t_{2g}$$는 결합 쪽이 되어 내려간다. $$\Delta_o$$가 커진다.
 6. π 받개의 경우 금속의 $$t_{2g}$$ 전자가 리간드의 π*로 일부 옮겨 간다. 역공여(back-donation)라 부른다. σ로는 리간드가 금속에 전자를 주고 π로는 금속이 리간드에 준다.
 7. NH₃는 금속을 향한 전자쌍 하나만 갖고 π 궤도가 없다. σ만 있는 리간드의 기준이다. H₂O는 σ 전자쌍 말고도 전자쌍이 하나 더 있어 약한 π 주개다.
-8. 분광화학 계열(NOTE 36-10-01의 3.G.6)을 이 분류로 나누면 다음과 같다(Nocera).
+8. 분광화학 계열(NOTE 36-10-01의 3.G.6)을 이 분류로 나누면 다음과 같다(Nocera [[6]](#ref-6)).
 
 $$\underbrace{\mathrm{I^- < Br^- < SCN^- < Cl^- < S^{2-} < F^- < O^{2-} < OH^-}}_{\pi\ \text{주개}} < \underbrace{\mathrm{H_2O < NH_3}}_{\sigma} < \underbrace{\mathrm{CN^- < CO < NO^+}}_{\pi\ \text{받개}}$$
 
@@ -204,7 +187,7 @@ $$\underbrace{\mathrm{I^- < Br^- < SCN^- < Cl^- < S^{2-} < F^- < O^{2-} < OH^-}}
 
 ### F. 각겹침 모형
 
-1. 3.B.5에 따라 리간드 하나가 금속 d 궤도 하나를 올리는 양을 겹침의 제곱에 비례한다고 둔다. 리간드가 궤도의 마루 정면에 있을 때의 값을 $$e_\sigma$$라 하고, 방향이 어긋나면 각도 인자 $$F_\sigma$$의 제곱을 곱한다. 여러 리간드의 기여는 더한다. 각겹침 모형(angular overlap model)이다(Schäffer & Jørgensen) <span class="ref-unverified">(원문 미확인)</span>.
+1. 3.B.5에 따라 리간드 하나가 금속 d 궤도 하나를 올리는 양을 겹침의 제곱에 비례한다고 둔다. 리간드가 궤도의 마루 정면에 있을 때의 값을 $$e_\sigma$$라 하고, 방향이 어긋나면 각도 인자 $$F_\sigma$$의 제곱을 곱한다. 여러 리간드의 기여는 더한다. 각겹침 모형(angular overlap model)이다(Schäffer & Jørgensen [[4]](#ref-4)) <span class="ref-unverified">(원문 미확인)</span>.
 
 $$E(d_i) = e_\sigma\sum_L F_\sigma(d_i, L)^2 + e_\pi\sum_L F_\pi(d_i, L)^2$$
 
@@ -254,7 +237,7 @@ $$\Delta_t = \left(\tfrac43e_\sigma + \tfrac89e_\pi\right) - \tfrac83e_\pi = \tf
 3. [Co(NH₃)₆]³⁺. 채워진 궤도의 맨 위 셋이 $$t_{2g}$$이고 94 %가 금속 d다. 비결합 궤도라는 3.D.5와 맞는다. 바로 위의 빈 궤도 둘이 $$e_g^*$$이고 금속 d 65 %에 질소 31 %가 섞여 있다. 그 짝인 결합 궤도 $$e_g$$는 금속 d 34 %, 질소 59 %다. 두 궤도의 금속 d 몫을 더하면 99 %다. 결합 궤도 $$a_{1g}$$와 $$t_{1u}$$는 $$e_g$$의 위아래에 있고(−25.74 eV, −23.06 eV) 금속의 s, p 몫이 21 %와 8 %다.
 4. Cr(CO)₆. $$t_{2g}$$의 금속 d 몫이 63 %로 줄고 37 %가 CO에 있다. 같은 대칭의 빈 궤도 $$t_{2g}^*$$(−0.35 eV)는 금속 d 37 %, CO 63 %다. 금속의 $$t_{2g}$$와 CO의 π*가 섞여 결합 쪽과 반결합 쪽으로 나뉜 것이고, 3.E.5의 π 받개 그림과 같다.
 5. Cr(CO)₆의 가장 낮은 빈 궤도는 $$e_g^*$$가 아니다. 금속 d 몫이 0인 CO π* 조합 여섯 개(−1.41 eV, −0.86 eV)가 먼저 나온다. 3.E.4에서 금속 d와 짝이 없다고 한 π 조합에 해당한다.
-6. $$t_{2g}$$와 $$e_g^*$$의 궤도 에너지 차는 6.73 eV(54 300 cm⁻¹)와 7.47 eV(60 300 cm⁻¹)다. 측정된 $$\Delta_o$$는 22 900 cm⁻¹와 34 150 cm⁻¹다(LibreTexts).
+6. $$t_{2g}$$와 $$e_g^*$$의 궤도 에너지 차는 6.73 eV(54 300 cm⁻¹)와 7.47 eV(60 300 cm⁻¹)다. 측정된 $$\Delta_o$$는 22 900 cm⁻¹와 34 150 cm⁻¹다(LibreTexts [[7]](#ref-7)).
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
@@ -272,7 +255,7 @@ Kohn-Sham 궤도 에너지의 차를 $$\Delta_o$$로 읽으면 안 된다. 혼�
 ### H. 겹침의 다른 증거
 
 1. 전자가 둘 이상인 착물의 스펙트럼에서 d 전자 사이의 반발을 나타내는 Racah 변수 $$B$$는 자유 이온의 값보다 작다. d 전자가 리간드 쪽으로 퍼져 서로 멀어졌다는 뜻이다. 구름 팽창 효과(nephelauxetic effect)라 부른다 <span class="ref-unverified">(이 노트에서는 수치를 다루지 않는다)</span>.
-2. 전자 스핀 공명에서 금속의 홀전자가 리간드 핵의 스핀과 만드는 갈라짐이 관측된다. 홀전자의 밀도가 리간드 원자에 있다는 직접 증거로, [IrCl₆]²⁻에서 처음 보고되었다(Owen & Stevens) <span class="ref-unverified">(원문 미확인)</span>.
+2. 전자 스핀 공명에서 금속의 홀전자가 리간드 핵의 스핀과 만드는 갈라짐이 관측된다. 홀전자의 밀도가 리간드 원자에 있다는 직접 증거로, [IrCl₆]²⁻에서 처음 보고되었다(Owen & Stevens [[2]](#ref-2)) <span class="ref-unverified">(원문 미확인)</span>.
 3. 3.G의 계산에서 "금속의 d 궤도"인 $$e_g^*$$의 3분의 1이 리간드에 있다. 점전하 모형의 전제와 맞지 않는 양이다.
 
 ## 4. 시험 및 검사
@@ -324,6 +307,30 @@ $$\tfrac14(3\cos^2\theta - 1)^2 + \tfrac34\sin^4\theta + 3\sin^2\theta\cos^2\the
 2. 항의 갈라짐과 Tanabe-Sugano 도표, Racah 변수와 구름 팽창 계열.
 3. 들뜬 상태 계산(TD-DFT, 다중 배치 방법)으로 구한 $$\Delta_o$$와 측정값의 비교. 3.G의 경고에서 미룬 계산이다.
 4. 18전자 규칙과 유기 금속 화합물의 결합.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Van Vleck | Van Vleck, J. H. (1935). Valence Strength and the Magnetism of Complex Salts. *J. Chem. Phys.* 3(12), 807–813. doi:10.1063/1.1749596. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-2">[2]</span> | Owen & Stevens | Owen, J. & Stevens, K. W. H. (1953). Paramagnetic Resonance and Covalent Bonding. *Nature* 171(4358), 836. doi:10.1038/171836a0. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.H.2의 내용은 원문 미확인)</span> |
+| <span id="ref-3">[3]</span> | Griffith & Orgel | Griffith, J. S. & Orgel, L. E. (1957). Ligand-field theory. *Q. Rev. Chem. Soc.* 11(4), 381. doi:10.1039/qr9571100381. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
+| <span id="ref-4">[4]</span> | Schäffer & Jørgensen | Schäffer, C. E. & Jørgensen, C. K. (1965). The angular overlap model, an attempt to revive the ligand field approaches. *Mol. Phys.* 9(5), 401–412. doi:10.1080/00268976500100551. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인. 3.F의 각도 인자와 합은 이 노트에서 직접 계산했다)</span> |
+| <span id="ref-5">[5]</span> | Figgis & Hitchman | Figgis, B. N. & Hitchman, M. A. (2000). *Ligand Field Theory and Its Applications*. Wiley-VCH. 서평(Angew. Chem. 113, 649)의 Crossref 기록으로 서명과 저자를 확인 <span class="ref-unverified">(본문과 출판 연도는 미확인)</span> |
+| <span id="ref-6">[6]</span> | Nocera | Nocera, D. G. *5.03 Inorganic Chemistry*, Lecture 27 "Spectrochemical Series" (MIT 강의 자료, web.mit.edu/5.03/www/notes/spec_series.pdf). π 주개 < σ만 < π 받개의 순서와 $$\Delta_t = -\tfrac49\Delta_o$$를 2026-12-03에 읽었다 |
+| <span id="ref-7">[7]</span> | LibreTexts | "Introduction to Crystal Field Theory", *Chemistry LibreTexts*. 표 1의 [Co(NH₃)₆]³⁺ 22 900 cm⁻¹, Cr(CO)₆ 34 150 cm⁻¹. 표는 출처를 Shriver, Atkins & Langford, *Inorganic Chemistry*, 2nd ed. (1994)로 적었다 <span class="ref-unverified">(1차 문헌 미확인)</span> |
+| <span id="ref-8">[8]</span> | Jost 외 | Jost, A., Rees, B. & Yelon, W. B. (1975). Electronic structure of chromium hexacarbonyl at 78 K. I. Neutron diffraction study. *Acta Cryst.* B31(11), 2649–2658. doi:10.1107/S0567740875008394. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.G.1의 Cr–C 1.915 Å, C–O 1.140 Å은 기억에 따른 값이고 원문과 대조하지 않았다)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 36-10-01 | [결정장 이론]({{ '/notes/crystal-field-theory/' | relative_url }}). 갈라짐의 꼴, 전자 채우기, 측정된 $$\Delta_o$$, 점전하 모형의 한계(3.I) |
+| NOTE 36-10-03 | [Jahn-Teller 효과]({{ '/notes/jahn-teller-effect/' | relative_url }}). $$e_g^*$$가 고르지 않게 찼을 때의 일그러짐. $$e_g^*$$가 σ 반결합 궤도라는 이 노트의 결과를 쓴다 |
+| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 고윳값 문제와 상태의 중첩 |
+| NOTE 31-15-01 | [상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 5d 궤도의 팽창. 겹침이 커져 $$\Delta_o$$가 커지는 방향이다 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-cft.js' | relative_url }}"></script>

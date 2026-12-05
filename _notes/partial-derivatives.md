@@ -50,23 +50,13 @@ NOTE 11-60-01 · 편미분
 2. 일변수 미분 규칙(곱, 몫, 합성 함수)을 쓸 수 있어야 한다.
 3. 좌표평면에 점을 찍고 그래프를 읽을 수 있어야 한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| OpenStax §4.3 | Strang, G. & Herman, E. *Calculus Volume 3*, OpenStax, [4.3 Partial Derivatives](https://openstax.org/books/calculus-volume-3/pages/4-3-partial-derivatives). |
-| OpenStax §4.4 | 같은 책, [4.4 Tangent Planes and Linear Approximations](https://openstax.org/books/calculus-volume-3/pages/4-4-tangent-planes-and-linear-approximations). |
-| OpenStax §4.5 | 같은 책, [4.5 The Chain Rule](https://openstax.org/books/calculus-volume-3/pages/4-5-the-chain-rule). |
-| DLMF §1.5 | NIST Digital Library of Mathematical Functions, [§1.5 Calculus of Two or More Variables](https://dlmf.nist.gov/1.5), (i) Partial Derivatives. |
-| Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 14장 (Partial Derivatives). <span class="ref-unverified">절 번호 14.3–14.5 는 원문 미확인</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -348,6 +338,18 @@ $$
 3. 미분 가능성은 편미분 계수의 존재보다 강한 조건이다. 모든 방향에서 오차가 거리보다 빠르게 줄어야 한다.
 4. 연쇄 법칙과 혼합 편도함수의 순서 교환에는 각각 미분 가능성과 연속성 조건이 붙는다.
 5. 좌표축 방향이 아닌 방향의 변화율과 벡터장의 미분은 [나블라 연산자]({{ '/notes/nabla-operator/' | relative_url }})에서 이어진다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | OpenStax §4.3 | Strang, G. & Herman, E. *Calculus Volume 3*, OpenStax, [4.3 Partial Derivatives](https://openstax.org/books/calculus-volume-3/pages/4-3-partial-derivatives). |
+| <span id="ref-2">[2]</span> | OpenStax §4.4 | 같은 책, [4.4 Tangent Planes and Linear Approximations](https://openstax.org/books/calculus-volume-3/pages/4-4-tangent-planes-and-linear-approximations). |
+| <span id="ref-3">[3]</span> | OpenStax §4.5 | 같은 책, [4.5 The Chain Rule](https://openstax.org/books/calculus-volume-3/pages/4-5-the-chain-rule). |
+| <span id="ref-4">[4]</span> | DLMF §1.5 | NIST Digital Library of Mathematical Functions, [§1.5 Calculus of Two or More Variables](https://dlmf.nist.gov/1.5), (i) Partial Derivatives. |
+| <span id="ref-5">[5]</span> | Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 14장 (Partial Derivatives). <span class="ref-unverified">절 번호 14.3–14.5 는 원문 미확인</span> |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-multivar.js' | relative_url }}"></script>

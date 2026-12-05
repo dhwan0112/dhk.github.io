@@ -20,12 +20,12 @@ NOTE 31-10-02 · Millikan 기름방울 실험
 
 $$e_n = \frac{4}{3}\pi\left(\frac{9\eta}{2}\right)^{3/2}\left(\frac{1}{g(\sigma - \rho)}\right)^{1/2}\frac{(v_1 + v_2)\,v_1^{1/2}}{F}$$
 
-2. Millikan의 1913년 논문에 실린 측정값으로 계산을 다시 한다. 방울 하나의 전하가 한 값의 정수배임을 보이고, 58개 방울에서 기본 전하 $$e$$를 구한다.
+2. Millikan[[1]](#ref-1)의 1913년 논문에 실린 측정값으로 계산을 다시 한다. 방울 하나의 전하가 한 값의 정수배임을 보이고, 58개 방울에서 기본 전하 $$e$$를 구한다.
 3. 그 값이 지금의 값과 다른 정도와 원인을 확인한다.
 
 ### B. 적용 범위
 
-1. 수치는 모두 Millikan 1913에서 읽었다. 단위는 원문의 cgs 정전 단위(esu)를 쓰고, 결과에만 SI 값을 같이 적는다.
+1. 수치는 모두 Millikan 1913 [[1]](#ref-1)에서 읽었다. 단위는 원문의 cgs 정전 단위(esu)를 쓰고, 결과에만 SI 값을 같이 적는다.
 2. 1909~1911년의 초기 실험(물방울, 대기압에서만 잰 기름방울)은 1913년 논문이 인용한 값만 언급한다.
 3. Brown 운동, 방울의 증발, 대류를 없애는 장치의 세부는 다루지 않는다.
 
@@ -45,28 +45,14 @@ $$e_n = \frac{4}{3}\pi\left(\frac{9\eta}{2}\right)^{3/2}\left(\frac{1}{g(\sigma 
 2. 종단 속도. 저항력이 다른 힘의 합과 같아지면 속력이 일정해진다. 기름방울은 움직이기 시작하자마자 이 상태가 된다.
 3. 평행판 사이의 전기장 $$F = V/d$$. 정전 단위에서 1 statvolt는 299.79 V다.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 같은 시기에 원자의 구조를 정한 실험 |
-| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). Planck가 흑체 복사에서 구한 $$k$$와 $$e$$, 3.E의 $$h$$ 계산에 쓰는 식 |
-| Millikan 1913 | Millikan, R. A. (1913). On the Elementary Electrical Charge and the Avogadro Constant. *Phys. Rev.* 2, 109–143. doi:10.1103/PhysRev.2.109. Caltech 도서관의 스캔본(authors.library.caltech.edu/6438)으로 전문을 읽었다. 식 (1)~(14), 표 I, IV, XX, XXI, 10절과 13절의 수치 |
-| Millikan 1911 | Millikan, R. A. (1911). The Isolation of an Ion, a Precision Measurement of its Charge, and the Correction of Stokes's Law. *Phys. Rev.* (Series I) 32, 349–397. doi:10.1103/PhysRevSeriesI.32.349. 이전 값 $$4.891\times10^{-10}$$ esu는 Millikan 1913의 10절에서 인용한 것을 썼다 <span class="ref-unverified">(원문 미확인)</span> |
-| Bearden | Bearden, J. A. (1939). A Precision Determination of the Viscosity of Air. *Phys. Rev.* 56, 1023–1040. doi:10.1103/PhysRev.56.1023 <span class="ref-unverified">(3.F.3의 내용은 원문 미확인)</span> |
-| Franklin | Franklin, A. D. (1981). Millikan's Published and Unpublished Data on Oil Drops. *Hist. Stud. Phys. Sci.* 11, 185–201. doi:10.2307/27757478 <span class="ref-unverified">(4.C.2의 내용은 원문 미확인)</span> |
-| Holton | Holton, G. (1978). Subelectrons, Presuppositions, and the Millikan-Ehrenhaft Dispute. *Hist. Stud. Phys. Sci.* 9, 161–224. doi:10.2307/27757378 <span class="ref-unverified">(4.C.2의 내용은 원문 미확인)</span> |
-| CODATA 2022 | Mohr, P. J., Newell, D. B., Taylor, B. N. & Tiesinga, E. (2025). CODATA recommended values of the fundamental physical constants: 2022. *Rev. Mod. Phys.* 97, 025002. doi:10.1103/RevModPhys.97.025002. $$e$$, $$N_A$$, $$k_B$$, $$h$$의 값은 NIST 상수 목록(physics.nist.gov/cuu/Constants)에서 읽었다 |
-| Nobel 1923 | Nobel Prize in Physics 1923 (nobelprize.org/prizes/physics/1923/summary). 수상 사유 "for his work on the elementary charge of electricity and on the photoelectric effect" |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 6번 방울의 전하, 58개 방울의 직선 맞춤을 페이지를 열 때 계산해 SVG로 그린다 |
 | Python, NumPy | 4.A의 대조 계산과 표 XX의 열 사이 일관성 검사. 노트 작성 때 한 번 계산 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -76,7 +62,7 @@ $$e_n = \frac{4}{3}\pi\left(\frac{9\eta}{2}\right)^{3/2}\left(\frac{1}{g(\sigma 
 
 ### A. 장치와 측정량
 
-Millikan 1913의 8~9절과 표 IV에 적힌 조건이다.
+Millikan 1913 [[1]](#ref-1)의 8~9절과 표 IV에 적힌 조건이다.
 
 1. 수평인 금속판 두 장을 16.00 mm 떨어뜨려 놓는다. 위판의 작은 구멍으로 분무기에서 나온 기름방울이 들어온다. 기름은 23 °C에서 밀도 $$\sigma = 0.9199$$ g/cm³인 시계 기름이다.
 2. 두 판에 약 5,000 V(축전지 최대 5,300 V)를 걸거나, 두 판을 이어 전기장을 없앤다.
@@ -105,7 +91,7 @@ $$mg = 6\pi\eta a\,v_1$$
 
 $$e_nF - mg = 6\pi\eta a\,v_2$$
 
-4. 두 식을 나누면 저항력의 계수가 사라진다(Millikan 1913, 식 6). 이 단계는 속력이 힘에 비례한다는 것만 쓴다.
+4. 두 식을 나누면 저항력의 계수가 사라진다(Millikan 1913 [[1]](#ref-1), 식 6). 이 단계는 속력이 힘에 비례한다는 것만 쓴다.
 
 $$\frac{v_1}{v_2} = \frac{mg}{e_nF - mg}, \qquad e_n = \frac{mg}{F}\,\frac{v_1 + v_2}{v_1}$$
 
@@ -184,7 +170,7 @@ $$e^{2/3} = 61.13\times10^{-8}, \qquad b = 6.25\times10^{-4}\ \mathrm{cm\cdot cm
 
 ### E. 최종값과 다른 상수
 
-Millikan 1913의 10~13절이다.
+Millikan 1913 [[1]](#ref-1)의 10~13절이다.
 
 1. Millikan은 보정이 1.3~5.6 %로 작은 처음 23개 방울(대기압)의 평균 $$e^{2/3} = 61.12\times10^{-8}$$을 최종값의 바탕으로 삼았다. $$b$$가 3 % 틀려도 결과는 0.1 %만 바뀌는 범위다. 58개 전체의 평균 61.138과는 3,400분의 1 차이다.
 2. 표의 계산은 $$\eta = 1.825\times10^{-4}$$으로 했고 채택값은 $$1.824\times10^{-4}$$ poise다. 이를 반영하면 $$61.085\times10^{-8}$$이다.
@@ -202,7 +188,7 @@ $$N = (6.062 \pm 0.012)\times10^{23}\ \mathrm{mol^{-1}}$$
 5. $$k = R/N$$에서 Boltzmann 상수는 $$1.372\times10^{-16}$$ erg/K다.
 6. 이 $$k$$와 Stefan-Boltzmann 상수의 측정값을 Planck의 복사 공식에 넣으면 $$h = 6.620\times10^{-27}$$ erg·s다. NOTE 46-05-03의 3.D.2를 $$h$$에 대해 푼 식이다. Planck는 반대로 복사 측정에서 $$k$$를 먼저 구하고 거기서 $$e = 4.69\times10^{-10}$$ esu를 얻었다(NOTE 46-05-03의 3.E.7).
 
-| 양 | Millikan 1913 | 지금 | 차이 |
+| 양 | Millikan 1913 [[1]](#ref-1) | 지금 | 차이 |
 |---|---|---|---|
 | $$e$$ | $$4.774\times10^{-10}$$ esu | $$4.8032\times10^{-10}$$ | −0.61 % |
 | $$N$$ | $$6.062\times10^{23}$$ mol⁻¹ | $$6.0221\times10^{23}$$ | +0.66 % |
@@ -211,10 +197,10 @@ $$N = (6.062 \pm 0.012)\times10^{23}\ \mathrm{mol^{-1}}$$
 
 ### F. 그 뒤의 값
 
-1. 이전 논문(Millikan 1911)의 값은 $$4.891\times10^{-10}$$ esu로 지금의 값보다 1.8 % 컸다. 1913년 논문은 그 차이가 주로 광학계의 결함에서 왔다고 적었다. 초점 심도가 깊은 망원경으로는 눈금 사이의 실제 거리를 정확히 정할 수 없었다.
+1. 이전 논문(Millikan 1911 [[2]](#ref-2))의 값은 $$4.891\times10^{-10}$$ esu로 지금의 값보다 1.8 % 컸다. 1913년 논문은 그 차이가 주로 광학계의 결함에서 왔다고 적었다. 초점 심도가 깊은 망원경으로는 눈금 사이의 실제 거리를 정확히 정할 수 없었다.
 2. 1913년의 값은 0.61 % 작다. 방울 사이의 흩어짐은 0.5 % 안이고 처음 23개 평균의 확률 오차는 그보다 훨씬 작으므로, 모든 방울에 똑같이 들어가는 상수에서 온 차이다.
-3. $$e \propto \eta^{3/2}$$이므로 $$\eta$$가 0.41 % 커서 $$1.8314\times10^{-4}$$ poise이면 지금의 값이 된다. Millikan의 $$1.824\times10^{-4}$$은 그때까지의 측정 다섯 개를 평균한 값이었고, 뒤에 공기의 점성 계수가 더 크게 측정되면서 차이가 설명되었다고 알려져 있다(Bearden) <span class="ref-unverified">(뒤의 측정값과 경위는 원문 미확인)</span>.
-4. Millikan은 이 측정과 광전 효과 연구로 1923년 Nobel 물리학상을 받았다(Nobel 1923). 광전 효과에서 구한 $$h$$는 NOTE 46-05-03의 3.F.2에 있다.
+3. $$e \propto \eta^{3/2}$$이므로 $$\eta$$가 0.41 % 커서 $$1.8314\times10^{-4}$$ poise이면 지금의 값이 된다. Millikan의 $$1.824\times10^{-4}$$은 그때까지의 측정 다섯 개를 평균한 값이었고, 뒤에 공기의 점성 계수가 더 크게 측정되면서 차이가 설명되었다고 알려져 있다(Bearden [[3]](#ref-3)) <span class="ref-unverified">(뒤의 측정값과 경위는 원문 미확인)</span>.
+4. Millikan은 이 측정과 광전 효과 연구로 1923년 Nobel 물리학상을 받았다(Nobel 1923 [[7]](#ref-7)). 광전 효과에서 구한 $$h$$는 NOTE 46-05-03의 3.F.2에 있다.
 5. 2019년 5월 20일부터 SI는 기본 전하의 값을 고정한다. 암페어가 이 값으로 정의된다.
 
 $$e = 1.602\,176\,634\times10^{-19}\ \mathrm{C} = 4.803\,204\,7\times10^{-10}\ \mathrm{esu}$$
@@ -225,7 +211,7 @@ $$e = 1.602\,176\,634\times10^{-19}\ \mathrm{C} = 4.803\,204\,7\times10^{-10}\ \
 
 | 양 | 이 노트의 계산 | 기준값 |
 |---|---|---|
-| 6번 방울의 $$e_1$$ | $$4.994\times10^{-10}$$ esu | $$4.991\times10^{-10}$$ (Millikan 1913, 표 IV) |
+| 6번 방울의 $$e_1$$ | $$4.994\times10^{-10}$$ esu | $$4.991\times10^{-10}$$ (Millikan 1913 [[1]](#ref-1), 표 IV) |
 | 6번 방울의 $$(1/t_g + 1/t_F)_0$$ | 0.005381 s⁻¹ (최소 제곱) | 0.005384 (표 IV, 평균) |
 | 6번 방울의 $$e$$ | $$4.774\times10^{-10}$$ esu | $$4.774\times10^{-10}$$ (최종값) |
 | 58개 방울 직선의 절편 | $$61.13\times10^{-8}$$ | $$61.13\times10^{-8}$$ (10절) |
@@ -247,7 +233,7 @@ $$e = 1.602\,176\,634\times10^{-19}\ \mathrm{C} = 4.803\,204\,7\times10^{-10}\ \
 ### C. 실험과 해석의 한계
 
 1. 이 실험이 직접 보이는 것은 방울이 주고받는 전하가 한 값의 정수배라는 사실이다. 그 값의 절대 크기는 점성 계수, 기름의 밀도, 전압, 거리의 측정에 달려 있다. 1913년 값의 0.61 % 차이는 앞의 사실이 아니라 뒤의 상수에서 왔다.
-2. 원문은 58개 방울이 "골라낸 것이 아니라 60일 동안 실험한 모든 방울"이라고 적었다(10절). Millikan의 실험 노트에는 발표하지 않은 방울이 더 있다는 것이 뒤에 알려졌고, 제외가 결과에 준 영향을 두고 논의가 있다(Holton, Franklin) <span class="ref-unverified">(노트의 방울 수와 재계산 결과는 원문 미확인)</span>.
+2. 원문은 58개 방울이 "골라낸 것이 아니라 60일 동안 실험한 모든 방울"이라고 적었다(10절). Millikan의 실험 노트에는 발표하지 않은 방울이 더 있다는 것이 뒤에 알려졌고, 제외가 결과에 준 영향을 두고 논의가 있다(Holton [[5]](#ref-5), Franklin [[4]](#ref-4)) <span class="ref-unverified">(노트의 방울 수와 재계산 결과는 원문 미확인)</span>.
 3. 보정식은 $$l/a$$의 1차항까지다. 원문은 $$l/a = 0.4$$까지 직선에서 벗어남이 없다고 했고, 그 너머의 방울 하나가 벗어나기 시작한다고 적었다.
 
 ## 5. 종료
@@ -258,6 +244,27 @@ $$e = 1.602\,176\,634\times10^{-19}\ \mathrm{C} = 4.803\,204\,7\times10^{-10}\ \
 2. 그 한 값은 방울의 크기와 기압에 따라 달라 보인다. Stokes 법칙의 보정이 0인 쪽으로 58개 방울을 외삽하면 한 점 $$e^{2/3} = 61.13\times10^{-8}$$에 모인다.
 3. Millikan의 값 $$4.774\times10^{-10}$$ esu($$1.592\times10^{-19}$$ C)는 지금의 정의값보다 0.61 % 작고, 점성 계수가 0.41 % 크면 일치한다.
 4. 같은 측정이 Avogadro 수, Boltzmann 상수, Planck 상수의 값도 정했다. 흑체 복사에서 $$e$$를 구한 Planck의 계산(NOTE 46-05-03)과 방향이 반대다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Millikan 1913 | Millikan, R. A. (1913). On the Elementary Electrical Charge and the Avogadro Constant. *Phys. Rev.* 2, 109–143. doi:10.1103/PhysRev.2.109. Caltech 도서관의 스캔본(authors.library.caltech.edu/6438)으로 전문을 읽었다. 식 (1)~(14), 표 I, IV, XX, XXI, 10절과 13절의 수치 |
+| <span id="ref-2">[2]</span> | Millikan 1911 | Millikan, R. A. (1911). The Isolation of an Ion, a Precision Measurement of its Charge, and the Correction of Stokes's Law. *Phys. Rev.* (Series I) 32, 349–397. doi:10.1103/PhysRevSeriesI.32.349. 이전 값 $$4.891\times10^{-10}$$ esu는 Millikan 1913의 10절에서 인용한 것을 썼다 <span class="ref-unverified">(원문 미확인)</span> |
+| <span id="ref-3">[3]</span> | Bearden | Bearden, J. A. (1939). A Precision Determination of the Viscosity of Air. *Phys. Rev.* 56, 1023–1040. doi:10.1103/PhysRev.56.1023 <span class="ref-unverified">(3.F.3의 내용은 원문 미확인)</span> |
+| <span id="ref-4">[4]</span> | Franklin | Franklin, A. D. (1981). Millikan's Published and Unpublished Data on Oil Drops. *Hist. Stud. Phys. Sci.* 11, 185–201. doi:10.2307/27757478 <span class="ref-unverified">(4.C.2의 내용은 원문 미확인)</span> |
+| <span id="ref-5">[5]</span> | Holton | Holton, G. (1978). Subelectrons, Presuppositions, and the Millikan-Ehrenhaft Dispute. *Hist. Stud. Phys. Sci.* 9, 161–224. doi:10.2307/27757378 <span class="ref-unverified">(4.C.2의 내용은 원문 미확인)</span> |
+| <span id="ref-6">[6]</span> | CODATA 2022 | Mohr, P. J., Newell, D. B., Taylor, B. N. & Tiesinga, E. (2025). CODATA recommended values of the fundamental physical constants: 2022. *Rev. Mod. Phys.* 97, 025002. doi:10.1103/RevModPhys.97.025002. $$e$$, $$N_A$$, $$k_B$$, $$h$$의 값은 NIST 상수 목록(physics.nist.gov/cuu/Constants)에서 읽었다 |
+| <span id="ref-7">[7]</span> | Nobel 1923 | Nobel Prize in Physics 1923 (nobelprize.org/prizes/physics/1923/summary). 수상 사유 "for his work on the elementary charge of electricity and on the photoelectric effect" |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 31-10-01 | [Rutherford 산란]({{ '/notes/rutherford-scattering-nuclear-vs-plum-pudding/' | relative_url }}). 같은 시기에 원자의 구조를 정한 실험 |
+| NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). Planck가 흑체 복사에서 구한 $$k$$와 $$e$$, 3.E의 $$h$$ 계산에 쓰는 식 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-millikan.js' | relative_url }}"></script>

@@ -49,22 +49,13 @@ NOTE 12-40-01 · 삼각함수
 2. 그래프의 평행이동과 신축을 알아야 한다. 3.H 에서 사용한다.
 3. Pythagoras 정리와 닮은 삼각형의 변의 비를 알아야 한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 5장 (Trigonometric Functions: Unit Circle Approach), 6장 (Trigonometric Functions: Right Triangle Approach), 7장 (Analytic Trigonometry). |
-| DLMF §4.14 | NIST Digital Library of Mathematical Functions, [§4.14 Definitions and Periodicity](https://dlmf.nist.gov/4.14). |
-| DLMF §4.17 | NIST Digital Library of Mathematical Functions, [§4.17 Special Values and Limits](https://dlmf.nist.gov/4.17). |
-| DLMF §4.21 | NIST Digital Library of Mathematical Functions, [§4.21 Identities](https://dlmf.nist.gov/4.21). |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -410,6 +401,17 @@ $$
 2. 부호, 대칭 공식, 주기는 원의 대칭에서 나온다.
 3. $$\cos^2\theta + \sin^2\theta = 1$$과 덧셈정리는 단위원 위의 거리 계산에서 나온다.
 4. 일반형의 진폭, 주기, 위상 이동은 기본 그래프의 신축과 평행이동이다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 5장 (Trigonometric Functions: Unit Circle Approach), 6장 (Trigonometric Functions: Right Triangle Approach), 7장 (Analytic Trigonometry). |
+| <span id="ref-2">[2]</span> | DLMF §4.14 | NIST Digital Library of Mathematical Functions, [§4.14 Definitions and Periodicity](https://dlmf.nist.gov/4.14). |
+| <span id="ref-3">[3]</span> | DLMF §4.17 | NIST Digital Library of Mathematical Functions, [§4.17 Special Values and Limits](https://dlmf.nist.gov/4.17). |
+| <span id="ref-4">[4]</span> | DLMF §4.21 | NIST Digital Library of Mathematical Functions, [§4.21 Identities](https://dlmf.nist.gov/4.21). |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-trig.js' | relative_url }}"></script>

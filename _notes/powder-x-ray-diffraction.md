@@ -19,7 +19,7 @@ NOTE 44-20-01 · 분말 X선 회절
 
 1. 이 노트는 작은 결정이 무작위 방향으로 모인 분말 시료에서 단결정의 회절점이 어떻게 고리가 되고, 고리가 어떻게 1차원 패턴 $$I(2\theta)$$가 되는지를 보인다.
 2. 분말 패턴의 상대 세기에 들어가는 다중도와 Lorentz-편광 인자가 어디서 오는지를 시뮬레이션으로 확인한다.
-3. 봉우리 폭과 결정 크기를 잇는 Scherrer 식을 유도하고 상수 $$K$$를 수치로 구한다.
+3. 봉우리 폭과 결정 크기를 잇는 Scherrer 식[[4]](#ref-4)을 유도하고 상수 $$K$$를 수치로 구한다.
 
 $$\beta = \frac{K\lambda}{L\cos\theta}$$
 
@@ -43,28 +43,13 @@ $$\beta = \frac{K\lambda}{L\cos\theta}$$
 1. Bragg 법칙(NOTE 44-10-01), 역격자와 Ewald 구(NOTE 44-10-02), 구조 인자(NOTE 44-10-03).
 2. 구면 좌표에서 입체각과 원뿔.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 44-10-03 | [구조 인자와 소멸 규칙]({{ '/notes/structure-factor-systematic-absences/' | relative_url }}). NaCl의 $$F_{hkl}$$, 분말 세기 식 |
-| NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$\mathbf k - \mathbf k_0 = \mathbf G$$ |
-| 다중도 $$m$$ (입방정) | {111} 8, {200} 6, {220} 12, {311} 24, {222} 8 |
-| NaCl 격자 상수 | 5.6402 Å (Swanson & Fuyat 1953, NBS Circular 539 Vol. II) |
-| Debye & Scherrer | Debye, P. & Scherrer, P. (1916). Interferenzen an regellos orientierten Teilchen im Röntgenlicht. *Phys. Z.* 17, 277–283. (원문 미확인, 서지만 기재) |
-| Scherrer | Scherrer, P. (1918). Bestimmung der Größe und der inneren Struktur von Kolloidteilchen mittels Röntgenstrahlen. *Nachr. Ges. Wiss. Göttingen, Math.-Phys. Kl.* 1918, 98–100. |
-| Patterson | Patterson, A. L. (1939). The Scherrer formula for X-ray particle size determination. *Phys. Rev.* 56, 978–982. doi:10.1103/PhysRev.56.978 |
-| Langford & Wilson | Langford, J. I. & Wilson, A. J. C. (1978). Scherrer after sixty years: a survey and some new results in the determination of crystallite size. *J. Appl. Cryst.* 11, 102–113. doi:10.1107/S0021889878012844 |
-| Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 4장 Diffraction II: Intensities, 5장 Diffraction III: Real Samples. |
-| Swanson & Fuyat | Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43. |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 무작위 결정 20,000개의 회절점과 봉우리 모양을 페이지를 열 때 계산해 SVG로 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -82,7 +67,7 @@ $$\beta = \frac{K\lambda}{L\cos\theta}$$
 
 1. 단결정에서는 Ewald 구 위에 놓인 역격자점만 반사한다. 회절점은 띄엄띄엄 생긴다(NOTE 44-10-02).
 2. 분말에서는 결정마다 방향이 다르다. 같은 $$\{hkl\}$$의 $$\mathbf G$$ 벡터들이 결정 수만큼 여러 방향을 향해, 반지름 $$\lvert\mathbf G\rvert = 1/d$$인 구 위에 고르게 퍼진다.
-3. 이 구와 Ewald 구가 만나는 곳은 원이다. 그 원 위의 점마다 $$\mathbf k = \mathbf k_0 + \mathbf G$$가 입사 방향과 $$2\theta$$를 이루므로, 회절 X선은 반각이 $$2\theta$$인 원뿔(Debye–Scherrer 원뿔)을 이룬다.
+3. 이 구와 Ewald 구가 만나는 곳은 원이다. 그 원 위의 점마다 $$\mathbf k = \mathbf k_0 + \mathbf G$$가 입사 방향과 $$2\theta$$를 이루므로, 회절 X선은 반각이 $$2\theta$$인 원뿔(Debye–Scherrer 원뿔 [[3]](#ref-3))을 이룬다.
 4. 빔에 수직인 평판 검출기는 원뿔을 반지름 $$D\tan 2\theta$$인 고리로 자른다($$D$$는 시료와 검출기 거리).
 5. 고리 위의 위치(방위각)는 결정의 방향 정보다. 분말에서는 이것이 무작위라 버리고, 고리를 한 바퀴 더하거나(2차원 검출기), 고리의 일부를 가로지르며 세어(회절계) $$I(2\theta)$$만 남긴다.
 
@@ -182,6 +167,28 @@ $$L = \frac{0.886 \times 1.5406\ \text{Å}}{0.003491 \times \cos 15.85^\circ}$$
 1. 분말에서는 각 역격자점이 반지름 $$1/d$$인 구로 퍼지고, Ewald 구와의 교선이 회절 원뿔과 Debye–Scherrer 고리를 만든다.
 2. 고리를 더한 1차원 패턴의 세기에는 다중도와 Lorentz-편광 인자가 들어가며, 이 둘은 무작위 방향을 세는 것만으로 나온다.
 3. 봉우리 반치폭은 결정 크기에 반비례하고, 원자면 기둥 모형의 Scherrer 상수는 0.886이다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | 다중도 $$m$$ (입방정) | {111} 8, {200} 6, {220} 12, {311} 24, {222} 8 |
+| <span id="ref-2">[2]</span> | NaCl 격자 상수 | 5.6402 Å (Swanson & Fuyat 1953, NBS Circular 539 Vol. II) |
+| <span id="ref-3">[3]</span> | Debye & Scherrer | Debye, P. & Scherrer, P. (1916). Interferenzen an regellos orientierten Teilchen im Röntgenlicht. *Phys. Z.* 17, 277–283. (원문 미확인, 서지만 기재) |
+| <span id="ref-4">[4]</span> | Scherrer | Scherrer, P. (1918). Bestimmung der Größe und der inneren Struktur von Kolloidteilchen mittels Röntgenstrahlen. *Nachr. Ges. Wiss. Göttingen, Math.-Phys. Kl.* 1918, 98–100. |
+| <span id="ref-5">[5]</span> | Patterson | Patterson, A. L. (1939). The Scherrer formula for X-ray particle size determination. *Phys. Rev.* 56, 978–982. doi:10.1103/PhysRev.56.978 |
+| <span id="ref-6">[6]</span> | Langford & Wilson | Langford, J. I. & Wilson, A. J. C. (1978). Scherrer after sixty years: a survey and some new results in the determination of crystallite size. *J. Appl. Cryst.* 11, 102–113. doi:10.1107/S0021889878012844 |
+| <span id="ref-7">[7]</span> | Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 4장 Diffraction II: Intensities, 5장 Diffraction III: Real Samples. |
+| <span id="ref-8">[8]</span> | Swanson & Fuyat | Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43. |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 44-10-03 | [구조 인자와 소멸 규칙]({{ '/notes/structure-factor-systematic-absences/' | relative_url }}). NaCl의 $$F_{hkl}$$, 분말 세기 식 |
+| NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). $$\mathbf k - \mathbf k_0 = \mathbf G$$ |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-xrd.js' | relative_url }}"></script>

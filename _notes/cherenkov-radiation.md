@@ -17,7 +17,7 @@ NOTE 41-40-01 · Cherenkov 복사
 
 ### A. 목적
 
-1. 투명한 매질 속을 등속으로 움직이는 전하가 빛을 내는 조건 $$\beta n > 1$$과 방출각을 유도한다(Cherenkov 복사).
+1. 투명한 매질 속을 등속으로 움직이는 전하가 빛을 내는 조건 $$\beta n > 1$$과 방출각을 유도한다(Cherenkov 복사 [[1]](#ref-1)).
 
 $$\cos\theta_c = \frac{1}{\beta n}, \qquad \beta = \frac{v}{c}$$
 
@@ -29,7 +29,7 @@ $$\cos\theta_c = \frac{1}{\beta n}, \qquad \beta = \frac{v}{c}$$
 
 1. 전하는 직선 위를 일정한 속력으로 움직인다. 복사로 잃는 에너지와 매질 속 산란은 무시한다.
 2. 매질은 균일하고 투명하며 자성이 없다($$\mu_r = 1$$). 3.A–3.C에서는 굴절률 $$n$$을 상수로 두고, 3.D에서 $$n(\omega)$$를 허용한다.
-3. 수치는 물 $$n = 1.333$$으로 계산한다. 20 °C, 589 nm에서의 측정값은 1.33335다(Daimon & Masumura).
+3. 수치는 물 $$n = 1.333$$으로 계산한다. 20 °C, 589 nm에서의 측정값은 1.33335다(Daimon & Masumura [[6]](#ref-6)).
 4. 진공에서 전하가 $$c$$를 넘는 경우는 다루지 않는다. 넘는 것은 매질 속 빛의 위상 속도 $$c/n$$이다.
 
 ### C. 결과 요약
@@ -37,7 +37,7 @@ $$\cos\theta_c = \frac{1}{\beta n}, \qquad \beta = \frac{v}{c}$$
 1. 전하가 지나간 각 점에서 나온 구면파는 반지름이 $$(c/n)\,\Delta t$$, 전하까지의 거리가 $$v\,\Delta t$$다. 둘의 비 $$1/\beta n$$이 1보다 작을 때만 구면파들이 공통 접면(원뿔)을 가진다(그림 1, 그림 2).
 2. 파면의 진행 방향은 궤적과 $$\theta_c = \arccos(1/\beta n)$$을 이룬다. 물에서 $$\beta \to 1$$이면 41.4°다.
 3. 길이 $$L$$인 궤적이 내는 빛의 각 분포는 $$\theta_c$$에 봉우리를 가진 $$\mathrm{sinc}^2$$ 꼴이고, 반치폭은 $$0.886\,\lambda/(L\sin\theta_c)$$다. $$L = 100\lambda$$에서 0.77°다(그림 3, 4.C).
-4. 단위 길이·단위 파장당 광자 수는 $$2\pi\alpha z^2\sin^2\theta_c/\lambda^2$$이다(Frank–Tamm). 물에서 $$\beta = 1$$인 단위 전하는 400–700 nm 광자를 1 cm마다 약 215개 낸다(4.B).
+4. 단위 길이·단위 파장당 광자 수는 $$2\pi\alpha z^2\sin^2\theta_c/\lambda^2$$이다(Frank–Tamm [[2]](#ref-2)). 물에서 $$\beta = 1$$인 단위 전하는 400–700 nm 광자를 1 cm마다 약 215개 낸다(4.B).
 5. 문턱은 속력 $$\beta_t = 1/n$$으로 정해지므로 문턱 운동 에너지는 정지 질량에 비례한다. 물에서 전자 0.262 MeV, 뮤온 54.1 MeV, 양성자 481 MeV다(그림 5).
 
 ## 2. 준비 정보
@@ -48,31 +48,14 @@ $$\cos\theta_c = \frac{1}{\beta n}, \qquad \beta = \frac{v}{c}$$
 2. Huygens 원리, 평면파의 파수 벡터.
 3. 특수상대성이론의 $$\gamma = 1/\sqrt{1-\beta^2}$$, 운동 에너지 $$T = (\gamma - 1)mc^2$$(NOTE 48-10-01, 3.D–3.E).
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 41-30-01 | [Maxwell 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 굴절률 $$n$$인 판 안에서 펄스가 $$c/n$$으로 진행함을 수치로 확인 |
-| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). Lorentz 인자와 운동 에너지 |
-| NOTE 44-20-01 | [분말 X선 회절]({{ '/notes/powder-x-ray-diffraction/' | relative_url }}). 유한한 크기에서 오는 봉우리 폭과 상수 0.886(Scherrer 식) |
-| Cherenkov | Čerenkov, P. A. (1937). Visible Radiation Produced by Electrons Moving in a Medium with Velocities Exceeding that of Light. *Phys. Rev.* 52, 378–379. doi:10.1103/PhysRev.52.378 |
-| Frank & Tamm | Frank, I. M. & Tamm, I. E. (1937). Coherent Visible Radiation of Fast Electrons Passing Through Matter. 재수록: Tamm, I. E. *Selected Papers* (Springer, 1991), pp. 29–35. doi:10.1007/978-3-642-74626-0_2. 원 게재지 *C. R. Acad. Sci. URSS* 14, 109 <span class="ref-unverified">(원 게재지 권·쪽 미확인)</span> |
-| Tamm | Tamm, I. (1939). *J. Phys. U.S.S.R.* 1, 439. 분산 매질과 유한한 궤적에서의 복사 <span class="ref-unverified">(제목과 유한 궤적 식의 수록 여부 미확인, 서지는 PDG 참고 문헌 [82]에서 확인)</span> |
-| PDG | Navas, S. et al. (Particle Data Group) (2024). Review of Particle Physics. *Phys. Rev. D* 110, 030001. 34장 Passage of Particles Through Matter, §34.7.1 Optical Cherenkov radiation: 식 (34.41) 방출각, (34.43)–(34.44) 광자 수. pdg.lbl.gov |
-| Jackson | Jackson, J. D. *Classical Electrodynamics*, 3rd ed. (Wiley, 1998), §13.4 Cherenkov Radiation <span class="ref-unverified">(절 번호 미확인)</span> |
-| Daimon & Masumura | Daimon, M. & Masumura, A. (2007). Measurement of the refractive index of distilled water from the near-infrared region to the ultraviolet region. *Appl. Opt.* 46, 3811–3820. doi:10.1364/AO.46.003811. 20.0 °C 분산식 계수는 refractiveindex.info 데이터베이스에 실린 값을 썼다 |
-| NRC 사진 | United States Nuclear Regulatory Commission. Cerenkov Effect(Reed Research Reactor 노심). Wikimedia Commons, File:Cerenkov_Effect.jpg, 퍼블릭 도메인(PD-USGov). 그림 4 |
-| Nobel | The Nobel Prize in Physics 1958. Cherenkov, Frank, Tamm, "for the discovery and the interpretation of the Cherenkov effect". nobelprize.org/prizes/physics/1958/summary |
-| CODATA | $$\alpha^{-1} = 137.035\,999$$, $$\hbar c = 197.326\,980$$ MeV·fm, $$m_ec^2 = 0.510\,998\,95$$ MeV, $$m_\mu c^2 = 105.658\,376$$ MeV, $$m_pc^2 = 938.272\,088$$ MeV (NIST CODATA 권장값) |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 파면, 각 분포, 방출각 곡선을 페이지를 열 때 계산해 SVG로 그린다 |
 | Python (NumPy, SciPy) | 4절의 대조값(노트 작성 때 한 번 계산) |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -153,12 +136,12 @@ $$\Delta\theta_{\mathrm{FWHM}} \approx 0.886\,\frac{\lambda}{L\sin\theta_c}$$
 
 ### D. Frank–Tamm 식과 광자 수
 
-1. 전하 $$ze$$가 단위 길이를 지나며 단위 각진동수당 내는 에너지는 다음과 같다(Frank & Tamm). 적분은 $$\beta n(\omega) > 1$$인 진동수 범위에서만 한다.
+1. 전하 $$ze$$가 단위 길이를 지나며 단위 각진동수당 내는 에너지는 다음과 같다(Frank & Tamm [[2]](#ref-2)). 적분은 $$\beta n(\omega) > 1$$인 진동수 범위에서만 한다.
 
 $$\frac{d^2E}{dx\,d\omega} = \frac{z^2e^2}{4\pi\varepsilon_0c^2}\,\omega\left(1 - \frac{1}{\beta^2n^2(\omega)}\right)$$
 
 2. 괄호 안은 $$\sin^2\theta_c$$다. 3.C.6의 $$L\sin^2\theta_c$$와 같은 인자다.
-3. 광자 하나의 에너지 $$\hbar\omega$$로 나누고 미세 구조 상수 $$\alpha = e^2/4\pi\varepsilon_0\hbar c$$를 쓰면 광자 수가 된다. 광자 에너지 $$E_\gamma = \hbar\omega$$ 또는 진공 파장 $$\lambda_0 = 2\pi c/\omega$$로 쓴 꼴은 PDG 식 (34.43), (34.44)와 같다.
+3. 광자 하나의 에너지 $$\hbar\omega$$로 나누고 미세 구조 상수 $$\alpha = e^2/4\pi\varepsilon_0\hbar c$$를 쓰면 광자 수가 된다. 광자 에너지 $$E_\gamma = \hbar\omega$$ 또는 진공 파장 $$\lambda_0 = 2\pi c/\omega$$로 쓴 꼴은 PDG 식 (34.43) [[4]](#ref-4), (34.44)와 같다.
 
 $$\frac{d^2N}{dx\,dE_\gamma} = \frac{\alpha z^2}{\hbar c}\sin^2\theta_c, \qquad \frac{d^2N}{dx\,d\lambda_0} = \frac{2\pi\alpha z^2}{\lambda_0^2}\sin^2\theta_c$$
 
@@ -199,7 +182,7 @@ $$\frac{dN}{dx} = 2\pi\alpha z^2\sin^2\theta_c\left(\frac{1}{\lambda_1} - \frac{
 
 ### A. 상수의 대조
 
-1. CODATA 값으로 계산한 $$\alpha/\hbar c$$는 $$369.8\ \mathrm{eV^{-1}cm^{-1}}$$이다. PDG 식 (34.43)의 $$370\sin^2\theta_c\ \mathrm{eV^{-1}cm^{-1}}$$와 같다.
+1. CODATA [[9]](#ref-9) 값으로 계산한 $$\alpha/\hbar c$$는 $$369.8\ \mathrm{eV^{-1}cm^{-1}}$$이다. PDG 식 (34.43) [[4]](#ref-4)의 $$370\sin^2\theta_c\ \mathrm{eV^{-1}cm^{-1}}$$와 같다.
 2. $$n = 1.333$$에서 $$\arccos(1/n) = 41.39°$$, $$\sin^2\theta_c = 0.4372$$다.
 
 ### B. 물에서의 방출각과 광자 수
@@ -249,7 +232,7 @@ $$\frac{dN}{dx} = 2\pi\alpha z^2\sin^2\theta_c\left(\frac{1}{\lambda_1} - \frac{
 
 1. 실제 매질은 분산이 있다. 물에서 $$\beta = 1$$일 때 $$\theta_c$$는 700 nm에서 41.27°, 400 nm에서 41.90°로 0.6° 넓게 퍼진다. 3.C의 회절 폭은 궤적 1 cm, 진공 파장 500 nm에서 0.003°이므로, 눈에 보이는 궤적에서는 분산이 폭을 정한다.
 2. 전자는 물속에서 여러 번 산란해 궤적이 휘고, 에너지를 잃으며 느려진다. 고리의 가장자리가 흐려지고, 문턱 근처에서는 방출이 곧 멈춘다.
-3. Cherenkov 복사로 잃는 에너지는 이온화로 잃는 에너지에 비해 작아 에너지 손실에서는 중요하지 않다(PDG §34.7).
+3. Cherenkov 복사로 잃는 에너지는 이온화로 잃는 에너지에 비해 작아 에너지 손실에서는 중요하지 않다(PDG §34.7 [[4]](#ref-4)).
 4. 자외선 쪽에서는 물의 흡수가 커진다. 검출되는 광자 수는 매질의 투과율과 검출기의 감도를 3.D.3의 식에 곱해 적분해야 한다.
 
 ## 5. 종료
@@ -260,6 +243,30 @@ $$\frac{dN}{dx} = 2\pi\alpha z^2\sin^2\theta_c\left(\frac{1}{\lambda_1} - \frac{
 2. 같은 조건은 전하가 정하는 $$k_x = \omega/v$$와 매질이 정하는 $$\lvert\mathbf k\rvert = n\omega/c$$가 실수 $$k_\perp$$로 이어질 조건이다.
 3. 원뿔의 각 폭은 궤적 길이에 반비례하고, 광자 수는 궤적 길이와 $$\sin^2\theta_c$$에 비례하며 단위 파장당 $$1/\lambda_0^2$$로 분포한다.
 4. 문턱 운동 에너지는 정지 질량에 비례하므로, 문턱과 방출각으로 입자의 속력과 종류를 가려낼 수 있다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Cherenkov | Čerenkov, P. A. (1937). Visible Radiation Produced by Electrons Moving in a Medium with Velocities Exceeding that of Light. *Phys. Rev.* 52, 378–379. doi:10.1103/PhysRev.52.378 |
+| <span id="ref-2">[2]</span> | Frank & Tamm | Frank, I. M. & Tamm, I. E. (1937). Coherent Visible Radiation of Fast Electrons Passing Through Matter. 재수록: Tamm, I. E. *Selected Papers* (Springer, 1991), pp. 29–35. doi:10.1007/978-3-642-74626-0_2. 원 게재지 *C. R. Acad. Sci. URSS* 14, 109 <span class="ref-unverified">(원 게재지 권·쪽 미확인)</span> |
+| <span id="ref-3">[3]</span> | Tamm | Tamm, I. (1939). *J. Phys. U.S.S.R.* 1, 439. 분산 매질과 유한한 궤적에서의 복사 <span class="ref-unverified">(제목과 유한 궤적 식의 수록 여부 미확인, 서지는 PDG 참고 문헌 [82]에서 확인)</span> |
+| <span id="ref-4">[4]</span> | PDG | Navas, S. et al. (Particle Data Group) (2024). Review of Particle Physics. *Phys. Rev. D* 110, 030001. 34장 Passage of Particles Through Matter, §34.7.1 Optical Cherenkov radiation: 식 (34.41) 방출각, (34.43)–(34.44) 광자 수. pdg.lbl.gov |
+| <span id="ref-5">[5]</span> | Jackson | Jackson, J. D. *Classical Electrodynamics*, 3rd ed. (Wiley, 1998), §13.4 Cherenkov Radiation <span class="ref-unverified">(절 번호 미확인)</span> |
+| <span id="ref-6">[6]</span> | Daimon & Masumura | Daimon, M. & Masumura, A. (2007). Measurement of the refractive index of distilled water from the near-infrared region to the ultraviolet region. *Appl. Opt.* 46, 3811–3820. doi:10.1364/AO.46.003811. 20.0 °C 분산식 계수는 refractiveindex.info 데이터베이스에 실린 값을 썼다 |
+| <span id="ref-7">[7]</span> | NRC 사진 | United States Nuclear Regulatory Commission. Cerenkov Effect(Reed Research Reactor 노심). Wikimedia Commons, File:Cerenkov_Effect.jpg, 퍼블릭 도메인(PD-USGov). 그림 4 |
+| <span id="ref-8">[8]</span> | Nobel | The Nobel Prize in Physics 1958. Cherenkov, Frank, Tamm, "for the discovery and the interpretation of the Cherenkov effect". nobelprize.org/prizes/physics/1958/summary |
+| <span id="ref-9">[9]</span> | CODATA | $$\alpha^{-1} = 137.035\,999$$, $$\hbar c = 197.326\,980$$ MeV·fm, $$m_ec^2 = 0.510\,998\,95$$ MeV, $$m_\mu c^2 = 105.658\,376$$ MeV, $$m_pc^2 = 938.272\,088$$ MeV (NIST CODATA 권장값) |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 41-30-01 | [Maxwell 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 굴절률 $$n$$인 판 안에서 펄스가 $$c/n$$으로 진행함을 수치로 확인 |
+| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). Lorentz 인자와 운동 에너지 |
+| NOTE 44-20-01 | [분말 X선 회절]({{ '/notes/powder-x-ray-diffraction/' | relative_url }}). 유한한 크기에서 오는 봉우리 폭과 상수 0.886(Scherrer 식) |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-cherenkov.js' | relative_url }}"></script>

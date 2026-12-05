@@ -49,29 +49,14 @@ $$x' = \gamma\,(x - vt), \qquad y' = y, \qquad z' = z, \qquad t' = \gamma\left(t
 3. 삼각함수의 덧셈정리(NOTE 12-40-01), 지수함수(NOTE 12-30-01).
 4. 쌍곡선 함수 $$\cosh\varphi = (e^\varphi + e^{-\varphi})/2$$, $$\sinh\varphi = (e^\varphi - e^{-\varphi})/2$$, $$\tanh\varphi = \sinh\varphi/\cosh\varphi$$와 항등식 $$\cosh^2\varphi - \sinh^2\varphi = 1$$.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). 두 가정, 표준 배치, Lorentz 인자 |
-| NOTE 12-05-02 | [도형의 이동과 회전]({{ '/notes/plane-transformations-and-rotation/' | relative_url }}). 회전 변환과 거리의 보존, 쌍곡선의 회전 |
-| NOTE 12-40-01 | [삼각함수]({{ '/notes/trigonometric-functions/' | relative_url }}). 덧셈정리 |
-| NOTE 12-30-01 | [지수함수]({{ '/notes/exponential-function/' | relative_url }}) |
-| NOTE 41-30-01 | [Maxwell 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 속력 $$c$$로 나아가는 전자기파 |
-| Einstein | Einstein, A. (1905). Zur Elektrodynamik bewegter Körper. *Ann. Phys.* 322(10), 891–921. doi:10.1002/andp.19053221004. 두 가정에서 변환식을 유도 |
-| Lorentz | Lorentz, H. A. (1904). Electromagnetic phenomena in a system moving with any velocity smaller than that of light. *Proc. R. Neth. Acad. Arts Sci.* 6, 809–831 <span class="ref-unverified">(권·쪽 미확인)</span> |
-| Minkowski | Minkowski, H. (1909). Raum und Zeit. *Phys. Z.* 10, 104–111. 시공간 도표와 불변 간격 <span class="ref-unverified">(권·쪽 미확인)</span> |
-| OpenStax | Ling, S. J., Sanny, J. & Moebs, W. *University Physics Volume 3* (OpenStax, 2016), 5.5 The Lorentz Transformation, 5.6 Relativistic Velocity Transformation. openstax.org <span class="ref-unverified">(저자와 발행 연도 미확인, 절 제목은 목차에서 확인)</span> |
-| Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 4th ed. (Pearson, 2013), 12장 Electrodynamics and Relativity <span class="ref-unverified">(장 번호 미확인)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 그림 1–3을 페이지를 열 때 계산해 SVG로 그린다 |
 | Python | 4절의 대조값(노트 작성 때 한 번 계산) |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -288,6 +273,28 @@ $$\beta = 0.6$$($$\gamma = 1.25$$)에서 3.A.8로 계산한 값이다.
 ### B. 후속 작업
 
 1. 변환식에서 시간 팽창과 길이 수축을 얻는다: [NOTE 48-10-03]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}).
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Einstein | Einstein, A. (1905). Zur Elektrodynamik bewegter Körper. *Ann. Phys.* 322(10), 891–921. doi:10.1002/andp.19053221004. 두 가정에서 변환식을 유도 |
+| <span id="ref-2">[2]</span> | Lorentz | Lorentz, H. A. (1904). Electromagnetic phenomena in a system moving with any velocity smaller than that of light. *Proc. R. Neth. Acad. Arts Sci.* 6, 809–831 <span class="ref-unverified">(권·쪽 미확인)</span> |
+| <span id="ref-3">[3]</span> | Minkowski | Minkowski, H. (1909). Raum und Zeit. *Phys. Z.* 10, 104–111. 시공간 도표와 불변 간격 <span class="ref-unverified">(권·쪽 미확인)</span> |
+| <span id="ref-4">[4]</span> | OpenStax | Ling, S. J., Sanny, J. & Moebs, W. *University Physics Volume 3* (OpenStax, 2016), 5.5 The Lorentz Transformation, 5.6 Relativistic Velocity Transformation. openstax.org <span class="ref-unverified">(저자와 발행 연도 미확인, 절 제목은 목차에서 확인)</span> |
+| <span id="ref-5">[5]</span> | Griffiths | Griffiths, D. J. *Introduction to Electrodynamics*, 4th ed. (Pearson, 2013), 12장 Electrodynamics and Relativity <span class="ref-unverified">(장 번호 미확인)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 48-10-01 | [특수상대성이론]({{ '/notes/special-relativity/' | relative_url }}). 두 가정, 표준 배치, Lorentz 인자 |
+| NOTE 12-05-02 | [도형의 이동과 회전]({{ '/notes/plane-transformations-and-rotation/' | relative_url }}). 회전 변환과 거리의 보존, 쌍곡선의 회전 |
+| NOTE 12-40-01 | [삼각함수]({{ '/notes/trigonometric-functions/' | relative_url }}). 덧셈정리 |
+| NOTE 12-30-01 | [지수함수]({{ '/notes/exponential-function/' | relative_url }}) |
+| NOTE 41-30-01 | [Maxwell 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 속력 $$c$$로 나아가는 전자기파 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-relativity.js' | relative_url }}"></script>

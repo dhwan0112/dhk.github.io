@@ -33,7 +33,7 @@ $$n\lambda = 2d\sin\theta$$
 ### C. 결과 요약
 
 1. 이웃한 두 원자면에서 반사된 X선의 경로차는 $$2d\sin\theta$$다. 이것이 $$\lambda$$의 정수배일 때만 모든 면의 반사가 같은 위상으로 더해진다.
-2. NaCl (200)면($$d = 2.820$$ Å)과 Cu Kα1($$\lambda = 1.540593$$ Å)에서 1차 반사는 2θ = 31.70°다. 실측 2.821 Å과 맞는다.
+2. NaCl (200)면($$d = 2.820$$ Å)과 Cu Kα1($$\lambda = 1.540593$$ Å) [[1]](#ref-1)에서 1차 반사는 2θ = 31.70°다. 실측 2.821 Å과 맞는다.
 3. $$n$$차 반사는 면간 거리가 $$d/n$$인 $$(nh\ nk\ nl)$$면의 1차 반사와 같다. 그래서 회절에서는 $$n$$을 따로 쓰지 않고 $$(200)$$, $$(400)$$, $$(600)$$처럼 지수에 넣는다.
 
 ## 2. 준비 정보
@@ -44,27 +44,13 @@ $$n\lambda = 2d\sin\theta$$
 2. 결정 격자와 단위 세포(격자 상수 $$a, b, c$$).
 3. X선은 파장이 약 1 Å인 전자기파다. 원자 사이 거리와 같은 규모라서 결정이 회절격자 역할을 한다.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 44-05-01 | [Miller 지수]({{ '/notes/miller-indices/' | relative_url }}). 면의 지수 $$(hkl)$$의 정의, 방향의 지수, 육방정의 네 지수 |
-| NOTE 41-30-01 | [Maxwell 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 전자기파의 진행과 경계면 반사. X선도 같은 방정식을 따른다 |
-| Cu Kα1 파장 | 1.540593 Å (International Tables for Crystallography Vol. C, Table 4.2.2.1) |
-| NaCl 격자 상수 | $$a = 5.6402$$ Å, 26 °C (Swanson & Fuyat 1953, NBS Circular 539 Vol. II, p. 41) |
-| 입방정 면간 거리 | $$d_{hkl} = a/\sqrt{h^2 + k^2 + l^2}$$ |
-| Bragg & Bragg | Bragg, W. H. & Bragg, W. L. (1913). The reflection of X-rays by crystals. *Proc. R. Soc. Lond. A* 88, 428–438. doi:10.1098/rspa.1913.0040 |
-| Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 2장(결정의 기하), 3장 Diffraction I: Geometry. |
-| Swanson & Fuyat | Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43 (Sodium chloride). |
-| Prince | Prince, E. (ed.) *International Tables for Crystallography*, Vol. C, Table 4.2.2.1 (Cu Kα1 파장). |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 그림. 경로차, 위상, 면 5개의 합을 페이지를 열 때 계산해 SVG로 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -139,7 +125,7 @@ $$\frac{1}{d_{hkl}^2} = \frac{h^2}{a^2} + \frac{k^2}{b^2} + \frac{l^2}{c^2}$$
 
 ### A. NaCl 분말 패턴과 비교
 
-1. $$a = 5.6402$$ Å과 3.C.4의 식으로 $$d$$를, Cu Kα1과 Bragg 식으로 2θ를 계산한다.
+1. $$a = 5.6402$$ Å [[2]](#ref-2)과 3.C.4의 식으로 $$d$$를, Cu Kα1과 Bragg 식으로 2θ를 계산한다.
 2. 같은 문헌의 실측 $$d$$와 비교한다. NBS 측정은 Cu 1.5405 Å으로 했고, 표의 $$d$$는 파장과 무관한 값이다.
 
 | hkl | 계산 $$d$$ (Å) | 실측 $$d$$ (Å) | 계산 2θ (°) |
@@ -171,6 +157,27 @@ $$\frac{1}{d_{hkl}^2} = \frac{h^2}{a^2} + \frac{k^2}{b^2} + \frac{l^2}{c^2}$$
 1. 이웃한 원자면의 경로차 $$2d\sin\theta$$가 $$\lambda$$의 정수배일 때만 반사가 일어난다.
 2. Miller 지수는 면 가족의 이름이고, 입방정의 면간 거리는 $$a/\sqrt{h^2+k^2+l^2}$$다.
 3. 고차 반사는 지수를 곱한 면의 1차 반사로 다룬다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Cu Kα1 파장 | 1.540593 Å (International Tables for Crystallography Vol. C, Table 4.2.2.1) |
+| <span id="ref-2">[2]</span> | NaCl 격자 상수 | $$a = 5.6402$$ Å, 26 °C (Swanson & Fuyat 1953, NBS Circular 539 Vol. II, p. 41) |
+| <span id="ref-3">[3]</span> | 입방정 면간 거리 | $$d_{hkl} = a/\sqrt{h^2 + k^2 + l^2}$$ |
+| <span id="ref-4">[4]</span> | Bragg & Bragg | Bragg, W. H. & Bragg, W. L. (1913). The reflection of X-rays by crystals. *Proc. R. Soc. Lond. A* 88, 428–438. doi:10.1098/rspa.1913.0040 |
+| <span id="ref-5">[5]</span> | Cullity & Stock | Cullity, B. D. & Stock, S. R. *Elements of X-Ray Diffraction*, 3rd ed. (Prentice Hall, 2001), 2장(결정의 기하), 3장 Diffraction I: Geometry. |
+| <span id="ref-6">[6]</span> | Swanson & Fuyat | Swanson, H. E. & Fuyat, R. K. (1953). *Standard X-ray Diffraction Powder Patterns*, NBS Circular 539, Vol. II, pp. 41–43 (Sodium chloride). |
+| <span id="ref-7">[7]</span> | Prince | Prince, E. (ed.) *International Tables for Crystallography*, Vol. C, Table 4.2.2.1 (Cu Kα1 파장). |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 44-05-01 | [Miller 지수]({{ '/notes/miller-indices/' | relative_url }}). 면의 지수 $$(hkl)$$의 정의, 방향의 지수, 육방정의 네 지수 |
+| NOTE 41-30-01 | [Maxwell 방정식]({{ '/notes/maxwell-equations-fdtd/' | relative_url }}). 전자기파의 진행과 경계면 반사. X선도 같은 방정식을 따른다 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-xrd.js' | relative_url }}"></script>

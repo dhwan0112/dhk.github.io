@@ -31,7 +31,7 @@ $$\frac{1}{S} = \frac{1}{P_E} - \frac{1}{P_M}$$
 
 1. 두 궤도를 같은 평면의 원으로 놓은 모형에 적용한다.
 2. 지구 바깥 행성(화성, 목성)과 안쪽 행성(금성)의 회합 주기에 적용한다.
-3. 궤도 이심률과 궤도 경사의 효과는 4.C 에서 JPL 궤도 요소로 계산해 비교한다.
+3. 궤도 이심률과 궤도 경사의 효과는 4.C 에서 JPL 궤도 요소 [[1]](#ref-1)로 계산해 비교한다.
 
 ### C. 결과 요약
 
@@ -47,21 +47,14 @@ $$\frac{1}{S} = \frac{1}{P_E} - \frac{1}{P_M}$$
 
 1. 각속도 $$\omega = 2\pi/P$$와 2차원 벡터의 외적을 알아야 한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Standish | Standish, E. M.; Williams, J. G. *Keplerian Elements for Approximate Positions of the Major Planets*. JPL Solar System Dynamics, <https://ssd.jpl.nasa.gov/planets/approx_pos.html> (Table 1, 정확도 표). |
-| JPL | JPL Horizons System, <https://ssd.jpl.nasa.gov/horizons/> (관측자 지구 중심, 겉보기 황도 좌표 ObsEcLon·ObsEcLat, 2026-11-29 조회). |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 원궤도 모형과 JPL 궤도 요소로 위치와 겉보기 경로를 그 자리에서 계산한다 |
 | Python, numpy | 본문 수치 계산과 JPL Horizons 대조(`mars_check.py`) |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -258,10 +251,10 @@ $$\cos\theta = \frac{a^2\omega_M + \omega_E}{a(\omega_E + \omega_M)}$$
 
 ### C. 실제 궤도와의 비교와 모형의 한계
 
-1. JPL의 Kepler 궤도 요소(Standish & Williams, Table 1, J2000 황도 기준, 1800~2050년 유효)로 지구와 화성의 위치를 구한다. 이 근사의 공칭 오차는 화성의 일심 황경 40″, 거리 2만 5천 km 다.
+1. JPL의 Kepler 궤도 요소(Standish & Williams [[1]](#ref-1), Table 1, J2000 황도 기준, 1800~2050년 유효)로 지구와 화성의 위치를 구한다. 이 근사의 공칭 오차는 화성의 일심 황경 40″, 거리 2만 5천 km 다.
 2. 지구에서 본 화성의 황경과 황위를 계산한다. 빛이 화성에서 지구까지 오는 시간을 한 번 보정한다.
 3. 2003~2035년의 충 16회에 대해 정류 시각, 역행 기간, 역행 호를 구한다.
-4. 같은 값을 JPL Horizons 의 겉보기 황경·황위(1일 간격)로 구해 비교한다. 정류 시각 차이는 0.1일 남짓이고 역행 기간 차이는 0.1일 이하다.
+4. 같은 값을 JPL Horizons [[2]](#ref-2) 의 겉보기 황경·황위(1일 간격)로 구해 비교한다. 정류 시각 차이는 0.1일 남짓이고 역행 기간 차이는 0.1일 이하다.
 
 | 충 | 정류 – 정류 | 역행 (궤도 요소, 일) | 역행 (Horizons, 일) | 역행 호 (궤도 요소) | 역행 호 (Horizons) | 지구–화성 (au) |
 |---|---|---|---|---|---|---|
@@ -312,5 +305,14 @@ $$\cos\theta = \frac{a^2\omega_M + \omega_E}{a(\omega_E + \omega_M)}$$
 2. 추월 간격인 회합 주기는 $$1/S = \lvert 1/P_E - 1/P \rvert$$이며, 화성은 779.9일이다.
 3. 원궤도 모형의 정류 조건에서 역행 기간 72.7일을 얻고, 수치 계산으로 확인한다.
 4. JPL 궤도 요소로 계산한 실제 역행 기간은 충마다 60.0~81.1일이고 평균 72.9일이다. JPL Horizons 와 0.1일 이내로 일치한다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Standish | Standish, E. M.; Williams, J. G. *Keplerian Elements for Approximate Positions of the Major Planets*. JPL Solar System Dynamics, <https://ssd.jpl.nasa.gov/planets/approx_pos.html> (Table 1, 정확도 표). |
+| <span id="ref-2">[2]</span> | JPL | JPL Horizons System, <https://ssd.jpl.nasa.gov/horizons/> (관측자 지구 중심, 겉보기 황도 좌표 ObsEcLon·ObsEcLat, 2026-11-29 조회). |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>

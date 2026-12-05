@@ -49,22 +49,13 @@ NOTE 11-25-01 · 구분구적법
 2. 수열의 극한 $$\lim_{n \to \infty} \tfrac{1}{n} = 0$$과 극한의 사칙 성질을 알아야 한다.
 3. 합의 기호 $$\sum$$를 쓸 수 있어야 한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| 자연수 거듭제곱의 합 | $$\sum_{k=1}^{n} k = \tfrac{n(n+1)}{2}$$, $$\sum_{k=1}^{n} k^2 = \tfrac{n(n+1)(2n+1)}{6}$$, $$\sum_{k=1}^{n} k^3 = \tfrac{n^2(n+1)^2}{4}$$. 3.B 에서 둘째 식을 유도한다 |
-| 조임 정리(squeeze theorem) | $$a_n \le c \le b_n$$이고 $$a_n$$, $$b_n$$이 같은 값 L로 수렴하면 $$c = L$$이다 |
-| OpenStax §5.1 | Strang, G. & Herman, E. *Calculus Volume 1*, OpenStax, [§5.1 Approximating Areas](https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas). |
-| Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 5.1절 (Areas and Distances). <span class="ref-unverified">(절 번호 미확인)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 유한 합을 항마다 더해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -125,7 +116,7 @@ $$
 \lim_{n \to \infty} U_n = \lim_{n \to \infty} \frac{\left(1 + \tfrac{1}{n}\right)\left(2 + \tfrac{1}{n}\right)}{6} = \frac{1}{3}, \qquad \lim_{n \to \infty} L_n = \lim_{n \to \infty} \frac{\left(1 - \tfrac{1}{n}\right)\left(2 - \tfrac{1}{n}\right)}{6} = \frac{1}{3}
 $$
 
-7. 조임 정리를 적용한다. 모든 n에서 $$L_n \le S \le U_n$$이고 두 극한이 같으므로 $$S = \tfrac{1}{3}$$이다.
+7. 조임 정리[[2]](#ref-2)를 적용한다. 모든 n에서 $$L_n \le S \le U_n$$이고 두 극한이 같으므로 $$S = \tfrac{1}{3}$$이다.
 
 <figure>
 <div class="nv-player" data-nv="rect-sums" aria-label="Animation: the region under y equals x squared from 0 to 1 is covered by n upper rectangles and filled by n lower rectangles for n equal to 1, 2, 4, up to 128; the two sums are marked on a number line where they close in on one third from both sides, the gap being 1 over n"></div>
@@ -152,7 +143,7 @@ $$
 \frac{b^3}{3} - \frac{a^3}{3}
 $$
 
-3. 같은 절차를 $$y = x$$와 $$y = x^3$$에 적용한다. 2.B 의 합 공식을 쓴다.
+3. 같은 절차를 $$y = x$$와 $$y = x^3$$에 적용한다. 자연수 거듭제곱의 합 공식[[1]](#ref-1)을 쓴다.
 
 | 곡선 | $$[0, b]$$의 바깥쪽 합 | 극한 |
 |---|---|---|
@@ -280,6 +271,17 @@ $$
 
 1. 합을 닫힌 식으로 정리할 수 없는 함수에서는 이 방법으로 값을 구하기 어렵다. 분할과 표본점을 일반화한 정적분의 정의는 NOTE 11-25-02 에서 다룬다.
 2. 넓이를 합의 극한 대신 원시함수로 계산하는 방법은 미적분의 기본정리에서 나온다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | 자연수 거듭제곱의 합 | $$\sum_{k=1}^{n} k = \tfrac{n(n+1)}{2}$$, $$\sum_{k=1}^{n} k^2 = \tfrac{n(n+1)(2n+1)}{6}$$, $$\sum_{k=1}^{n} k^3 = \tfrac{n^2(n+1)^2}{4}$$. 3.B 에서 둘째 식을 유도한다 |
+| <span id="ref-2">[2]</span> | 조임 정리(squeeze theorem) | $$a_n \le c \le b_n$$이고 $$a_n$$, $$b_n$$이 같은 값 L로 수렴하면 $$c = L$$이다 |
+| <span id="ref-3">[3]</span> | OpenStax §5.1 | Strang, G. & Herman, E. *Calculus Volume 1*, OpenStax, [§5.1 Approximating Areas](https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas). |
+| <span id="ref-4">[4]</span> | Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 5.1절 (Areas and Distances). <span class="ref-unverified">(절 번호 미확인)</span> |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-calc.js' | relative_url }}"></script>

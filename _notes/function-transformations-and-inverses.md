@@ -45,19 +45,13 @@ $$y = f(2x+3)$$의 그래프는 $$y = f(x)$$를 왼쪽으로 3이 아니라 1.5�
 1. 함수의 정의역, 치역, 합성의 정의를 알아야 한다.
 2. 좌표평면에 점을 찍고 그래프에서 정의역과 치역을 구하는 방법은 NOTE 12-05-01 에 있다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 2장 (Functions). |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -324,6 +318,14 @@ $$
 1. 안쪽 일차변환 $$g$$는 그래프에 역변환 $$g^{-1}$$로 작용한다.
 2. 점 추적에 의한 변환 계산은 역함수 계산의 특수한 경우다.
 3. 역함수는 일대일 조건, 정의역 제한, 정의역을 고려한 합성 검산과 함께 다룬다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 2장 (Functions). |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-math.js' | relative_url }}"></script>

@@ -49,22 +49,13 @@ Cartesian 좌표는 René Descartes의 라틴어 이름 Cartesius에서 온 말�
 2. 호도법과 단위원에 의한 sin, cos, tan의 정의, 덧셈정리를 알아야 한다([삼각함수]({{ '/notes/trigonometric-functions/' | relative_url }})).
 3. 3.H 에서는 정적분을 쓴다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 8장 (Polar Coordinates and Parametric Equations), 8.1 Polar Coordinates, 8.2 Graphs of Polar Equations. |
-| DLMF §1.5(ii) | NIST Digital Library of Mathematical Functions, [§1.5(ii) Coordinate Systems](https://dlmf.nist.gov/1.5#ii). 극좌표의 변환식은 식 1.5.10 이다. |
-| DLMF §1.5(vi) | NIST Digital Library of Mathematical Functions, [§1.5(vi) Jacobians and Change of Variables](https://dlmf.nist.gov/1.5#vi). |
-| DLMF §4.23 | NIST Digital Library of Mathematical Functions, [§4.23 Inverse Trigonometric Functions](https://dlmf.nist.gov/4.23). arctan의 주치 범위. |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -321,7 +312,7 @@ $$
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
-넓이 요소를 $$dr\,d\theta$$로 쓰는 것은 주요 오류다. 인수 r을 빠뜨리면 원의 넓이가 $$2\pi R$$로 나와 길이의 차원이 된다. 변수를 바꿀 때 붙는 이 인수를 Jacobian이라 한다(DLMF §1.5(vi)).
+넓이 요소를 $$dr\,d\theta$$로 쓰는 것은 주요 오류다. 인수 r을 빠뜨리면 원의 넓이가 $$2\pi R$$로 나와 길이의 차원이 된다. 변수를 바꿀 때 붙는 이 인수를 Jacobian이라 한다(DLMF §1.5(vi) [[3]](#ref-3)).
 </div>
 
 ## 4. 시험 및 검사
@@ -374,6 +365,17 @@ $$
 ### B. 후속 작업
 
 1. 축을 하나 더한 원통좌표와, 각을 하나 더한 구좌표는 [원통좌표계와 구좌표계]({{ '/notes/cylindrical-and-spherical-coordinates/' | relative_url }})에서 다룬다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 8장 (Polar Coordinates and Parametric Equations), 8.1 Polar Coordinates, 8.2 Graphs of Polar Equations. |
+| <span id="ref-2">[2]</span> | DLMF §1.5(ii) | NIST Digital Library of Mathematical Functions, [§1.5(ii) Coordinate Systems](https://dlmf.nist.gov/1.5#ii). 극좌표의 변환식은 식 1.5.10 이다. |
+| <span id="ref-3">[3]</span> | DLMF §1.5(vi) | NIST Digital Library of Mathematical Functions, [§1.5(vi) Jacobians and Change of Variables](https://dlmf.nist.gov/1.5#vi). |
+| <span id="ref-4">[4]</span> | DLMF §4.23 | NIST Digital Library of Mathematical Functions, [§4.23 Inverse Trigonometric Functions](https://dlmf.nist.gov/4.23). arctan의 주치 범위. |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-coord.js' | relative_url }}"></script>

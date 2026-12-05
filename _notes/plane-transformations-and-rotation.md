@@ -58,23 +58,13 @@ $$
 \cos(\varphi + \theta) = \cos\varphi\cos\theta - \sin\varphi\sin\theta, \qquad \sin(\varphi + \theta) = \sin\varphi\cos\theta + \cos\varphi\sin\theta
 $$
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Abramson 10.4 | Abramson, J. 외. *Precalculus 2e*, OpenStax, 10.4절 "Rotation of Axes". 축의 회전 식과 xy항을 없애는 각 $$\cot 2\theta = (A - C)/B$$. [openstax.org](https://openstax.org/books/precalculus-2e/pages/10-4-rotation-of-axes) |
-| Abramson 1.5 | 같은 책 1.5절 "Transformation of Functions". 함수 그래프의 평행이동, 대칭이동, 신축. [openstax.org](https://openstax.org/books/precalculus-2e/pages/1-5-transformation-of-functions) |
-| Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 원뿔곡선 장의 "Rotation of Axes" 절. <span class="ref-unverified">(장·절 번호 미확인)</span> |
-| NOTE 12-40-01 | [삼각함수]({{ '/notes/trigonometric-functions/' | relative_url }}). 단위원에 의한 $$\sin$$, $$\cos$$의 정의와 덧셈정리의 유도 |
-| NOTE 12-10-01 | [함수의 변환과 역함수]({{ '/notes/function-transformations-and-inverses/' | relative_url }}). $$y = f(bx + k)$$에서 안쪽 연산이 역연산으로 작용하는 이유, $$y = x$$ 대칭 |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -401,6 +391,23 @@ $$
 
 1. 극좌표로 옮기면 회전은 각에 상수를 더하는 것이 된다. [극좌표계]({{ '/notes/polar-coordinates/' | relative_url }}) 3.F 에서 다룬다.
 2. 회전 식을 행렬과 벡터로 쓰는 방법은 [행렬]({{ '/notes/matrix/' | relative_url }})에서 다룬다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Abramson 10.4 | Abramson, J. 외. *Precalculus 2e*, OpenStax, 10.4절 "Rotation of Axes". 축의 회전 식과 xy항을 없애는 각 $$\cot 2\theta = (A - C)/B$$. [openstax.org](https://openstax.org/books/precalculus-2e/pages/10-4-rotation-of-axes) |
+| <span id="ref-2">[2]</span> | Abramson 1.5 | 같은 책 1.5절 "Transformation of Functions". 함수 그래프의 평행이동, 대칭이동, 신축. [openstax.org](https://openstax.org/books/precalculus-2e/pages/1-5-transformation-of-functions) |
+| <span id="ref-3">[3]</span> | Stewart 외 | Stewart, J., Redlin, L. & Watson, S. *Precalculus: Mathematics for Calculus*, 7판, 원뿔곡선 장의 "Rotation of Axes" 절. <span class="ref-unverified">(장·절 번호 미확인)</span> |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 12-40-01 | [삼각함수]({{ '/notes/trigonometric-functions/' | relative_url }}). 단위원에 의한 $$\sin$$, $$\cos$$의 정의와 덧셈정리의 유도 |
+| NOTE 12-10-01 | [함수의 변환과 역함수]({{ '/notes/function-transformations-and-inverses/' | relative_url }}). $$y = f(bx + k)$$에서 안쪽 연산이 역연산으로 작용하는 이유, $$y = x$$ 대칭 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-graph.js' | relative_url }}"></script>

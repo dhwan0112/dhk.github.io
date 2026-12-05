@@ -17,7 +17,7 @@ NOTE 45-10-01 · Bloch 정리
 
 ### A. 목적
 
-1. 주기 $$a$$인 퍼텐셜 $$V(x+a) = V(x)$$ 속에서 Hamiltonian의 고유 상태를 다음 꼴로 고를 수 있음을 보인다(Bloch 정리).
+1. 주기 $$a$$인 퍼텐셜 $$V(x+a) = V(x)$$ 속에서 Hamiltonian의 고유 상태를 다음 꼴로 고를 수 있음을 보인다(Bloch 정리 [[1]](#ref-1)).
 
 $$\psi_k(x+a) = e^{ika}\,\psi_k(x)
 \quad\Longleftrightarrow\quad
@@ -48,28 +48,14 @@ $$\psi_k(x+a) = e^{ika}\,\psi_k(x)
 2. 시간에 무관한 Schrödinger 방정식(NOTE 46-07-01의 3.G), 교환하는 연산자의 동시 고유 상태.
 3. 주기 함수의 Fourier 급수, 대칭 행렬의 고유값 문제.
 
-### B. 참조 자료
-
-| 참조 | 내용 |
-|---|---|
-| NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). 역격자 벡터 $$\mathbf G$$, 면 가족과의 관계 |
-| NOTE 44-10-01 | [Bragg 법칙]({{ '/notes/bragg-law/' | relative_url }}). $$n\lambda = 2d\sin\theta$$ |
-| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 시간 비의존 방정식 $$\hat{H}\varphi = E\varphi$$와 자유 전자의 $$E = \hbar^2k^2/2m$$ |
-| Bloch | Bloch, F. (1929). Über die Quantenmechanik der Elektronen in Kristallgittern. *Z. Physik* 52, 555–600. doi:10.1007/BF01339455 |
-| Floquet | Floquet, G. (1883). Sur les équations différentielles linéaires à coefficients périodiques. *Ann. Sci. Éc. Norm. Supér.* 12, 47–88. doi:10.24033/asens.220. 1차원 주기 계수 미분방정식에 대한 같은 결과 |
-| Kittel | Kittel, C. *Introduction to Solid State Physics*, 8th ed. (Wiley, 2005), 7장 Energy Bands: 거의 자유 전자 모형, 간격의 기원, Bloch functions(p. 167) |
-| Ashcroft & Mermin | Ashcroft, N. W. & Mermin, N. D. *Solid State Physics* (Holt, Rinehart and Winston, 1976), 8장(주기 퍼텐셜 속 전자 준위), 9장(약한 주기 퍼텐셜) <span class="ref-unverified">(장 번호 미확인)</span> |
-| DLMF 28 | NIST Digital Library of Mathematical Functions, §28.2 Mathieu 방정식과 특성값의 순서, §28.6 특성값 $$a_m(q)$$, $$b_m(q)$$의 거듭제곱 급수(식 28.6.1–28.6.5). dlmf.nist.gov/28 |
-| CODATA | $$\hbar c = 1973.270$$ eV·Å, $$m_ec^2 = 510\,998.95$$ eV에서 $$\hbar^2/2m_e = 3.810$$ eV·Å² (NIST CODATA 권장값) |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 평면파 13개 행렬의 고유값·고유벡터를 페이지를 열 때 계산해 SVG로 그린다 |
 | SciPy `scipy.special.mathieu_a`, `mathieu_b` | 4.A의 대조값(노트 작성 때 한 번 계산) |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -117,8 +103,8 @@ $$\psi_k(x) = \sum_m c_m\, e^{i(k + G_m)x}, \qquad G_m = \frac{2\pi m}{a}$$
 
 $$\frac{\hbar^2 (k+G_m)^2}{2m_e}\,c_m - \lvert V_1\rvert\,(c_{m-1} + c_{m+1}) = E\,c_m$$
 
-3. 에너지 단위를 영역 경계의 자유 전자 에너지 $$E_R = \hbar^2\pi^2/2m_e a^2$$로 잡는다. $$a = 3$$ Å이면 $$E_R = 3.810 \times \pi^2/9 = 4.18$$ eV다. $$m = -6, \dots, 6$$의 평면파 13개로 자른 $$13\times 13$$ 대칭 행렬을 $$k$$마다 대각화한다.
-4. $$z = \pi x/a$$로 바꾸면 이 방정식은 Mathieu 방정식 $$y'' + (A - 2q\cos 2z)\,y = 0$$이 된다($$A = E/E_R$$, $$q = -\lvert V_1\rvert/E_R$$). $$k = 0$$의 띠 끝은 특성값 $$a_0, b_2, a_2, \dots$$이고, $$k = \pi/a$$의 띠 끝은 $$b_1, a_1, \dots$$이다(DLMF §28.2). 4.A에서 이 값과 대조한다.
+3. 에너지 단위를 영역 경계의 자유 전자 에너지 $$E_R = \hbar^2\pi^2/2m_e a^2$$로 잡는다. $$a = 3$$ Å이면 $$E_R = 3.810 \times \pi^2/9 = 4.18$$ eV다 [[6]](#ref-6). $$m = -6, \dots, 6$$의 평면파 13개로 자른 $$13\times 13$$ 대칭 행렬을 $$k$$마다 대각화한다.
+4. $$z = \pi x/a$$로 바꾸면 이 방정식은 Mathieu 방정식 $$y'' + (A - 2q\cos 2z)\,y = 0$$이 된다($$A = E/E_R$$, $$q = -\lvert V_1\rvert/E_R$$). $$k = 0$$의 띠 끝은 특성값 $$a_0, b_2, a_2, \dots$$이고, $$k = \pi/a$$의 띠 끝은 $$b_1, a_1, \dots$$이다(DLMF §28.2 [[5]](#ref-5)). 4.A에서 이 값과 대조한다.
 
 <figure>
 <div class="nv-player" data-nv="band-gap" aria-label="Animation: the three lowest bands in the first Brillouin zone while the cosine potential grows from zero to E_R; gaps open at k = plus and minus pi/a between bands 1 and 2 and at k = 0 between bands 2 and 3; the readout compares each gap with its first or second order estimate"></div>
@@ -156,7 +142,7 @@ $$\lvert\psi_-\rvert^2 \propto \cos^2\frac{\pi x}{a}, \qquad \lvert\psi_+\rvert^
 | 0.5 | −0.121766 | 0.470654, 1.466767 | 3.979189, 4.100901 | 0.996112 | 0.121711 |
 | 1.0 | −0.455139 | −0.110249, 1.859108 | 3.917025, 4.371301 | 1.969357 | 0.454276 |
 
-1. 작은 $$\lvert V_1\rvert$$에서 간격 1은 $$2\lvert V_1\rvert$$, 간격 2는 $$\lvert V_1\rvert^2/2E_R$$에 다가간다. DLMF 식 28.6.2–28.6.5의 급수 $$a_1 - b_1 = 2q + O(q^3)$$, $$a_2 - b_2 = q^2/2 + O(q^4)$$와 같다.
+1. 작은 $$\lvert V_1\rvert$$에서 간격 1은 $$2\lvert V_1\rvert$$, 간격 2는 $$\lvert V_1\rvert^2/2E_R$$에 다가간다. DLMF 식 28.6.2–28.6.5 [[5]](#ref-5)의 급수 $$a_1 - b_1 = 2q + O(q^3)$$, $$a_2 - b_2 = q^2/2 + O(q^4)$$와 같다.
 2. $$\lvert V_1\rvert = E_R$$에서 간격 1은 1차 근사보다 1.5 % 작다. 그림 3의 읽음 줄에서 확인할 수 있다.
 
 ### B. 그림 확인
@@ -178,6 +164,27 @@ $$\lvert\psi_-\rvert^2 \propto \cos^2\frac{\pi x}{a}, \qquad \lvert\psi_+\rvert^
 1. 주기 퍼텐셜의 고유 상태는 $$\psi_k(x+a) = e^{ika}\psi_k(x)$$를 만족하고, $$\psi_k = e^{ikx}u_k$$로 쓸 수 있다.
 2. $$k$$는 역격자 벡터만큼의 차이를 구별하지 않으므로 첫째 Brillouin 영역 하나로 충분하고, 그 안에서 $$E_n(k)$$가 띠 구조가 된다.
 3. 영역 경계 $$k = \pi/a$$는 전자에 대한 Bragg 조건이며, 거기서 두 정상파의 에너지 차가 띠 간격이다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Bloch | Bloch, F. (1929). Über die Quantenmechanik der Elektronen in Kristallgittern. *Z. Physik* 52, 555–600. doi:10.1007/BF01339455 |
+| <span id="ref-2">[2]</span> | Floquet | Floquet, G. (1883). Sur les équations différentielles linéaires à coefficients périodiques. *Ann. Sci. Éc. Norm. Supér.* 12, 47–88. doi:10.24033/asens.220. 1차원 주기 계수 미분방정식에 대한 같은 결과 |
+| <span id="ref-3">[3]</span> | Kittel | Kittel, C. *Introduction to Solid State Physics*, 8th ed. (Wiley, 2005), 7장 Energy Bands: 거의 자유 전자 모형, 간격의 기원, Bloch functions(p. 167) |
+| <span id="ref-4">[4]</span> | Ashcroft & Mermin | Ashcroft, N. W. & Mermin, N. D. *Solid State Physics* (Holt, Rinehart and Winston, 1976), 8장(주기 퍼텐셜 속 전자 준위), 9장(약한 주기 퍼텐셜) <span class="ref-unverified">(장 번호 미확인)</span> |
+| <span id="ref-5">[5]</span> | DLMF 28 | NIST Digital Library of Mathematical Functions, §28.2 Mathieu 방정식과 특성값의 순서, §28.6 특성값 $$a_m(q)$$, $$b_m(q)$$의 거듭제곱 급수(식 28.6.1–28.6.5). dlmf.nist.gov/28 |
+| <span id="ref-6">[6]</span> | CODATA | $$\hbar c = 1973.270$$ eV·Å, $$m_ec^2 = 510\,998.95$$ eV에서 $$\hbar^2/2m_e = 3.810$$ eV·Å² (NIST CODATA 권장값) |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 44-10-02 | [역격자와 Ewald 구]({{ '/notes/reciprocal-lattice-ewald-sphere/' | relative_url }}). 역격자 벡터 $$\mathbf G$$, 면 가족과의 관계 |
+| NOTE 44-10-01 | [Bragg 법칙]({{ '/notes/bragg-law/' | relative_url }}). $$n\lambda = 2d\sin\theta$$ |
+| NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 시간 비의존 방정식 $$\hat{H}\varphi = E\varphi$$와 자유 전자의 $$E = \hbar^2k^2/2m$$ |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-solid.js' | relative_url }}"></script>

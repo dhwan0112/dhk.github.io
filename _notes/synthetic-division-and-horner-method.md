@@ -43,21 +43,14 @@ NOTE 12-20-01 · 조립제법과 Horner 방법
 1. 다항식의 긴 나눗셈과 계수 비교를 알아야 한다.
 2. 3.C 는 다항식의 미분을 사용한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Horner | Horner, W. G. (1819). A new method of solving numerical equations of all orders, by continuous approximation. *Phil. Trans. R. Soc. Lond.* 109, 308–335. |
-| Knuth | Knuth, D. E. *The Art of Computer Programming*, Vol. 2, 3판, 4.6.4절 (Evaluation of Polynomials). |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | Python | Horner 방법 구현(3.B) |
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -131,7 +124,7 @@ $$
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
 <figcaption>조립제법의 내리기, 곱하기, 더하기가 Horner 방법의 중간값 2, −1, 1, −5 와 한 칸씩 대응한다. 마지막 칸이 나머지이자 P(2) 다. 아래 그래프에서 P(x) 와 (x − 2)(2x² − x + 1) 은 어디서나 5 만큼 차이 난다.</figcaption>
 </figure>
-4. 점화식 $$b_{k-1} = a_k + c\,b_k$$가 Horner의 한 단계와 같음을 확인한다. 지금까지의 값에 $$c$$를 곱하고 다음 계수를 더한다.
+4. 점화식 $$b_{k-1} = a_k + c\,b_k$$가 Horner[[1]](#ref-1)의 한 단계와 같음을 확인한다. 지금까지의 값에 $$c$$를 곱하고 다음 계수를 더한다.
 5. 마지막 칸이 나머지 $$R$$이면서 $$P(c)$$임을 확인한다. 이것이 나머지정리(remainder theorem) $$R = P(c)$$이다.
 
 <div class="amm-note" markdown="1">
@@ -278,6 +271,15 @@ $$
 1. 조립제법은 $$P(x) = (x - c)Q(x) + R$$의 계수 비교에서 얻는 점화식 $$b_{k-1} = a_k + c\,b_k$$의 표기다.
 2. 같은 점화식이 Horner 방법이므로 마지막 칸은 $$P(c)$$이고, 나머지정리와 인수정리가 직접 따라 나온다.
 3. $$ax - b$$와 이차식으로 나누는 경우도 같은 계수 비교로 점화식을 세워 처리한다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Horner | Horner, W. G. (1819). A new method of solving numerical equations of all orders, by continuous approximation. *Phil. Trans. R. Soc. Lond.* 109, 308–335. |
+| <span id="ref-2">[2]</span> | Knuth | Knuth, D. E. *The Art of Computer Programming*, Vol. 2, 3판, 4.6.4절 (Evaluation of Polynomials). |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-math.js' | relative_url }}"></script>

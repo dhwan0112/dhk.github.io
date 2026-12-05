@@ -41,7 +41,7 @@ $$
 
 1. L'Hôpital 정리는 "도함수의 비가 수렴하면 원래 비도 같은 값으로 수렴한다"는 한 방향의 주장이다.
 2. 근거는 원래 비가 어떤 점에서의 도함수 비와 정확히 같다는 Cauchy 평균값 정리다.
-3. 평균값 정리를 분자와 분모에 따로 쓰면 서로 다른 두 점이 생겨 증명이 막힌다.
+3. 평균값 정리[[2]](#ref-2)를 분자와 분모에 따로 쓰면 서로 다른 두 점이 생겨 증명이 막힌다.
 4. 조건마다 증명에서 맡은 역할이 있고, 그 조건을 빼면 반례가 생긴다.
 
 ## 2. 준비 정보
@@ -51,23 +51,13 @@ $$
 1. 극한의 ε-δ 정의를 알아야 한다(NOTE 11-10-01).
 2. 매개변수 곡선의 기울기 $$dy/dx$$ 를 계산할 수 있어야 한다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Rolle 정리(Rolle's theorem) | $$h(a) = h(b)$$ 이면 $$h'(c) = 0$$ 인 $$c \in (a, b)$$ 가 있다 |
-| 평균값 정리(mean value theorem) | $$f(b) - f(a) = f'(c)(b - a)$$ 인 $$c \in (a, b)$$ 가 있다 |
-| Cauchy 평균값 정리(Cauchy's mean value theorem) | 3.C 참조 |
-| Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 4.4절 (Indeterminate Forms and l'Hospital's Rule). |
-| Rudin | Rudin, W. (1976). *Principles of Mathematical Analysis*, 3판, 정리 5.9 (일반화된 평균값 정리)와 정리 5.13 (L'Hôpital 정리). |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
 | 브라우저 JavaScript | 이 페이지의 애니메이션. 노트의 식을 그 자리에서 계산해 그린다 |
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -119,7 +109,7 @@ $$
 
 3. $$h(a) = 0$$ 임을 확인한다.
 4. $$h(b)$$ 도 두 항이 같아 0임을 확인한다.
-5. Rolle 정리로 $$h'(c) = 0$$ 인 $$c$$ 를 얻는다.
+5. Rolle 정리[[1]](#ref-1)로 $$h'(c) = 0$$ 인 $$c$$ 를 얻는다.
 6. $$h'(c) = 0$$ 을 풀어 쓴다. $$f'(c)\,[g(b) - g(a)] = g'(c)\,[f(b) - f(a)]$$ 이다.
 7. 양변을 나눌 수 있는지 확인한다.
    1. $$g'(c) \neq 0$$ 은 가정이다.
@@ -337,6 +327,18 @@ $$\lim_{x\to 0}\sin x/x = 1$$ 을 L'Hôpital 정리로 증명하면 순환논법
 2. 근거는 원래 비가 어떤 점에서의 도함수 비와 정확히 같다는 Cauchy 평균값 정리다(3.C, 3.D).
 3. 조건과 증명 단계의 대응은 3.D 의 표로 확인한다.
 4. 각 조건을 빼면 4.B 에서 4.D 까지의 반례가 생긴다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Rolle 정리(Rolle's theorem) | $$h(a) = h(b)$$ 이면 $$h'(c) = 0$$ 인 $$c \in (a, b)$$ 가 있다 |
+| <span id="ref-2">[2]</span> | 평균값 정리(mean value theorem) | $$f(b) - f(a) = f'(c)(b - a)$$ 인 $$c \in (a, b)$$ 가 있다 |
+| <span id="ref-3">[3]</span> | Cauchy 평균값 정리(Cauchy's mean value theorem) | 3.C 참조 |
+| <span id="ref-4">[4]</span> | Stewart | Stewart, J. *Calculus: Early Transcendentals*, 8판, 4.4절 (Indeterminate Forms and l'Hospital's Rule). |
+| <span id="ref-5">[5]</span> | Rudin | Rudin, W. (1976). *Principles of Mathematical Analysis*, 3판, 정리 5.9 (일반화된 평균값 정리)와 정리 5.13 (L'Hôpital 정리). |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-math.js' | relative_url }}"></script>

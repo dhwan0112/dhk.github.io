@@ -41,14 +41,7 @@ $$P(v) = \frac{mv}{k_\mathrm{B}T}\exp\!\left(-\frac{mv^2}{2k_\mathrm{B}T}\right)
 1. 등분배 정리: 2차원에서 입자 하나의 평균 운동 에너지는 $$k_\mathrm{B}T$$다(자유도 2개 × $$k_\mathrm{B}T/2$$).
 2. Gauss 적분 $$\int_0^\infty v^2 e^{-av^2}\,dv = \dfrac{\sqrt\pi}{4a^{3/2}}$$을 쓴다.
 
-### B. 참조 자료
-
-| 참조 | 제목 |
-|---|---|
-| Maxwell | Maxwell, J. C. (1860). Illustrations of the dynamical theory of gases. Part I. *Phil. Mag.* (4) 19, 19–32. |
-| Atkins | Atkins, P. & de Paula, J. *Atkins' Physical Chemistry*, 11판, Topic 1B (The kinetic model). <span class="ref-unverified">(절 번호 미확인)</span> |
-
-### C. 사용 프로그램
+### B. 사용 프로그램
 
 | 항목 | 용도 |
 |---|---|
@@ -61,7 +54,7 @@ $$P(v) = \frac{mv}{k_\mathrm{B}T}\exp\!\left(-\frac{mv^2}{2k_\mathrm{B}T}\right)
 원본 스크립트는 그림 글꼴로 `cmr10`을 지정한다. 이 글꼴이 없는 환경에서는 matplotlib이 글꼴 경고를 내지만 계산 결과에는 영향이 없다.
 </div>
 
-### D. 관련 파일
+### C. 관련 파일
 
 | 파일 | 내용 |
 |---|---|
@@ -85,7 +78,7 @@ $$U(r) = \begin{cases} 4\varepsilon\left[\left(\dfrac{\sigma}{r}\right)^{12} - \
 
 <figure>
 <div class="cv-player" data-cv="maxwell-boltzmann" data-src="{{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/data/maxwell_boltzmann.json' | relative_url }}" aria-label="Animation: 196 discs in a periodic box shaded by speed, all starting at the same speed; the speed histogram spreads into the two-dimensional Maxwell-Boltzmann curve and shifts right after the gas is heated"></div>
-<noscript><p>이 애니메이션은 JavaScript가 필요합니다. 원본은 2.D 의 스크립트로 만들 수 있습니다.</p></noscript>
+<noscript><p>이 애니메이션은 JavaScript가 필요합니다. 원본은 2.C 의 스크립트로 만들 수 있습니다.</p></noscript>
 <figcaption>위: 주기 상자 안의 입자. 빠른 입자일수록 글자색에 가깝게 칠했다(밝은 테마에서는 어둡게, 어두운 테마에서는 밝게). 아래: 속력 분포(실선, 최근 8프레임 평균)와 그 순간 온도의 2차원 Maxwell-Boltzmann 곡선(점선). 처음에는 한 속력에 몰려 있던 분포가 충돌로 넓어지고, 가열 뒤에는 오른쪽으로 옮겨 간다.</figcaption>
 </figure>
 
@@ -120,7 +113,7 @@ $$\langle v\rangle = \frac{m}{k_\mathrm{B}T}\int_0^\infty v^2 e^{-av^2}\,dv = \f
 
 <figure>
 <div class="cv-player" data-cv="mb-convergence" data-src="{{ '/files/blog/maxwell-boltzmann-distribution-from-collisions/data/mb_convergence.json' | relative_url }}" aria-label="Four speed histograms of the same gas with 25, 100, 400 and 1600 particles, each a single snapshot drawn over the Maxwell-Boltzmann curve; the histogram fluctuates less around the curve as the particle count grows"></div>
-<noscript><p>이 그림은 JavaScript가 필요합니다. 원본은 2.D 의 스크립트로 만들 수 있습니다.</p></noscript>
+<noscript><p>이 그림은 JavaScript가 필요합니다. 원본은 2.C 의 스크립트로 만들 수 있습니다.</p></noscript>
 <figcaption>입자 수 25, 100, 400, 1600에서 한 순간의 속력 분포(실선)와 그 온도의 2차원 Maxwell-Boltzmann 곡선(점선). 입자가 많을수록 곡선 주위의 흔들림이 작아진다. rms는 55개 순간의 편차를 평균한 값이다(4.D).</figcaption>
 </figure>
 
@@ -163,5 +156,14 @@ $$\langle v\rangle = \frac{m}{k_\mathrm{B}T}\int_0^\infty v^2 e^{-av^2}\,dv = \f
 1. 같은 속력에서 출발한 기체도 충돌만으로 Maxwell-Boltzmann 분포에 도달한다.
 2. 2차원 분포는 $$P(v) \propto v\,e^{-mv^2/2k_\mathrm{B}T}$$이고, 평균 속력 $$\sqrt{\pi k_\mathrm{B}T/2m}$$이 시뮬레이션과 맞는다.
 3. 한 순간의 분포가 이론에서 벗어나는 정도는 $$1/\sqrt N$$로 줄어든다. 거시적인 기체에서는 분포가 사실상 곡선 그대로다.
+
+## 6. 참고 문헌
+
+### A. 문헌
+
+| 번호 | 참조 | 내용 |
+|---|---|---|
+| <span id="ref-1">[1]</span> | Maxwell | Maxwell, J. C. (1860). Illustrations of the dynamical theory of gases. Part I. *Phil. Mag.* (4) 19, 19–32. |
+| <span id="ref-2">[2]</span> | Atkins | Atkins, P. & de Paula, J. *Atkins' Physical Chemistry*, 11판, Topic 1B (The kinetic model). <span class="ref-unverified">(절 번호 미확인)</span> |
 
 <script defer src="{{ '/assets/js/chemviz.js' | relative_url }}"></script>
