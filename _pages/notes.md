@@ -24,14 +24,26 @@ permalink: /notes/
                     <a href="{{ '/notes/' | append: subject.slug | append: '/' | relative_url }}">{{ subject.name }}</a>
                     <span class="teaching-title-ko">{{ subject.ko }}</span>
                 </h3>
-                <p class="teaching-hub-chapters">
-                    {% for ch in subject.chapters %}{% for topic in ch.topics %}<span class="tag">{{ topic.name }}</span>{% endfor %}{% endfor %}
-                </p>
-                <ul class="teaching-hub-notes">
-                    {% for item in notes %}
-                    <li><a href="{{ item.url | relative_url }}"><span class="teaching-code">{{ item.note }}</span> {{ item.title }}</a></li>
+                <div class="hub-chapters">
+                    {% for ch in subject.chapters %}
+                    {% assign count = 0 %}
+                    {% for item in notes %}{% assign prefix = item.note | slice: 0, 2 %}{% if prefix == ch.code %}{% assign count = count | plus: 1 %}{% endif %}{% endfor %}
+                    {% if count > 0 %}
+                    <details class="hub-chapter">
+                        <summary class="hub-chapter-summary">
+                            <span class="teaching-code">{{ ch.code }}</span>
+                            <span class="hub-chapter-name">{{ ch.name }}</span>
+                            <span class="hub-chapter-count">{{ count }}</span>
+                        </summary>
+                        <ul class="teaching-hub-notes">
+                            {% for item in notes %}{% assign prefix = item.note | slice: 0, 2 %}{% if prefix == ch.code %}
+                            <li><a href="{{ item.url | relative_url }}"><span class="teaching-code">{{ item.note }}</span> {{ item.title }}</a></li>
+                            {% endif %}{% endfor %}
+                        </ul>
+                    </details>
+                    {% endif %}
                     {% endfor %}
-                </ul>
+                </div>
                 <a href="{{ '/notes/' | append: subject.slug | append: '/' | relative_url }}" class="read-more">All {{ subject.name }} notes ({{ notes.size }})</a>
             </article>
             {% endfor %}

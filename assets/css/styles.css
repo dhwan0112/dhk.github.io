@@ -959,6 +959,7 @@ sub, sup {
 .teaching-hubs {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    align-items: start;
     gap: 1.25rem;
     margin-top: 1.25rem;
 }
@@ -991,19 +992,66 @@ sub, sup {
     line-height: 1.7;
 }
 
-.teaching-hub-chapters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
+.hub-chapters {
+    flex-grow: 1;
+    border-bottom: 1px solid var(--border-color);
 }
 
-.teaching-hub-chapters .tag {
-    border-radius: 4px;
-    padding: 0.15rem 0.55rem;
+.hub-chapter {
+    border-top: 1px solid var(--border-color);
+}
+
+.hub-chapter-summary {
+    display: flex;
+    align-items: baseline;
+    gap: 0.25rem;
+    padding: 0.6rem 0.25rem;
+    cursor: pointer;
+    list-style: none;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.hub-chapter-summary::-webkit-details-marker {
+    display: none;
+}
+
+.hub-chapter-summary::after {
+    content: "";
+    align-self: center;
+    width: 0.45rem;
+    height: 0.45rem;
+    margin-left: 0.6rem;
+    border-right: 1.5px solid var(--text-muted);
+    border-bottom: 1.5px solid var(--text-muted);
+    transform: translateY(-25%) rotate(45deg);
+    transition: transform 0.15s ease;
+}
+
+.hub-chapter[open] > .hub-chapter-summary::after {
+    transform: translateY(15%) rotate(-135deg);
+}
+
+.hub-chapter-summary:hover .hub-chapter-name,
+.hub-chapter-summary:focus-visible .hub-chapter-name {
+    color: var(--accent-color);
+}
+
+.hub-chapter-count {
+    margin-left: auto;
     font-size: 0.8rem;
-    background-color: var(--bg-light);
-    border: 1px solid var(--border-color);
-    color: var(--text-light);
+    font-variant-numeric: tabular-nums;
+    color: var(--text-muted);
+}
+
+.hub-chapter .teaching-hub-notes {
+    padding: 0 0.25rem 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hub-chapter-summary::after {
+        transition: none;
+    }
 }
 
 .teaching-hub-notes {
