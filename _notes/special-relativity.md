@@ -229,7 +229,7 @@ $$\Delta N = \frac{2L\beta^2}{\lambda}$$
 1. 좌표 변환식의 유도: [NOTE 48-10-02 Lorentz 변환]({{ '/notes/lorentz-transformation/' | relative_url }}).
 2. 시간 팽창과 길이 수축: [NOTE 48-10-03]({{ '/notes/length-contraction-and-time-dilation/' | relative_url }}).
 3. 중력을 포함한 이론: [NOTE 48-20-01 일반상대성이론]({{ '/notes/general-relativity/' | relative_url }}).
-4. 무거운 원자의 전자에 $$\mathbf p = \gamma m\mathbf v$$를 적용한 결과: [NOTE 31-15-01 화학의 상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}).
+4. 무거운 원자의 전자에 $$\mathbf p = \gamma m\mathbf v$$를 적용한 결과: [NOTE 31-15-01 상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}).
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-relativity.js' | relative_url }}"></script>

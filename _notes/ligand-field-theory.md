@@ -64,7 +64,7 @@ $$\Delta_o = 3e_\sigma - 4e_\pi, \qquad \Delta_t = \tfrac43e_\sigma - \tfrac{16}
 | NOTE 36-10-01 | [결정장 이론]({{ '/notes/crystal-field-theory/' | relative_url }}). 갈라짐의 꼴, 전자 채우기, 측정된 $$\Delta_o$$, 점전하 모형의 한계(3.I) |
 | NOTE 36-10-03 | [Jahn-Teller 효과]({{ '/notes/jahn-teller-effect/' | relative_url }}). $$e_g^*$$가 고르지 않게 찼을 때의 일그러짐. $$e_g^*$$가 σ 반결합 궤도라는 이 노트의 결과를 쓴다 |
 | NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 고윳값 문제와 상태의 중첩 |
-| NOTE 31-15-01 | [화학의 상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 5d 궤도의 팽창. 겹침이 커져 $$\Delta_o$$가 커지는 방향이다 |
+| NOTE 31-15-01 | [상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 5d 궤도의 팽창. 겹침이 커져 $$\Delta_o$$가 커지는 방향이다 |
 | Van Vleck | Van Vleck, J. H. (1935). Valence Strength and the Magnetism of Complex Salts. *J. Chem. Phys.* 3(12), 807–813. doi:10.1063/1.1749596. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
 | Owen & Stevens | Owen, J. & Stevens, K. W. H. (1953). Paramagnetic Resonance and Covalent Bonding. *Nature* 171(4358), 836. doi:10.1038/171836a0. 서지는 Crossref에서 확인 <span class="ref-unverified">(3.H.2의 내용은 원문 미확인)</span> |
 | Griffith & Orgel | Griffith, J. S. & Orgel, L. E. (1957). Ligand-field theory. *Q. Rev. Chem. Soc.* 11(4), 381. doi:10.1039/qr9571100381. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |

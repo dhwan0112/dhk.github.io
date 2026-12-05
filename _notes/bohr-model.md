@@ -65,7 +65,7 @@ $$r_n = \frac{n^2a_0}{Z}, \qquad v_n = \frac{Z\alpha c}{n}, \qquad E_n = -\frac{
 | NOTE 31-10-02 | [Millikan 기름방울 실험]({{ '/notes/millikan-oil-drop-experiment/' | relative_url }}). $$e$$의 측정. 1913년 무렵의 값 |
 | NOTE 46-05-03 | [Planck 상수]({{ '/notes/planck-constant/' | relative_url }}). $$h$$의 도입과 $$E = h\nu$$ |
 | NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). de Broglie 관계와, 이 모형을 대신한 파동 방정식 |
-| NOTE 31-15-01 | [화학의 상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 3.A가 이 노트의 두 조건에 상대론적 운동량을 넣은 계산이다 |
+| NOTE 31-15-01 | [상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 3.A가 이 노트의 두 조건에 상대론적 운동량을 넣은 계산이다 |
 | LaTeX 노트 | 필자의 강의 노트 `chem/basic/emwave-chem`(원자 스펙트럼, Bohr의 원자 모델)과 `chem/basic/atomic-structure`(Bohr의 원자 모델, de Broglie의 물질파). 3.D와 3.E의 유도 순서 |
 | Balmer | Balmer, J. J. (1885). Notiz über die Spectrallinien des Wasserstoffs. *Ann. Phys.* 261(5), 80–87. doi:10.1002/andp.18852610506. archive.org의 스캔본(Wied. Ann. 25권 5호)으로 80~82쪽을 읽었다. 3.A의 식과 수치 |
 | Bohr 1913 | Bohr, N. (1913). On the constitution of atoms and molecules. *Phil. Mag.* (6) 26(151), 1–25. doi:10.1080/14786441308634955. 서지는 Crossref에서 확인. 본문은 chemteam.info의 전사본(Chem-History/Bohr/Bohr-1913a.html)으로 읽었다. 전사본에는 수식이 빠져 있어, 식 (3)과 식 (4)는 본문에 적힌 수치를 다시 계산해 맞는 것을 확인했다(4.A) |

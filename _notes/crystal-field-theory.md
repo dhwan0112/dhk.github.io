@@ -66,7 +66,7 @@ $$\Delta_o = 10\,Dq = \frac{5}{3}\,\frac{Ze^2}{4\pi\varepsilon_0}\,\frac{\langle
 | NOTE 36-10-03 | [Jahn-Teller 효과]({{ '/notes/jahn-teller-effect/' | relative_url }}). $$e_g$$나 $$t_{2g}$$가 고르지 않게 찼을 때 정팔면체가 일그러지는 이유 |
 | NOTE 46-07-01 | [Schrödinger 방정식]({{ '/notes/schrodinger-equation/' | relative_url }}). 정상 상태와 에너지 고윳값 |
 | NOTE 12-50-02 | [원통좌표계와 구좌표계]({{ '/notes/cylindrical-and-spherical-coordinates/' | relative_url }}). $$\theta$$, $$\phi$$의 정의 |
-| NOTE 31-15-01 | [화학의 상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 5d 궤도가 팽창하는 이유. 3.G.5의 주기 경향과 이어진다 |
+| NOTE 31-15-01 | [상대론적 효과]({{ '/notes/relativistic-effects-in-chemistry/' | relative_url }}). 5d 궤도가 팽창하는 이유. 3.G.5의 주기 경향과 이어진다 |
 | NOTE 31-10-03 | [Bohr 모형]({{ '/notes/bohr-model/' | relative_url }}). 준위의 차이가 빛의 진동수를 정한다는 조건 $$h\nu = E_i - E_f$$ |
 | Bethe | Bethe, H. (1929). Termaufspaltung in Kristallen. *Ann. Phys.* 395(2), 133–208. doi:10.1002/andp.19293950202. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
 | Van Vleck | Van Vleck, J. H. (1932). Theory of the Variations in Paramagnetic Anisotropy Among Different Salts of the Iron Group. *Phys. Rev.* 41(2), 208–215. doi:10.1103/PhysRev.41.208. 서지는 Crossref에서 확인 <span class="ref-unverified">(본문은 원문 미확인)</span> |
