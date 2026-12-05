@@ -66,7 +66,7 @@
           blurb: "외행성의 역행과 회합 주기."
         - code: "21-20"
           name: 우주론
-          blurb: "우주배경복사의 흑체 스펙트럼, 팽창에 따른 온도 변화, 재결합 시기의 계산."
+          blurb: "우주배경복사의 흑체 스펙트럼과 재결합 시기, 운동·팽창·중력이 만드는 적색편이와 청색편이, 은하의 후퇴 속도가 거리에 비례하는 Hubble-Lemaître 법칙과 Hubble 상수."
     - code: "22"
       name: 지구물리
       en: Geophysics
@@ -121,6 +121,13 @@
   ko: 물리
   lede: "법칙을 식으로만 두지 않고, 브라우저에서 직접 적분하고 시뮬레이션해 해석해와 맞춰 본 물리 노트."
   chapters:
+    - code: "40"
+      name: 파동
+      en: Waves
+      topics:
+        - code: "40-10"
+          name: Doppler 효과
+          blurb: "파원과 관측자의 운동에 따른 진동수 변화, 음속을 넘는 파원의 Mach 원뿔, 시간 팽창이 더해진 빛의 Doppler 식."
     - code: "41"
       name: 전자기학
       en: Electromagnetism

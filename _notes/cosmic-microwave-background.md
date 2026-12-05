@@ -7,7 +7,7 @@ title: "우주배경복사"
 tags: [Physics, Astronomy, Cosmology, Blackbody Radiation, JavaScript, Simulation]
 description: "우주배경복사는 온도 2.7255 K의 흑체 복사다. COBE/FIRAS가 잰 43개 채널의 스펙트럼은 Planck 법칙에서 봉우리 세기의 0.02 % 안쪽으로만 벗어난다. 우주가 팽창하면 흑체 스펙트럼은 모양을 지킨 채 온도만 T₀(1+z)로 바뀌므로, 이 복사는 z ≈ 1090, 약 2970 K에서 수소가 중성 원자가 되며 풀려난 빛이다. 광자 수 밀도, 재결합 온도, 그때의 우주 나이, 쌍극자에서 구한 태양의 속도를 직접 계산해 표준값과 맞춘다."
 prerequisites: [blackbody-radiation]
-related: [planck-constant, maxwell-boltzmann-distribution-from-collisions, fermi-dirac-distribution, maxwell-equations-fdtd, general-relativity]
+related: [planck-constant, maxwell-boltzmann-distribution-from-collisions, fermi-dirac-distribution, maxwell-equations-fdtd, general-relativity, redshift-and-blueshift, hubble-lemaitre-law]
 ---
 
 NOTE 21-20-01 · 우주배경복사
@@ -44,7 +44,7 @@ $$B_\nu(T) = \frac{2h\nu^3}{c^2}\,\frac{1}{e^{h\nu/k_BT} - 1}, \qquad T_0 = 2.72
 
 1. 열평형에서의 분포 함수. 기체 분자의 속력 분포는 NOTE 31-20-01에서 다룬다. 광자는 수가 보존되지 않는 Bose 입자여서 Planck 분포를 따른다. 흑체 복사의 정의와 Planck 법칙의 유도는 NOTE 46-05-01과 NOTE 46-05-03에서 다룬다. Fermi 입자의 분포는 NOTE 45-20-01에서 다룬다.
 2. 전자기파의 진동수와 파장, $$\lambda\nu = c$$(NOTE 41-30-01).
-3. 적색편이 $$1 + z = \lambda_\text{관측}/\lambda_\text{방출}$$와 척도 인자(scale factor) $$a$$. 팽창하는 우주에서 $$1 + z = a_0/a$$다.
+3. 적색편이 $$1 + z = \lambda_\text{관측}/\lambda_\text{방출}$$와 척도 인자(scale factor) $$a$$. 팽창하는 우주에서 $$1 + z = a_0/a$$다(NOTE 21-20-02의 3.D).
 
 ### B. 참조 자료
 
