@@ -7,7 +7,7 @@ title: "일반상대성이론"
 tags: [Physics, Relativity, General Relativity, Equivalence Principle, Gravitational Time Dilation, Schwarzschild Metric, JavaScript, Simulation]
 description: "자유 낙하하는 좁은 실험실에서는 중력이 사라진다는 등가 원리에서, 높은 곳의 시계가 gh/c²만큼 빨리 간다는 결과가 나온다. 지상 1 m마다 1.09 × 10⁻¹⁶이고, GPS 위성의 시계는 속력으로 하루 7.2 μs 느려지고 높이로 45.7 μs 빨라져 38.5 μs 앞선다. Schwarzschild 해에서 태양 가장자리를 스치는 빛은 1.75″ 휘고, 수성의 근일점은 100년에 42.98″ 나아간다."
 prerequisites: [special-relativity, length-contraction-and-time-dilation]
-related: [lorentz-transformation, nabla-operator, cylindrical-and-spherical-coordinates, cosmic-microwave-background]
+related: [lorentz-transformation, nabla-operator, cylindrical-and-spherical-coordinates, cosmic-microwave-background, redshift-and-blueshift]
 ---
 
 NOTE 48-20-01 · 일반상대성이론

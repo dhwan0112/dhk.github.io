@@ -7,7 +7,7 @@ title: "Cherenkov 복사"
 tags: [Physics, Electromagnetism, Cherenkov Radiation, Particle Detection, JavaScript, Simulation]
 description: "굴절률 n인 매질에서 전하가 빛의 위상 속도 c/n보다 빠르게 움직이면, 궤적의 각 점에서 나온 파면이 원뿔 위에서 겹쳐 cos θc = 1/βn 방향으로 빛이 나간다. 물에서 β → 1이면 θc = 41.4°이고, 400–700 nm 광자가 1 cm마다 약 215개 나온다. 길이 L인 궤적에서 원뿔의 각 폭은 0.886 λ/(L sin θc)이고, 문턱 운동 에너지는 전자 0.262 MeV, 뮤온 54.1 MeV, 양성자 481 MeV다."
 prerequisites: [maxwell-equations-fdtd]
-related: [powder-x-ray-diffraction, special-relativity]
+related: [powder-x-ray-diffraction, special-relativity, doppler-effect]
 ---
 
 NOTE 41-40-01 · Cherenkov 복사

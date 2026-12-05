@@ -113,6 +113,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 33 | LAMMPS 예제 (가이드 examples) |
 | 35 | 분자동역학 결과 분석·비교 |
 | 36 | 무기화학 (전이 금속 착물) |
+| 40 | 파동 |
 | 41 | 양자화학 |
 | 42 | 분광학 |
 | 43 | 반응속도론 |
@@ -253,6 +254,8 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 13-20-01 | Notes: 고유값과 고유벡터 (`eigenvalues-and-eigenvectors`) |
 | 21-10-01 | Notes: 화성 역행과 회합 주기 |
 | 21-20-01 | Notes: 우주배경복사 (`cosmic-microwave-background`) |
+| 21-20-02 | Notes: 적색편이와 청색편이 (`redshift-and-blueshift`) |
+| 21-20-03 | Notes: Hubble-Lemaître 법칙 (`hubble-lemaitre-law`) |
 | 51-10-01 | Notes: 체세포분열 (`mitosis`) |
 | 51-10-02 | Notes: 감수분열 (`meiosis`) |
 | 31-10-02 | Notes: Millikan 기름방울 실험 (`millikan-oil-drop-experiment`) |
@@ -266,6 +269,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 33-01-00 ~ 33-04-00 | 가이드 예제 1~4 |
 | 35-10-01 | Blog: LAMMPS z 밀도 프로파일 (ASE, pandas) |
 | 35-20-01 | Blog: PPPM vs MSM, Cu–벤젠–에탄올 |
+| 40-10-01 | Notes: Doppler 효과 (`doppler-effect`) |
 | 41-40-01 | Notes: Cherenkov 복사 (`cherenkov-radiation`) |
 | 44-05-01 | Notes: Miller 지수 (`miller-indices`) |
 | 44-10-01 | Notes: Bragg 법칙 (`bragg-law`) |
