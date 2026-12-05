@@ -400,7 +400,7 @@ $$
 ### B. 후속 작업
 
 1. 극좌표로 옮기면 회전은 각에 상수를 더하는 것이 된다. [극좌표계]({{ '/notes/polar-coordinates/' | relative_url }}) 3.F 에서 다룬다.
-2. 회전 식을 행렬과 벡터로 쓰는 방법은 이후 노트에서 다룬다.
+2. 회전 식을 행렬과 벡터로 쓰는 방법은 [행렬]({{ '/notes/matrix/' | relative_url }})에서 다룬다.
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-graph.js' | relative_url }}"></script>

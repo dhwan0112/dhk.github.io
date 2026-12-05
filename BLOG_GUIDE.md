@@ -246,6 +246,11 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 12-40-01 | Notes: 삼각함수 (`trigonometric-functions`) |
 | 12-50-01 | Notes: 극좌표계 (`polar-coordinates`) |
 | 12-50-02 | Notes: 원통좌표계와 구좌표계 (`cylindrical-and-spherical-coordinates`) |
+| 13-10-01 | Notes: 행렬 (`matrix`) |
+| 13-10-02 | Notes: 행렬 연산 기초 (`matrix-operations-basic`) |
+| 13-10-03 | Notes: 행렬 연산 중급 (`matrix-operations-intermediate`) |
+| 13-10-04 | Notes: 행렬 연산 고급 (`matrix-operations-advanced`) |
+| 13-20-01 | Notes: 고유값과 고유벡터 (`eigenvalues-and-eigenvectors`) |
 | 21-10-01 | Notes: 화성 역행과 회합 주기 |
 | 21-20-01 | Notes: 우주배경복사 (`cosmic-microwave-background`) |
 | 51-10-01 | Notes: 체세포분열 (`mitosis`) |

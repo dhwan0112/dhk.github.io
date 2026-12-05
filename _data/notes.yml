@@ -50,6 +50,16 @@
         - code: "12-50"
           name: 좌표계
           blurb: "같은 점을 Cartesian 좌표, 극좌표, 원통좌표, 구좌표로 나타내고 서로 바꾸는 식과, 좌표계마다 달라지는 넓이·부피 요소."
+    - code: "13"
+      name: 선형대수
+      en: Linear Algebra
+      topics:
+        - code: "13-10"
+          name: 행렬
+          blurb: "수의 직사각형 배열인 행렬의 표기와 일차변환으로서의 뜻, 덧셈·곱셈·전치, 행렬식·역행렬·Gauss 소거법, 대각합·직교 행렬·닮음·LU 분해·행렬 지수함수."
+        - code: "13-20"
+          name: 고유값 문제
+          blurb: "행렬을 곱해도 방향이 바뀌지 않는 고유벡터와 그 배율인 고유값, 특성 방정식, 대각화, 대칭행렬의 스펙트럼 정리, 거듭제곱법."
 
 - key: Earth Science
   slug: earth-science

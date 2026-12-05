@@ -1159,6 +1159,7 @@ sub, sup {
 
 .post-body ol ol > li {
     counter-increment: amm-sub;
+    counter-reset: none;
 }
 
 .post-body ol ol > li::before {
@@ -1427,6 +1428,18 @@ sub, sup {
 
 math {
   font-family: 'IBM Plex Math', math;
+}
+
+/* Matrices: the global reset removes the browser's cell padding from MathML tables.
+   Aligned equations (columnspacing starting at 0em) keep their tight columns. */
+math mtable:not([columnspacing^="0em"]) > mtr > mtd {
+  padding: 0.3em 0.45em;
+}
+
+/* Augmented matrices: browsers ignore MathML columnlines, so draw the rule that
+   an array such as {rrr|r} asks for before its last column */
+math mtable[columnlines$="solid"] > mtr > mtd:last-child {
+  border-left: 1px solid currentColor;
 }
 
 /* ChemViz players: SVG animations drawn from data (assets/js/chemviz.js) */
