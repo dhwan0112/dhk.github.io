@@ -491,7 +491,14 @@ sub, sup {
     gap: 0.85rem;
 }
 
+.school-head > div,
+.entry-school > div {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
 .school-logo {
+    order: 2;
     flex: none;
     width: 3.5rem;
     height: 3.5rem;
