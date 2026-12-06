@@ -278,7 +278,7 @@ sub, sup {
 .home p,
 .page-column p,
 .page-column dd {
-    max-width: 68ch;
+    max-width: 80ch;
 }
 
 /* Curtain: the photo stays put while the page slides up over it */
@@ -532,7 +532,7 @@ sub, sup {
 
 /* ---------- Teaching summary ---------- */
 .teaching-summary {
-    max-width: 68ch;
+    max-width: 80ch;
     color: var(--ink-2);
     font-size: 1.05rem;
     line-height: 1.7;
@@ -630,7 +630,7 @@ sub, sup {
    ======================================== */
 
 :root {
-    --measure: 760px;   /* reading column width */
+    --measure: 880px;   /* reading column width */
     --toc-width: 220px;
 }
 
