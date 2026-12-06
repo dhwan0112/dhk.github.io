@@ -47,25 +47,25 @@
     color-scheme: light;
 }
 
-/* Dark: navy paper from NUS Blue (#003D7C), with bands in that blue, and
-   borders and links in a pale tint of NUS Orange (#EF7C00). */
+/* Dark: blue-grey paper and pale blue links, with borders tinted a little
+   towards NUS Orange (#EF7C00). */
 [data-theme="dark"] {
-    --ink: #e8eef6;
-    --ink-2: #b7c5d8;
-    --ink-3: #93a5bd;
-    --paper: #0a2a52;
-    --paper-2: #0f3463;
-    --rule: #96683a;
-    --slate: #003d7c;
-    --slate-ink: #e8eef6;
-    --slate-ink-2: #b3c4da;
-    --prussian: #f6ae62;
-    --prussian-deep: #fbcb97;
-    --viz-accent: #8fc1ee;
-    --callout-red: #f08a8a;
-    --callout-red-bg: #3a2030;
-    --callout-amber: #e6b06a;
-    --callout-amber-bg: #33301f;
+    --ink: #dde4ec;
+    --ink-2: #a9b5c3;
+    --ink-3: #8191a3;
+    --paper: #131b23;
+    --paper-2: #18212b;
+    --rule: #5a4732;
+    --slate: #0d141b;
+    --slate-ink: #dde4ec;
+    --slate-ink-2: #8f9db0;
+    --prussian: #8fbadb;
+    --prussian-deep: #b8d4ea;
+    --viz-accent: #8fbadb;
+    --callout-red: #e07a7a;
+    --callout-red-bg: #2e1a1a;
+    --callout-amber: #d9a35a;
+    --callout-amber-bg: #2e2416;
     color-scheme: dark;
 }
 
