@@ -1,7 +1,7 @@
 /* Shared stylesheet for every guide under /guides/.
    Each guide's own assets/css/style.css imports this file and adds only what
    is specific to that guide. Colours follow the main site: charcoal ink
-   on white with red links in light mode, blue-grey with orange-tinted borders in dark mode. */
+   on white with red links in light mode, blue-grey with pale blue links in dark mode. */
 
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
 
@@ -56,7 +56,7 @@
   --bg-light: #131b23;
   --bg-white: #131b23;
   --bg-code: #0f161d;
-  --border-color: #5a4732;
+  --border-color: #283543;
   --bg-sidebar: #18212b;
   --sidebar-hover: rgba(255, 255, 255, 0.05);
   --shadow: none;

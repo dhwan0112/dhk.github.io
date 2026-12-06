@@ -47,15 +47,14 @@
     color-scheme: light;
 }
 
-/* Dark: blue-grey paper and pale blue links, with borders tinted a little
-   towards NUS Orange (#EF7C00). */
+/* Dark: blue-grey paper and pale blue links. */
 [data-theme="dark"] {
     --ink: #dde4ec;
     --ink-2: #a9b5c3;
     --ink-3: #8191a3;
     --paper: #131b23;
     --paper-2: #18212b;
-    --rule: #5a4732;
+    --rule: #283543;
     --slate: #0d141b;
     --slate-ink: #dde4ec;
     --slate-ink-2: #8f9db0;
