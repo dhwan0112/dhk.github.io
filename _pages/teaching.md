@@ -16,7 +16,7 @@ permalink: /teaching/
                 <li><strong>Competition mathematics:</strong> AMC preparation</li>
             </ul>
             <p>I write my own notes and problem sets for these sessions. The concept notes I have written are on the <a href="{{ '/notes/' | relative_url }}">Notes</a> page, in Korean.</p>
-            <p>Tutoring inquiries: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+            <p>Tutoring inquiries: <a href="mailto:{{ site.tutoring_email }}">{{ site.tutoring_email }}</a></p>
         </div>
     </header>
 </div>
