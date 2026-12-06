@@ -6,21 +6,22 @@
     box-sizing: border-box;
 }
 
-/* Palette: deep blue-grey ink and bands on white, with one blue for links.
-   The link colour is close to Prussian blue, the iron cyanide pigment that
-   is also one of the oldest molecular magnets. */
+/* Palette, light: white paper with charcoal grey ink and bands and one red
+   for links, after the red and grey of the GIST mark. Animations keep a blue
+   accent (--viz-accent) so that it stays apart from their warm colours. */
 :root {
-    --ink: #1b2632;
-    --ink-2: #455366;
-    --ink-3: #6b788a;
+    --ink: #2b2f33;
+    --ink-2: #555b61;
+    --ink-3: #696f75;
     --paper: #ffffff;
-    --paper-2: #f3f5f8;
-    --rule: #dbe1e8;
-    --slate: #24323f;
-    --slate-ink: #e8edf2;
-    --slate-ink-2: #b4c0cc;
-    --prussian: #1f5079;
-    --prussian-deep: #133856;
+    --paper-2: #f5f5f4;
+    --rule: #dcdedf;
+    --slate: #3f4649;
+    --slate-ink: #f1f2f2;
+    --slate-ink-2: #c9cdcf;
+    --prussian: #c8281c;
+    --prussian-deep: #9a1c13;
+    --viz-accent: #1f5079;
     --callout-red: #b03f3f;
     --callout-red-bg: #fbefef;
     --callout-amber: #b5742a;
@@ -46,22 +47,25 @@
     color-scheme: light;
 }
 
+/* Dark: navy paper from NUS Blue (#003D7C), with bands in that blue, and
+   borders and links in a pale tint of NUS Orange (#EF7C00). */
 [data-theme="dark"] {
-    --ink: #dde4ec;
-    --ink-2: #a9b5c3;
-    --ink-3: #8191a3;
-    --paper: #131b23;
-    --paper-2: #18212b;
-    --rule: #283543;
-    --slate: #0d141b;
-    --slate-ink: #dde4ec;
-    --slate-ink-2: #8f9db0;
-    --prussian: #8fbadb;
-    --prussian-deep: #b8d4ea;
-    --callout-red: #e07a7a;
-    --callout-red-bg: #2e1a1a;
-    --callout-amber: #d9a35a;
-    --callout-amber-bg: #2e2416;
+    --ink: #e8eef6;
+    --ink-2: #b7c5d8;
+    --ink-3: #93a5bd;
+    --paper: #0a2a52;
+    --paper-2: #0f3463;
+    --rule: #96683a;
+    --slate: #003d7c;
+    --slate-ink: #e8eef6;
+    --slate-ink-2: #b3c4da;
+    --prussian: #f6ae62;
+    --prussian-deep: #fbcb97;
+    --viz-accent: #8fc1ee;
+    --callout-red: #f08a8a;
+    --callout-red-bg: #3a2030;
+    --callout-amber: #e6b06a;
+    --callout-amber-bg: #33301f;
     color-scheme: dark;
 }
 
@@ -1234,7 +1238,7 @@ sub, sup {
 
 .post-body .amm-warning { border-left-color: var(--callout-red); background-color: var(--callout-red-bg); }
 .post-body .amm-caution { border-left-color: var(--callout-amber); background-color: var(--callout-amber-bg); }
-.post-body .amm-note    { border-left-color: var(--prussian); background-color: var(--paper-2); }
+.post-body .amm-note    { border-left-color: var(--viz-accent); background-color: var(--paper-2); }
 
 .post-body .amm-label {
     display: block;
@@ -1551,7 +1555,7 @@ math mtable[columnlines$="solid"] > mtr > mtd:last-child {
 .nv-player {
     --nv-ink: var(--ink);
     --nv-paper: var(--paper);
-    --nv-accent: var(--prussian);
+    --nv-accent: var(--viz-accent);
     --nv-warm: var(--callout-red);
     --nv-warm2: var(--callout-amber);
     max-width: 480px;

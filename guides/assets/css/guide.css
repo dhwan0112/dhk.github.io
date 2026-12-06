@@ -1,7 +1,7 @@
 /* Shared stylesheet for every guide under /guides/.
    Each guide's own assets/css/style.css imports this file and adds only what
-   is specific to that guide. Colours follow the main site: deep blue-grey ink
-   on white, a pale blue-grey sidebar, and one blue for links. */
+   is specific to that guide. Colours follow the main site: charcoal ink
+   on white with red links in light mode, navy with pale orange in dark mode. */
 
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
 
@@ -12,23 +12,23 @@
 }
 
 :root {
-  --primary-color: #24323f;
-  --secondary-color: #133856;
-  --accent-color: #1f5079;
-  --text-dark: #1b2632;
-  --text-light: #455366;
-  --text-muted: #6b788a;
+  --primary-color: #3f4649;
+  --secondary-color: #9a1c13;
+  --accent-color: #c8281c;
+  --text-dark: #2b2f33;
+  --text-light: #555b61;
+  --text-muted: #696f75;
   --bg-light: #ffffff;
   --bg-white: #ffffff;
-  --bg-code: #f3f5f8;
-  --border-color: #dbe1e8;
-  --bg-sidebar: #f3f5f8;
-  --sidebar-hover: rgba(36, 50, 63, 0.06);
+  --bg-code: #f5f5f4;
+  --border-color: #dcdedf;
+  --bg-sidebar: #f5f5f4;
+  --sidebar-hover: rgba(63, 70, 73, 0.07);
   --sidebar-width: 280px;
   --shadow: none;
   --shadow-lg: none;
 
-  --syntax-comment: #6b788a;
+  --syntax-comment: #696f75;
   --syntax-keyword: #1f5079;
   --syntax-keyword2: #6b4f99;
   --syntax-number: #a4532a;
@@ -47,35 +47,35 @@
 
 /* Dark mode follows the main site: the saved choice, else the system setting */
 [data-theme="dark"] {
-  --primary-color: #dde4ec;
-  --secondary-color: #b8d4ea;
-  --accent-color: #8fbadb;
-  --text-dark: #dde4ec;
-  --text-light: #a9b5c3;
-  --text-muted: #8191a3;
-  --bg-light: #131b23;
-  --bg-white: #131b23;
-  --bg-code: #0f161d;
-  --border-color: #283543;
-  --bg-sidebar: #18212b;
+  --primary-color: #e8eef6;
+  --secondary-color: #fbcb97;
+  --accent-color: #f6ae62;
+  --text-dark: #e8eef6;
+  --text-light: #b7c5d8;
+  --text-muted: #93a5bd;
+  --bg-light: #0a2a52;
+  --bg-white: #0a2a52;
+  --bg-code: #072142;
+  --border-color: #96683a;
+  --bg-sidebar: #0f3463;
   --sidebar-hover: rgba(255, 255, 255, 0.05);
   --shadow: none;
   --shadow-lg: none;
 
-  --syntax-comment: #8191a3;
-  --syntax-keyword: #8fbadb;
+  --syntax-comment: #93a5bd;
+  --syntax-keyword: #8fc1ee;
   --syntax-keyword2: #b9a3e0;
   --syntax-number: #e0a86f;
   --syntax-string: #8cc9a3;
 
-  --note-bg: #1a2a3a;
-  --note-border: #8fbadb;
-  --tip-bg: #18291f;
+  --note-bg: #0f3463;
+  --note-border: #8fc1ee;
+  --tip-bg: #123a4a;
   --tip-border: #6fbf8f;
-  --warning-bg: #2e2416;
-  --warning-border: #d9a35a;
-  --caution-bg: #2e1a1a;
-  --caution-border: #e07a7a;
+  --warning-bg: #33301f;
+  --warning-border: #e6b06a;
+  --caution-bg: #3a2030;
+  --caution-border: #f08a8a;
   color-scheme: dark;
 }
 
