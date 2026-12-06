@@ -471,6 +471,39 @@ sub, sup {
     margin-bottom: 0.3rem !important;
 }
 
+.school-head,
+.entry-school {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.school-head {
+    margin-bottom: 0.75rem;
+}
+
+.school-head h2 {
+    margin-bottom: 0;
+}
+
+.entry-school {
+    align-items: flex-start;
+    gap: 0.85rem;
+}
+
+.school-logo {
+    flex: none;
+    width: 3.5rem;
+    height: 3.5rem;
+    object-fit: contain;
+}
+
+.entry-school .school-logo {
+    width: 2.25rem;
+    height: 2.25rem;
+    margin-top: 0.15rem;
+}
+
 .project-tools {
     color: var(--ink-3);
     font-size: 0.92rem;

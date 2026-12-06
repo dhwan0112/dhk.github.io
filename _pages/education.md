@@ -7,8 +7,24 @@ permalink: /education/
 <div class="prose-page">
 
 <article class="project">
-    <p class="project-when">August 2022 to present</p>
-    <h2>National University of Singapore</h2>
+    <div class="school-head">
+        <img class="school-logo" src="{{ '/assets/img/schools/gist.png' | relative_url }}" alt="" loading="lazy">
+        <div>
+            <p class="project-when">From March 2027</p>
+            <h2>Gwangju Institute of Science and Technology (GIST)</h2>
+        </div>
+    </div>
+    <p>Entering in March 2027.</p>
+</article>
+
+<article class="project">
+    <div class="school-head">
+        <img class="school-logo" src="{{ '/assets/img/schools/nus.png' | relative_url }}" alt="" loading="lazy">
+        <div>
+            <p class="project-when">August 2022 to present</p>
+            <h2>National University of Singapore</h2>
+        </div>
+    </div>
     <p>B.Sc. (Honours) in Chemistry, computational chemistry with Asst. Prof. Liviu Ungur. Leave of absence in AY2022/23 Semester 2.</p>
     <p>Cumulative GPA 3.71 / 5.00 (Honours with Merit). Semester GPA rose from 3.30 to 4.25 over six semesters, the latest being AY2025/26 Semester 1.</p>
     <p>Research modules: CM2288 (B+), CM3288 (A) and CM3289 (A). See <a href="{{ '/research/' | relative_url }}">Research</a>.</p>
@@ -25,21 +41,36 @@ permalink: /education/
 </article>
 
 <article class="project">
-    <p class="project-when">2021</p>
-    <h2>University of Hong Kong</h2>
+    <div class="school-head">
+        <img class="school-logo" src="{{ '/assets/img/schools/hku.png' | relative_url }}" alt="" loading="lazy">
+        <div>
+            <p class="project-when">2021</p>
+            <h2>University of Hong Kong</h2>
+        </div>
+    </div>
     <p>Started a chemistry degree, then transferred to NUS.</p>
 </article>
 
 <article class="project">
-    <p class="project-when">Graduated May 2021</p>
-    <h2>Korea International School, Jeju</h2>
+    <div class="school-head">
+        <img class="school-logo" src="{{ '/assets/img/schools/kis.png' | relative_url }}" alt="" loading="lazy">
+        <div>
+            <p class="project-when">Graduated May 2021</p>
+            <h2>Korea International School, Jeju</h2>
+        </div>
+    </div>
     <p>High school diploma. SAT 1500, TOEFL 112.</p>
     <p>AP courses: Chemistry, Biology, Physics C (Mechanics; Electricity and Magnetism), Physics 1, Environmental Science, Chinese, Seminar and Research.</p>
 </article>
 
 <article class="project">
-    <p class="project-when">2014 to 2016</p>
-    <h2>Reedley International School, Philippines</h2>
+    <div class="school-head">
+        <img class="school-logo" src="{{ '/assets/img/schools/reedley.png' | relative_url }}" alt="" loading="lazy">
+        <div>
+            <p class="project-when">2014 to 2016</p>
+            <h2>Reedley International School, Philippines</h2>
+        </div>
+    </div>
     <p>Middle school.</p>
 </article>
 
