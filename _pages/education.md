@@ -28,7 +28,8 @@ permalink: /education/
     <p>B.Sc. (Honours) in Chemistry, computational chemistry with Asst. Prof. Liviu Ungur. Leave of absence in AY2022/23 Semester 2.</p>
     <p>Cumulative GPA 3.71 / 5.00 (Honours with Merit). Semester GPA rose from 3.30 to 4.25 over six semesters, the latest being AY2025/26 Semester 1.</p>
     <p>Research modules: CM2288 (B+), CM3288 (A) and CM3289 (A). See <a href="{{ '/research/' | relative_url }}">Research</a>.</p>
-    <h3>Coursework closest to my research</h3>
+    <details class="more-block">
+    <summary>Coursework closest to my research</summary>
     <dl class="courses">
         <dt>CM3212 Transition Metal Chemistry</dt>
         <dd>From the Jahn–Teller theorem to kainosymmetry in <em>d</em>- and <em>f</em>-block compounds; MOFs and COFs; nuclear chemistry.</dd>
@@ -38,6 +39,7 @@ permalink: /education/
         <dd>Band structure and device physics, hands-on fabrication, and forecasting the output of PV panels.</dd>
     </dl>
     <p>Also: CM3111 Inorganic and Organometallic Chemistry, CM3131 Applications of Physical Chemistry, CM3141 Instrumental Techniques in Analytical Chemistry, CM3192 Physical and Analytical Chemistry Experiments, CM3252 Introduction to Polymer Science.</p>
+    </details>
 </article>
 
 <article class="project">
