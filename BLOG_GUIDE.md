@@ -279,6 +279,9 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 35-10-01 | Blog: LAMMPS z 밀도 프로파일 (ASE, pandas) |
 | 35-20-01 | Blog: PPPM vs MSM, Cu–벤젠–에탄올 |
 | 40-10-01 | Notes: Doppler 효과 (`doppler-effect`) |
+| 41-05-01 | Notes: Ohm 법칙 (`ohm-law`) |
+| 41-05-02 | Notes: 저항의 직렬과 병렬 연결 (`resistors-in-series-and-parallel`) |
+| 41-05-03 | Notes: Kirchhoff 법칙 (`kirchhoff-laws`) |
 | 41-40-01 | Notes: Cherenkov 복사 (`cherenkov-radiation`) |
 | 44-05-01 | Notes: Miller 지수 (`miller-indices`) |
 | 44-10-01 | Notes: Bragg 법칙 (`bragg-law`) |

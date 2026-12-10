@@ -142,6 +142,9 @@
       name: 전자기학
       en: Electromagnetism
       topics:
+        - code: "41-05"
+          name: 직류 회로
+          blurb: "전압과 전류의 비가 일정하다는 Ohm 법칙과 비저항·유동 속도·전력, 직렬과 병렬 연결의 합성 저항, 접점과 고리에 대한 Kirchhoff 법칙으로 푸는 회로와 Wheatstone 다리."
         - code: "41-10"
           name: 자기장이란
           blurb: "전류 요소를 더해 자기장을 구하는 Biot-Savart 법칙과, 원형 전류 고리가 멀리서 자기 쌍극자가 되는 과정."
