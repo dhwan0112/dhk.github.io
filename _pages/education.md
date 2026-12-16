@@ -14,7 +14,7 @@ permalink: /education/
             <h2>Gwangju Institute of Science and Technology (GIST)</h2>
         </div>
     </div>
-    <p>Integrated M.S./Ph.D. programme, entering in March 2027.</p>
+    <p>Integrated M.S./Ph.D. programme, Department of Materials Science and Engineering, entering in March 2027.</p>
 </article>
 
 <article class="project">
