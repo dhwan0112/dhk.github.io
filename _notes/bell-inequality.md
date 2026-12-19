@@ -6,7 +6,7 @@ date: 2026-12-02
 title: "Bell 부등식"
 tags: [Physics, Quantum Mechanics, Entanglement, Bell Inequality, JavaScript, Simulation]
 description: "멀리 떨어진 두 입자의 측정 결과가 미리 정해진 값(숨은 변수)과 각자의 측정 방향만으로 결정된다면, 네 가지 방향 조합의 상관을 더한 CHSH 값은 2를 넘지 못한다. 양자역학의 singlet 상태는 방향을 45° 간격으로 잡을 때 2√2 = 2.828을 준다. 숨은 변수 모형과 양자역학의 확률로 각각 2만 쌍을 뽑으면 1.983과 2.833이 나온다."
-related: [maxwell-boltzmann-distribution-from-collisions, bloch-theorem, schrodinger-equation]
+related: [maxwell-boltzmann-distribution-from-collisions, bloch-theorem, schrodinger-equation, stern-gerlach-experiment]
 ---
 
 NOTE 46-10-01 · Bell 부등식
@@ -41,7 +41,7 @@ $$S = E(\mathbf a, \mathbf b) - E(\mathbf a, \mathbf b') + E(\mathbf a', \mathbf
 
 ### A. 필요한 개념
 
-1. 스핀 1/2과 Pauli 행렬, 두 입자 상태의 텐서곱.
+1. 스핀 1/2과 Pauli 행렬(NOTE 46-08-01의 3.G), 두 입자 상태의 텐서곱.
 2. 연산자의 기댓값과 교환자. 교환하는 연산자의 동시 고유 상태는 NOTE 45-10-01에서도 쓴 도구다.
 3. 표본 평균의 표준 오차가 $$1/\sqrt N$$로 줄어든다는 것(NOTE 31-20-01의 입자 수에 따른 수렴과 같은 성질).
 
@@ -234,6 +234,7 @@ $$\sigma_S = \sqrt{\frac{4}{N}\sum_{j=1}^{4}\bigl(1 - E_j^2\bigr)}$$
 |---|---|
 | NOTE 45-10-01 | [Bloch 정리]({{ '/notes/bloch-theorem/' | relative_url }}). 교환하는 연산자와 동시 고유 상태 |
 | NOTE 31-20-01 | [Maxwell-Boltzmann 분포]({{ '/notes/maxwell-boltzmann-distribution-from-collisions/' | relative_url }}). 표본 수에 따른 $$1/\sqrt N$$ 수렴 |
+| NOTE 46-08-01 | [Stern-Gerlach 실험]({{ '/notes/stern-gerlach-experiment/' | relative_url }}). 스핀 1/2의 측정과 기울인 분석기의 확률 $$\cos^2(\theta/2)$$ |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-quantum.js' | relative_url }}"></script>
