@@ -6,7 +6,7 @@ date: 2026-12-02
 title: "삼각함수"
 tags: [Math, Functions, Trigonometry, Unit Circle]
 prerequisites: [coordinate-plane-and-graph-sketching, function-transformations-and-inverses]
-related: [plane-transformations-and-rotation, polar-coordinates, exponential-function, bragg-law, cherenkov-radiation]
+related: [basic-trigonometric-identities, trigonometric-addition-formulas, trigonometric-product-and-sum-formulas, plane-transformations-and-rotation, polar-coordinates, exponential-function, bragg-law, cherenkov-radiation]
 description: "cos θ와 sin θ는 단위원 위에서 각 θ에 놓인 점의 x좌표와 y좌표다. 이 정의 하나에서 호도법, 사분면별 부호, 대칭 공식, 주기, 그래프, tan θ의 점근선, 덧셈정리가 차례로 나온다. 단위원 위를 도는 점이 sin, cos, tan 그래프를 그려 가는 과정을 애니메이션으로 확인한다."
 ---
 
@@ -28,8 +28,9 @@ NOTE 12-40-01 · 삼각함수
 ### B. 적용 범위
 
 1. 실수 각 θ에 대한 sin θ, cos θ, tan θ에 적용한다.
-2. 역수 함수 sec θ, csc θ, cot θ는 정의만 적는다.
-3. 역삼각함수, 삼각함수의 미분과 급수 전개는 다루지 않는다.
+2. 역수 함수 sec θ, csc θ, cot θ는 정의만 적는다. 여섯 함수 사이의 항등식은 NOTE 12-40-02 에서 다룬다.
+3. 항등식은 3.G 에서 덧셈정리와 배각 공식까지만 유도한다. 항등식 45개 전체의 증명은 NOTE 12-40-02, 12-40-03, 12-40-04 에 있다.
+4. 역삼각함수, 삼각함수의 미분과 급수 전개는 다루지 않는다.
 
 ### C. 결과 요약
 
@@ -38,7 +39,7 @@ NOTE 12-40-01 · 삼각함수
 3. $$\tan\theta$$는 직선 OP의 기울기이며, 접선 $$x = 1$$ 위에서 높이로 나타난다.
 4. sin과 cos의 주기는 2π, tan의 주기는 π이다.
 5. 원이 x축, y축, 직선 y = x에 대해 대칭이므로 대칭 공식이 성립한다.
-6. $$\cos^2\theta + \sin^2\theta = 1$$은 점이 단위원 위에 있다는 조건 자체다.
+6. $$\cos^2\theta + \sin^2\theta = 1$$은 점이 단위원 위에 있다는 조건 자체다. 덧셈정리는 단위원 위 두 점 사이의 거리에서 나온다.
 7. $$y = a\sin\bigl(b(x - c)\bigr) + d$$의 진폭은 $$\lvert a\rvert$$, 주기는 $$2\pi/\lvert b\rvert$$이다.
 
 ## 2. 준비 정보
@@ -107,7 +108,7 @@ rad는 길이를 길이로 나눈 값이므로 차원이 없다. 단위 표시�
 1. 단위원(unit circle)은 원점이 중심이고 반지름이 1인 원 $$x^2 + y^2 = 1$$이다.
 2. 점 $$(1, 0)$$에서 출발해 원을 따라 반시계 방향으로 길이 θ만큼 이동한 점을 P로 둔다. θ < 0이면 시계 방향으로 이동한다.
 3. 반지름이 1이므로 3.A 의 정의에서 이동한 호의 길이 θ가 곧 각이다.
-4. P의 좌표로 cos과 sin을 정의한다.
+4. P의 좌표로 cos과 sin을 정의한다[[2]](#ref-2).
 
 $$
 P = (\cos\theta,\ \sin\theta)
@@ -119,7 +120,7 @@ $$
 \tan\theta = \frac{\sin\theta}{\cos\theta}
 $$
 
-6. 역수 함수를 정의한다. $$\sec\theta = 1/\cos\theta$$, $$\csc\theta = 1/\sin\theta$$, $$\cot\theta = \cos\theta/\sin\theta$$이다.
+6. 역수 함수를 정의한다. $$\sec\theta = 1/\cos\theta$$, $$\csc\theta = 1/\sin\theta$$, $$\cot\theta = \cos\theta/\sin\theta$$이다. sec는 $$\cos\theta \neq 0$$일 때, csc와 cot은 $$\sin\theta \neq 0$$일 때만 정의한다. 여섯 함수를 선분의 길이로 나타낸 그림은 NOTE 12-40-02 3.A 에 있다.
 7. 예각에서 삼각비와 일치함을 확인한다.
    1. P에서 x축에 수선을 내리면 빗변이 1인 직각삼각형이 생긴다.
    2. 밑변은 $$\cos\theta$$, 높이는 $$\sin\theta$$이다.
@@ -140,7 +141,7 @@ $$
    3. 따라서 PP′ = 1이고 $$\sin\tfrac{\pi}{6} = \tfrac{1}{2}$$이다.
    4. $$\cos\tfrac{\pi}{6} = \sqrt{1 - \tfrac{1}{4}} = \tfrac{\sqrt{3}}{2}$$이다.
 3. $$\theta = \pi/3$$은 π/6의 두 좌표를 바꾼 값이다. 근거는 3.D 의 y = x 대칭이다.
-4. 결과를 표로 적는다.
+4. 결과를 표로 적는다[[3]](#ref-3).
 
 | θ | 0 | π/6 | π/4 | π/3 | π/2 |
 |---|---|---|---|---|---|
@@ -174,8 +175,8 @@ sin 값은 $$\tfrac{\sqrt{0}}{2}, \tfrac{\sqrt{1}}{2}, \tfrac{\sqrt{2}}{2}, \tfr
 | 원점 | $$\pi + \theta$$ | $$(-x, -y)$$ | $$\cos(\pi + \theta) = -\cos\theta$$, $$\sin(\pi + \theta) = -\sin\theta$$ |
 | y = x | $$\tfrac{\pi}{2} - \theta$$ | $$(y, x)$$ | $$\cos(\tfrac{\pi}{2} - \theta) = \sin\theta$$, $$\sin(\tfrac{\pi}{2} - \theta) = \cos\theta$$ |
 
-3. 첫 줄에서 cos은 짝함수, sin은 홀함수임을 확인한다.
-4. y = x 대칭의 각을 확인한다. 직선 y = x의 각은 π/4이므로 각 θ의 반사는 $$2\cdot\tfrac{\pi}{4} - \theta$$이다.
+3. 첫 줄에서 cos은 짝함수(우함수), sin은 홀함수(기함수)임을 확인한다.
+4. y = x 대칭의 각을 확인한다. 직선 y = x의 각은 π/4이므로 각 θ의 반사는 $$2\cdot\tfrac{\pi}{4} - \theta$$이다. 이 줄의 두 식이 여각 항등식이다.
 
 <figure>
 <div class="nv-player" data-nv="unit-circle-symmetry" aria-label="Animation: a point at angle theta on the unit circle and its mirror images at minus theta, pi minus theta and pi plus theta form a rectangle whose corner coordinates differ only in sign; then the reflection in the line y equals x gives the point at pi over 2 minus theta with the two coordinates swapped"></div>
@@ -278,11 +279,17 @@ $$
 1 + \tan^2\theta = \sec^2\theta
 $$
 
-3. 덧셈정리를 유도한다. 단위원 위의 두 점 $$A = (\cos\alpha, \sin\alpha)$$, $$B = (\cos\beta, \sin\beta)$$를 잡는다.
+3. 양변을 $$\sin^2\theta$$로 나눈다. $$\sin\theta \neq 0$$일 때 성립한다.
+
+$$
+1 + \cot^2\theta = \csc^2\theta
+$$
+
+4. 덧셈정리를 유도한다. 단위원 위의 두 점 $$A = (\cos\alpha, \sin\alpha)$$, $$B = (\cos\beta, \sin\beta)$$를 잡는다.
    1. 두 점 사이 거리의 제곱을 계산한다.
 
    $$
-   AB^2 = (\cos\alpha - \cos\beta)^2 + (\sin\alpha - \sin\beta)^2 = 2 - 2(\cos\alpha\cos\beta + \sin\alpha\sin\beta)
+   AB^2 = (\cos\alpha - \cos\beta)^2 + (\sin\alpha - \sin\beta)^2 = 2 - 2(\cos\alpha\,\cos\beta + \sin\alpha\,\sin\beta)
    $$
 
    2. 원 전체를 −β만큼 돌린다. B는 $$(1, 0)$$으로, A는 $$(\cos(\alpha - \beta), \sin(\alpha - \beta))$$로 간다.
@@ -295,30 +302,41 @@ $$
    4. 두 식을 같다고 놓는다.
 
    $$
-   \cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta
+   \cos(\alpha - \beta) = \cos\alpha\,\cos\beta + \sin\alpha\,\sin\beta
    $$
 
-4. β 자리에 −β를 넣고 3.D 의 짝함수·홀함수 성질을 쓴다.
+5. β 자리에 −β를 넣고 3.D 의 짝함수·홀함수 성질을 쓴다.
 
 $$
-\cos(\alpha + \beta) = \cos\alpha\cos\beta - \sin\alpha\sin\beta
+\cos(\alpha + \beta) = \cos\alpha\,\cos\beta - \sin\alpha\,\sin\beta
 $$
 
-5. sin의 덧셈정리를 얻는다. $$\sin(\alpha + \beta) = \cos\bigl(\tfrac{\pi}{2} - \alpha - \beta\bigr)$$에 3.G.3 의 결과를 적용한다.
+6. sin의 덧셈정리를 얻는다. 3.D 의 y = x 대칭에서 $$\sin(\alpha + \beta) = \cos\bigl((\tfrac{\pi}{2} - \alpha) - \beta\bigr)$$이다. 여기에 3.G.4 의 결과를 적용한다.
 
 $$
-\sin(\alpha + \beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta
+\sin(\alpha + \beta) = \sin\alpha\,\cos\beta + \cos\alpha\,\sin\beta
 $$
 
-6. $$\beta = \alpha$$를 넣어 배각 공식을 얻는다.
+7. sin의 식을 cos의 식으로 나눈다. 분자와 분모를 $$\cos\alpha\,\cos\beta$$로 나누면 tan의 덧셈정리가 된다. $$\cos\alpha$$, $$\cos\beta$$, $$\cos(\alpha + \beta)$$가 모두 0이 아닐 때 성립한다.
 
 $$
-\sin 2\alpha = 2\sin\alpha\cos\alpha, \qquad \cos 2\alpha = \cos^2\alpha - \sin^2\alpha = 1 - 2\sin^2\alpha = 2\cos^2\alpha - 1
+\tan(\alpha + \beta) = \frac{\tan\alpha + \tan\beta}{1 - \tan\alpha\,\tan\beta}
+$$
+
+8. $$\beta = \alpha$$를 넣어 배각 공식을 얻는다.
+
+$$
+\sin 2\alpha = 2\sin\alpha\,\cos\alpha, \qquad \cos 2\alpha = \cos^2\alpha - \sin^2\alpha = 1 - 2\sin^2\alpha = 2\cos^2\alpha - 1
 $$
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
 $$\sin(\alpha + \beta) = \sin\alpha + \sin\beta$$는 성립하지 않는다. $$\alpha = \beta = \tfrac{\pi}{2}$$를 넣으면 좌변은 $$\sin\pi = 0$$, 우변은 2이다. sin은 선형 함수가 아니다.
+</div>
+
+<div class="amm-note" markdown="1">
+<span class="amm-label">참고</span>
+3.G.4 의 각 단계를 풀어 쓴 증명과 현이 회전하는 그림은 NOTE 12-40-03 3.A 에 있다. 차의 식, 반각 공식, 그림 증명도 그 노트에서 다룬다. 곱을 합으로, 합을 곱으로 바꾸는 공식은 NOTE 12-40-04 에 있다. 항등식 45개 사이의 의존 관계는 NOTE 12-40-02 3.G 의 그림에 있다. 항등식의 목록은 DLMF [[4]](#ref-4)에 있다.
 </div>
 
 ### H. 일반형 y = a sin(b(x − c)) + d
@@ -402,6 +420,11 @@ $$
 3. $$\cos^2\theta + \sin^2\theta = 1$$과 덧셈정리는 단위원 위의 거리 계산에서 나온다.
 4. 일반형의 진폭, 주기, 위상 이동은 기본 그래프의 신축과 평행이동이다.
 
+### B. 후속 작업
+
+1. 여섯 함수 사이의 기본 항등식 23개는 NOTE 12-40-02 에서 증명한다.
+2. 합·차, 배각, 반각 항등식은 NOTE 12-40-03, 곱과 합의 변환은 NOTE 12-40-04 에서 증명한다.
+
 ## 6. 참고 문헌
 
 ### A. 문헌
@@ -412,6 +435,15 @@ $$
 | <span id="ref-2">[2]</span> | DLMF §4.14 | NIST Digital Library of Mathematical Functions, [§4.14 Definitions and Periodicity](https://dlmf.nist.gov/4.14). |
 | <span id="ref-3">[3]</span> | DLMF §4.17 | NIST Digital Library of Mathematical Functions, [§4.17 Special Values and Limits](https://dlmf.nist.gov/4.17). |
 | <span id="ref-4">[4]</span> | DLMF §4.21 | NIST Digital Library of Mathematical Functions, [§4.21 Identities](https://dlmf.nist.gov/4.21). |
+
+### B. 관련 노트
+
+| 노트 | 내용 |
+|---|---|
+| NOTE 12-40-02 | [삼각함수의 기본 항등식]({{ '/notes/basic-trigonometric-identities/' | relative_url }}). 몫, 역수, Pythagoras, 우함수·기함수, 여각 항등식의 증명 |
+| NOTE 12-40-03 | [삼각함수의 덧셈정리]({{ '/notes/trigonometric-addition-formulas/' | relative_url }}). 합·차, 배각, 반각 항등식의 증명 |
+| NOTE 12-40-04 | [삼각함수의 곱과 합 공식]({{ '/notes/trigonometric-product-and-sum-formulas/' | relative_url }}). 곱을 합으로, 합을 곱으로 |
+| NOTE 12-10-01 | [함수의 변환과 역함수]({{ '/notes/function-transformations-and-inverses/' | relative_url }}). 3.H 의 평행이동과 신축 |
 
 <script defer src="{{ '/assets/js/notesviz.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/notesviz-trig.js' | relative_url }}"></script>

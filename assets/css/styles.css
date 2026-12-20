@@ -1585,6 +1585,19 @@ math mtable:not([columnspacing^="0em"]) > mtr > mtd {
 
 /* Augmented matrices: browsers ignore MathML columnlines, so draw the rule that
    an array such as {rrr|r} asks for before its last column */
+/* aligned environments: browsers ignore columnalign, so set the alignment of each column here */
+math mtable[columnalign^="right left"] > mtr > mtd {
+  padding-block: 0.22em;
+}
+
+math mtable[columnalign^="right left"] > mtr > mtd:nth-child(odd) {
+  text-align: right;
+}
+
+math mtable[columnalign^="right left"] > mtr > mtd:nth-child(even) {
+  text-align: left;
+}
+
 math mtable[columnlines$="solid"] > mtr > mtd:last-child {
   border-left: 1px solid currentColor;
 }

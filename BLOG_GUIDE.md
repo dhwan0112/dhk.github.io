@@ -254,6 +254,9 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 | 12-30-01 | Notes: 지수함수 (`exponential-function`) |
 | 12-30-02 | Notes: 로그함수 (`logarithmic-function`) |
 | 12-40-01 | Notes: 삼각함수 (`trigonometric-functions`) |
+| 12-40-02 | Notes: 삼각함수의 기본 항등식 (`basic-trigonometric-identities`) |
+| 12-40-03 | Notes: 삼각함수의 덧셈정리 (`trigonometric-addition-formulas`) |
+| 12-40-04 | Notes: 삼각함수의 곱과 합 공식 (`trigonometric-product-and-sum-formulas`) |
 | 12-50-01 | Notes: 극좌표계 (`polar-coordinates`) |
 | 12-50-02 | Notes: 원통좌표계와 구좌표계 (`cylindrical-and-spherical-coordinates`) |
 | 13-10-01 | Notes: 행렬 (`matrix`) |
