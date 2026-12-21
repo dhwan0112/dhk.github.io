@@ -13,6 +13,8 @@ related: [length-contraction-and-time-dilation, trigonometric-functions, exponen
 NOTE 48-10-02 · Lorentz 변환
 {: .amm-id}
 
+달리는 기차 안에서 잰 사건의 위치와 시각을 땅에서 잰 값으로 바꾸려면 어떤 규칙을 써야 하는가? 일상의 속도에서는 $$x' = x - vt$$, $$t' = t$$로 충분하지만, 이 규칙은 빛의 속력이 어느 관성계에서나 같다는 사실과 맞지 않는다. 이 노트는 상대성 원리와 광속 불변만으로 그 자리를 대신하는 Lorentz 변환을 유도하고, 이 변환이 시공간 도표 위에서 어떻게 보이는지와 속도가 더해지는 규칙을 다룬다.
+
 ## 1. 일반 사항
 
 ### A. 목적
