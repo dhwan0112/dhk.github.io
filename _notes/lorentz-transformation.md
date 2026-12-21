@@ -66,38 +66,43 @@ $$x' = \gamma\,(x - vt), \qquad y' = y, \qquad z' = z, \qquad t' = \gamma\left(t
 
 ### A. 변환식의 유도
 
-1. 사건 하나를 S에서는 $$(x, t)$$, S′에서는 $$(x', t')$$으로 적는다. 변환이 일차식이라고 둔다. 힘을 받지 않는 물체의 등속 직선 운동은 어느 관성계에서도 등속 직선 운동이어야 하기 때문이다.
+같은 사건을 두 관성계가 각자의 좌표로 적는다. S에서는 $$(x, t)$$, S′에서는 $$(x', t')$$이다. 한쪽 좌표에서 다른 쪽 좌표를 얻는 규칙을 찾는 것이 목표이고, 재료는 상대성 원리와 광속 불변 둘뿐이다.
+
+먼저 변환의 꼴을 좁힌다. 변환은 일차식이어야 한다. 힘을 받지 않는 물체의 등속 직선 운동은 어느 관성계에서도 등속 직선 운동이어야 하기 때문이다.
 
 $$x' = Ax + Bt$$
 
-2. S′의 원점 $$x' = 0$$은 S에서 $$x = vt$$로 움직인다. 1에 넣으면 $$B = -vA$$다.
+계수 둘 가운데 하나는 바로 정해진다. S′의 원점 $$x' = 0$$은 S에서 $$x = vt$$로 움직이므로, 위 식에 넣으면 $$B = -vA$$다.
 
-$$x' = A\,(x - vt)$$
+$$\displaystyle x' = A\,(x - vt) \tag{1}$$
 
-3. S′에서 보면 S가 $$-v$$로 움직인다. 상대성 원리에 따라 역변환은 $$v$$의 부호만 바뀐 같은 꼴이고, 계수 $$A$$는 같다.
+이제 같은 상황을 S′에서 본다. S′에서 보면 S가 $$-v$$로 움직인다. 상대성 원리에 따르면 두 관성계는 대등하므로, 역변환은 $$v$$의 부호만 바뀐 같은 꼴이고 계수 $$A$$도 같다.
 
-$$x = A\,(x' + vt')$$
+$$\displaystyle x = A\,(x' + vt') \tag{2}$$
 
-4. 두 원점이 겹친 순간 원점에서 $$+x$$ 방향으로 빛을 보낸다. 광속 불변에 따라 이 빛은 S에서 $$x = ct$$, S′에서 $$x' = ct'$$을 따른다. 2와 3에 넣는다.
+남은 미지수는 $$A$$ 하나이고, 이것을 정하는 데 광속 불변을 쓴다. 두 원점이 겹친 순간 원점에서 $$+x$$ 방향으로 빛을 보낸다. 이 빛은 S에서 $$x = ct$$, S′에서 $$x' = ct'$$을 따른다. 식 (1)과 (2)에 넣으면 다음과 같다.
 
 $$ct' = A\,(c - v)\,t, \qquad ct = A\,(c + v)\,t'$$
 
-5. 두 식을 변끼리 곱하고 $$tt'$$으로 나눈다.
+두 식을 변끼리 곱하고 $$tt'$$으로 나누면 $$t$$와 $$t'$$이 사라지고 $$A$$만 남는다.
 
 $$c^2 = A^2\,(c^2 - v^2) \quad\Longrightarrow\quad A = \frac{1}{\sqrt{1 - v^2/c^2}} = \gamma$$
 
-6. 3에 2를 넣어 $$t'$$을 구한다. $$1 - 1/\gamma^2 = \beta^2$$을 쓴다.
+제곱근의 부호는 양으로 잡는다. 두 관성계의 $$x$$축이 같은 방향을 향하고, $$v \to 0$$에서 변환이 $$x' = x$$로 돌아가야 하기 때문이다.
+
+공간 좌표의 변환이 정해졌으니 시간의 변환은 따라 나온다. 식 (2)에 식 (1)을 넣어 $$t'$$에 대해 풀고 $$1 - 1/\gamma^2 = \beta^2$$을 쓴다.
 
 $$t' = \frac{1}{v}\left(\frac{x}{\gamma} - x'\right) = \frac{\gamma}{v}\left[\left(\frac{1}{\gamma^2} - 1\right)x + vt\right] = \gamma\left(t - \frac{vx}{c^2}\right)$$
 
-7. 운동에 수직인 방향의 좌표는 바뀌지 않는다. $$y' = ky$$라 두면 상대성 원리에 따라 역변환도 $$y = ky'$$이어야 하므로 $$k^2 = 1$$이고, $$v \to 0$$에서 $$k = 1$$이다.
-8. 시간을 길이의 단위 $$ct$$로 적으면 두 식의 꼴이 같아진다.
+운동에 수직인 방향의 좌표는 바뀌지 않는다. $$y' = ky$$라 두면 상대성 원리에 따라 역변환도 $$y = ky'$$이어야 하므로 $$k^2 = 1$$이고, $$v \to 0$$에서 $$k = 1$$이다.
 
-$$x' = \gamma\,(x - \beta\,ct), \qquad ct' = \gamma\,(ct - \beta\,x)$$
+결과를 한 줄에 모은다. 시간을 길이의 단위 $$ct$$로 적으면 두 식의 꼴이 같아지고, 공간과 시간이 서로 섞인다는 점이 잘 드러난다.
 
-9. 역변환은 $$\beta$$의 부호를 바꾼 것이다.
+$$\displaystyle x' = \gamma\,(x - \beta\,ct), \qquad ct' = \gamma\,(ct - \beta\,x) \tag{3}$$
 
-$$x = \gamma\,(x' + \beta\,ct'), \qquad ct = \gamma\,(ct' + \beta\,x')$$
+역변환은 $$\beta$$의 부호를 바꾼 것이다.
+
+$$\displaystyle x = \gamma\,(x' + \beta\,ct'), \qquad ct = \gamma\,(ct' + \beta\,x') \tag{4}$$
 
 <div class="amm-note" markdown="1">
 <span class="amm-label">참고</span>
@@ -106,15 +111,15 @@ $$t'$$의 식에 있는 $$-vx/c^2$$ 항이 동시성의 상대성이다. S에서
 
 ### B. 시공간 간격
 
-1. 3.A.8의 두 식을 제곱해 뺀다.
+좌표가 관성계마다 달라진다면, 달라지지 않는 것은 무엇인가? 식 (3)의 두 식을 제곱해 빼 보면 답이 나온다.
 
 $$(ct')^2 - x'^2 = \gamma^2\left[(ct - \beta x)^2 - (x - \beta\,ct)^2\right] = \gamma^2\,(1 - \beta^2)\left[(ct)^2 - x^2\right] = (ct)^2 - x^2$$
 
-2. 두 사건 사이의 좌표 차에도 같은 식이 성립한다. 다음 양을 시공간 간격이라 하고, 모든 관성계에서 값이 같다.
+$$\gamma^2(1 - \beta^2) = 1$$이어서 $$\beta$$가 식에서 사라졌다. 두 사건 사이의 좌표 차에도 같은 식이 성립한다. 다음 양을 시공간 간격이라 하고, 모든 관성계에서 값이 같다.
 
 $$s^2 = (c\,\Delta t)^2 - (\Delta x)^2 - (\Delta y)^2 - (\Delta z)^2$$
 
-3. $$s^2$$의 부호는 관성계와 무관하므로 두 사건의 관계를 셋으로 나눈다.
+값이 같으니 부호도 관성계와 무관하다. 그래서 두 사건의 관계는 $$s^2$$의 부호에 따라 셋으로 나뉜다.
 
 | $$s^2$$ | 이름 | 뜻 |
 |---|---|---|
@@ -122,7 +127,7 @@ $$s^2 = (c\,\Delta t)^2 - (\Delta x)^2 - (\Delta y)^2 - (\Delta z)^2$$
 | 0 | 빛꼴(lightlike) | 빛 신호 하나가 두 사건을 잇는다 |
 | 음수 | 공간꼴(spacelike) | 두 사건이 동시인 관성계가 있다. 순서는 관성계에 따라 뒤바뀔 수 있다 |
 
-4. 공간꼴로 떨어진 두 사건은 $$c$$ 이하의 신호로 이을 수 없다. 순서가 뒤바뀌어도 한 사건이 다른 사건의 원인이 될 수 없으므로 인과 관계는 깨지지 않는다.
+공간꼴로 떨어진 두 사건의 순서가 뒤바뀔 수 있다면 원인과 결과도 뒤집히는가? 그렇지 않다. 그런 두 사건은 $$c$$ 이하의 신호로 이을 수 없다. 순서가 뒤바뀌어도 한 사건이 다른 사건의 원인이 될 수 없으므로 인과 관계는 깨지지 않는다.
 
 <figure>
 <div class="nv-player" data-nv="lorentz-minkowski" aria-label="Animation: a spacetime diagram with x horizontal and ct vertical; as beta grows from 0 to 0.6 the ct-prime axis and the x-prime axis tilt toward the dashed light line by the same angle and the primed unit grid shears with them; a fixed event E at x = 3, ct = 4.5 is projected along the primed grid onto the primed axes, giving x-prime 0.375 and ct-prime 3.375 at beta 0.6, while the interval stays 11.25"></div>
@@ -132,36 +137,38 @@ $$s^2 = (c\,\Delta t)^2 - (\Delta x)^2 - (\Delta y)^2 - (\Delta z)^2$$
 
 ### C. 시공간 도표에서의 두 축
 
-1. $$ct'$$축은 $$x' = 0$$인 사건들이다. 3.A.8에서 $$x = \beta\,ct$$이고, 이것은 S′ 원점의 세계선이다.
-2. $$x'$$축은 $$ct' = 0$$인 사건들이다. 3.A.8에서 $$ct = \beta\,x$$이고, 이것은 S′에서 $$t' = 0$$과 동시인 사건들이다.
-3. 두 직선은 직선 $$ct = x$$에 대해 서로 대칭이다. $$ct'$$축은 $$ct$$축에서, $$x'$$축은 $$x$$축에서 각 $$\arctan\beta$$만큼 빛의 세계선 쪽으로 기운다.
-4. 빛의 세계선 $$ct = x$$는 $$ct' = x'$$으로 옮겨진다. 두 관성계에서 같은 직선이다.
-5. $$x'$$축에 나란한 직선들은 S′에서 동시인 사건들의 모임이다. $$x$$축에 나란하지 않으므로 S에서는 동시가 아니다. 그림 1에서 기운 격자가 동시성의 상대성을 나타낸다.
-6. 도표 위에서 S′ 축의 눈금 한 칸은 S 축의 눈금보다 길게 그려진다. $$(x', ct') = (1, 0)$$은 $$(x, ct) = (\gamma, \gamma\beta)$$이므로 종이 위의 길이는 다음 배율로 늘어난다. $$\beta = 0.6$$에서 1.458이다.
+식 (3)을 그림으로 옮기려면 S의 도표 위에 S′의 두 축을 그리면 된다. $$ct'$$축은 $$x' = 0$$인 사건들이다. 식 (3)에서 $$x = \beta\,ct$$이고, 이것은 S′ 원점의 세계선이다. $$x'$$축은 $$ct' = 0$$인 사건들이다. 식 (3)에서 $$ct = \beta\,x$$이고, 이것은 S′에서 $$t' = 0$$과 동시인 사건들이다.
+
+두 직선은 직선 $$ct = x$$에 대해 서로 대칭이다. $$ct'$$축은 $$ct$$축에서, $$x'$$축은 $$x$$축에서 각 $$\arctan\beta$$만큼 빛의 세계선 쪽으로 기운다. 그 사이에 낀 빛의 세계선 $$ct = x$$는 $$ct' = x'$$으로 옮겨지므로 두 관성계에서 같은 직선이다.
+
+기운 축이 뜻하는 바는 이렇다. $$x'$$축에 나란한 직선들은 S′에서 동시인 사건들의 모임인데, $$x$$축에 나란하지 않으므로 S에서는 동시가 아니다. 그림 1에서 기운 격자가 동시성의 상대성을 나타낸다.
+
+눈금에는 주의할 점이 있다. 도표 위에서 S′ 축의 눈금 한 칸은 S 축의 눈금보다 길게 그려진다. $$(x', ct') = (1, 0)$$은 $$(x, ct) = (\gamma, \gamma\beta)$$이므로 종이 위의 길이는 다음 배율로 늘어난다. $$\beta = 0.6$$에서 1.458이다.
 
 $$\gamma\sqrt{1 + \beta^2} = \sqrt{\frac{1 + \beta^2}{1 - \beta^2}}$$
 
 <div class="amm-warning" markdown="1">
 <span class="amm-label">경고</span>
-시공간 도표에서 종이 위의 길이는 시공간 간격이 아니다. 기운 축 위의 길이를 자로 재어 S 축의 길이와 비교하면 틀린 결론이 나온다. 기운 축의 눈금은 6의 배율이나 3.D의 쌍곡선으로 정한다.
+시공간 도표에서 종이 위의 길이는 시공간 간격이 아니다. 기운 축 위의 길이를 자로 재어 S 축의 길이와 비교하면 틀린 결론이 나온다. 기운 축의 눈금은 위의 배율이나 3.D의 쌍곡선으로 정한다.
 </div>
 
 ### D. 쌍곡 회전
 
-1. $$\beta = \tanh\varphi$$가 되는 $$\varphi$$를 신속도(rapidity)라 한다. $$-1 < \beta < 1$$이 $$-\infty < \varphi < \infty$$에 대응한다.
-2. 항등식 $$\cosh^2\varphi - \sinh^2\varphi = 1$$에서 다음을 얻는다.
+두 축이 함께 기우는 모습은 좌표축의 회전을 떠올리게 한다. 실제로 Lorentz 변환은 회전과 거의 같은 꼴로 적을 수 있다. 그렇게 하려면 속도 대신 쓸 매개변수가 필요하다. $$\beta = \tanh\varphi$$가 되는 $$\varphi$$를 신속도(rapidity)라 한다. $$-1 < \beta < 1$$이 $$-\infty < \varphi < \infty$$에 대응한다.
+
+항등식 $$\cosh^2\varphi - \sinh^2\varphi = 1$$에서 식 (3)의 두 계수가 쌍곡선 함수가 된다.
 
 $$\gamma = \frac{1}{\sqrt{1 - \tanh^2\varphi}} = \cosh\varphi, \qquad \gamma\beta = \sinh\varphi$$
 
-3. 3.A.8을 $$\varphi$$로 적는다.
+그러므로 식 (3)을 $$\varphi$$로 적으면 다음과 같다.
 
 $$x' = x\cosh\varphi - ct\,\sinh\varphi, \qquad ct' = -x\sinh\varphi + ct\,\cosh\varphi$$
 
-4. 좌표축을 각 $$\theta$$만큼 돌렸을 때의 새 좌표(NOTE 12-05-02, 3.G)와 나란히 놓는다.
+좌표축을 각 $$\theta$$만큼 돌렸을 때의 새 좌표(NOTE 12-05-02, 3.G)와 나란히 놓고 본다.
 
 $$x' = x\cos\theta + y\sin\theta, \qquad y' = -x\sin\theta + y\cos\theta$$
 
-5. 두 식의 차이는 두 가지다. $$\cos, \sin$$이 $$\cosh, \sinh$$로 바뀌고, 첫 식의 부호가 달라진다.
+두 식의 차이는 두 가지다. $$\cos, \sin$$이 $$\cosh, \sinh$$로 바뀌고, 첫 식의 부호가 달라진다. 이 작은 차이가 아래 표의 차이를 모두 만든다.
 
 | | 회전 | Lorentz 변환 |
 |---|---|---|
@@ -171,8 +178,9 @@ $$x' = x\cos\theta + y\sin\theta, \qquad y' = -x\sin\theta + y\cos\theta$$
 | 두 축의 움직임 | 같은 방향으로 $$\theta$$ | 서로 마주 보며 빛의 세계선 쪽으로 |
 | 합성 | $$\theta_1 + \theta_2$$ | $$\varphi_1 + \varphi_2$$ |
 
-6. S′ 축의 단위점은 쌍곡선 위에 있다. $$(x', ct') = (1, 0)$$은 $$(\cosh\varphi, \sinh\varphi)$$로 $$x^2 - (ct)^2 = 1$$ 위에, $$(0, 1)$$은 $$(\sinh\varphi, \cosh\varphi)$$로 $$(ct)^2 - x^2 = 1$$ 위에 있다.
-7. 같은 방향의 Lorentz 변환을 두 번 하면 신속도가 더해진다. 쌍곡선 함수의 덧셈정리가 삼각함수의 덧셈정리와 같은 꼴이기 때문이다.
+표의 셋째 줄부터 본다. S′ 축의 단위점은 쌍곡선 위에 있다. $$(x', ct') = (1, 0)$$은 $$(\cosh\varphi, \sinh\varphi)$$로 $$x^2 - (ct)^2 = 1$$ 위에, $$(0, 1)$$은 $$(\sinh\varphi, \cosh\varphi)$$로 $$(ct)^2 - x^2 = 1$$ 위에 있다.
+
+마지막 줄은 신속도를 쓰는 가장 큰 이유다. 같은 방향의 Lorentz 변환을 두 번 하면 신속도가 더해진다. 쌍곡선 함수의 덧셈정리가 삼각함수의 덧셈정리와 같은 꼴이기 때문이다.
 
 $$\cosh(\varphi_1 + \varphi_2) = \cosh\varphi_1\cosh\varphi_2 + \sinh\varphi_1\sinh\varphi_2, \qquad \sinh(\varphi_1 + \varphi_2) = \sinh\varphi_1\cosh\varphi_2 + \cosh\varphi_1\sinh\varphi_2$$
 
@@ -184,43 +192,47 @@ $$\cosh(\varphi_1 + \varphi_2) = \cosh\varphi_1\cosh\varphi_2 + \sinh\varphi_1\s
 
 ### E. 속도 덧셈
 
-1. S′에서 물체가 $$x$$ 방향으로 속도 $$u'$$으로 움직인다. S′ 자체는 S에 대해 $$v$$로 움직인다. S에서 본 물체의 속도 $$u$$를 구한다.
-2. 역변환 3.A.9의 미소 변화를 나눈다.
+$$0.6c$$로 달리는 기차 안에서 앞쪽으로 $$0.6c$$로 공을 던지면 땅에서 본 공의 속력은 $$1.2c$$인가? 속도를 그냥 더하는 Galilei의 규칙은 그렇게 답하지만, Lorentz 변환의 답은 다르다.
 
-$$u = \frac{dx}{dt} = \frac{\gamma\,(dx' + v\,dt')}{\gamma\,(dt' + v\,dx'/c^2)} = \frac{u' + v}{1 + u'v/c^2}$$
+상황을 일반적으로 적는다. S′에서 물체가 $$x$$ 방향으로 속도 $$u'$$으로 움직이고, S′ 자체는 S에 대해 $$v$$로 움직인다. S에서 본 물체의 속도 $$u$$는 역변환 식 (4)의 미소 변화를 나누어 구한다.
 
-3. 같은 식을 신속도로 얻을 수 있다. 물체의 신속도는 3.D.7에 따라 $$\varphi_{u'} + \varphi_v$$이고, $$\tanh$$의 덧셈정리가 2의 식이다.
+$$\displaystyle u = \frac{dx}{dt} = \frac{\gamma\,(dx' + v\,dt')}{\gamma\,(dt' + v\,dx'/c^2)} = \frac{u' + v}{1 + u'v/c^2} \tag{5}$$
+
+분자는 Galilei의 합 그대로이고, 분모가 그것을 줄인다. 같은 식을 신속도로도 얻을 수 있다. 3.D에서 본 대로 물체의 신속도는 $$\varphi_{u'} + \varphi_v$$이고, $$\tanh$$의 덧셈정리가 곧 식 (5)다.
 
 $$\tanh(\varphi_1 + \varphi_2) = \frac{\tanh\varphi_1 + \tanh\varphi_2}{1 + \tanh\varphi_1\tanh\varphi_2}$$
 
-4. $$u' = c$$를 넣으면 $$u = (c + v)/(1 + v/c) = c$$다. 빛의 속력은 $$v$$와 무관하게 $$c$$로 남는다.
-5. $$\lvert u'\rvert < c$$이고 $$\lvert v\rvert < c$$이면 $$\lvert u\rvert < c$$다. $$c$$보다 느린 속도를 몇 번 더해도 $$c$$에 이르지 못한다.
-6. $$u'v \ll c^2$$이면 분모가 1이 되어 Galilei의 $$u = u' + v$$로 돌아간다.
-7. 운동에 수직인 속도 성분도 바뀐다. $$dy = dy'$$이지만 $$dt \ne dt'$$이기 때문이다.
+식 (5)에 값을 넣어 보면 성질이 드러난다. $$u' = c$$를 넣으면 $$u = (c + v)/(1 + v/c) = c$$다. 빛의 속력은 $$v$$와 무관하게 $$c$$로 남는다. 또 $$\lvert u'\rvert < c$$이고 $$\lvert v\rvert < c$$이면 $$\lvert u\rvert < c$$다. $$c$$보다 느린 속도를 몇 번 더해도 $$c$$에 이르지 못한다. 처음의 기차와 공에서는 $$u = 1.2c/1.36 = 0.882c$$다. 반대로 $$u'v \ll c^2$$이면 분모가 1이 되어 Galilei의 $$u = u' + v$$로 돌아간다.
+
+운동에 수직인 속도 성분도 바뀐다. $$dy = dy'$$이지만 $$dt \ne dt'$$이기 때문이다.
 
 $$u_y = \frac{u'_y}{\gamma\left(1 + u'_xv/c^2\right)}$$
 
 <figure>
 <div class="nv-player" data-nv="lorentz-velocity-addition" aria-label="Animation: speed u in frame S against speed u-prime in the moving frame for a frame speed v that grows from 0 to 0.95 c; the relativistic curve always ends at u = c when u-prime = c and never crosses the dashed line u = c, while the dotted Galilean line u-prime plus v rises above it; the readout follows u-prime = 0.5 c"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 3. S′에서의 속력 \(u'\)과 S에서의 속력 \(u\). 관성계의 속력 \(v\)를 0에서 \(0.95c\)까지 키운다. 굵은 곡선은 3.E.2의 식이고, 가는 점선은 Galilei의 \(u' + v\)다. 두 점은 \(u' = 0.5c\)에서의 값이다.</figcaption>
+<figcaption>그림 3. S′에서의 속력 \(u'\)과 S에서의 속력 \(u\). 관성계의 속력 \(v\)를 0에서 \(0.95c\)까지 키운다. 굵은 곡선은 식 (5)이고, 가는 점선은 Galilei의 \(u' + v\)다. 두 점은 \(u' = 0.5c\)에서의 값이다.</figcaption>
 </figure>
 
 ### F. 저속 극한과 빛의 파동
 
-1. $$\beta \to 0$$이면 $$\gamma \to 1$$이다. $$t' = \gamma(t - vx/c^2)$$에서 $$vx/c^2$$은 $$x$$가 $$ct$$보다 훨씬 크지 않은 한 $$t$$에 비해 $$\beta$$배 이하다. 변환은 $$x' = x - vt$$, $$t' = t$$로 돌아간다.
-2. 3.A.8의 두 식을 더하고 빼면 다음을 얻는다.
+새 변환은 느린 속도에서 익숙한 Galilei 변환으로 돌아가야 하고, 빛에 대해서는 Galilei 변환이 하지 못한 일을 해야 한다. 두 가지를 차례로 확인한다.
 
-$$x' - ct' = \sqrt{\frac{1 + \beta}{1 - \beta}}\,(x - ct), \qquad x' + ct' = \sqrt{\frac{1 - \beta}{1 + \beta}}\,(x + ct)$$
+$$\beta \to 0$$이면 $$\gamma \to 1$$이다. $$t' = \gamma(t - vx/c^2)$$에서 $$vx/c^2$$은 $$x$$가 $$ct$$보다 훨씬 크지 않은 한 $$t$$에 비해 $$\beta$$배 이하다. 그래서 변환은 $$x' = x - vt$$, $$t' = t$$로 돌아간다.
 
-3. $$+x$$ 방향으로 $$c$$로 나아가는 파동 $$f(x - ct)$$는 S′에서도 $$x' - ct'$$만의 함수다. 파형은 속력 $$c$$를 유지하고 폭만 $$\sqrt{(1 + \beta)/(1 - \beta)}$$배가 된다. 이 배율이 빛의 Doppler 효과다.
-4. Maxwell 방정식에서 나온 파동 방정식(NOTE 41-30-01, 3.A)은 Lorentz 변환에서 꼴이 바뀌지 않는다. Galilei 변환에서는 $$f(x - ct)$$가 $$f(x' - (c - v)t')$$이 되어 속력이 달라진다.
+빛에 대해서는 식 (3)의 두 식을 더하고 뺀 꼴이 편하다.
+
+$$\displaystyle x' - ct' = \sqrt{\frac{1 + \beta}{1 - \beta}}\,(x - ct), \qquad x' + ct' = \sqrt{\frac{1 - \beta}{1 + \beta}}\,(x + ct) \tag{6}$$
+
+$$x - ct$$는 $$x' - ct'$$의 상수배일 뿐이다. 따라서 $$+x$$ 방향으로 $$c$$로 나아가는 파동 $$f(x - ct)$$는 S′에서도 $$x' - ct'$$만의 함수다. 파형은 속력 $$c$$를 유지하고 폭만 $$\sqrt{(1 + \beta)/(1 - \beta)}$$배가 된다. 이 배율이 빛의 Doppler 효과다.
+
+Maxwell 방정식에서 나온 파동 방정식(NOTE 41-30-01, 3.A)은 Lorentz 변환에서 꼴이 바뀌지 않는다. Galilei 변환에서는 $$f(x - ct)$$가 $$f(x' - (c - v)t')$$이 되어 속력이 달라진다.
 
 ## 4. 시험 및 검사
 
 ### A. 좌표와 간격
 
-$$\beta = 0.6$$($$\gamma = 1.25$$)에서 3.A.8로 계산한 값이다.
+$$\beta = 0.6$$($$\gamma = 1.25$$)에서 식 (3)으로 계산한 값이다.
 
 | $$(x, ct)$$ | $$(x', ct')$$ | $$(ct)^2 - x^2$$ | $$(ct')^2 - x'^2$$ |
 |---|---|---|---|
@@ -230,14 +242,14 @@ $$\beta = 0.6$$($$\gamma = 1.25$$)에서 3.A.8로 계산한 값이다.
 | $$(5, 5)$$ | $$(2.5, 2.5)$$ | 0 | 0 |
 | $$(4, 2)$$ | $$(3.5, -0.5)$$ | $$-12$$ | $$-12$$ |
 
-1. 빛꼴 사건 $$(5, 5)$$는 빛꼴로 남고, 좌표는 $$\sqrt{(1 - \beta)/(1 + \beta)} = 0.5$$배가 된다(3.F.2).
-2. 공간꼴 사건 $$(4, 2)$$는 S에서 원점보다 나중이고 S′에서 원점보다 먼저다(3.B.3).
+1. 빛꼴 사건 $$(5, 5)$$는 빛꼴로 남고, 좌표는 $$\sqrt{(1 - \beta)/(1 + \beta)} = 0.5$$배가 된다(식 (6)).
+2. 공간꼴 사건 $$(4, 2)$$는 S에서 원점보다 나중이고 S′에서 원점보다 먼저다(3.B).
 
 ### B. 신속도의 합
 
 1. $$\beta = 0.5$$의 신속도는 $$\operatorname{artanh} 0.5 = 0.5493$$이다. 두 번 더하면 1.0986이고 $$\tanh 1.0986 = 0.8$$이다.
 2. 속도 덧셈 식으로는 $$(0.5 + 0.5)/(1 + 0.25) = 0.8$$이다. 두 값이 같다.
-3. $$\beta = 0.6$$에서 $$\varphi = 0.6931 = \ln 2$$, $$\cosh\varphi = 1.25$$, $$\sinh\varphi = 0.75$$다. 3.A.8의 계수 $$\gamma$$, $$\gamma\beta$$와 같다.
+3. $$\beta = 0.6$$에서 $$\varphi = 0.6931 = \ln 2$$, $$\cosh\varphi = 1.25$$, $$\sinh\varphi = 0.75$$다. 식 (3)의 계수 $$\gamma$$, $$\gamma\beta$$와 같다.
 
 ### C. 속도 덧셈
 

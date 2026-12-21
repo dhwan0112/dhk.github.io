@@ -74,7 +74,7 @@ $$L = \frac{L_0}{\gamma}$$
 
 $$\Delta\tau = \frac{2D}{c}$$
 
-3. S에서 시계는 거울에 나란한 방향으로 $$v$$로 움직인다. 운동에 수직인 간격 $$D$$는 두 관성계에서 같다(NOTE 48-10-02, 3.A.7).
+3. S에서 시계는 거울에 나란한 방향으로 $$v$$로 움직인다. 운동에 수직인 간격 $$D$$는 두 관성계에서 같다(NOTE 48-10-02, 3.A).
 4. S에서 한 눈금의 시간을 $$\Delta t$$라 둔다. 빛이 한쪽 거울에서 다른 거울까지 가는 $$\Delta t/2$$ 동안 시계는 $$v\,\Delta t/2$$만큼 옆으로 간다. 빛의 경로는 직각삼각형의 빗변이다.
 5. S에서도 빛의 속력은 $$c$$다. 빗변의 길이는 $$c\,\Delta t/2$$이므로 다음이 성립한다.
 
@@ -95,7 +95,7 @@ $$\Delta t = \frac{2D}{c\sqrt{1 - v^2/c^2}} = \gamma\,\Delta\tau$$
 
 ### B. Lorentz 변환으로 본 시간 팽창과 대칭성
 
-1. S′의 원점에 놓인 시계가 두 번 똑딱인다. 두 사건은 S′에서 $$\Delta x' = 0$$, $$\Delta t' = \Delta\tau$$다. 역변환(NOTE 48-10-02, 3.A.9)에 넣는다.
+1. S′의 원점에 놓인 시계가 두 번 똑딱인다. 두 사건은 S′에서 $$\Delta x' = 0$$, $$\Delta t' = \Delta\tau$$다. 역변환(NOTE 48-10-02, 식 (4))에 넣는다.
 
 $$\Delta t = \gamma\left(\Delta t' + \frac{v\,\Delta x'}{c^2}\right) = \gamma\,\Delta\tau$$
 
@@ -131,7 +131,7 @@ $$L_0 = \Delta x' = \gamma\,(\Delta x - v\,\Delta t) = \gamma L \quad\Longrighta
 <figure>
 <div class="nv-player" data-nv="length-contraction" aria-label="Animation: a spacetime diagram of a rod at rest in the moving frame; the shaded strip between the world lines of its two ends tilts as beta grows from 0 to 0.8; the thick red segment cut out of the strip by the x axis is the length L measured in S and shrinks to 0.6 L0, while the thick blue segment cut out by the x-prime axis is the rest length L0 on the primed unit grid"></div>
 <noscript><p>이 애니메이션은 JavaScript가 필요합니다.</p></noscript>
-<figcaption>그림 3. S′에 정지한 막대의 양 끝이 그리는 세계선(검은 선)과 그 사이의 띠. 띠를 \(x\)축(S의 동시선)으로 자른 붉은 선분이 S에서 잰 길이 \(L\)이고, \(x'\)축(S′의 동시선)으로 자른 푸른 선분이 고유 길이 \(L_0\)다. 푸른 선분은 종이 위에서 더 길게 보이지만 S′의 격자로는 세 칸이다(NOTE 48-10-02, 3.C.6).</figcaption>
+<figcaption>그림 3. S′에 정지한 막대의 양 끝이 그리는 세계선(검은 선)과 그 사이의 띠. 띠를 \(x\)축(S의 동시선)으로 자른 붉은 선분이 S에서 잰 길이 \(L\)이고, \(x'\)축(S′의 동시선)으로 자른 푸른 선분이 고유 길이 \(L_0\)다. 푸른 선분은 종이 위에서 더 길게 보이지만 S′의 격자로는 세 칸이다(NOTE 48-10-02, 3.C).</figcaption>
 </figure>
 
 ### D. 뮤온의 붕괴
