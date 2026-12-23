@@ -229,7 +229,7 @@ LAMMPS 가이드 소스(`guides/lammps/.build/src/`)는 `convert.py` 가 `{: ...
 
 ### Notes: 3절은 줄글로 쓴다
 
-Notes 의 `3. 절차` 는 번호 단계가 아니라 문단으로 쓴다. 1, 2, 4, 5, 6절은 위의 틀(번호 목록과 표)을 그대로 쓴다. 블로그 포스트와 가이드의 실행 절차는 번호 단계를 유지한다. 2026-12-21 에 `ohm-law`, `lorentz-transformation`, `derivative-definition` 세 편에 먼저 적용했고, 나머지 노트는 번호 단계로 남아 있다.
+Notes 의 `3. 절차` 는 번호 단계가 아니라 문단으로 쓴다. 1, 2, 4, 5, 6절은 위의 틀(번호 목록과 표)을 그대로 쓴다. 블로그 포스트와 가이드의 실행 절차는 번호 단계를 유지한다. 2026-12-21 에 `ohm-law`, `lorentz-transformation`, `derivative-definition` 세 편에 먼저 적용했고, 그 뒤에 새로 쓴 노트(`d-d-transitions`, `charge-transfer-transitions`)도 줄글로 썼다. 그 전의 노트는 번호 단계로 남아 있다.
 
 - 노트 번호 줄과 `## 1. 일반 사항` 사이에 서너 문장의 도입 문단을 둔다. 이 노트가 답하는 물음과 다루는 순서를 적는다.
 - 각 `###` 소절은 그 소절이 답하려는 물음이나 앞 소절과의 연결로 시작한다. 본문에서는 질문 문장("왜 ~인가?")을 쓸 수 있다. 제목에는 여전히 쓰지 않는다.
@@ -288,6 +288,8 @@ Notes 의 `3. 절차` 는 번호 단계가 아니라 문단으로 쓴다. 1, 2, 
 | 36-10-01 | Notes: 결정장 이론 (`crystal-field-theory`) |
 | 36-10-02 | Notes: 리간드장 이론 (`ligand-field-theory`) |
 | 36-10-03 | Notes: Jahn-Teller 효과 (`jahn-teller-effect`) |
+| 36-20-01 | Notes: d-d 전이 (`d-d-transitions`) |
+| 36-20-02 | Notes: 전하 이동 전이 (`charge-transfer-transitions`) |
 | 31-00-00 ~ 31-08-00 | 가이드 LAMMPS 기초: 개요, 1~8장 |
 | 32-00-00 ~ 32-08-00 | 가이드 Cu 응용: 개요, 1~8장 |
 | 33-01-00 ~ 33-04-00 | 가이드 예제 1~4 |
